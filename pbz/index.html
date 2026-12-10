@@ -1,4 +1,4 @@
-<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Guida Phantom Blade Zero</title><meta name="description" content="Guida completa al 100% di Phantom Blade Zero, senza spoiler."><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#f8f9f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161a20" media="(prefers-color-scheme: dark)"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Guida PBZ"><meta name="build" content="202612100016"><script>window.PWA=true</script><style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Guida Phantom Blade Zero</title>
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Guida Phantom Blade Zero</title><meta name="description" content="Guida completa al 100% di Phantom Blade Zero, senza spoiler."><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#f8f9f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161a20" media="(prefers-color-scheme: dark)"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Guida PBZ"><meta name="build" content="202612100717"><script>window.PWA=true</script><style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Guida Phantom Blade Zero</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -282,6 +282,12 @@ textarea{width:100%;min-height:90px;background:var(--sheet);border:1px solid var
 .cmptab td:first-child{color:var(--ink-3);font-size:.84rem;width:34%}
 .cmptab td.win{color:var(--c-green);font-weight:800}
 .cmptab td.win::after{content:" ✓"}
+.rank td,.rank th{white-space:nowrap}
+.rank td:nth-child(2){white-space:normal;width:auto;color:var(--ink);font-size:.92rem}
+.rank td:first-child{width:auto;color:var(--ink-3)}
+.rank tr.sel td{background:color-mix(in srgb,var(--c-green) 10%,transparent)}
+.addcmp{padding:4px 10px;min-width:36px}
+.rank .linkbtn,.roles .linkbtn{text-align:left}
 .installbar{display:flex;gap:8px;align-items:center;max-width:860px;margin:10px auto 0;padding:10px 12px;margin-left:max(16px,env(safe-area-inset-left,0px));margin-right:max(16px,env(safe-area-inset-right,0px));background:var(--sheet);border:1px solid var(--c-green);border-radius:12px;font-size:.9rem}
 .installbar span{flex:1;min-width:0}
 @media (min-width:900px){.installbar{margin-left:auto;margin-right:auto}}
@@ -331,6 +337,8 @@ textarea{width:100%;min-height:90px;background:var(--sheet);border:1px solid var
 .kssel{background:var(--sheet);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:.88rem;max-width:100%}
 .ksprev{background:var(--sheet);border:1px dashed var(--line);border-radius:9px;padding:10px 12px;margin:0 0 6px;line-height:1.9}
 .ent h3{margin:2px 0}
+.roles{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.role{font-size:.92rem;padding-left:12px;border-left:3px solid var(--line)}
 .bnav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:flex;background:var(--sheet);border-top:1px solid var(--line);padding:4px max(6px,env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px))}
 .bn{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;text-decoration:none;color:var(--ink-3);font-size:.72rem;font-weight:700;border:0;background:none;cursor:pointer;border-radius:10px}
 .bn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -801,14 +809,14 @@ const TIER={S:'Tier S',A:'Tier A',B:'Tier B',C:'Tier C'};
 const CMPK=[['weapons','Armi'],['edges','Eteree'],['gear','Accessori e oggetti']];
 function equipList(){const L=[];CMPK.forEach(([k,lab])=>(G.gear[k]||[]).forEach((w,i)=>{const n=(String(w.en).match(/\[\[([^\]]+?)\]\]/)||[])[1]||strip(w.en);L.push({n,w,k,lab,i})}));return L}
 function cmpPick(id,val,L){
-  return '<select id="'+id+'" class="searchbox" style="margin:0">'+'<option value="">Scegli…</option>'+CMPK.map(([k,lab])=>'<optgroup label="'+esc(lab)+'">'+L.filter(o=>o.k===k&&(vis(o.w.at)||opts.all||o.n===val)).map(o=>'<option value="'+esc(o.n)+'"'+(o.n===val?' selected':'')+'>'+esc(plainName(o.n))+'</option>').join('')+'</optgroup>').join('')+'</select>';
+  return '<select id="'+id+'" class="searchbox" style="margin:0">'+'<option value="">Scegli…</option>'+CMPK.map(([k,lab])=>'<optgroup label="'+esc(lab)+'">'+L.filter(o=>o.k===k).map(o=>'<option value="'+esc(o.n)+'"'+(o.n===val?' selected':'')+'>'+esc(plainName(o.n))+(vis(o.w.at)?'':' · più avanti')+'</option>').join('')+'</optgroup>').join('')+'</select>';
 }
 function compareHTML(){
   const L=equipList();const A=opts.cmpA||'',B=opts.cmpB||'';
   const h=['<p class="lead">Scegli due armi, Eteree o accessori e confronta i voti uno accanto all\'altro. Il migliore di ogni riga è in verde.</p>'];
   h.push('<div class="cmpsel"><div><small class="muted">Prima</small>'+cmpPick('cmp-a',A,L)+'</div><button class="btn" id="cmp-swap" aria-label="Scambia">⇄</button><div><small class="muted">Seconda</small>'+cmpPick('cmp-b',B,L)+'</div></div>');
   const oa=L.find(o=>o.n===A),ob=L.find(o=>o.n===B);
-  if(!oa||!ob){h.push('<p class="empty">Scegli tutte e due per vedere il confronto. Puoi anche aprire la scheda di un\'arma e toccare «Confronta».</p>');return h.join('')}
+  if(!oa||!ob){h.push('<p class="empty">Scegli tutte e due per vedere il confronto, oppure tocca «+» nella tabella qui sotto.</p>');h.push(rankHTML(L));return h.join('')}
   const ra=ratingOf(A)||{},rb=ratingOf(B)||{};const ph=curPhase();
   const nowOf=r=>{let v=r[ph];if(v==null){const k=['early','mid','late'].find(x=>r[x]!=null);v=k?r[k]:null}return v};
   const SC={ottimo:4,buono:3,medio:2,scarso:1};const SCL={ottimo:'Ottimo',buono:'Buono',medio:'Medio',scarso:'Scarso'};
@@ -834,7 +842,24 @@ function compareHTML(){
   const nA=plainName(A),nB=plainName(B);
   const say=(d,when)=>d>0?'<b>'+esc(when)+' conviene '+esc(nA)+'</b> (+'+d+')':d<0?'<b>'+esc(when)+' conviene '+esc(nB)+'</b> (+'+(-d)+')':'<b>'+esc(when)+' sono pari</b>';
   h.push('<div class="card now cmpverdict"><h3>In breve</h3><p style="margin:6px 0 0">'+say(winNow,'Adesso')+'.<br>'+say(winEnd,'A fine gioco, tutte e due potenziate,')+'.</p><p class="muted small" style="margin:8px 0 0">Voti stimati da classifiche della comunità e danni base, non numeri del gioco.</p></div>');
+  const tail=()=>rankHTML(L);
   h.push('<div class="grid2" style="margin-top:12px">'+[[A,ra],[B,rb]].map(([n,r])=>'<div class="card"><h3>'+T('[['+n+']]',true)+'</h3>'+((r.pro||[]).map(x=>'<div class="pro">'+T(x,true)+'</div>').join('')+(r.contro||[]).map(x=>'<div class="con">'+T(x,true)+'</div>').join('')||'<p class="muted small">Nessuna recensione.</p>')+'<button class="linkbtn" data-ent="'+esc(n)+'" style="margin-top:8px">Leggi la recensione</button></div>').join('')+'</div>');
+  h.push(tail());
+  return h.join('');
+}
+function rankHTML(L){
+  const cat=opts.cmpCat||'weapons',srt=opts.cmpSort||'now';const ph=curPhase();
+  const SC={ottimo:4,buono:3,medio:2,scarso:1};
+  const nowOf=r=>{let v=r[ph];if(v==null){const k=['early','mid','late'].find(x=>r[x]!=null);v=k?r[k]:null}return v};
+  const rows=L.filter(o=>o.k===cat).map(o=>{const r=ratingOf(o.n)||{};return {o,r,now:nowOf(r),end:r.end,vote:o.w.vote,sc:SC[r.scale]||0}});
+  const key={now:'now',end:'end',vote:'vote',scale:'sc'}[srt]||'now';
+  rows.sort((a,b)=>(+(b[key]||0))-(+(a[key]||0))||(+(b.end||0))-(+(a.end||0)));
+  const h=['<h4>Tutte a confronto</h4>'];
+  h.push('<div class="chips">'+CMPK.map(([k,l])=>'<button class="chip" data-cmpcat="'+k+'" aria-pressed="'+(cat===k)+'">'+l+'</button>').join('')+'</div>');
+  h.push('<div class="chips"><span class="muted small" style="align-self:center">Ordina per:</span>'+[['now','Adesso'],['end','Fine gioco'],['scale','Scala'],['vote','Voto']].map(([k,l])=>'<button class="chip" data-cmpsort="'+k+'" aria-pressed="'+(srt===k)+'">'+l+'</button>').join('')+'</div>');
+  h.push('<div class="card scroll"><table class="cmptab rank"><thead><tr><th>#</th><th>Nome</th><th>Adesso</th><th>Fine</th><th>Scala</th><th></th></tr></thead><tbody>'+rows.map((x,i)=>{const later=!vis(x.o.w.at);const inA=opts.cmpA===x.o.n,inB=opts.cmpB===x.o.n;
+    return '<tr'+(inA||inB?' class="sel"':'')+'><td>'+(i+1)+'</td><td><button class="linkbtn" data-ent="'+esc(x.o.n)+'">'+esc(plainName(x.o.n))+'</button>'+(later?'<br><small class="muted">più avanti</small>':'')+'</td><td>'+esc(x.now==null?'–':x.now)+'</td><td>'+esc(x.end==null?'–':x.end)+'</td><td>'+esc(({ottimo:'Ottimo',buono:'Buono',medio:'Medio',scarso:'Scarso'})[x.r.scale]||'–')+'</td><td><button class="btn addcmp" data-cmpadd="'+esc(x.o.n)+'" aria-label="Aggiungi al confronto">'+(inA?'A':inB?'B':'+')+'</button></td></tr>'}).join('')+'</tbody></table></div>');
+  h.push('<p class="muted small">Tocca «+» per mettere un\'arma nel confronto in alto (prima A, poi B). «Adesso» è il voto al punto in cui sei. Voti stimati.</p>');
   return h.join('');
 }
 function equipCard(w,key,i){
@@ -1112,24 +1137,68 @@ function buildEnt(){
   (G.tales||[]).forEach(t=>put(strip(t.en),{t:'tale',x:t}));
   G.story.forEach((c,ci)=>put(strip(c.en),{t:'chap',ci}));
   ['weapons','edges','gear'].forEach(key=>(G.gear[key]||[]).forEach((w,i)=>nm(w.en).forEach(n=>put(n,{t:'equip',w,key,i}))));
-  ITEMS.forEach((it,k)=>{if(it.pick.length)put(it.en,{t:'item',it})});
-  const places=new Map();G.story.forEach((c,ci)=>nm(c.region).forEach(n=>{if(!places.has(lc(n)))places.set(lc(n),{t:'place',en:n})}));
+  ITEMS.forEach((it,k)=>{if(!it.pick.length)return;const ex=ENT.get(lc(it.en));if(ex&&ex.some(o=>o.t==='equip'))return;put(it.en,{t:'item',it})});
+  const places=new Map();G.story.forEach((c,ci)=>nm(c.region).forEach(n=>{const g=lookup(n);if(g&&g.c!=='pl')return;if(!places.has(lc(n)))places.set(lc(n),{t:'place',en:n})}));
   places.forEach(o=>put(o.en,o));
 }
 function entsOf(en){if(!ENT)buildEnt();return ENT.get(lc(en))||[]}
 function entOf(en,idx){const a=entsOf(en);return a[idx||0]||a[0]||{t:'name',en}}
 const ETL={boss:'Boss',tale:'Missione secondaria',chap:'Missione principale',equip:'Arma o equipaggiamento',item:'Oggetto',place:'Luogo'};
+function entPos(o,en){
+  if(o.t==='boss')return bossPos(o.b);
+  if(o.t==='tale')return stepAt(o.x.startAt);
+  if(o.t==='chap')return {ci:o.ci,j:0};
+  if(o.t==='equip'){const it=ITEMS&&ITEMS.get(lc(en));return it&&it.pick[0]||null}
+  if(o.t==='item')return o.it.pick[0]||null;
+  if(o.t==='place'){const ci=G.story.findIndex(c=>lc(JSON.stringify(c.region)).includes('[['+lc(en)+']]'));return ci>=0?{ci,j:0}:null}
+  return null;
+}
+function roleLabel(o,en){
+  const all=entsOf(en);const p=entPos(o,en);const where=p?P(G.story[p.ci].num):'';
+  if(o.t==='boss'){
+    const bs=all.filter(x=>x.t==='boss').map(x=>({x,p:entPos(x,en)})).sort((a,b)=>a.p&&b.p?cmpP(a.p,b.p):0);
+    const parts=['Boss'];
+    if(bs.length>1)parts.push((bs.findIndex(z=>z.x===o)+1)+'º incontro');
+    const ep=String(o.b.epithet||'');const d=ep.match(/\((\d+)° di (\d+) duelli\)/);if(d)parts.push('duello '+d[1]+' di '+d[2]);
+    if(/rivincita/i.test(ep+' '+(o.b.when||'')))parts.push('rivincita');
+    const others=[...String(o.b.en).matchAll(/\[\[([^\]]+?)\]\]/g)].map(m=>m[1]).filter(n=>!lc(n).includes(lc(en))&&!lc(en).includes(lc(n)));
+    if(others.length)parts.push('insieme a '+others.map(plainName).join(', '));
+    if(o.b.type==='finale')parts.push('finale');
+    if(where)parts.push(where);
+    return parts.join(' · ');
+  }
+  if(o.t==='equip')return (o.key==='weapons'?'Arma':o.key==='edges'?'Eterea':'Accessorio o oggetto')+(where?' · si trova in '+where:'');
+  if(o.t==='item')return (IVL[o.it.iv]||'Oggetto')+(where?' · si trova in '+where:'');
+  if(o.t==='tale')return 'Missione secondaria'+(where?' · inizia in '+where:'');
+  if(o.t==='chap')return 'Missione principale · '+where;
+  if(o.t==='place')return 'Luogo'+(where?' · da '+where:'');
+  return 'Nome';
+}
 const mentionCache=new Map();
 function mentions(en,max){
   const key=lc(en);if(!mentionCache.has(key)){const tok='[['+key+']]';const r=[];G.story.forEach((c,ci)=>(c.steps||[]).forEach((s,j)=>{const hay=lc(JSON.stringify([s.title,s.text,s.from,s.route,s.loot]));if(hay.includes(tok))r.push({ci,j})}));mentionCache.set(key,r)}
   return mentionCache.get(key).slice(0,max||999);
 }
 function bossPos(b){
-  const ns=[...String(b.en+' '+(b.epithet||'')).matchAll(/\[\[([^\]]+?)\]\]/g)].map(m=>m[1]);
-  let first=null;
-  for(const n of ns){for(const p of mentions(n)){const k=kindOf(G.story[p.ci].steps[p.j].k);if(k==='boss'){if(!first||cmpP(p,first)<0)first=p;break}}}
-  if(!first)for(const n of ns){const m=mentions(n,1)[0];if(m&&(!first||cmpP(m,first)<0))first=m}
-  return first;
+  if(b._pos!==undefined)return b._pos;
+  const ns=[...String(b.en).matchAll(/\[\[([^\]]+?)\]\]/g)].map(m=>m[1]);
+  const ep=[...String(b.epithet||'').matchAll(/\[\[([^\]]+?)\]\]/g)].map(m=>m[1]);
+  const rem=/rivincita/i.test(String(b.epithet||'')+' '+String(b.when||''));
+  const rn=(String(b.region||'').match(/\[\[([^\]]+?)\]\]/)||[])[1];
+  const prim=c=>lc((String(c.region||'').match(/\[\[([^\]]+?)\]\]/)||[])[1]||'');
+  const whenCh=[...String(b.when||'').matchAll(/\[\[([^\]]+?)\]\]/g)].map(m=>G.story.findIndex(c=>lc(c.en)===lc(m[1]))).filter(x=>x>=0);
+  const rci=whenCh.length?whenCh[0]:(rn?G.story.findIndex(c=>prim(c)===lc(rn)):-1);
+  const stepsOf=n=>mentions(n).filter(p=>kindOf(G.story[p.ci].steps[p.j].k)==='boss');
+  let cand=ns.length?stepsOf(ns[0]):[];
+  if(rci>=0){const c2=cand.filter(p=>p.ci>=rci);
+    if(c2.length)cand=c2;
+    else{const any=ns.map(n=>mentions(n).filter(p=>p.ci>=rci)[0]).filter(Boolean).sort(cmpP)[0];b._pos=any||{ci:rci,j:0};return b._pos}}
+  if(ns.length>1)cand=cand.filter(p=>ns.every(n=>lc(JSON.stringify(G.story[p.ci].steps[p.j])).includes('[['+lc(n)+']]')));
+  if(rem){const r=cand.filter(p=>/rivincita|banyan/i.test(JSON.stringify(G.story[p.ci].steps[p.j])));if(r.length)cand=r;else if(b.at!=null)cand=cand.filter(p=>p.ci>=b.at)}
+  else if(b.at!=null&&cand.some(p=>p.ci>=b.at)&&b.type!=='storia'){const c2=cand.filter(p=>p.ci>=b.at);if(c2.length)cand=c2}
+  let first=cand.sort(cmpP)[0]||null;
+  if(!first){for(const n of ns.concat(ep)){const m=mentions(n).filter(p=>b.at==null||p.ci>=b.at)[0]||mentions(n,1)[0];if(m&&(!first||cmpP(m,first)<0))first=m}}
+  b._pos=first;return first;
 }
 function stepLine(p){return '<li>'+TT(G.story[p.ci].steps[p.j].title)+' · '+goBtn(p.ci,p.j)+'</li>'}
 function nameFooter(en){const g=lookup(en);return '<p class="muted small" style="margin:14px 0 0">Nome nel gioco: <b>'+esc(plainName(en))+'</b>'+(g&&g.it&&g.it!==en?' · in inglese: '+esc(en):'')+'</p>'}
@@ -1153,7 +1222,7 @@ function ratingHTML(en,compact){
 }
 function sheetHTML(en,force,idx){
   const e=entOf(en,idx);const h=[];
-  const all=entsOf(en);if(all.length>1)h.push('<div class="chips" style="margin:0 0 8px">'+all.map((o,i)=>'<button class="chip" data-ent="'+esc(en)+'" data-eidx="'+i+'" aria-pressed="'+(o===e)+'">'+esc(ETL[o.t]||'Nome')+'</button>').join('')+'</div>');
+  const all=entsOf(en);if(all.length>1)h.push('<div class="chips" style="margin:0 0 8px">'+all.map((o,i)=>'<button class="chip" data-ent="'+esc(en)+'" data-eidx="'+i+'" aria-pressed="'+(o===e)+'">'+esc(roleLabel(o,en))+'</button>').join('')+'</div>');
   const spoil=(ci)=>{if(ci==null||vis(ci)||force)return false;h.push('<h3>'+T('[['+en+']]',true)+'</h3><p class="lead">Questo è più avanti nel gioco rispetto a dove sei. Vuoi vederlo lo stesso?</p><button class="btn solid" data-entall="'+esc(en)+'">Sì, mostra (spoiler)</button>');return true};
   if(e.t==='boss'){
     const b=e.b,p=bossPos(b);if(spoil(p?p.ci:b.at))return h.join('');
@@ -1267,10 +1336,12 @@ function doSearch(){
   const r=cat?[]:IDX.filter(x=>vis(x.at)&&words.every(w=>x.hay.includes(w))).slice(0,40);
   const h=[];
   if(!cat){
-    if(!ENT)buildEnt();const seenO=new Set();const ents=[];
-    for(const [n,o] of ENTL){if(seenO.has(o))continue;const it=norm(plainName(n)),en2=norm(n);const hay=it+' '+en2;if(!words.every(w=>hay.includes(w)))continue;seenO.add(o);ents.push({n,o,score:(it===q||en2===q)?0:(it.startsWith(q)||en2.startsWith(q))?1:2})}
-    ents.sort((a,b)=>a.score-b.score);
-    if(ents.length)h.push('<h4>Schede ('+ents.length+')</h4>'+ents.slice(0,12).map(x=>{const [lab,p]=entSummary(x.o,x.n);const later=p&&!vis(p.ci);return '<div class="card ent"><small class="muted">'+esc(lab)+(later?' · più avanti nel gioco':'')+'</small><h3>'+T('[['+x.n+']]',true)+'</h3><div class="toolbar" style="margin:8px 0 0"><button class="btn solid" data-ent="'+esc(x.n)+'" data-eidx="'+Math.max(0,entsOf(x.n).indexOf(x.o))+'">Apri scheda</button>'+(p&&!later?'<button class="btn" data-goto="'+esc(G.story[p.ci].id)+':'+p.j+'">Vai al punto</button>':'')+'</div></div>'}).join(''));
+    if(!ENT)buildEnt();const byName=new Map();
+    for(const [n,o] of ENTL){const k=lc(plainName(n));const it=norm(plainName(n)),en2=norm(n);const hay=it+' '+en2;if(!words.every(w=>hay.includes(w)))continue;if(!byName.has(k))byName.set(k,{n,score:(it===q||en2===q)?0:(it.startsWith(q)||en2.startsWith(q))?1:2})}
+    const ents=[...byName.values()].sort((a,b)=>a.score-b.score);
+    const kinds=a=>{const c={};a.forEach(o=>{const l={boss:'un boss',equip:'un\'arma o equipaggiamento',item:'un oggetto',tale:'una missione secondaria',chap:'una missione principale',place:'un luogo'}[o.t]||'un nome';c[l]=(c[l]||0)+1});return Object.entries(c).map(([l,n])=>n>1&&l==='un boss'?'un boss che affronti '+n+' volte':l).join(' e ')};
+    if(ents.length)h.push('<h4>Schede ('+ents.length+')</h4>'+ents.slice(0,15).map(x=>{const all=entsOf(x.n);
+      return '<div class="card ent"><h3>'+T('[['+x.n+']]',true)+'</h3>'+(all.length>1?'<p class="small muted" style="margin:2px 0 6px">È '+esc(kinds(all))+'.</p>':'')+'<div class="roles">'+all.map((o,i)=>({o,i,p:entPos(o,x.n)})).sort((a,b)=>a.p&&b.p?cmpP(a.p,b.p):a.p?-1:1).map(({o,i})=>{const p=entPos(o,x.n);const later=p&&!vis(p.ci);return '<div class="role"><button class="linkbtn" data-ent="'+esc(x.n)+'" data-eidx="'+i+'">'+esc(roleLabel(o,x.n))+'</button>'+(later?' <small class="muted">· più avanti nel gioco</small>':(p?' <button class="linkbtn" data-goto="'+esc(G.story[p.ci].id)+':'+p.j+'">vai al punto</button>':''))+'</div>'}).join('')+'</div></div>'}).join(''));
   }
   if(cat&&items.length)h.push('<h4>Oggetti ('+items.length+')</h4>'+items.slice(0,40).map(itemCard).join(''));
   if(r.length)h.push('<h4>Nella guida ('+r.length+')</h4>'+r.map(x=>{const t=x.text;const i=norm(t).indexOf(words[0]);const snip=i<0?t.slice(0,140):(i>60?'…':'')+t.slice(Math.max(0,i-60),i+100)+'…';
@@ -1354,6 +1425,9 @@ document.addEventListener('click',e=>{
   if(t.classList.contains('nm')){if(t.dataset.en)openSheet(t.dataset.en);return}
   if(t.id==='fab'){const j=t.dataset.j;const el=document.getElementById('st-'+j);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.animate&&el.animate([{boxShadow:'0 0 0 3px var(--cinnabar)'},{boxShadow:'0 0 0 0 transparent'}],{duration:1200})}return}
   if(t.dataset.cmp!==undefined){closeSheet();opts.cmpA=t.dataset.cmp;if(opts.cmpB===opts.cmpA)opts.cmpB='';opts.atab='cmp';prefsSet(opts);if(location.hash==='#armi')render();else location.hash='armi';window.scrollTo(0,0);return}
+  if(t.dataset.cmpcat!==undefined){opts.cmpCat=t.dataset.cmpcat;prefsSet(opts);const y=window.scrollY;render();window.scrollTo(0,y);return}
+  if(t.dataset.cmpsort!==undefined){opts.cmpSort=t.dataset.cmpsort;prefsSet(opts);const y=window.scrollY;render();window.scrollTo(0,y);return}
+  if(t.dataset.cmpadd!==undefined){const n=t.dataset.cmpadd;if(opts.cmpA===n||opts.cmpB===n){toast('È già nel confronto')}else if(!opts.cmpA){opts.cmpA=n}else{opts.cmpB=n}prefsSet(opts);render();window.scrollTo({top:0,behavior:'smooth'});return}
   if(t.id==='cmp-swap'){const a=opts.cmpA;opts.cmpA=opts.cmpB;opts.cmpB=a;prefsSet(opts);render();return}
   if(t.id==='install'||t.id==='install2'){if(installEv){installEv.prompt();installEv.userChoice.finally(()=>{installEv=null;const b=document.getElementById('installbar');if(b)b.hidden=true;render()})}return}
   if(t.id==='install-x'){const b=document.getElementById('installbar');if(b)b.hidden=true;opts.noInstallBar=true;prefsSet(opts);return}

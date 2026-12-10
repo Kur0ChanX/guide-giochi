@@ -24,4 +24,4 @@ Poi caricare le modifiche: GitHub Pages ripubblica da solo in un paio di minuti.
 
 ## Guide nuove
 
-Ogni gioco ha la sua cartella (es. `onimusha/`) e i suoi sorgenti in `sorgenti/<gioco>/`. Il metodo da seguire è nel documento «Metodo guide videogiochi (leggimi prima)» sul Google Drive di Mario (05 Giochi e hobby › Metodo guide videogiochi).
+Ogni gioco ha la sua cartella (es. `onimusha/`) e i suoi sorgenti in `sorgenti/<gioco>/`. Il metodo da seguire è nel documento «Metodo guide videogiochi (leggimi prima)» sul Google Drive del proprietario (cartella «Metodo guide videogiochi»).

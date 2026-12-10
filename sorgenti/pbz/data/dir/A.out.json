@@ -1,0 +1,2833 @@
+{
+ "chapters": [
+  {
+   "id": "p0",
+   "num": "Prologo (parte 1)",
+   "en": "Diverging Paths",
+   "region": "Prologo: duello con [[Zuo Shang]] e ricordo del bosco di bambù (16 anni prima)",
+   "summary": "Il gioco si apre con un duello sotto la pioggia tra [[Soul]] e [[Zuo Shang]], poi torna indietro di 16 anni. Impari i movimenti nel bosco di bambù e le basi del combattimento in un allenamento con [[Zuo Shang]]. Alla fine [[Soul]] riceve un cuore che lo terrà in vita solo per 66 giorni.",
+   "warn": [
+    "Nessun oggetto, nessun [[Tale]] e nessuna cosa mancabile in questa parte: è un tutorial lineare.",
+    "La difficoltà si sceglie subito ma puoi cambiarla in qualsiasi momento dal menu. [[66 Days]] si sblocca solo dopo aver finito il gioco."
+   ],
+   "steps": [
+    {
+     "k": "note",
+     "title": "Scegli la difficoltà",
+     "text": "Le opzioni sono: [[Wayfarer]] (la più facile, per goderti la storia), [[Pathbreaker]] (normale), [[Hellwalker]] (difficile). La quarta, [[66 Days]], si sblocca dopo il primo finale: è come [[Hellwalker]] ma puoi morire solo 66 volte. Se non sei esperto di giochi d'azione, parti con [[Pathbreaker]]: puoi abbassarla quando vuoi.",
+     "sid": "0",
+     "from": "Dalla prima schermata della nuova partita",
+     "route": [
+      "Scegli il livello di difficoltà che ti viene proposto",
+      "Conferma: puoi cambiarlo quando vuoi dal menu"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Il duello sotto la pioggia",
+     "text": "Guarda la scena iniziale: [[Soul]] e [[Zuo Shang]] si colpiscono e cadono in ginocchio. La storia torna indietro di 16 anni.",
+     "sid": "1",
+     "from": "Dall'inizio del gioco",
+     "route": [
+      "Guarda la scena: due spadaccini si affrontano sotto la pioggia",
+      "La scena salta indietro di 16 anni, nel bosco di bambù"
+     ],
+     "see": "[[Soul]] e [[Zuo Shang]] cadono in ginocchio sotto la pioggia.",
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Bosco di bambù: movimenti base",
+     "text": "Segui il sentiero e prova i comandi che appaiono a schermo: corsa, scatto, salto, telecamera. Comandi utili: schivata <b>R1</b> (PC: Maiusc sinistro), parata/guardia <b>L1</b> (tasto destro del mouse), attacco leggero <b>Quadrato</b> (clic sinistro), attacco pesante <b>Triangolo</b> (F), salto <b>X</b> (Spazio), accovacciarsi <b>L3</b> (C).",
+     "sid": "2",
+     "from": "Dall'inizio del bosco di bambù",
+     "route": [
+      "Segui l'unico sentiero tra i bambù",
+      "Prova i comandi man mano che compaiono a schermo",
+      "Ignora le stradine laterali: il percorso giusto è uno solo"
+     ],
+     "see": "Bambù altissimi ai lati e i messaggi dei comandi a schermo.",
+     "loot": []
+    },
+    {
+     "k": "tip",
+     "title": "Riconosci le pareti con i graffi",
+     "text": "Le rocce e i muri con dei <b>graffi</b> sopra si possono scalare o percorrere di corsa in verticale e in orizzontale. Ricordatelo per tutto il gioco: è il segnale che lì c'è un passaggio.",
+     "sid": "3",
+     "from": "Dal sentiero del bosco di bambù",
+     "route": [
+      "Guarda bene rocce e muri lungo il sentiero",
+      "Dove vedi dei graffi, salta o corri sul muro"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Sporgenza alta e corsa sul muro",
+     "text": "Arrivi a una sporgenza alta: premi salto per arrampicarti. Il sentiero si divide: a sinistra non c'è niente. Continua a salire sulle sporgenze fino al tratto di corsa sul muro.",
+     "sid": "4",
+     "from": "Dal sentiero del bosco di bambù",
+     "route": [
+      "Arriva alla sporgenza alta e premi salto (X / Spazio) per salire",
+      "Al bivio ignora il ramo di sinistra: è vuoto",
+      "Continua a salire sulle sporgenze davanti a te",
+      "Al muro con i graffi fai la corsa sul muro"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Ponte e ramo basso",
+     "text": "Attraversa il ponte e accovacciati per passare sotto il ramo basso quando te lo chiede il gioco. Al bivio successivo puoi andare da entrambe le parti: a destra provi a concatenare più corse sul muro, a sinistra scendi dall'altro lato. Portano nello stesso punto. Segui il sentiero tra i bambù fino alla scena con [[Zuo Shang]].",
+     "sid": "5",
+     "from": "Dal tratto di corsa sul muro nel bosco di bambù",
+     "route": [
+      "Attraversa il ponte",
+      "Accovacciati (L3 / C) sotto il ramo basso quando compare il comando",
+      "Al bivio scegli destra (più corse sul muro) o sinistra (scendi dall'altro lato)",
+      "Le due strade si riuniscono: segui il sentiero tra i bambù",
+      "In fondo trovi [[Zuo Shang]]: parte la scena"
+     ],
+     "see": "[[Zuo Shang]] ti aspetta in uno spiazzo in fondo al sentiero.",
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Tutorial di combattimento: attacco e [[Sha-Chi]]",
+     "text": "Aggancia il bersaglio con <b>R3</b> (rotella del mouse) e fai una combo di 4 attacchi leggeri. Poi impari lo [[Sha-Chi]]: è la barra gialla sotto la salute. Gli attacchi pesanti (combo [[Sha-Chi]]) la consumano, e la consuma anche tenere alta la guardia. Esegui due delle quattro combo [[Sha-Chi]] indicate, poi tieni la guardia finché [[Zuo Shang]] finisce la sua combo.",
+     "sid": "6",
+     "from": "Dallo spiazzo tra i bambù dove ti aspetta [[Zuo Shang]]",
+     "route": [
+      "Resta nello spiazzo: l'allenamento parte da solo",
+      "Segui una alla volta le richieste a schermo"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Rompere la guardia, schivare, parare",
+     "text": "Colpisci [[Zuo Shang]] con attacchi leggeri finché la sua guardia si rompe (le combo [[Sha-Chi]] la rompono prima). Schiva tre attacchi: senza direzione fai un passo indietro, con una direzione schivi da quel lato. Poi impara la parata: premi guardia un attimo prima del colpo. Para due attacchi con <b>lampo blu</b> e schiva due attacchi con <b>lampo rosso</b>. In questa fase la salute si ricarica da sola: allenati senza paura.",
+     "sid": "7",
+     "from": "Dallo spiazzo tra i bambù dove ti aspetta [[Zuo Shang]]",
+     "route": [
+      "Resta vicino a [[Zuo Shang]] e completa le richieste a schermo",
+      "Se sbagli non succede niente: la salute si ricarica"
+     ],
+     "loot": []
+    },
+    {
+     "k": "tip",
+     "title": "Regola d'oro: blu = para, rosso = schiva",
+     "text": "Lampo <b>blu</b>: para al momento giusto e contrattacchi in automatico, togliendo tanto [[Sha-Chi]] al nemico. Lampo <b>rosso</b>: non si può parare, schivalo all'ultimo per un contrattacco. Questa regola vale per tutto il gioco.",
+     "sid": "8",
+     "from": "Dallo spiazzo tra i bambù dove ti aspetta [[Zuo Shang]]",
+     "route": [
+      "Guarda il colore del lampo prima del colpo: blu para, rosso schiva"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "[[Power Surge]]",
+     "text": "Premi <b>L2</b> (PC: Q) per scatenare un [[Power Surge]]: una lunga combo che consuma una [[Sha-Chi Essence]] (icona in basso a destra) e svuota molto lo [[Sha-Chi]] del nemico. Per curarti premi <b>freccia giù</b> (PC: R).",
+     "sid": "9",
+     "from": "Dallo spiazzo tra i bambù dove ti aspetta [[Zuo Shang]]",
+     "route": [
+      "Premi L2 / Q quando hai una [[Sha-Chi Essence]] (icona in basso a destra)",
+      "Prova la cura con freccia giù / R"
+     ],
+     "loot": []
+    },
+    {
+     "k": "boss",
+     "title": "Boss di allenamento: [[Zuo Shang]]",
+     "text": "Il tutorial diventa un duello. [[Zuo Shang]] attacca solo se gli sei vicino: se ti serve una pausa, allontanati. Usa il combattimento per imparare i tempi di parata e schivata. Non puoi morire davvero: la salute si ricarica.",
+     "sid": "10",
+     "from": "Dallo spiazzo tra i bambù dove ti aspetta [[Zuo Shang]]",
+     "route": [
+      "Resta nello spiazzo: il tutorial diventa un duello",
+      "Se ti serve una pausa allontanati: [[Zuo Shang]] attacca solo da vicino"
+     ],
+     "loot": []
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Zuo Shang, the Order's Shadow Sovereign]]",
+     "text": "Si torna al duello sotto la pioggia. Fase 1: lancia armi di luce in rapida sequenza; puoi pararle tutte, ma tieni d'occhio la tua barra [[Sha-Chi]]. Alterna attacchi leggeri e pesanti e usa il [[Power Surge]] dopo qualche parata riuscita. Fase 2 (sotto metà salute): sale sul tetto e ti lancia un pezzo di tetto; premi il tasto a schermo (<b>Triangolo</b> / F). Poi lancia lame di luce e salta con una spada gigante con lampo blu: para mentre scende. Anche qui la salute si rigenera.",
+     "sid": "11",
+     "from": "Dal luogo del duello sotto la pioggia (scena iniziale)",
+     "route": [
+      "Lo scontro parte da solo dopo la scena",
+      "Sotto metà salute [[Zuo Shang]] sale sul tetto: tieni pronto Triangolo / F",
+      "Para la spada gigante mentre scende (lampo blu)"
+     ],
+     "see": "Piove e [[Zuo Shang]] ti lancia armi fatte di luce.",
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Il cuore di 66 giorni",
+     "text": "Dopo la vittoria guardi la scena completa. Un essere misterioso, il [[Flesh Sculptor]], offre a [[Soul]] due cuori: il [[Hollow Heart]] (niente emozioni, solo ragione) o il [[Tainted Heart]] (batte grazie al veleno ma lo ucciderà in 66 giorni). [[Soul]] sceglie il [[Tainted Heart]]. Il capitolo finisce e parte [[Reckless Pursuit]].",
+     "sid": "12",
+     "from": "Dalla fine del duello con [[Zuo Shang]]",
+     "route": [
+      "Guarda la scena completa con il [[Flesh Sculptor]]",
+      "Il gioco passa da solo a [[Reckless Pursuit]]"
+     ],
+     "loot": []
+    }
+   ],
+   "gearNow": {
+    "use": "Hai solo la spada iniziale [[Sanguine]]: non c'è niente da scegliere. Concentrati sui tempi di parata (lampo blu) e schivata (lampo rosso).",
+    "upgrade": "Niente da potenziare: non hai ancora materiali né un fabbro.",
+    "skills": "Nessuna abilità disponibile: l'albero delle abilità si apre alla prima [[Bell]] in [[Weeping Creek Valley]]."
+   },
+   "beforeLeave": [
+    "Niente da raccogliere: il prologo è lineare e non si può tornare qui.",
+    "Approfitta dei due duelli con [[Zuo Shang]] (salute che si ricarica) per allenare parata e schivata quanto vuoi prima di dargli il colpo finale."
+   ],
+   "end": [
+    "Hai capito la regola blu = parare, rosso = schivare.",
+    "Sai usare guardia, schivata, combo [[Sha-Chi]], [[Power Surge]] e cura.",
+    "Hai visto la scelta del [[Tainted Heart]]: inizia [[Reckless Pursuit]]."
+   ],
+   "notes": [
+    "Prologo lineare: nessun oggetto da raccogliere. Percorso confermato da IGN (Diverging Paths) e Vandal (Prólogo)."
+   ]
+  },
+  {
+   "id": "p1",
+   "num": "Prologo (parte 2)",
+   "en": "Reckless Pursuit",
+   "region": "Prologo: strada per [[Pangzhen]] (sul carro)",
+   "summary": "[[Soul]] viaggia su un carro verso [[Pangzhen]] insieme a [[Old Man Gen]], che gli parla di una strana malattia e di marionette viventi. Il carro viene attaccato e devi difenderti in corsa, fino al primo scontro con [[The Hunt]]. Alla fine [[Soul]] precipita nella valle.",
+   "warn": [
+    "Nessun oggetto e nessuna cosa mancabile: è una sequenza su binari.",
+    "È il primo scontro in cui puoi morire davvero: ricordati di curarti (freccia giù / R)."
+   ],
+   "steps": [
+    {
+     "k": "main",
+     "title": "Sul carro con [[Old Man Gen]]",
+     "text": "Ascolta il dialogo: a [[Pangzhen]] c'è una piaga che fa impazzire la gente e vicino alla città si vedono marionette di legno mosse da fili. [[Soul]] pensa a un fenomeno chiamato [[Soul Displacement]], opera della [[Thread-Binding Sect]]. Ricorda [[Old Man Gen]]: lo ritroverai più avanti nel [[Village of Lu]].",
+     "sid": "0",
+     "from": "Dall'inizio del capitolo, seduto sul carro accanto a [[Old Man Gen]]",
+     "route": [
+      "Non devi guidare: ascolta il dialogo",
+      "Quando arrivano gli assalitori l'inseguimento parte da solo"
+     ],
+     "see": "Un carro trainato da cavalli su una strada di montagna.",
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Inseguimento: blocca gli spari",
+     "text": "Non devi guidare il carro. Tieni premuta la guardia per bloccare gli spari dei pistoleri. Quando uno di loro ha un <b>lampo blu</b>, para subito per contrattaccare. Poi continua a bloccare finché vedi un <b>lampo rosso</b>: schivalo per contrattaccare e far partire una breve scena.",
+     "sid": "1",
+     "from": "Dal carro in corsa verso [[Pangzhen]]",
+     "route": [
+      "Tieni premuta la guardia (L1 / tasto destro del mouse)",
+      "Al lampo blu di un pistolero para subito",
+      "Al lampo rosso schiva: cambia l'inquadratura"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Nemici ai lati del carro",
+     "text": "Ora due nemici ti attaccano da vicino, uno per lato. Blocca o para i colpi normali e guarda il colore del colpo finale della loro combo: blu = para, rosso = schiva. Dopo la parata o la schivata riuscita attacca con una combo. Quando appare il simbolo sul nemico premi <b>Cerchio</b> (PC: E) per l'esecuzione.",
+     "sid": "2",
+     "from": "Dal carro in corsa verso [[Pangzhen]] (dopo il cambio di inquadratura)",
+     "route": [
+      "Aggancia il nemico su un lato del carro",
+      "Para i colpi normali, poi contrattacca",
+      "Esegui quando compare il simbolo (Cerchio / E)",
+      "Girati e ripeti con il nemico sull'altro lato"
+     ],
+     "loot": []
+    },
+    {
+     "k": "tip",
+     "title": "Esecuzioni",
+     "text": "Durante l'animazione di un'esecuzione sei invulnerabile. Spesso bastano una o due parate riuscite per far apparire il comando di esecuzione sui nemici base.",
+     "sid": "3",
+     "from": "Dal carro in corsa verso [[Pangzhen]]",
+     "route": [
+      "Dopo una o due parate riuscite cerca il simbolo di esecuzione sul nemico"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Terzo assalitore nel cassone",
+     "text": "Arriva un terzo nemico: duello uno contro uno nel cassone del carro. Usa lo stesso metodo: blocca e para i fendenti normali, para i blu, schiva i rossi, poi contrattacca.",
+     "sid": "4",
+     "from": "Dal cassone del carro",
+     "route": [
+      "Resta nel cassone e affronta il terzo nemico faccia a faccia",
+      "Para i blu, schiva i rossi, poi attacca"
+     ],
+     "loot": []
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[The Hunt, Hunter of the Order]] (1° scontro)",
+     "text": "Lo spazio è poco, quindi la schivata funziona male: affidati soprattutto a guardia e parata e controlla la tua barra [[Sha-Chi]] per non farti rompere la guardia. Attacca con combo quando è nel cassone con te; difenditi quando sta sui cavalli e colpisce da lontano. Quando \"sparisce\" dal carro preparati a schivare l'attacco a sorpresa. Basta portarlo a circa metà salute: parte una scena e lo scontro finisce.",
+     "sid": "5",
+     "from": "Dal cassone del carro",
+     "route": [
+      "Attacca quando [[The Hunt]] è nel cassone con te",
+      "Quando sale sui cavalli difenditi e aspetta",
+      "Se sparisce dal carro, preparati a schivare il colpo a sorpresa"
+     ],
+     "see": "[[The Hunt]] salta tra il cassone e i cavalli con le sue falci a catena.",
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "La caduta nella valle",
+     "text": "[[Soul]] ferisce [[The Hunt]] e prova a saltare un burrone, ma cade nella valle sottostante. Nel ricordo il [[Flesh Sculptor]] dice che a [[Pangzhen]] c'è un cuore capace di rifare la carne e riportare in vita i morti: con quello [[Soul]] potrà vivere oltre i 66 giorni. Segui i tasti a schermo (QTE) e inizia [[Against the Flow]].",
+     "sid": "6",
+     "from": "Dalla fine dello scontro sul carro",
+     "route": [
+      "Guarda la scena del salto sul burrone",
+      "Premi i tasti che compaiono a schermo (QTE)",
+      "Ti risvegli in fondo a [[Weeping Creek Valley]]"
+     ],
+     "loot": []
+    }
+   ],
+   "gearNow": {
+    "use": "Solo [[Sanguine]]. Qui conta la difesa: guardia e parata più della schivata, perché sul carro c'è poco spazio.",
+    "upgrade": "Niente da potenziare.",
+    "skills": "Nessuna abilità ancora disponibile."
+   },
+   "beforeLeave": [
+    "Niente da raccogliere: non si può tornare a questa sequenza."
+   ],
+   "end": [
+    "Hai sconfitto (o messo in fuga) [[The Hunt]] sul carro.",
+    "Ti risvegli in [[Weeping Creek Valley]]: inizia [[Against the Flow]]."
+   ],
+   "notes": [
+    "Sequenza su binari: nessun oggetto. Fonti: IGN (Reckless Pursuit) e Vandal (Prólogo)."
+   ]
+  },
+  {
+   "id": "c1",
+   "num": "Capitolo 1 (missione 1 di 2)",
+   "en": "Against the Flow",
+   "region": "[[Weeping Creek Valley]]",
+   "summary": "[[Soul]] si risveglia ferito in fondo a [[Weeping Creek Valley]] e risale il torrente verso [[Pangzhen]]. Incontra [[Yu'er]], che cerca una cura per il padre, e arriva all'[[Outpost]] del [[Mandate]], dove la fabbra [[Forge]] sblocca i potenziamenti. Il capitolo si chiude dopo lo scontro con [[Peng Meng, the Axemaster]] e l'arrivo al villaggio della prigione dell'ascia.",
+   "warn": [
+    "Non c'è ancora un punto di non ritorno, ma molte cose avviate qui scadono più avanti: [[Apprentice Healer]] fallisce se sconfiggi [[Jing Ye, the Outlaw]] (in [[Crimson Forest]]) prima di consegnare le 3 erbe a [[Yu'er]].",
+    "[[Purge the Sect]], [[Festering Secret]], [[Four Fierce Axes]] (lettera di [[Gu Lingran]]) e [[Flesh Lily]] (consegna dei fiori) vanno chiusi prima di sconfiggere [[Bai Chilian, Lady of the Twin Serpents]]: dopo quella battaglia l'[[Outpost]] viene invaso dai nemici e quasi tutti i personaggi diventano ostili o spariscono.",
+    "Parla subito con tutti all'[[Outpost]]: il [[Brooding Old Archer]] sul tetto, il [[Petrified Mandate Disciple]] nella casa accanto, il monaco [[Huijue]], le guardie del muro con le catene e [[Yu'er]] (dopo [[Peng Meng]]).",
+    "Il boss della fenditura vicino a [[The Lady's Rift]] ([[Aberrant Three-Faced Puppet]]) è fuori portata adesso: puoi provarlo, ma conviene tornare quando sei a [[Pangzhen]]."
+   ],
+   "steps": [
+    {
+     "k": "main",
+     "title": "Risveglio in fondo alla valle",
+     "text": "Tieni premuto <b>Triangolo</b> (F) per rialzarti. Sei quasi senza salute: curati subito (freccia giù / R). Apri la mappa (touchpad / M o Tab): le icone gialle sono la storia principale, quelle viola sono le missioni importanti per il finale migliore, i rotoli bianchi sono i [[Wulin Tales]] (racconti secondari).",
+     "sid": "0",
+     "from": "Dal fondo della valle, dove [[Soul]] si risveglia",
+     "route": [
+      "Tieni premuto Triangolo / F per rialzarti",
+      "Curati subito (freccia giù / R)",
+      "Apri la mappa: sei vicino all'angolo sud-est della valle"
+     ],
+     "see": "Un torrente tra pareti di roccia; alle tue spalle dei segni sul burrone.",
+     "loot": []
+    },
+    {
+     "k": "note",
+     "title": "Il quadrato rosso: torna qui più tardi",
+     "text": "Sulla mappa c'è un quadrato rosso e, alle tue spalle, dei segni che parlano dell'arma di [[The Hunt]]: è uno scrigno su un burrone che puoi raggiungere solo con il [[Hunter's Chain Sickle]]. Lo prenderai alla fine di [[Steel and Steam]].",
+     "sid": "1",
+     "from": "Dal punto del risveglio",
+     "route": [
+      "Girati di spalle: oltre il burrone c'è un'impalcatura con uno scrigno",
+      "Ora non ci arrivi: prosegui nell'altra direzione"
+     ],
+     "loot": []
+    },
+    {
+     "k": "tale",
+     "title": "Il pianto lontano: [[Whence the Weeping]]",
+     "text": "Avanza e passa sotto il cavallo appeso. Dopo aver scavalcato un tronco senti una donna piangere: si avvia la missione viola [[Whence the Weeping]]. Adesso non si può completare. Esamina il corpo pietrificato e la spada ai lati del ruscello (solo storia) e raccogli il [[Remnant Dust]] vicino alla spada.",
+     "sid": "2",
+     "from": "Dal punto del risveglio",
+     "route": [
+      "Segui il torrente controcorrente: è l'unica via",
+      "Passa sotto il cavallo appeso sopra il sentiero",
+      "Scavalca il tronco caduto: senti il pianto e parte la missione viola",
+      "Esamina il corpo pietrificato e la spada ai due lati del ruscello",
+      "Raccogli il [[Remnant Dust]] accanto alla spada"
+     ],
+     "see": "Un cavallo morto appeso sopra il sentiero.",
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Scritte sui muri",
+     "text": "Durante tutto il gioco esamina iscrizioni e scritte sulle pareti: non sono collezionabili ma danno un po' di [[Remnant Dust]] (la valuta per abilità e potenziamenti).",
+     "sid": "3",
+     "from": "In tutta la valle (e in tutto il gioco)",
+     "route": [
+      "Avvicinati alle scritte e alle incisioni sulle pareti",
+      "Esaminale quando compare il comando"
+     ],
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Primi [[Maskwalker]]",
+     "text": "Arrampicati sulla roccia graffiata a sinistra. Affronti i primi [[Maskwalker]] (bruti): hanno poca vita, attaccali con combo continue e para i lampi blu. Scendi a destra per altro [[Remnant Dust]], poi aiuta l'uomo più avanti uccidendo due [[Maskwalker]]. L'uomo morente ti chiede di salvare il villaggio a monte.",
+     "sid": "4",
+     "from": "Dal tronco caduto dopo il cavallo appeso",
+     "route": [
+      "Arrampicati sulla roccia graffiata a sinistra del ruscello",
+      "Batti il primo [[Maskwalker]] che ti viene incontro",
+      "Lasciati cadere a destra e raccogli il [[Remnant Dust]]",
+      "Avanza verso la piccola cascata e uccidi i due [[Maskwalker]] che aggrediscono un uomo",
+      "Parla con l'uomo morente: viene dal villaggio a monte"
+     ],
+     "see": "Un contadino ferito a terra vicino a una piccola cascata.",
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Prima [[Bell]]: [[The Beginning]]",
+     "text": "Raccogli il [[Remnant Dust]] nell'acqua e sali sulla grande roccia graffiata vicino al corpo dell'uomo (la parete accanto alla cascata). Dei fili rossi tirano [[Soul]] verso una campana: è [[The Beginning]]. La voce di [[Inanis]] ti spiega che le campane suonano solo per te. Le [[Bell]] sono i punti di riposo: curano, ricaricano le medicine, salvano e fissano il punto di ritorno. Segui sempre i fili rossi quando li vedi: c'è una [[Bell]] vicina.",
+     "sid": "5",
+     "from": "Dal corpo dell'uomo morente, accanto alla cascata",
+     "route": [
+      "Raccogli il [[Remnant Dust]] nell'acqua",
+      "Arrampicati sulla grande roccia graffiata accanto alla cascata",
+      "In cima cammina avanti finché dei fili rossi tirano [[Soul]]",
+      "Suona la campana davanti a te: è [[The Beginning]]"
+     ],
+     "see": "Fili rossi che partono dalla campana e si attaccano a [[Soul]].",
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "build",
+     "title": "Tutorial delle abilità",
+     "text": "Scegli <b>Train Abilities</b> alla campana. L'albero usa [[Remnant Dust]], [[Blackstone]], [[Sha-Chi Amber]] e i [[Memory Flower]] grandi. La prima abilità, [[Fluid Form]] Lv. 1 (scatto verso il nemico dopo una parata perfetta), è gratis: il tutorial ti obbliga a rimborsarla, <b>riprendila prima di uscire</b> dal menu.",
+     "sid": "6",
+     "from": "Dalla [[Bell]] [[The Beginning]]",
+     "route": [
+      "Interagisci con la campana e scegli <b>Train Abilities</b>",
+      "Segui il tutorial e riprendi [[Fluid Form]] Lv. 1 prima di uscire"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Oltre la cascata",
+     "text": "Supera la cascata: due [[Maskwalker]] ti aspettano, colpisci prima quelli a distanza. Poi un gruppo di quattro attorno a un fuoco: non toccare il falò (fa danno continuo) e attenzione a quello con l'arma infuocata. Durante le esecuzioni sei invulnerabile: usale appena compare il comando.",
+     "sid": "7",
+     "from": "Dalla [[Bell]] [[The Beginning]]",
+     "route": [
+      "Esci dalla campana e continua a risalire il torrente",
+      "Supera la cascata davanti a te",
+      "Nella radura colpisci prima i [[Maskwalker]] che tirano da lontano",
+      "Più avanti quattro [[Maskwalker]] stanno attorno a un falò: non toccare il fuoco",
+      "Esamina la scritta sul muro vicino al falò ([[Remnant Dust]])"
+     ],
+     "see": "Un falò con quattro nemici mascherati attorno.",
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Il bruto in giallo",
+     "text": "Alla fine del fiume, presso la cascata, c'è un [[Yellow-Robed Brute]], un nemico più forte con la mazza: blocca o para. Rompi le casse per il [[Remnant Dust]] e raccogli quello sotto la cascata.",
+     "sid": "8",
+     "from": "Dal falò dei quattro [[Maskwalker]]",
+     "route": [
+      "Passa sotto il grande tronco messo di traverso sul fiume",
+      "Raggiungi la cascata in fondo al fiume",
+      "Affronta il [[Yellow-Robed Brute]] con la mazza",
+      "Rompi le casse e raccogli il [[Remnant Dust]] sotto la cascata"
+     ],
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Ramo e impalcature",
+     "text": "Sali sulla roccia graffiata della sporgenza vicina: il sentiero passa su un grande ramo e su delle impalcature (breve scena con un ruggito lontano). In cima alle scale ci sono tre [[Maskwalker]]: elimina per primo quello che lancia sassi.",
+     "sid": "9",
+     "from": "Dalla cascata in fondo al fiume (dove c'era il [[Yellow-Robed Brute]])",
+     "route": [
+      "Torna indietro verso il falò",
+      "Arrampicati sulla roccia graffiata della sporgenza, dal lato opposto alla scritta sul muro",
+      "Cammina sul grande tronco: senti un ruggito lontano",
+      "Prosegui sulle impalcature e sali le scale",
+      "In cima elimina subito il [[Maskwalker]] che lancia sassi"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Documento [[Abandoned Land Deed]]",
+     "text": "In fondo all'impalcatura, subito dopo la scala a pioli, c'è un bagliore verde: è il documento [[Abandoned Land Deed]]. I documenti non contano come collezionabili della zona ma finiscono nell'archivio e danno [[Remnant Dust]].",
+     "sid": "10",
+     "from": "Dalla cima delle scale con i tre [[Maskwalker]]",
+     "route": [
+      "Vai in fondo all'impalcatura (stai andando verso sud-ovest)",
+      "Supera la scala a pioli senza salire",
+      "Raccogli a terra il documento con bagliore verde"
+     ],
+     "loot": [
+      "[[Abandoned Land Deed]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Tutorial furtività",
+     "text": "Sali la scala a pioli: impari a muoverti accovacciato (<b>L3</b> / C) e a eliminare un nemico ignaro da dietro (i bordi dello schermo si scuriscono quando sei nascosto). Puoi anche eseguire un'uccisione dopo una corsa sul muro: prova sul [[Maskwalker]] dopo il varco. Sulle scale dopo c'è un nemico che lancia vasi di fuoco: attacca in fretta o aspetta che le fiamme si spengano.",
+     "sid": "11",
+     "from": "Dalla scala a pioli accanto all'[[Abandoned Land Deed]]",
+     "route": [
+      "Sali la scala a pioli: parte il tutorial di furtività",
+      "Accovacciati (L3 / C) e avvicinati di spalle al nemico",
+      "Corri sul muro per superare il varco e uccidi il [[Maskwalker]] dall'altra parte",
+      "Sulle scale successive attento al lanciatore di vasi di fuoco"
+     ],
+     "loot": []
+    },
+    {
+     "k": "secret",
+     "title": "Bivio: scendi la scala a destra",
+     "text": "In fondo alla passerella trovi un muro a sinistra e una scala a destra. Prima scendi la scala: i fili rossi ti tirano verso il basso.",
+     "sid": "12",
+     "from": "Dalle scale del lanciatore di vasi di fuoco",
+     "route": [
+      "Continua lungo la passerella di legno",
+      "In fondo hai un muro a sinistra e una scala a pioli a destra",
+      "Scendi la scala a destra: i fili rossi ti tirano verso il basso"
+     ],
+     "see": "Fili rossi che salgono dal basso verso [[Soul]].",
+     "loot": []
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[The Lady's Rift]]",
+     "text": "Attiva [[The Lady's Rift]]. Ora con due campane puoi usare <b>Traverse</b> (viaggio rapido) dal menu della campana.",
+     "sid": "13",
+     "from": "Dalla scala a pioli a destra in fondo alla passerella",
+     "route": [
+      "In fondo alla scala trovi la campana",
+      "Suona la [[Bell]] [[The Lady's Rift]]"
+     ],
+     "see": "Accanto alla campana c'è una grande fenditura dorata nella parete di roccia.",
+     "loot": []
+    },
+    {
+     "k": "tale",
+     "title": "La fenditura dorata: [[Triple Threat]]",
+     "text": "Accanto alla campana c'è una fenditura dorata nella roccia. Entrando affronti il boss opzionale [[Aberrant Three-Faced Puppet]], molto duro a questo punto: puoi uscire subito. Uscendo dalla fenditura si avvia il [[Tale]] [[Triple Threat]]. Torna quando sei a [[Pangzhen]] con armi intorno al livello 10-15 (ricompensa: [[Three-Headed Doll]]).",
+     "sid": "14",
+     "from": "Dalla [[Bell]] [[The Lady's Rift]]",
+     "route": [
+      "Interagisci con la fenditura dorata accanto alla campana",
+      "Dentro sali le scale fino all'arena del boss",
+      "Se è troppo forte esci: all'uscita si registra [[Triple Threat]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "[[Traversal Talisman]]",
+     "text": "Risali la scala della campana e corri sul muro. Prima del ponte rotto, a terra vicino alla recinzione con le catene, c'è un oggetto viola: [[Traversal Talisman]]. Serve per tornare a una campana da qualsiasi punto, come fuga d'emergenza.",
+     "sid": "15",
+     "from": "Dalla [[Bell]] [[The Lady's Rift]]",
+     "route": [
+      "Risali la scala a pioli della campana",
+      "Corri sul muro davanti a te",
+      "Prima del ponte rotto, nell'angolo vicino alla recinzione con le catene, raccogli l'oggetto viola"
+     ],
+     "loot": [
+      "[[Traversal Talisman]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Accessorio [[Hunter's Insight]]",
+     "text": "Dondola con la catena sopra il vuoto. Dall'altra parte elimina il [[Maskwalker]] con le due armi (zappe): lascia l'accessorio [[Hunter's Insight]] (più danni e più consumo di [[Sha-Chi]] ai nemici che stanno attaccando).",
+     "sid": "16",
+     "from": "Dal ponte rotto dopo [[The Lady's Rift]]",
+     "route": [
+      "Salta e dondola con la catena sopra il vuoto",
+      "Appena atterri affronta il [[Maskwalker]] con le due zappe",
+      "Raccogli l'accessorio che lascia cadere"
+     ],
+     "loot": [
+      "[[Hunter's Insight]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "[[Mind's Eye]]",
+     "text": "Sulla passerella il gioco ti spiega il [[Mind's Eye]]: tieni premuta la parte alta del touchpad (PC: V) per vedere nel mondo il segnalino dell'obiettivo che stai seguendo, con distanza e altezza.",
+     "sid": "17",
+     "from": "Dal punto dove hai battuto il [[Maskwalker]] con le zappe",
+     "route": [
+      "Gira a destra e raccogli il [[Remnant Dust]] vicino al ponte",
+      "Prosegui sulla passerella di legno: parte il tutorial del [[Mind's Eye]]"
+     ],
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Catena sull'albero e calata",
+     "text": "Corri sul muro, poi scatta verso la catena appesa all'albero e dondola dall'altra parte. Due [[Maskwalker]] ti lanciano vasi di fuoco e sassi: attaccali subito. In fondo alla scogliera scendi con la corda e avvicinati alla donna seduta al bivacco.",
+     "sid": "18",
+     "from": "Dalla passerella del tutorial del [[Mind's Eye]]",
+     "route": [
+      "Corri sul muro per superare il varco",
+      "Scatta verso la catena appesa all'albero e dondola dall'altra parte",
+      "Appena atterri attacca i due [[Maskwalker]] che lanciano vasi e sassi",
+      "In fondo alla scogliera scivola giù lungo la corda",
+      "Avvicinati alla donna seduta al bivacco"
+     ],
+     "see": "Una ragazza seduta accanto a un piccolo fuoco da campo, in fondo alla corda.",
+     "loot": []
+    },
+    {
+     "k": "tale",
+     "title": "[[Yu'er]] e il [[Flesh Lily]]",
+     "text": "È [[Yu'er]], figlia del birraio di [[Pangzhen]], scappata dalla città. Esaurisci tutti i dialoghi: chiedi della strada principale, della donna che piange (avanza [[Whence the Weeping]]: lei non la sente) e di come salvare il padre. Così si avvia il [[Tale]] [[Flesh Lily]]: serve un fiore raro. Non si completa ancora.",
+     "sid": "19",
+     "from": "Dal bivacco in fondo alla corda",
+     "route": [
+      "Parla con [[Yu'er]] ed esaurisci tutte le domande",
+      "Chiedi anche come salvare suo padre: parte [[Flesh Lily]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "weapon",
+     "title": "Arma: [[Sanguine Twin]]",
+     "text": "Sali sulla parete graffiata a nord-ovest del bivacco e segui il filo rosso: ai piedi di una scala a pioli c'è una rastrelliera con le lame doppie [[Sanguine Twin]]. Equipaggiale come seconda arma: con <b>freccia sinistra</b> (PC: 1) cambi arma e la barra [[Sha-Chi]] si ricarica del tutto (c'è una breve attesa tra un cambio e l'altro).",
+     "sid": "20",
+     "from": "Dal bivacco di [[Yu'er]]",
+     "route": [
+      "Arrampicati sulla parete graffiata davanti a [[Yu'er]] (verso nord-ovest)",
+      "Segui il filo rosso lungo l'unico sentiero, verso la cascata",
+      "Ai piedi di una scala a pioli c'è una rastrelliera: prendi le lame doppie"
+     ],
+     "loot": [
+      "[[Sanguine Twin]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Casse con [[Forged Metal]]",
+     "text": "Sali la scala e rompi le casse a destra: trovi [[Forged Metal]], materiale per le armi a una mano fino al livello 10.",
+     "sid": "21",
+     "from": "Dalla rastrelliera delle [[Sanguine Twin]]",
+     "route": [
+      "Sali la scala a pioli accanto alla cascata",
+      "In cima rompi le casse sulla destra",
+      "Dietro le casse raccogli il [[Remnant Dust]]"
+     ],
+     "loot": [
+      "[[Forged Metal]]",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[First Meeting with Yu'er]]",
+     "text": "Attiva la campana [[First Meeting with Yu'er]].",
+     "sid": "22",
+     "from": "Dalla cima della scala a pioli accanto alla cascata",
+     "route": [
+      "La campana è davanti a te",
+      "Suona la [[Bell]] [[First Meeting with Yu'er]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "build",
+     "title": "Abilità consigliate",
+     "text": "Qui puoi già sbloccare abilità. [[Healing Art]] dà un utilizzo di medicina in più (ottimo in [[Hellwalker]]); [[Steady Composure]] ti permette di interrompere gli attacchi nemici dopo una schivata o una parata.",
+     "sid": "23",
+     "from": "Dalla [[Bell]] [[First Meeting with Yu'er]]",
+     "route": [
+      "Scegli <b>Train Abilities</b> nel menu della campana"
+     ],
+     "loot": []
+    },
+    {
+     "k": "secret",
+     "title": "Sentiero basso sotto la strada",
+     "text": "Più avanti, verso la cascata, due nemici speciali stanno combattendo contro i predoni. Prima di intervenire, lasciati cadere vicino al primo lampione lungo la strada (o salta dal dirupo verso il fondo della cascata): c'è un sentiero basso con [[Remnant Dust]] e un bagliore viola davanti a un nemico, un altro [[Traversal Talisman]]. Elimina i nemici e risali dalla parete in fondo.",
+     "sid": "24",
+     "from": "Dalla [[Bell]] [[First Meeting with Yu'er]]",
+     "route": [
+      "Esci dalla campana e attraversa il ponte, salendo verso la strada",
+      "Vedi due nemici forti che combattono contro i predoni: non intervenire ancora",
+      "Lasciati cadere vicino al primo lampione lungo la strada",
+      "Sotto, nella piccola grotta oltre i nemici, prendi il bagliore viola",
+      "Raccogli il [[Remnant Dust]] ed elimina i nemici",
+      "Risali dalla parete in fondo"
+     ],
+     "see": "Un lampione sul bordo della strada, sopra il fondo della cascata.",
+     "loot": [
+      "[[Traversal Talisman]]",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Accessorio [[Battle Wraps]]",
+     "text": "Torna sulla strada e finisci i nemici più forti rimasti (quelli con la maschera d'oro): lasciano l'accessorio [[Battle Wraps]] (+5% danni).",
+     "sid": "25",
+     "from": "Dalla parete in fondo al sentiero basso",
+     "route": [
+      "Torna sulla strada principale",
+      "Finisci i nemici con la maschera d'oro rimasti",
+      "Quello con il grande spadone lascia l'accessorio"
+     ],
+     "loot": [
+      "[[Battle Wraps]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Red Thread Barrier]]",
+     "text": "Accanto alla cascata la strada è chiusa da fili rossi. La campana [[Red Thread Barrier]] è a sinistra dell'ostacolo. Per ora non puoi passare.",
+     "sid": "26",
+     "from": "Dalla strada dove hai preso i [[Battle Wraps]]",
+     "route": [
+      "Segui la strada verso la cascata",
+      "La strada è chiusa da un'enorme barriera di fili rossi",
+      "A sinistra della barriera, su un piccolo spiazzo rialzato, suona la [[Bell]] [[Red Thread Barrier]]"
+     ],
+     "see": "Un muro di fili rossi tesi che blocca la strada accanto alla cascata.",
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Oltre la catena: [[Solvent]]",
+     "text": "Dondola con la catena davanti alla campana e lasciati cadere sul lato sinistro del sentiero per altro [[Remnant Dust]]. Torna su e segui il filo rosso sospeso in aria lungo la passerella: dopo aver attraversato l'asse, dietro il [[Maskwalker]] più lontano c'è [[Solvent]] (materiale universale per le armi fino al livello 10).",
+     "sid": "27",
+     "from": "Dalla [[Bell]] [[Red Thread Barrier]]",
+     "route": [
+      "Dondola con la catena davanti alla campana",
+      "Lasciati cadere sul lato sinistro del sentiero e raccogli quello che c'è (una guida segnala [[Forged Metal]], da verificare)",
+      "Torna su e segui il filo rosso sospeso in aria",
+      "Gira a destra lungo la passerella ed elimina i nemici",
+      "Attraversa l'asse di legno: dietro il [[Maskwalker]] più lontano c'è il [[Solvent]]"
+     ],
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Solvent]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Sotto l'impalcatura: un documento",
+     "text": "Dal lato opposto al [[Solvent]] c'è una scala a pioli che scende. Proprio sotto l'impalcatura dove eri trovi un documento con bagliore verde (una ricevuta di un contadino: [[Farmer's Loan Receipt]]).",
+     "sid": "28",
+     "from": "Dal [[Solvent]] sull'impalcatura sopra il fiume",
+     "route": [
+      "Sul lato opposto dell'impalcatura trova la scala a pioli che scende",
+      "Scendi: proprio sotto l'impalcatura brilla il documento verde"
+     ],
+     "loot": [
+      "[[Farmer's Loan Receipt]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Vicolo cieco della cascata: [[Exotic Copper Ingot]]",
+     "text": "Dal livello basso della valle vai all'estremo nord del fiume, dalla parte opposta al percorso principale: nel vicolo cieco presso la cascata c'è un [[Exotic Copper Ingot]] (materiale per i [[Phantom Edge]] di tipo [[Martial]] fino al livello 10).",
+     "sid": "29",
+     "from": "Dalla scala a pioli sotto l'impalcatura",
+     "route": [
+      "Scendi sul fondo della valle, lungo il fiume",
+      "Vai verso nord, dalla parte opposta al filo rosso",
+      "Raggiungi la ruota ad acqua in fondo, presso la cascata",
+      "Nel vicolo cieco raccogli il lingotto"
+     ],
+     "see": "Una grande ruota ad acqua di legno vicino alla cascata.",
+     "loot": [
+      "[[Exotic Copper Ingot]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Piromani e bruti",
+     "text": "Tornando indietro ti aspettano due piromani e tre bruti. Elimina prima i piromani: uno è su una sporgenza alta che puoi scalare, l'altro è in acqua. Se arrivi senza farti vedere puoi ucciderli di nascosto.",
+     "sid": "30",
+     "from": "Dalla ruota ad acqua nel vicolo cieco",
+     "route": [
+      "Torna indietro lungo il fiume, seguendo di nuovo il filo rosso",
+      "Ai piedi della scala a pioli spingi il masso per schiacciare il nemico sotto",
+      "Prendi il sentiero a sinistra e corri sul muro fino alla piattaforma",
+      "Elimina prima i piromani (uno sulla sporgenza alta, uno in acqua), poi i tre bruti"
+     ],
+     "loot": []
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Broken Puppet Valley]]",
+     "text": "Dopo lo scontro attiva la campana [[Broken Puppet Valley]] vicino al ruscello.",
+     "sid": "31",
+     "from": "Dal fiume dove hai battuto piromani e bruti",
+     "route": [
+      "Cerca un piccolo spiazzo vicino al ruscello, accanto a una casa",
+      "Suona la [[Bell]] [[Broken Puppet Valley]]"
+     ],
+     "see": "Una casa di legno con dei gradini e un altare accanto alla campana.",
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Due libri dei [[Four Axes]]",
+     "text": "Accanto alla campana, sotto un albero vicino all'altare, c'è il libro [[The Four Axes Rebellion: Calamity]]. Sali i gradini della casa vicina, entra e gira a sinistra: sulla scrivania c'è [[The Four Axes Rebellion: Chaos]]. Raccogliendoli si registra il [[Tale]] [[Four Fierce Axes]] (fonti diverse lo fanno partire qui o all'[[Outpost]]).",
+     "sid": "32",
+     "from": "Dalla [[Bell]] [[Broken Puppet Valley]]",
+     "route": [
+      "Accanto alla campana, sotto un albero vicino all'altare, raccogli il primo libro",
+      "Gira la telecamera verso la casa con i gradini",
+      "Sali i gradini, entra e gira a sinistra: il secondo libro è sulla scrivania"
+     ],
+     "loot": [
+      "[[The Four Axes Rebellion: Calamity]]",
+      "[[The Four Axes Rebellion: Chaos]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Il guardiano con lo scudo",
+     "text": "Segui il fiume fino a un accampamento circondato da fili rossi: c'è un nemico senza testa con uno scudo, il primo nemico scudato. Para i suoi attacchi blu per contrattaccare e girargli alle spalle. È lui a mantenere la barriera di fili.",
+     "sid": "33",
+     "from": "Dalla [[Bell]] [[Broken Puppet Valley]]",
+     "route": [
+      "Segui il corso del fiume verso sud, sotto il filo rosso",
+      "Arrivi a un accampamento con un falò circondato da fili rossi",
+      "Sopra il falò pende una marionetta rotta: affronta il nemico senza testa con lo scudo"
+     ],
+     "see": "Una marionetta rotta appesa sopra un falò, tra i fili rossi.",
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "1° [[Sha-Chi Amber Fragment]]",
+     "text": "Apri lo scrigno viola dell'accampamento: [[Sha-Chi Amber Fragment]] (1 di 4 della valle). Con quattro frammenti ottieni un [[Sha-Chi Amber]] (+10% [[Sha-Chi]] massimo e nuove abilità).",
+     "sid": "34",
+     "from": "Dall'accampamento della marionetta appesa",
+     "route": [
+      "Dopo lo scontro apri lo scrigno viola dell'accampamento"
+     ],
+     "loot": [
+      "[[Sha-Chi Amber Fragment]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "La barriera si apre",
+     "text": "Usa la campana [[Broken Puppet Valley]] per tornare a [[Red Thread Barrier]]: i fili sono spariti. Avvicinandoti parte una scena: due [[Maskwalker]] ti tendono un agguato ma [[The Hunt]] li trascina via e ti dice che ti aspetta.",
+     "sid": "35",
+     "from": "Dalla [[Bell]] [[Broken Puppet Valley]]",
+     "route": [
+      "Scegli <b>Traverse</b> e viaggia alla [[Bell]] [[Red Thread Barrier]]",
+      "Cammina verso la strada accanto alla cascata: i fili sono spariti",
+      "Avvicinati al varco: parte la scena con [[The Hunt]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "[[Captain Chen Zhu's Secret Letter]]",
+     "text": "Passa sotto i fili: sul cadavere sotto la lanterna appesa c'è [[Captain Chen Zhu's Secret Letter]]. Più avanti, vicino a un'altra lanterna, parla con l'[[Iron Mask]] morente: ti avverte di uno spadone arrugginito che fa sanguinare.",
+     "sid": "36",
+     "from": "Dalla [[Bell]] [[Red Thread Barrier]]",
+     "route": [
+      "Passa dove prima c'erano i fili rossi",
+      "Sotto la lanterna appesa, sul cadavere, raccogli la lettera",
+      "Alla lanterna successiva parla con l'[[Iron Mask]] morente appoggiato al muro"
+     ],
+     "loot": [
+      "[[Captain Chen Zhu's Secret Letter]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Mini-boss: [[Jagged Steel, the Frenzied Brute]]",
+     "text": "Passa dietro la cascata. Ogni suo colpo accumula [[Bleed]] (barra rossa in basso a sinistra: quando è piena perdi un grosso pezzo di salute), quindi para, schiva o allontanati. Puoi interrompere le sue combo colpendolo tra un attacco e l'altro. Para il fendente blu alla fine della combo da tre, schiva l'affondo rosso e il colpo finale rosso della combo da sei (il corpo brilla all'inizio). Sotto metà salute fa combo più lunghe: sii paziente. Cambia arma quando lo [[Sha-Chi]] è basso.",
+     "sid": "37",
+     "from": "Dalla lanterna dell'[[Iron Mask]] morente",
+     "route": [
+      "Prosegui lungo il letto del fiume",
+      "Passa attraverso la cascata davanti a te",
+      "Nello spiazzo dietro la cascata parte lo scontro"
+     ],
+     "see": "Un bruto enorme con una spada arrugginita che fa a pezzi altri nemici.",
+     "loot": []
+    },
+    {
+     "k": "weapon",
+     "title": "Arma: [[Jagged Steel]]",
+     "text": "Ricompensa: lo spadone a una mano [[Jagged Steel]], che fa sanguinare i nemici. Ottimo per tutta la prima parte del gioco.",
+     "sid": "38",
+     "from": "Dallo spiazzo dietro la cascata",
+     "route": [
+      "Raccogli la ricompensa a fine scontro"
+     ],
+     "loot": [
+      "[[Jagged Steel]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Rustblade Pavilion]]",
+     "text": "Attiva [[Rustblade Pavilion]] ai piedi della scalinata. Buone abilità qui: [[Steady Composure]] e [[Boundless Capacity]] (uno slot accessorio in più).",
+     "sid": "39",
+     "from": "Dallo spiazzo di [[Jagged Steel, the Frenzied Brute]]",
+     "route": [
+      "Vai avanti fino ai piedi della scalinata",
+      "Suona la [[Bell]] [[Rustblade Pavilion]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "secret",
+     "title": "Sotto le macerie: [[Twinned Metal]]",
+     "text": "Dalla campana vai tutto a est (destra), passa sotto i resti del ponte accovacciandoti tra le macerie: [[Twinned Metal]] x2 (materiale per armi doppie fino al livello 10).",
+     "sid": "40",
+     "from": "Dalla [[Bell]] [[Rustblade Pavilion]]",
+     "route": [
+      "Vai tutto a est (destra), verso il fiume sul retro",
+      "Raggiungi i resti del ponte crollato",
+      "Accovacciati e passa sotto le macerie: raccogli il materiale"
+     ],
+     "loot": [
+      "[[Twinned Metal]] x2"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Gazebo: [[Outposts, Rare Places of Rest]]",
+     "text": "Sali la scalinata e fermati quando vedi una sporgenza graffiata. A sinistra c'è una scritta sul muro ([[Remnant Dust]]). A destra, sul tavolo del gazebo, il libro [[Outposts, Rare Places of Rest]].",
+     "sid": "41",
+     "from": "Dalla [[Bell]] [[Rustblade Pavilion]]",
+     "route": [
+      "Sali la scalinata davanti alla campana",
+      "Fermati alla sporgenza graffiata",
+      "A sinistra esamina la scritta sul muro (circa 180 [[Remnant Dust]])",
+      "A destra, nel gazebo, prendi il libro sul tavolo"
+     ],
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Outposts, Rare Places of Rest]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Agguato alle casse: 2° [[Sha-Chi Amber Fragment]]",
+     "text": "Arrampicati. Quando vedi un sentiero con delle casse a destra, preparati: ti attaccano tre [[Maskwalker]], tra cui una donna con due picconi (attenta ai suoi colpi multipli). Non farti circondare. Uno di loro lascia il 2° [[Sha-Chi Amber Fragment]].",
+     "sid": "42",
+     "from": "Dal gazebo sopra [[Rustblade Pavilion]]",
+     "route": [
+      "Arrampicati sulla sporgenza graffiata",
+      "Prosegui finché vedi delle casse sul lato destro del sentiero",
+      "Un nemico salta fuori dalle casse: affronta i tre [[Maskwalker]] senza farti circondare"
+     ],
+     "loot": [
+      "[[Sha-Chi Amber Fragment]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Scrigno sul ciglio del dirupo",
+     "text": "Raccogli il [[Remnant Dust]] lungo il sentiero, poi apri lo scrigno sul bordo del dirupo: [[Ancient Timber]] (per i [[Phantom Edge]] di tipo [[Ranged]]), [[Twinned Metal]] e [[Forged Metal]].",
+     "sid": "43",
+     "from": "Dalle casse dell'agguato",
+     "route": [
+      "Raccogli il [[Remnant Dust]] lungo il sentiero e dietro le casse (circa 900)",
+      "Vai a sinistra, sul bordo del dirupo, e apri lo scrigno"
+     ],
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Ancient Timber]]",
+      "[[Twinned Metal]] x2",
+      "[[Forged Metal]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Erba alta e catena",
+     "text": "Attraversa il dirupo con la catena vicino allo scrigno. Arrivi all'erba alta: a sinistra, su un belvedere di legno, c'è [[Remnant Dust]]. Accovacciati nell'erba e uccidi di nascosto il [[Maskwalker]] vicino al falò, poi fai lo stesso col successivo.",
+     "sid": "44",
+     "from": "Dallo scrigno sul ciglio del dirupo",
+     "route": [
+      "Dondola con la catena accanto allo scrigno",
+      "Segui il sentiero fino all'erba alta",
+      "A sinistra, sul belvedere di legno, raccogli il [[Remnant Dust]]",
+      "Accovacciati nell'erba e uccidi di nascosto il [[Maskwalker]] al falò",
+      "Passa alla macchia d'erba successiva e ripeti"
+     ],
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Esecuzione a catena",
+     "text": "Al secondo falò ci sono due nemici e un terzo che pattuglia. Aspetta che quello di pattuglia vada in fondo, uccidi di nascosto quello di spalle e premi il tasto che compare per eliminare anche il secondo (esecuzione a catena).",
+     "sid": "45",
+     "from": "Dall'erba alta dopo il primo falò",
+     "route": [
+      "Avvicinati al secondo falò restando accovacciato",
+      "Aspetta che la nemica di pattuglia vada in fondo",
+      "Uccidi quello di spalle e premi il tasto per eliminare anche l'altro"
+     ],
+     "loot": []
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Outpost Courtyard]]",
+     "text": "Poco oltre il falò attiva la campana [[Outpost Courtyard]].",
+     "sid": "46",
+     "from": "Dal secondo falò nell'erba alta",
+     "route": [
+      "Raccogli il [[Remnant Dust]] sul lato sinistro del sentiero",
+      "Supera il falò e suona la [[Bell]] [[Outpost Courtyard]] in fondo al sentiero"
+     ],
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Tetti e [[The Four Axes Rebellion: Confusion]]",
+     "text": "Scendi con cautela dai tetti: se salti addosso a un nemico sotto puoi fare un'altra esecuzione a catena. Ignora per ora l'asse sopra la palizzata. Nell'edificio davanti c'è il libro [[The Four Axes Rebellion: Confusion]]. Sali la scala sul lato destro: [[Solvent]] nella stanza e altro [[Solvent]] sul tetto.",
+     "sid": "47",
+     "from": "Dalla [[Bell]] [[Outpost Courtyard]]",
+     "route": [
+      "Scendi con cautela sui tetti sotto la campana",
+      "Salta su un nemico nel cortile per un'esecuzione a catena",
+      "Ignora per ora l'asse sopra la palizzata",
+      "Entra nell'edificio davanti a te: il libro è a sinistra, su un tavolo",
+      "Sali le scale sul lato destro: [[Solvent]] nella stanza e sul tetto"
+     ],
+     "loot": [
+      "[[The Four Axes Rebellion: Confusion]]",
+      "[[Solvent]] x2 (stanza e scala)",
+      "[[Solvent]] x3 (tetto)"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Agguato davanti all'[[Outpost]]",
+     "text": "Sali sull'asse per superare la palizzata ed entra nella zona successiva: scatta un agguato di [[Maskwalker]], ma le guardie del [[Mandate]] capiscono che non sei un nemico e ti aiutano.",
+     "sid": "48",
+     "from": "Dal cortile del libro [[The Four Axes Rebellion: Confusion]]",
+     "route": [
+      "Sali sull'asse e scavalca la palizzata",
+      "Entra nello spiazzo davanti al portone: scatta l'agguato",
+      "Combatti insieme alle guardie e agli arcieri del [[Mandate]]"
+     ],
+     "see": "Un grande portone di legno con guardie armate.",
+     "loot": []
+    },
+    {
+     "k": "secret",
+     "title": "La cella chiusa",
+     "text": "Prima di parlare con le guardie guarda a sinistra del portone: vicino a una porta chiusa c'è [[Remnant Dust]] e, dietro la porta, un oggetto viola. Serve la [[Cell Key]], che trovi tra poco.",
+     "sid": "49",
+     "from": "Dal portone dell'[[Outpost]]",
+     "route": [
+      "Prima di parlare con le guardie, guarda a sinistra del portone",
+      "Scendi lungo la discesa fino a una piccola grotta",
+      "Raccogli il [[Remnant Dust]] (circa 440) accanto alla porta chiusa"
+     ],
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Entra nell'[[Outpost]]",
+     "text": "Parla con le guardie al portone: dicono che chi va a [[Pangzhen]] è pazzo, ma ti fanno passare.",
+     "sid": "50",
+     "from": "Dal portone dell'[[Outpost]]",
+     "route": [
+      "Parla con le guardie a destra del portone",
+      "Entra quando aprono"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "[[Weapon Reforge Talisman]]",
+     "text": "Appena dentro, sul carro rotto, c'è un oggetto viola: [[Weapon Reforge Talisman]], riporta un'arma al livello iniziale restituendo i materiali. Utile per provare armi nuove senza sprecare risorse.",
+     "sid": "51",
+     "from": "Dall'ingresso dell'[[Outpost]]",
+     "route": [
+      "Appena dentro cerca il carro rotto",
+      "Raccogli l'oggetto viola sopra il carro"
+     ],
+     "loot": [
+      "[[Weapon Reforge Talisman]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Parla con tutti nell'accampamento",
+     "text": "Parla con la donna appoggiata al palo e con gli uomini dietro di lei (un [[Maskwalker]] in catene nel bosco vicino alla cascata). Il monaco in giallo vicino al bambù, [[Huijue]], cerca il suo maestro [[Bi Hai]] nel [[Village of Lu]]: ricordalo, servirà per [[Leave None Alive]]. Nella casa vicino al cavallo c'è il [[Peddler]], un mercante di materiali: per ora conserva il [[Remnant Dust]] per le abilità.",
+     "sid": "52",
+     "from": "Dal carro rotto all'ingresso dell'[[Outpost]]",
+     "route": [
+      "Parla con la donna appoggiata al palo",
+      "Parla con gli uomini dietro di lei",
+      "Vicino ai bambù parla con il monaco in giallo [[Huijue]]",
+      "Lungo la strada principale, nella casa accanto al cavallo, c'è il [[Peddler]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Casa sulla collina",
+     "text": "Dalla baracca del mercante guarda in alto a destra: nel primo edificio sulla collina ci sono [[Solvent]] x3 e [[Phantom Reforge Talisman]] x2 (riportano un [[Phantom Edge]] al livello iniziale). Parla con l'uomo spaventato lì dentro: ti racconta del maestro d'ascia [[Peng Meng]] e avanza [[Four Fierce Axes]].",
+     "sid": "53",
+     "from": "Dalla baracca del [[Peddler]], accanto al cavallo",
+     "route": [
+      "Guarda in alto a destra: c'è un edificio sulla collina",
+      "Prosegui sulla strada e gira a destra appena puoi",
+      "Sali al primo edificio, vicino al vecchio mendicante seduto sui gradini",
+      "Dentro raccogli [[Solvent]] e [[Phantom Reforge Talisman]]",
+      "Parla con l'uomo spaventato dietro le casse"
+     ],
+     "loot": [
+      "[[Solvent]] x3",
+      "[[Phantom Reforge Talisman]] x2"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Il [[Petrified Mandate Disciple]] (per [[Boulderguard]])",
+     "text": "Nella baracca accanto al tetto del vecchio arciere parla con il [[Petrified Mandate Disciple]]. Serve per ottenere più avanti l'accessorio [[Boulderguard]] (dalla tomba vicino a [[The Axemaster's Holding Cell]]). Dopo [[Bai Chilian]] diventa ostile e non potrai più parlarci. Secondo IGN, PowerPyx e Game8 è lo stesso uomo spaventato del passo precedente: esaurisci i suoi dialoghi finché parla di una tomba vicino alla stalla.",
+     "sid": "54",
+     "from": "Dalla casa sulla collina (passo precedente)",
+     "route": [
+      "Resta nella stessa casa, accanto all'edificio del vecchio arciere",
+      "Parla con l'uomo dietro le casse finché nomina una tomba vicino alla stalla"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Cortile sotto l'edificio distrutto",
+     "text": "Nel cortile sotto l'edificio distrutto raccogli [[Forged Metal]] x2.",
+     "sid": "55",
+     "from": "Dalla casa sulla collina",
+     "route": [
+      "Scendi nel cortile sotto l'edificio distrutto accanto",
+      "Raccogli il materiale a terra, sotto il tetto dove siede il vecchio"
+     ],
+     "loot": [
+      "[[Forged Metal]] x2"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Il vecchio arciere sul tetto: [[Purge the Sect]]",
+     "text": "Sul tetto dell'edificio distrutto c'è un uomo: è il [[Brooding Old Archer]]. Sali dalla parte graffiata davanti a lui e parlagli: si avvia [[Purge the Sect]] (devi eliminare gli arcieri di una setta e portargli il loro arco). Mancabile: dopo [[Bai Chilian]] muore con l'[[Outpost]].",
+     "sid": "56",
+     "from": "Dal cortile sotto l'edificio distrutto",
+     "route": [
+      "Guarda sul tetto dell'edificio distrutto: c'è un uomo seduto",
+      "Arrampicati sulla parte graffiata davanti a lui",
+      "Parlagli sul tetto",
+      "Salta sul tetto vicino: [[Remnant Dust]] sul bordo"
+     ],
+     "see": "Un vecchio arciere seduto da solo sul tetto.",
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Incontra [[Forge]]",
+     "text": "Sali il sentiero: scena con [[Forge]], mandata da [[Inanis]] ad aiutarti. Ha due sorelle: [[Jewel]] (gioielli e accessori) e [[Myst]] (arti fantasma). Esaurisci tutti i dialoghi per sbloccare il potenziamento delle armi.",
+     "sid": "57",
+     "from": "Dal tetto del [[Brooding Old Archer]]",
+     "route": [
+      "Torna sulla strada principale e sali la scalinata",
+      "In cima parte la scena con [[Forge]]",
+      "Esaurisci tutti i dialoghi"
+     ],
+     "see": "Una fabbra al lavoro accanto a un'incudine e a una rastrelliera di armi.",
+     "loot": []
+    },
+    {
+     "k": "build",
+     "title": "Primo potenziamento",
+     "text": "Ogni tipo di arma usa materiali diversi: [[Forged Metal]] per quelle a una mano, [[Twinned Metal]] per quelle doppie, [[Broadplate Metal]] per quelle a due mani, più [[Solvent]] e [[Remnant Dust]]. Non dividere i materiali tra due armi dello stesso tipo. Consiglio: potenzia [[Jagged Steel]] (il sanguinamento è fortissimo adesso) e [[Sanguine Twin]].",
+     "sid": "58",
+     "from": "Da [[Forge]], in cima alla scalinata dell'[[Outpost]]",
+     "route": [
+      "Apri il menu di [[Forge]] e potenzia le armi"
+     ],
+     "loot": []
+    },
+    {
+     "k": "weapon",
+     "title": "Arma: [[Sanguine Reach]]",
+     "text": "Dietro [[Forge]], sulla rastrelliera, c'è lo spadone a due mani [[Sanguine Reach]]. A sinistra di [[Forge]], in un secchio, ci sono [[Solvent]] x4.",
+     "sid": "59",
+     "from": "Da [[Forge]]",
+     "route": [
+      "Sulla rastrelliera proprio dietro [[Forge]] prendi lo spadone",
+      "A sinistra di [[Forge]], nel secchio, prendi il [[Solvent]]"
+     ],
+     "loot": [
+      "[[Sanguine Reach]]",
+      "[[Solvent]] x4"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Il muro con le catene: [[Festering Secret]]",
+     "text": "Davanti a [[Forge]], accanto alla campana, due soldati sorvegliano un muro chiuso da catene. Ascolta la loro conversazione: si avvia [[Festering Secret]]. Ti serve un'arma per rompere le catene: la avrai dopo il prossimo boss.",
+     "sid": "60",
+     "from": "Da [[Forge]]",
+     "route": [
+      "Di fronte a [[Forge]], accanto alla campana, guarda a destra",
+      "Avvicinati ai due soldati davanti al muro con le catene e ascoltali"
+     ],
+     "loot": []
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Outpost]]",
+     "text": "La campana [[Outpost]] è a destra di [[Forge]]. Da ora puoi potenziare le armi e comprare dal [[Peddler]] direttamente dal menu di ogni campana. Il ponte a ovest della campana è bloccato: si aprirà dopo [[Bai Chilian]].",
+     "sid": "61",
+     "from": "Da [[Forge]]",
+     "route": [
+      "La campana è subito a destra di [[Forge]]",
+      "Suona la [[Bell]] [[Outpost]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "secret",
+     "title": "Bivio in cima alle scale: [[Cell Key]]",
+     "text": "Sali la scalinata a nord-ovest. In cima il sentiero si divide: a sinistra c'è il boss, vai prima a destra. All'ingresso dell'edificio, a sinistra, c'è [[Darkfire Charcoal]] (per i [[Phantom Edge]] di tipo [[Destruction]]); dentro c'è [[Solvent]]. Esci dalla finestra sul retro e continua a salire: a terra brilla la [[Cell Key]], con altro [[Remnant Dust]].",
+     "sid": "62",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Non prendere il ponte a ovest: è bloccato",
+      "Sali la scalinata a nord-ovest",
+      "In cima, al bivio, vai a destra (a sinistra c'è il boss)",
+      "All'ingresso dell'edificio, a sinistra, prendi il [[Darkfire Charcoal]]",
+      "Dentro prendi il [[Solvent]] ed esci dalla finestra sul retro",
+      "Gira attorno alla casa sulla destra e sali al cortiletto: la [[Cell Key]] brilla a terra, su un cadavere"
+     ],
+     "loot": [
+      "[[Darkfire Charcoal]] x2",
+      "[[Solvent]] x2",
+      "[[Remnant Dust]]",
+      "[[Cell Key]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "1° [[Blackstone Fragment]]",
+     "text": "Torna fino alla cella vicino al primo portone dell'[[Outpost]] e aprila con la [[Cell Key]]: dentro c'è il 1° [[Blackstone Fragment]]. Con quattro frammenti ottieni un [[Blackstone]] (+10% attacco e rottura della guardia).",
+     "sid": "63",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Torna al primo portone dell'[[Outpost]], dove hai parlato con le guardie",
+      "Esci e scendi la discesa a sinistra fino alla piccola grotta",
+      "Apri la cella con la [[Cell Key]] e prendi l'oggetto viola"
+     ],
+     "loot": [
+      "[[Blackstone Fragment]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Peng Meng, the Axemaster]]",
+     "text": "Torna al bivio in cima alle scale e vai a sinistra: [[Peng Meng]] si libera dalle catene. È lento ma colpisce fortissimo: schiva più che parare, perché i suoi colpi svuotano subito il tuo [[Sha-Chi]]. Schiva la presa con lampo rosso (ti afferra con la mano libera). Para il colpo dall'alto con lampo blu dopo il pestone e il colpo blu alla fine delle sue combo lente da 4-5 colpi. Quando lo schermo si scurisce arriva un colpo potente (anche a distanza): schiva. Contrattacca mentre si rialza; [[Jagged Steel]] lo fa sanguinare. A poca vita compare un tasto a schermo: premilo per chiudere lo scontro.",
+     "sid": "64",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Risali la scalinata a nord-ovest fino al bivio",
+      "Questa volta vai a sinistra e passa la porta aperta",
+      "Parte la scena: [[Peng Meng]] rompe le catene"
+     ],
+     "see": "Un gigante incatenato con un'enorme ascia.",
+     "loot": []
+    },
+    {
+     "k": "weapon",
+     "title": "[[Phantom Edge]]: [[Dread Axe]]",
+     "text": "Ricompensa: [[Dread Axe]], il tuo primo [[Phantom Edge]] (tipo [[Destruction]]), più il libro [[The Axemaster's Final Request]]. Si usa con <b>R2</b> (PC: Ctrl sinistro) e consuma [[Remnant Sparks]] (icona a spirale rossa). Fuori dal combattimento spacca le barriere di catene; caricato rompe gli scudi.",
+     "sid": "65",
+     "from": "Dall'arena di [[Peng Meng]]",
+     "route": [
+      "Raccogli le ricompense a fine scontro"
+     ],
+     "loot": [
+      "[[Dread Axe]]",
+      "[[The Axemaster's Final Request]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Crane Bell]]: [[The Axemaster's Fall]]",
+     "text": "Suona la [[Crane Bell]] [[The Axemaster's Fall]]: è la prima campana della gru, mostra un ricordo di [[Soul]] e [[Zuo Shang]] bambini contro l'[[Ethereal Swordsman]] e l'incontro con [[Mu Tianmiao]]. Ogni [[Crane Bell]] mostra un pezzo della verità.",
+     "sid": "66",
+     "from": "Dall'arena di [[Peng Meng]]",
+     "route": [
+      "Al centro dell'arena compare la campana della gru",
+      "Suonala e guarda il ricordo"
+     ],
+     "loot": []
+    },
+    {
+     "k": "build",
+     "title": "Abilità e [[Dread Axe]]",
+     "text": "Potenzia la [[Dread Axe]] con [[Darkfire Charcoal]]. Abilità utile: [[Ascendance]] Lv. 1 (+1 [[Sha-Chi Essence]], porta ad abilità di cura).",
+     "sid": "67",
+     "from": "Dalla [[Crane Bell]] [[The Axemaster's Fall]]",
+     "route": [
+      "Apri il menu della campana: abilità e potenziamento della [[Dread Axe]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "tale",
+     "title": "Rompi le catene dell'[[Outpost]] ([[Festering Secret]])",
+     "text": "Torna all'[[Outpost]] e spacca con la [[Dread Axe]] il muro di catene davanti a [[Forge]]. Dietro compaiono due nemici (le guardie ti aiutano); su per le scale a sinistra ce n'è un terzo. Uccidendo l'ultimo ottieni il 3° [[Sha-Chi Amber Fragment]], più oltre 600 di [[Remnant Dust]] sparso nell'area.",
+     "sid": "68",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Viaggia con <b>Traverse</b> alla [[Bell]] [[Outpost]]",
+      "Davanti a [[Forge]] colpisci il muro di catene con la [[Dread Axe]] (R2 / Ctrl sinistro)",
+      "Entra ed elimina i due nemici insieme alle guardie",
+      "Sali le scale a sinistra ed entra nella casa: batti il terzo nemico",
+      "Raccogli il [[Remnant Dust]] sparso nel cortile e nelle case"
+     ],
+     "loot": [
+      "[[Sha-Chi Amber Fragment]]",
+      "[[Remnant Dust]]",
+      "[[Darkfire Charcoal]] x2 (nella casa vicina secondo Game8, da verificare)"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Il capitano spadaccino",
+     "text": "Vai all'ingresso dell'[[Outpost]] e parla con lo [[Swordsman Captain]] seduto sulla roccia: ti parla dell'accampamento del [[Mandate]] e ti dà il libro [[Written Order]]. Il resto di [[Festering Secret]] si fa dopo aver aperto il campo base sotto la torre ([[Deep in the Valley]]).",
+     "sid": "69",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Torna all'ingresso dell'[[Outpost]]",
+      "Parla con lo [[Swordsman Captain]] seduto sulla roccia"
+     ],
+     "loot": [
+      "[[Written Order]]"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "[[Yu'er]] all'[[Outpost]]: [[Apprentice Healer]]",
+     "text": "Ora [[Yu'er]] è accanto a [[Forge]]. Parlale e scegli di aiutarla a raccogliere le erbe: ricevi la sua ricetta e si avvia [[Apprentice Healer]], con tre erbe segnate sulla mappa ([[Blood-Stopper Vine]], [[Congealeaf]], [[Blemish Goldweed]]). Seleziona il segnalino e usa il [[Mind's Eye]] per trovarle. <b>Mancabile</b>: consegnale tutte prima di sconfiggere [[Jing Ye, the Outlaw]]; la cosa più sicura è farlo prima di lasciare la valle.",
+     "sid": "70",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Torna da [[Forge]]: [[Yu'er]] ora è accanto a lei",
+      "Parlale e scegli di aiutarla a raccogliere le erbe"
+     ],
+     "loot": [
+      "[[Yu'er's Medicinal Recipe]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Oltre le catene a nord",
+     "text": "Torna alla [[Crane Bell]] di [[Peng Meng]] e spacca con la [[Dread Axe]] la barriera di catene davanti a lei. Attraversa l'acqua e sali la collina (c'è [[Remnant Dust]] vicino alle casse impilate). Avvicinati al cadavere in cima: scena con [[The Hunt]], che ha sterminato il villaggio. Lo vedi immobile su un tetto in lontananza, poi se ne va.",
+     "sid": "71",
+     "from": "Dalla [[Crane Bell]] [[The Axemaster's Fall]]",
+     "route": [
+      "Viaggia alla [[Crane Bell]] [[The Axemaster's Fall]]",
+      "Spacca con la [[Dread Axe]] la barriera di catene davanti alla campana (a nord)",
+      "Attraversa l'acqua e sali la collina",
+      "Vicino alle casse impilate raccogli il [[Remnant Dust]]",
+      "In cima avvicinati al cadavere: [[The Hunt]] ti guarda da un tetto lontano"
+     ],
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[The Axemaster's Holding Cell]]",
+     "text": "Al centro del villaggio attiva [[The Axemaster's Holding Cell]].",
+     "sid": "72",
+     "from": "Dal cadavere in cima alla collina",
+     "route": [
+      "Entra nel villaggio bruciato",
+      "Al centro suona la [[Bell]] [[The Axemaster's Holding Cell]]"
+     ],
+     "see": "Un villaggio bruciato, con un falò e un tavolo accanto alla campana.",
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Il villaggio della prigione",
+     "text": "Sul tavolo vicino al falò accanto alla campana c'è [[Captain Wu's Final Letter]]. Nell'edificio illuminato dalle torce ci sono [[Forged Metal]] x2 e un [[Weapon Reforge Talisman]]. La casa a nord con [[Inventory Report]] e le case buie sono nel passo successivo.",
+     "sid": "73",
+     "from": "Dalla [[Bell]] [[The Axemaster's Holding Cell]]",
+     "route": [
+      "Sul tavolo a sinistra, vicino al falò, prendi la lettera",
+      "Entra nell'edificio illuminato dalle torce sulla sinistra: materiali e talismano"
+     ],
+     "loot": [
+      "[[Captain Wu's Final Letter]]",
+      "[[Forged Metal]] x2",
+      "[[Weapon Reforge Talisman]]"
+     ]
+    },
+    {
+     "sid": "new",
+     "k": "loot",
+     "title": "Casa a nord e case buie: [[Inventory Report]]",
+     "text": "Dalla campana guarda a nord: sali i gradini fino al portico di una casa e gira attorno alla facciata verso sinistra. Dall'apertura entri in una stanza con un buco nel pavimento: lì c'è il documento [[Inventory Report]]. Poi controlla le altre case buie e i vicoli stretti del villaggio per [[Solvent]] x2 e [[Remnant Dust]].",
+     "from": "Dalla [[Bell]] [[The Axemaster's Holding Cell]]",
+     "route": [
+      "Guarda a nord della campana e sali i gradini fino al portico",
+      "Gira attorno alla facciata verso sinistra",
+      "Entra dall'apertura: il documento è vicino al buco nel pavimento",
+      "Controlla le case buie e i vicoli stretti"
+     ],
+     "see": "Una casa col pavimento sfondato a nord della campana.",
+     "loot": [
+      "[[Inventory Report]]",
+      "[[Solvent]] x2",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "La tomba dietro la stalla: [[Boulderguard]]",
+     "text": "Dietro la stalla del villaggio c'è una tomba senza nome: esaminala per ottenere [[Boulderguard]] (-15% danni subiti finché la guardia non è rotta). Funziona solo se hai parlato con il [[Petrified Mandate Disciple]] all'[[Outpost]] (alcune fonti lo legano anche a [[Festering Secret]]); da fare prima di [[Bai Chilian]].",
+     "sid": "74",
+     "from": "Dalla [[Bell]] [[The Axemaster's Holding Cell]]",
+     "route": [
+      "Segui la passerella davanti alla campana",
+      "Raggiungi la stalla e passaci dietro",
+      "Esamina la tomba senza nome"
+     ],
+     "loot": [
+      "[[Boulderguard]]"
+     ]
+    },
+    {
+     "k": "note",
+     "title": "Fine del capitolo",
+     "text": "Esci dal villaggio dall'uscita est (il cancello vicino al recinto delle galline): qui finisce [[Against the Flow]] e inizia [[Steel and Steam]]. Ora il segnalino principale si sposta lontano, nell'angolo nord-est della valle. Nota: Vandal e Game8 fanno durare [[Against the Flow]] fino al ponte della campana [[Creek Valley Plains Entrance]]; per il percorso non cambia nulla, si continua nel passo successivo.",
+     "sid": "75",
+     "from": "Dalla [[Bell]] [[The Axemaster's Holding Cell]]",
+     "route": [
+      "Vai al cancello aperto accanto al recinto delle galline (uscita est)",
+      "Esci dal villaggio: il percorso continua in [[Steel and Steam]]"
+     ],
+     "loot": []
+    }
+   ],
+   "gearNow": {
+    "use": "Armi principali: [[Jagged Steel]] (sanguinamento, fortissima contro [[Peng Meng]] e i nemici umani) + [[Sanguine Twin]] (lame doppie veloci). Usa il cambio arma per ricaricare lo [[Sha-Chi]] a metà combo o in difesa. Accessori: [[Hunter's Insight]] e [[Battle Wraps]]. Dopo il boss tieni sempre la [[Dread Axe]] equipaggiata: serve per catene e scudi.",
+    "upgrade": "Potenzia una sola arma per tipo: [[Jagged Steel]] con [[Forged Metal]] + [[Solvent]], [[Sanguine Twin]] con [[Twinned Metal]] + [[Solvent]]. La [[Dread Axe]] usa [[Darkfire Charcoal]]. Non sprecare [[Broadplate Metal]] su [[Sanguine Reach]] se non lo usi. Non spendere [[Remnant Dust]] dal [[Peddler]]: i materiali si trovano esplorando e il [[Remnant Dust]] serve per le abilità.",
+    "skills": "[[Fluid Form]] Lv. 1 (gratis, riprendila dopo il tutorial), [[Healing Art]] (+1 medicina), [[Steady Composure]], [[Boundless Capacity]] Lv. 1 (slot accessorio), [[Ascendance]] Lv. 1 (+1 [[Sha-Chi Essence]])."
+   },
+   "beforeLeave": [
+    "Hai preso [[Sanguine Twin]], [[Sanguine Reach]], [[Jagged Steel]] e la [[Dread Axe]].",
+    "Hai i 3 [[Sha-Chi Amber Fragment]] di questo tratto (scrigno dello scudato, agguato alle casse, cortile delle catene dell'[[Outpost]]) e il [[Blackstone Fragment]] della cella ([[Cell Key]]).",
+    "Hai i 3 libri [[The Four Axes Rebellion: Calamity]], [[The Four Axes Rebellion: Chaos]], [[The Four Axes Rebellion: Confusion]] più [[The Axemaster's Final Request]] e [[Captain Wu's Final Letter]].",
+    "All'[[Outpost]] hai parlato con: [[Brooding Old Archer]] (tetto), [[Petrified Mandate Disciple]], [[Huijue]], l'uomo spaventato, le guardie delle catene, lo [[Swordsman Captain]] e [[Yu'er]] (erbe).",
+    "Hai rotto il muro di catene dell'[[Outpost]] ([[Festering Secret]]) e ricevuto [[Written Order]].",
+    "Hai esaminato la tomba dietro la stalla per [[Boulderguard]].",
+    "Ricorda: il [[Peddler]] dell'[[Outpost]] vende materiali se ti mancano.",
+    "Documenti di questo tratto: [[Abandoned Land Deed]], [[Farmer's Loan Receipt]], [[Captain Chen Zhu's Secret Letter]], [[Outposts, Rare Places of Rest]], [[Written Order]], [[Yu'er's Medicinal Recipe]], [[Inventory Report]].",
+    "Accessori e oggetti: [[Hunter's Insight]], [[Battle Wraps]], [[Boulderguard]], 2 [[Traversal Talisman]] (prima del ponte rotto e nel sentiero basso sotto la strada), [[Weapon Reforge Talisman]] e [[Phantom Reforge Talisman]].",
+    "Materiali da non dimenticare: [[Exotic Copper Ingot]] della ruota ad acqua e [[Twinned Metal]] sotto il ponte crollato di [[Rustblade Pavilion]]."
+   ],
+   "end": [
+    "Sconfitti [[Jagged Steel, the Frenzied Brute]] e [[Peng Meng, the Axemaster]].",
+    "Attivate tutte le campane da [[The Beginning]] a [[The Axemaster's Holding Cell]] (compresa la [[Crane Bell]] [[The Axemaster's Fall]]).",
+    "[[Tale]] avviati: [[Whence the Weeping]], [[Flesh Lily]], [[Triple Threat]], [[Four Fierce Axes]], [[Purge the Sect]], [[Festering Secret]], [[Apprentice Healer]].",
+    "Armi potenziate almeno di qualche livello prima di [[Steel and Steam]]."
+   ],
+   "notes": [
+    "Passo 54: il [[Petrified Mandate Disciple]] coincide con l'uomo spaventato della casa sulla collina (IGN, PowerPyx, Game8): aggiunta una precisazione.",
+    "Passo 73 diviso in due: la casa a nord con [[Inventory Report]] è un punto a parte (Vandal: portico, giro della facciata a sinistra, buco nel pavimento).",
+    "Passo 75: per Vandal e Game8 il capitolo finisce al ponte di [[Creek Valley Plains Entrance]], per IGN all'uscita est del villaggio; aggiunta una nota.",
+    "Dubbi aperti: sotto il ponte crollato di [[Rustblade Pavilion]] IGN e Vandal dicono [[Twinned Metal]] x2, Game8 [[Forged Metal]] x2; dalla catena di [[Red Thread Barrier]] Game8 indica [[Forged Metal]] invece di [[Remnant Dust]]; Game8 cita un documento «Blood Letter of Despair» dopo la prima campana che nessun'altra fonte né l'elenco ufficiale dei documenti conferma (non inserito)."
+   ]
+  },
+  {
+   "id": "c2",
+   "num": "Capitolo 1 (missione 2 di 2)",
+   "en": "Steel and Steam",
+   "region": "[[Weeping Creek Valley]] ([[Creek Valley Plains]], [[Valley Sha-Chi Tower]], [[Great Waterfall]])",
+   "summary": "[[Soul]] attraversa le piane della valle fino alla gigantesca [[Valley Sha-Chi Tower]], la scala e scende verso la [[Great Waterfall]] per lo scontro decisivo con [[The Hunt]]. Con la catena di [[The Hunt]] si aprono molte zone nascoste della valle, tra cui il campo base sotto la torre e il primo [[Lóng Pillar]]. Il capitolo finisce nella grotta dietro la cascata, che porta alla [[Crimson Forest]].",
+   "warn": [
+    "Prima di lasciare la valle consegna la [[Primal Stone]] al [[Watchful Shadow Warden]] in cima alla torre ([[A Severed Mindseal]]): diverse guide la indicano come scadenza.",
+    "Consegna a [[Yu'er]] le 3 erbe di [[Apprentice Healer]] prima di sconfiggere [[Jing Ye, the Outlaw]] (inizio della [[Crimson Forest]]). Consegnale anche i [[Twin Flesh Lilies]] ([[Flesh Lily]]) prima di [[Bai Chilian]].",
+    "Porta il [[Broken-String Bow]] al [[Brooding Old Archer]] e chiudi [[Festering Secret]] (lettera di [[Gu Lingran]] al capitano) prima di [[Bai Chilian]]: dopo quella battaglia l'[[Outpost]] è perso.",
+    "La porta di [[Crimson Manor]] (sotto la torre) non si apre ora: serve un oggetto che otterrai molto più avanti. Non perdere tempo a cercare la chiave adesso.",
+    "Salva a mano prima di toccare il [[Lóng Pillar]]: a volte il pilastro non si distrugge dopo la vittoria (bug segnalato) e conviene ricaricare."
+   ],
+   "steps": [
+    {
+     "k": "main",
+     "title": "Uscita est della prigione",
+     "text": "Uscendo dal villaggio di [[The Axemaster's Holding Cell]] verso est vedi una barriera di catene a sinistra e, davanti, un ponte di pietra sorvegliato da due [[Maskwalker]] con grandi scudi.",
+     "sid": "0",
+     "from": "Dalla [[Bell]] [[The Axemaster's Holding Cell]]",
+     "route": [
+      "Esci dal cancello est accanto al recinto delle galline",
+      "Segui il sentiero: a sinistra vedi una barriera di catene",
+      "Davanti a te c'è un ponte di pietra con due [[Maskwalker]] dagli scudi enormi"
+     ],
+     "see": "Un ponte di pietra sorvegliato da due nemici con scudi grandi come porte.",
+     "loot": []
+    },
+    {
+     "k": "secret",
+     "title": "Belvedere a nord: [[Battle Report]]",
+     "text": "Spacca con la [[Dread Axe]] le catene a sinistra e segui il sentiero fino al vicolo cieco a nord, un belvedere sul lago. Breve scena: [[Soul]] vede in lontananza una foresta rossa (la prossima zona). Sulla piattaforma di legno, davanti a uno spadaccino morto, c'è [[Battle Report]]. Raccogli anche [[Forged Metal]] x3 e il [[Remnant Dust]].",
+     "sid": "1",
+     "from": "Dalla barriera di catene a sinistra del ponte di pietra",
+     "route": [
+      "Spacca le catene con la [[Dread Axe]] (R2 / Ctrl sinistro)",
+      "Sali il sentiero verso nord fino al vicolo cieco",
+      "Sul lato destro del sentiero raccogli il [[Forged Metal]]",
+      "Arrivato al belvedere guarda la scena della foresta rossa",
+      "Sulla piattaforma di legno, davanti allo spadaccino morto, prendi il documento"
+     ],
+     "see": "Un belvedere di legno sul lago, con uno spadaccino morto seduto.",
+     "loot": [
+      "[[Battle Report]]",
+      "[[Forged Metal]] x3",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Scrigno dorato: [[Focus Pill]]",
+     "text": "Sul belvedere apri lo scrigno dorato: medicina [[Focus Pill]] (riduce il consumo di [[Sha-Chi]] del 30% e recupera il 30% di salute in 15 secondi; si usa come medicina secondaria con <b>freccia su</b> / T). Dietro lo scrigno, tra le casse, c'è un [[Traversal Talisman]].",
+     "sid": "2",
+     "from": "Dal belvedere a nord, accanto allo spadaccino morto",
+     "route": [
+      "Apri lo scrigno dorato sul belvedere",
+      "Dietro lo scrigno, tra le casse, prendi il [[Traversal Talisman]]"
+     ],
+     "loot": [
+      "[[Focus Pill]]",
+      "[[Traversal Talisman]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Erba 1 di 3: [[Blood-Stopper Vine]]",
+     "text": "Torna alle catene rotte e guarda in basso a sinistra: un sentiero scende al ruscello sotto il ponte di pietra. Elimina i tre [[Maskwalker]] (attirali fuori dall'acqua per non farti circondare) e risali il ruscello controcorrente: vicino alla parete di legno c'è un oggetto rosso, la [[Blood-Stopper Vine]] per [[Apprentice Healer]].",
+     "sid": "3",
+     "from": "Dalle catene rotte a sinistra del ponte di pietra",
+     "route": [
+      "Torna alle catene rotte e guarda in basso a sinistra",
+      "Prendi il sentiero che scende al ruscello sotto il ponte",
+      "Attira fuori dall'acqua i tre [[Maskwalker]] ed eliminali",
+      "Risali il ruscello controcorrente fino alla parete di legno",
+      "Raccogli l'oggetto rosso"
+     ],
+     "loot": [
+      "[[Blood-Stopper Vine]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Scrigno sotto il ponte di pietra",
+     "text": "Ora segui il ruscello nell'altra direzione, proprio sotto il ponte: c'è un piccolo scrigno con [[Broadplate Metal]] x2 (armi a due mani), [[Forged Metal]] e [[Remnant Dust]].",
+     "sid": "4",
+     "from": "Dalla parete di legno della [[Blood-Stopper Vine]]",
+     "route": [
+      "Torna indietro seguendo il ruscello",
+      "Passa proprio sotto il ponte di pietra",
+      "Apri il piccolo scrigno"
+     ],
+     "loot": [
+      "[[Broadplate Metal]] x2",
+      "[[Forged Metal]] (x3 secondo Game8)",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Gli scudi grandi: [[Dread Axe]] caricata",
+     "text": "Risali sul ponte e affronta i due scudati. Tieni premuto il tasto della [[Dread Axe]] finché [[Soul]] lampeggia di rosso, poi rilascia: il colpo caricato distrugge lo scudo.",
+     "sid": "5",
+     "from": "Dal sentiero che risale al ponte di pietra",
+     "route": [
+      "Risali sul ponte di pietra",
+      "Allontanati dagli scudati e tieni premuto R2 / Ctrl sinistro",
+      "Rilascia quando [[Soul]] lampeggia di rosso: lo scudo si rompe"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Dopo il ponte: [[Solvent]]",
+     "text": "Dall'altra parte del ponte raccogli [[Solvent]] x2 vicino all'albero, poi spacca il cancello di catene sulla strada: davanti a te appare la torre gigantesca.",
+     "sid": "6",
+     "from": "Dal ponte di pietra",
+     "route": [
+      "Attraversa il ponte",
+      "Vicino all'albero dall'altra parte raccogli il [[Solvent]]",
+      "Prosegui e spacca il cancello di catene sulla strada",
+      "Sali il sentiero di terra: in lontananza appare la torre gigantesca"
+     ],
+     "see": "Una torre di metallo enorme che fuma, in lontananza.",
+     "loot": [
+      "[[Solvent]] x2"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Torna indietro a destra",
+     "text": "Subito dopo il cancello girati a destra e torna un po' indietro: su una piattaforma di legno rialzata c'è [[Ancient Timber]] e un [[Phantom Reforge Talisman]]; più avanti, dentro una gabbia sul lato destro del sentiero, c'è [[Remnant Dust]]. Parla con il [[Dying Mandate Disciple]] vicino alla gabbia: ti consiglia di aggirare la torre.",
+     "sid": "7",
+     "from": "Dal cancello di catene appena rotto",
+     "route": [
+      "Girati subito a destra e torna un po' indietro",
+      "Sulla piattaforma di legno rialzata prendi [[Ancient Timber]] e il talismano",
+      "Più avanti, nella gabbia sul lato destro del sentiero, c'è [[Remnant Dust]]",
+      "Parla con il [[Dying Mandate Disciple]] appoggiato alla gabbia"
+     ],
+     "loot": [
+      "[[Ancient Timber]]",
+      "[[Phantom Reforge Talisman]]",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Creek Valley Plains Entrance]]",
+     "text": "Attraversa il ponte e attiva la campana [[Creek Valley Plains Entrance]] davanti a una piccola capanna. Abilità consigliata qui: [[Boundless Capacity]] Lv. 1 (troverai presto nuovi accessori).",
+     "sid": "8",
+     "from": "Dalla gabbia del [[Dying Mandate Disciple]]",
+     "route": [
+      "Attraversa il ponte davanti a te",
+      "Davanti a una piccola capanna, accanto a un cancello chiuso, suona la [[Bell]] [[Creek Valley Plains Entrance]]"
+     ],
+     "see": "Una piccola capanna e un cancello chiuso accanto alla campana.",
+     "loot": []
+    },
+    {
+     "k": "tale",
+     "title": "Il discepolo in preda al panico: [[Deep in the Valley]]",
+     "text": "Il [[Panicked Mandate Disciple]] accanto al cancello chiuso ti avverte dei mostri nella torre: scappando ha perso dentro la torre la chiave del campo base. Si avvia la missione viola [[Deep in the Valley]] (si completa dopo [[The Hunt]]).",
+     "sid": "9",
+     "from": "Dalla [[Bell]] [[Creek Valley Plains Entrance]]",
+     "route": [
+      "Avvicinati al discepolo accanto al cancello chiuso",
+      "Ascoltalo fino in fondo: parte [[Deep in the Valley]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Arcieri sulla piana",
+     "text": "Sali la collina: scena con [[The Hunt]] che uccide altra gente sulla via della torre. Nella zona ampia due arcieri ti tirano dall'alto (uno a sinistra su un grosso tubo, l'altro a destra su una piattaforma). Riporta i nemici a terra giù dalla collina per non stare allo scoperto, oppure vai dritto dagli arcieri. Puoi bloccare o parare le frecce: ascolta il fischio.",
+     "sid": "10",
+     "from": "Dalla [[Bell]] [[Creek Valley Plains Entrance]]",
+     "route": [
+      "Sali la collina: scena con [[The Hunt]] in lontananza",
+      "Nella zona ampia l'arciere di sinistra è su un grosso tubo, quello di destra su una piattaforma",
+      "Riporta i nemici a terra giù per la collina, oppure vai subito dagli arcieri"
+     ],
+     "see": "Una spianata con un pozzo al centro e arcieri in alto.",
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Il pozzo: [[Darkfire Charcoal]]",
+     "text": "Dopo lo scontro raccogli [[Darkfire Charcoal]] al pozzo in mezzo alla zona.",
+     "sid": "11",
+     "from": "Dalla spianata degli arcieri",
+     "route": [
+      "Al centro della spianata c'è un pozzo",
+      "Raccogli il [[Darkfire Charcoal]] accanto al pozzo"
+     ],
+     "loot": [
+      "[[Darkfire Charcoal]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Impalcatura con due scale",
+     "text": "Più avanti un arciere sta in cima a un'impalcatura con due scale: usa quella che porta direttamente a lui (a destra), eliminalo e sali la scala in fondo all'impalcatura. Ai piedi della scala successiva ci sono [[Solvent]] x3.",
+     "sid": "12",
+     "from": "Dal pozzo al centro della spianata",
+     "route": [
+      "Vai in fondo alla spianata, verso le piattaforme di legno rialzate",
+      "L'impalcatura con due scale è sulla tua sinistra: usa la più corta, che porta dritta all'arciere",
+      "Eliminalo e sali la scala in fondo all'impalcatura",
+      "Ai piedi della scala successiva raccogli il [[Solvent]]"
+     ],
+     "loot": [
+      "[[Solvent]] x3"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Libro [[Sha-Chi Tower Ruins]]",
+     "text": "La scala ti porta alle spalle di un altro arciere che non ti vede: uccidilo di nascosto. Poi entra nella capanna alla tua destra (dietro di te): c'è il libro [[Sha-Chi Tower Ruins]].",
+     "sid": "13",
+     "from": "Dalla cima della scala dopo il [[Solvent]]",
+     "route": [
+      "Arrivi alle spalle di un arciere che non ti vede: uccidilo di nascosto",
+      "Girati: entra nella piccola capanna sulla tua destra, accanto all'edificio principale",
+      "Prendi il libro dentro la capanna"
+     ],
+     "loot": [
+      "[[Sha-Chi Tower Ruins]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Gli ultimi arcieri: [[Broken-String Bow]]",
+     "text": "Salta nella zona ampia sotto e prova a eliminare due nemici con un'esecuzione a catena. Qui ci sono anche gli ultimi due arcieri di [[Purge the Sect]]: uno spara dal basso, l'altro dalle scale. L'ultimo nemico che uccidi lascia il 2° [[Blackstone Fragment]] e il [[Broken-String Bow]].",
+     "sid": "14",
+     "from": "Dalla capanna del libro [[Sha-Chi Tower Ruins]]",
+     "route": [
+      "Salta giù nella zona ampia sotto",
+      "Prova un'esecuzione a catena sui due nemici vicini",
+      "Prendi il sentiero a destra, verso il ponte di corda",
+      "Elimina gli ultimi due arcieri: uno spara dal basso, l'altro dalle scale",
+      "L'ultimo nemico che uccidi lascia i due oggetti"
+     ],
+     "loot": [
+      "[[Blackstone Fragment]]",
+      "[[Broken-String Bow]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Scrigno dorato: [[Token of Pursuit]]",
+     "text": "Sulla salita verso lo scrigno raccogli [[Darkfire Charcoal]] x2. Lo scrigno dorato si apre solo quando hai ucciso tutti i nemici della zona: contiene l'accessorio [[Token of Pursuit]] (+7% danni ai nemici con la guardia rotta). A sinistra dello scrigno c'è il libro [[Garrison Log]].",
+     "sid": "15",
+     "from": "Dalla zona degli ultimi arcieri",
+     "route": [
+      "Sali verso lo scrigno dorato sulle impalcature",
+      "Lungo la salita raccogli il [[Darkfire Charcoal]]",
+      "Apri lo scrigno: si sblocca solo senza nemici vivi",
+      "A sinistra dello scrigno prendi il libro"
+     ],
+     "loot": [
+      "[[Darkfire Charcoal]] x2",
+      "[[Token of Pursuit]]",
+      "[[Garrison Log]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Ruthless Archer Camp]]",
+     "text": "Sali le scale accanto allo scrigno: campana [[Ruthless Archer Camp]]. Nella capanna c'è un [[Reforge Talisman]], un arciere morente con la sua faretra e un documento sul tavolo; dietro la capanna c'è [[Remnant Dust]]. La zona a sud-est per ora non è raggiungibile.",
+     "sid": "16",
+     "from": "Dallo scrigno dorato dell'accampamento degli arcieri",
+     "route": [
+      "Sali le scale accanto allo scrigno",
+      "In cima suona la [[Bell]] [[Ruthless Archer Camp]]",
+      "Nel capanno: talismano, arciere morente con la faretra e documento sul tavolo",
+      "Dietro il capanno raccogli il [[Remnant Dust]]"
+     ],
+     "loot": [
+      "[[Weapon Reforge Talisman]] (Game8: [[Phantom Reforge Talisman]])",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Consegna l'arco: [[Feather Bow]]",
+     "text": "Viaggia subito alla campana [[Outpost]] e dai il [[Broken-String Bow]] al [[Brooding Old Archer]] sul tetto: ricevi il [[Phantom Edge]] [[Feather Bow]] (tipo [[Ranged]]) e chiudi [[Purge the Sect]]. L'arco abbatte gli oggetti appesi in alto anche quando non è equipaggiato.",
+     "sid": "17",
+     "from": "Dalla [[Bell]] [[Ruthless Archer Camp]]",
+     "route": [
+      "Viaggia con <b>Traverse</b> alla [[Bell]] [[Outpost]]",
+      "Sali sul tetto del [[Brooding Old Archer]] dalla parte graffiata",
+      "Dagli il [[Broken-String Bow]]"
+     ],
+     "loot": [
+      "[[Feather Bow]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "I bersagli dell'arco",
+     "text": "Sulla mappa ci sono punti dove usare l'arco: vicino al [[Brooding Old Archer]] all'[[Outpost]], vicino alla campana [[Creek Valley Plains Entrance]] e vicino a [[Ruthless Archer Camp]]. Abbatti i fagotti appesi agli alberi: in tutto [[Solvent]] x2, [[Broadplate Metal]] x4, [[Twinned Metal]] x4 e [[Exotic Copper Ingot]] x2. Altri due punti compaiono dopo la campana del primo piano della torre.",
+     "sid": "18",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Apri la mappa: i punti dove usare l'arco sono segnati",
+      "Vicino al [[Brooding Old Archer]] guarda in alto tra gli alberi e abbatti i fagotti appesi",
+      "Ripeti vicino a [[Creek Valley Plains Entrance]] e a [[Ruthless Archer Camp]]",
+      "Raccogli a terra quello che cade"
+     ],
+     "loot": [
+      "[[Solvent]] x2",
+      "[[Broadplate Metal]] x4",
+      "[[Twinned Metal]] x4",
+      "[[Exotic Copper Ingot]] x2"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Il ponte verso la torre",
+     "text": "Da [[Ruthless Archer Camp]] attraversa il ponte verso la torre: in fondo un piromane lancia esplosivi, corri in avanti per evitarli. A destra della scalinata tre [[Maskwalker]] sorvegliano una cella chiusa (non si apre da questo lato): dietro di loro ci sono [[Broadplate Metal]] x2. A sinistra della scalinata c'è [[Remnant Dust]].",
+     "sid": "19",
+     "from": "Dalla [[Bell]] [[Ruthless Archer Camp]]",
+     "route": [
+      "Attraversa il grande ponte di legno verso la torre",
+      "Corri avanti per evitare gli esplosivi del piromane in fondo al ponte",
+      "A destra della scalinata elimina i tre [[Maskwalker]] davanti alla cella chiusa",
+      "Dietro di loro raccogli [[Broadplate Metal]] x2",
+      "A sinistra della scalinata raccogli il [[Remnant Dust]]"
+     ],
+     "loot": [
+      "[[Broadplate Metal]] x2",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Duello con uno [[Shadow Warden]]",
+     "text": "Salendo la scalinata compare uno [[Shadow Warden]] dell'[[Order]] con una lancia a doppia lama, come quelli dell'inseguimento sul carro. La [[Dread Axe]] caricata incassa i colpi e lo travolge.",
+     "sid": "20",
+     "from": "Dai piedi della scalinata della torre",
+     "route": [
+      "Sali la scalinata: compare lo [[Shadow Warden]] con la lancia a doppia lama"
+     ],
+     "loot": []
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Valley Sha-Chi Tower 1st Floor]]",
+     "text": "Attiva [[Valley Sha-Chi Tower 1st Floor]]: rivela altri due punti per l'arco e una porta chiusa.",
+     "sid": "21",
+     "from": "Dalla cima della scalinata della torre",
+     "route": [
+      "Suona la [[Bell]] [[Valley Sha-Chi Tower 1st Floor]] davanti all'ingresso della torre"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Gli uomini di bronzo",
+     "text": "Entrando nella torre tre nemici emergono dal fuoco attorno alla fornace centrale: la loro pelle di bronzo fa da scudo, rompila con la [[Dread Axe]] prima di attaccare.",
+     "sid": "22",
+     "from": "Dalla [[Bell]] [[Valley Sha-Chi Tower 1st Floor]]",
+     "route": [
+      "Entra nella torre dalla porta accanto alla campana",
+      "Attorno alla fornace centrale escono tre uomini di bronzo dal fuoco",
+      "Rompi la loro armatura con la [[Dread Axe]]"
+     ],
+     "see": "Una grande fornace accesa al centro della sala.",
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Tre libri al pianterreno",
+     "text": "Al pianterreno ci sono tre documenti: [[Sha-Chi Tower Investigation Report]] vicino all'ingresso, davanti alle scale; [[Perfect Transcension]] sul retro della sala, sopra un cesto vicino all'uscita; e una lettera della sposa [[Hua]] sotto l'angolo del primo piano, accanto a delle candele (è [[To My Husband, Liu Shangli]] secondo Vandal e Game8; IGN la scambia con quella per [[Huang Miao]], che invece è nell'arena di [[Hua]]).",
+     "sid": "23",
+     "from": "Dalla porta d'ingresso della torre, accanto alla [[Bell]] [[Valley Sha-Chi Tower 1st Floor]]",
+     "route": [
+      "Appena entri, subito a destra dietro l'angolo (vicino al pilastro davanti alle scale), prendi il primo documento",
+      "Attraversa la sala fino all'uscita sul lato opposto: sopra un cesto c'è il secondo",
+      "Subito a destra, sotto l'angolo del primo piano, accanto alle candele e al ponte sospeso, c'è la lettera di [[Hua]]"
+     ],
+     "loot": [
+      "[[Sha-Chi Tower Investigation Report]]",
+      "[[Perfect Transcension]]",
+      "[[To My Husband, Liu Shangli]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Deviazione nascosta sotto la torre",
+     "text": "Accanto all'ultima lettera, vicino alle candele, una rampa porta a un ponte di legno: lasciati scivolare giù. Arrivi in una zona sotto la torre piena di nemici, che però attaccano anche uno di loro: allontanati dal centro e sfruttalo come distrazione. Uccidendo l'ultimo ottieni [[The Matchmaker's Advice]].",
+     "sid": "24",
+     "from": "Dalle candele accanto alla lettera [[To My Husband, Liu Shangli]]",
+     "route": [
+      "Prendi la rampa accanto alle candele che porta al ponte di legno",
+      "Lasciati scivolare giù nella buca dietro la torre",
+      "In fondo allontanati dal centro: i nemici attaccano anche uno di loro",
+      "Uccidi l'ultimo per avere il documento"
+     ],
+     "loot": [
+      "[[The Matchmaker's Advice]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "[[A Reply From Hua's Father]]",
+     "text": "Sali la scalinata di pietra verso ovest: sul lato sinistro, vicino a un mucchio di cadaveri, c'è [[A Reply From Hua's Father]]. Prepara le armi: in cima c'è un boss difficile.",
+     "sid": "25",
+     "from": "Dal fondo della buca sotto la torre",
+     "route": [
+      "Sali la scalinata di pietra verso ovest",
+      "A metà salita, sul lato sinistro accanto ai cadaveri, prendi il documento",
+      "In cima c'è il campo di fiori rossi: preparati"
+     ],
+     "loot": [
+      "[[A Reply From Hua's Father]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Boss opzionale: [[Hua, Deadly Betrothed]]",
+     "text": "Nel campo di fiori rossi ti aspetta [[Hua]]. Para le sue combo di spada (schivarle serve a poco) e il fendente finale con lampo blu. Schiva i fiori bianchi che ti inseguono e non toccare i fiori rossi che girano: se ti colpiscono cadi in ginocchio e lei ti afferra, togliendoti circa il 60% della salute. Muoviti spesso: alcune combo lasciano a terra fiori velenosi che esplodono. Consigliato [[Sanguine Reach]] (ha portata) con armi e [[Dread Axe]] almeno al livello 2-3. Se è troppo dura, torna dopo [[The Hunt]].",
+     "sid": "26",
+     "from": "Dalla cima della scalinata di pietra",
+     "route": [
+      "Entra nel campo di fiori rossi: parte lo scontro"
+     ],
+     "see": "Un campo di fiori rossi con un altare e una sposa in abito nuziale.",
+     "loot": []
+    },
+    {
+     "k": "weapon",
+     "title": "Arma: [[Scarlet Wraithblade]]",
+     "text": "Ricompensa: lo spadone a due mani [[Scarlet Wraithblade]], che crea fiori di ragno rossi che rallentano e feriscono i nemici. Ottimo contro [[The Hunt]].",
+     "sid": "27",
+     "from": "Dal campo di fiori di [[Hua]]",
+     "route": [
+      "Raccogli la ricompensa a fine scontro"
+     ],
+     "loot": [
+      "[[Scarlet Wraithblade]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Flesh Lily Fields]]",
+     "text": "Attiva la campana [[Flesh Lily Fields]] accanto all'altare.",
+     "sid": "28",
+     "from": "Dal campo di fiori di [[Hua]]",
+     "route": [
+      "Suona la campana accanto all'altare"
+     ],
+     "loot": []
+    },
+    {
+     "k": "tale",
+     "title": "I [[Twin Flesh Lilies]]",
+     "text": "Davanti all'altare dove stava [[Hua]] esamina il cadavere: prendi i [[Twin Flesh Lilies]] per [[Flesh Lily]]. Poi gira lungo il bordo dell'arena per quattro documenti: [[Letter from Hui]], [[To My Dear Husband, Huang Miao]], [[To My Dear Husband, Jia Qianqiu]] e [[A Reckless Invitation]].",
+     "sid": "29",
+     "from": "Dalla [[Bell]] [[Flesh Lily Fields]]",
+     "route": [
+      "Davanti all'altare dove stava [[Hua]] esamina il cadavere",
+      "Fai il giro del bordo dell'arena e raccogli i quattro documenti vicino ai cadaveri"
+     ],
+     "loot": [
+      "[[Twin Flesh Lilies]]",
+      "[[Letter from Hui]]",
+      "[[To My Dear Husband, Huang Miao]]",
+      "[[To My Dear Husband, Jia Qianqiu]]",
+      "[[A Reckless Invitation]]"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Porta i fiori a [[Yu'er]]",
+     "text": "Viaggia all'[[Outpost]] e consegna i fiori a [[Yu'er]]: ne tiene uno e ti ridà l'altro come [[Flesh Lily]] (conservalo, ti servirà a [[Pangzhen]]). <b>Mancabile</b>: se arrivi al [[Village of Lu]] senza averglieli dati, il [[Tale]] fallisce e i fiori spariscono.",
+     "sid": "30",
+     "from": "Dalla [[Bell]] [[Flesh Lily Fields]]",
+     "route": [
+      "Viaggia con <b>Traverse</b> alla [[Bell]] [[Outpost]]",
+      "Parla con [[Yu'er]] accanto a [[Forge]] e consegna i fiori"
+     ],
+     "loot": [
+      "[[Flesh Lily]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Primo piano della torre: il [[Maskwalker Powderkeg]]",
+     "text": "Torna al pianterreno della torre e sali le scale accanto alla fornace. In cima c'è un nemico kamikaze, il [[Maskwalker Powderkeg]]: lento, esplode quando muore. Attiralo a saltarti addosso e allontanati quando la carica lampeggia, oppure finiscilo da lontano con il [[Feather Bow]].",
+     "sid": "31",
+     "from": "Dalla [[Bell]] [[Valley Sha-Chi Tower 1st Floor]]",
+     "route": [
+      "Viaggia alla [[Bell]] [[Valley Sha-Chi Tower 1st Floor]] ed entra nella torre",
+      "Sali le scale accanto alla fornace",
+      "In cima c'è il [[Maskwalker Powderkeg]]: attiralo e allontanati quando lampeggia"
+     ],
+     "loot": []
+    },
+    {
+     "k": "secret",
+     "title": "Sotto i tubi: [[Mechanical Gear]]",
+     "text": "Appena salito gira a destra e accovacciati per passare sotto i tubi: arrivi in un angolo isolato del corridoio con [[Mechanical Gear]] (materiale per i [[Phantom Edge]] di tipo [[Artifice]]).",
+     "sid": "32",
+     "from": "Dalla cima delle scale accanto alla fornace",
+     "route": [
+      "Appena salito gira a destra",
+      "Accovacciati e passa sotto i tubi",
+      "Nell'angolo isolato del corridoio raccogli il materiale"
+     ],
+     "loot": [
+      "[[Mechanical Gear]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Secondo piano: [[Transcension]]",
+     "text": "Torna indietro e sali dalla parete sull'altro lato. Sul tetto c'è [[Remnant Dust]] (non saltare sul tetto basso: non c'è altro). Al piano successivo: [[Twinned Metal]] x2 dietro la rampa da cui sei salito, [[Remnant Dust]] davanti alla rampa e, girando l'angolo verso una terrazza a destra, il libro [[Transcension]].",
+     "sid": "33",
+     "from": "Dall'angolo sotto i tubi",
+     "route": [
+      "Torna indietro e sali dalla parete graffiata sull'altro lato",
+      "Sul tetto prendi il [[Remnant Dust]] (non saltare sul tetto basso)",
+      "Al piano successivo: [[Twinned Metal]] dietro la rampa, [[Remnant Dust]] davanti",
+      "Girato l'angolo prendi la deviazione a destra verso la terrazza: c'è il libro"
+     ],
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Twinned Metal]] x2",
+      "[[Transcension]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Terzo piano: [[What Is Sha-Chi?]]",
+     "text": "Vicino al pilastro d'acciaio al centro compaiono tre uomini di bronzo: eliminali. Sali le scale accanto al pilastro: c'è un altro [[Maskwalker Powderkeg]] a destra. Dietro di lui, su un carretto, c'è il libro [[What Is Sha-Chi?]]; vicino alle scale successive altro [[Remnant Dust]].",
+     "sid": "34",
+     "from": "Dalla terrazza del libro [[Transcension]]",
+     "route": [
+      "Avvicinati al pilastro d'acciaio al centro: elimina i tre uomini di bronzo",
+      "Sali le scale accanto al pilastro",
+      "Subito a destra c'è un altro [[Maskwalker Powderkeg]]",
+      "Dietro di lui, su un carretto, prendi il libro",
+      "Vicino alle scale successive raccogli il [[Remnant Dust]]"
+     ],
+     "loot": [
+      "[[What Is Sha-Chi?]]",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Valley Sha-Chi Tower Summit]]",
+     "text": "Sali l'ultima rampa: campana [[Valley Sha-Chi Tower Summit]].",
+     "sid": "35",
+     "from": "Dalle scale dopo il carretto",
+     "route": [
+      "Sali l'ultima rampa",
+      "Suona la [[Bell]] [[Valley Sha-Chi Tower Summit]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "miss",
+     "title": "Il guardiano amico: [[A Severed Mindseal]]",
+     "text": "Parla con il [[Watchful Shadow Warden]] a destra della campana: si è liberato dal [[Mindseal]] ingerendo una [[Primal Stone]] e te ne chiede un'altra. Si avvia [[A Severed Mindseal]]. Consegnagli la pietra prima di lasciare la valle.",
+     "sid": "36",
+     "from": "Dalla [[Bell]] [[Valley Sha-Chi Tower Summit]]",
+     "route": [
+      "Parla con il [[Watchful Shadow Warden]] a destra della campana"
+     ],
+     "loot": []
+    },
+    {
+     "k": "note",
+     "title": "La chiave che non puoi ancora prendere",
+     "text": "Arrampicati sulle pareti graffiate accanto al guardiano: dall'altra parte del tetto vedi un oggetto arancione luminoso, la chiave persa di [[Deep in the Valley]]. Per ora non ci arrivi (serve il [[Hunter's Chain Sickle]]); sotto c'è [[Remnant Dust]].",
+     "sid": "37",
+     "from": "Dalla [[Bell]] [[Valley Sha-Chi Tower Summit]]",
+     "route": [
+      "Arrampicati sulle pareti graffiate accanto al guardiano",
+      "Guarda dall'altra parte del tetto: l'oggetto arancione è la chiave",
+      "Sotto la chiave raccogli il [[Remnant Dust]] (circa 890)"
+     ],
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il tubo aperto e lo [[Shadow Warden]] solitario",
+     "text": "Segui il ponte di legno e scendi la lunga scala a pioli. In fondo, dentro un grosso tubo aperto, ci sono [[Forged Metal]] x2. Sul bordo della piattaforma elimina lo [[Shadow Warden]] mascherato: lascia la [[Sha-Chi Furnace Inspection Crank]].",
+     "sid": "38",
+     "from": "Dal tetto della torre, accanto al guardiano",
+     "route": [
+      "Cammina sul tubo fino alle assi di legno",
+      "Segui il ponte di legno e gira a sinistra",
+      "Scendi la lunga scala a pioli",
+      "Dentro il grosso tubo aperto accanto alla scala prendi il [[Forged Metal]]",
+      "Sul bordo della piattaforma elimina lo [[Shadow Warden]] mascherato"
+     ],
+     "loot": [
+      "[[Forged Metal]] x2",
+      "[[Sha-Chi Furnace Inspection Crank]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Scorciatoia: la scala da calciare",
+     "text": "Scendi la scala successiva e gira subito a destra: c'è una scala che puoi far cadere con un calcio. Apre una scorciatoia verso il pianterreno della torre.",
+     "sid": "39",
+     "from": "Dalla piattaforma dello [[Shadow Warden]] mascherato",
+     "route": [
+      "Scendi la scala successiva",
+      "Gira subito a destra",
+      "Calcia giù la scala: si apre la scorciatoia verso il pianterreno"
+     ],
+     "loot": []
+    },
+    {
+     "k": "tale",
+     "title": "Il discepolo al falò: [[Pillars of Kunlun]]",
+     "text": "Dall'altra parte, davanti alla scala da cui sei sceso, c'è un uomo seduto vicino a un falò: è il [[Collapsing Mandate Disciple]]. Parlagli per avviare la missione viola [[Pillars of Kunlun]] (proseguirà nel [[Village of Lu]]). Accanto a lui c'è il libro [[Comments on the Pillars of Kunlun]].",
+     "sid": "40",
+     "from": "Dai piedi della scala da cui sei sceso",
+     "route": [
+      "Girati dalla parte opposta alla scorciatoia",
+      "Raggiungi il falò con l'uomo seduto",
+      "Parlagli e prendi il libro accanto a lui"
+     ],
+     "see": "Un discepolo ferito seduto accanto a un falò.",
+     "loot": [
+      "[[Comments on the Pillars of Kunlun]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Waterfall Bridge]]",
+     "text": "Scendi per la discesa a sinistra e attiva [[Waterfall Bridge]]. Per ora non andare oltre.",
+     "sid": "41",
+     "from": "Dal falò del [[Collapsing Mandate Disciple]]",
+     "route": [
+      "Scendi per la discesa rocciosa a sinistra",
+      "Accanto al ponte suona la [[Bell]] [[Waterfall Bridge]]",
+      "Non attraversare ancora il ponte"
+     ],
+     "loot": []
+    },
+    {
+     "k": "tale",
+     "title": "La fornace: [[Primal Stone]]",
+     "text": "Usa la scorciatoia per tornare al pianterreno della torre. Sul lato opposto all'ingresso della campana, sul retro della fornace, c'è un meccanismo: inserisci la [[Sha-Chi Furnace Inspection Crank]]. Lo sportello si apre e prendi la [[Primal Stone]]. <b>Riprendi la manovella</b> dopo aver preso la pietra: ti servirà ancora.",
+     "sid": "42",
+     "from": "Dalla [[Bell]] [[Valley Sha-Chi Tower 1st Floor]]",
+     "route": [
+      "Usa la scala calciata (o viaggia alla [[Bell]] [[Valley Sha-Chi Tower 1st Floor]]) per tornare al pianterreno",
+      "Vai sul retro della fornace, dal lato opposto alla porta della campana",
+      "Inserisci la manovella nel meccanismo",
+      "Prendi la pietra dallo sportello e riprendi la manovella"
+     ],
+     "loot": [
+      "[[Primal Stone]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Consegna la pietra al guardiano",
+     "text": "Torna alla campana [[Valley Sha-Chi Tower Summit]] e dai la [[Primal Stone]] al [[Watchful Shadow Warden]]. Lo rivedrai più avanti in altre torri.",
+     "sid": "43",
+     "from": "Dalla [[Bell]] [[Valley Sha-Chi Tower Summit]]",
+     "route": [
+      "Viaggia alla [[Bell]] [[Valley Sha-Chi Tower Summit]]",
+      "Dai la pietra al guardiano a destra della campana"
+     ],
+     "loot": []
+    },
+    {
+     "k": "main",
+     "title": "Il gruppo prima del ponte",
+     "text": "Torna a [[Waterfall Bridge]] ed elimina il gruppo sotto le scale: piromane, bruto con lo scudo e bruto con due asce. A sinistra del ponte, in una gabbia, ci sono [[Broadplate Metal]] x3; in una delle celle aperte altri materiali.",
+     "sid": "44",
+     "from": "Dalla [[Bell]] [[Waterfall Bridge]]",
+     "route": [
+      "Viaggia alla [[Bell]] [[Waterfall Bridge]]",
+      "Scendi le scale davanti alla campana ed elimina il gruppo: piromane, bruto con scudo, bruto con due asce",
+      "A sinistra del ponte, nella gabbia, prendi il [[Broadplate Metal]]",
+      "Controlla le celle aperte: in una ci sono altri materiali"
+     ],
+     "loot": [
+      "[[Broadplate Metal]] x3"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "La scala a destra del ponte",
+     "text": "Non attraversare ancora il ponte: scendi la scala a pioli alla sua destra. Arrivi a un'impalcatura con [[Remnant Dust]] e una scala laterale che sale fino a due predoni e uno scrigno: dentro [[Broadplate Metal]], [[Forged Metal]], [[Reforge Talisman]] e [[Remnant Dust]]. Risali e ora attraversa il ponte.",
+     "sid": "45",
+     "from": "Dall'imbocco del ponte di legno sulla cascata",
+     "route": [
+      "Non attraversare: scendi la scala a pioli a destra del ponte",
+      "Sull'impalcatura raccogli il [[Remnant Dust]]",
+      "Sali la scala laterale (passi accanto a un altare) fino ai due predoni",
+      "Battili e apri lo scrigno",
+      "Risali e ora attraversa il ponte"
+     ],
+     "loot": [
+      "[[Broadplate Metal]] x3",
+      "[[Forged Metal]] x3",
+      "[[Weapon Reforge Talisman]]",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "La grotta verso la cascata",
+     "text": "Attraversa il ponte di legno sulla cascata e la grotta (circa 775 di [[Remnant Dust]] lungo il percorso), poi corri sul muro per passare dall'altra parte.",
+     "sid": "46",
+     "from": "Dall'altro capo del ponte di legno sulla cascata",
+     "route": [
+      "Entra nella grotta e seguila raccogliendo il [[Remnant Dust]]",
+      "All'uscita corri sul muro per passare dall'altra parte"
+     ],
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Great Waterfall]]",
+     "text": "Attiva [[Great Waterfall]] davanti all'arena. Potenzia armi e abilità e salva: dietro c'è il boss.",
+     "sid": "47",
+     "from": "Dalla corsa sul muro dopo la grotta",
+     "route": [
+      "Avanza verso la grande cascata",
+      "Davanti all'arena suona la [[Bell]] [[Great Waterfall]]"
+     ],
+     "see": "Una cascata altissima e uno spiazzo largo davanti.",
+     "loot": []
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[The Hunt, Hunter of the Order]] e [[The Hunt, Sixfold Scythe]]",
+     "text": "Fase 1: attacca da quasi ogni distanza con la catena e i falcetti. Se non sei sicuro dei tempi, blocca finché vedi un lampo blu (para) o rosso (schiva) e cambia arma per ricaricare lo [[Sha-Chi]]. Qui hai spazio per schivare e allontanarti. La [[Scarlet Wraithblade]] è ottima: i fiori lo feriscono mentre ci sta sopra. Fase 2 (gli torna tutta la vita): ha più braccia, lancia falcetti e un proiettile lento che colpisce più volte, con prese rosse e catene blu. Non esagerare con le combo quando la sua barra [[Sha-Chi]] si riempie. Se muori nella fase 2 riparti direttamente da lì.",
+     "sid": "48",
+     "from": "Dalla [[Bell]] [[Great Waterfall]]",
+     "route": [
+      "Avvicinati alla cascata: parte la scena con [[The Hunt]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "weapon",
+     "title": "[[Phantom Edge]]: [[Hunter's Chain Sickle]]",
+     "text": "Ricompensa: [[Hunter's Chain Sickle]] (tipo [[Martial]]). In battaglia fa combo a lunga distanza; fuori dalla battaglia ti aggancia ai punti alti (rampino). Ora puoi aprire molte zone della valle: ignoriamo per un po' l'obiettivo principale.",
+     "sid": "49",
+     "from": "Dall'arena davanti alla [[Great Waterfall]]",
+     "route": [
+      "Raccogli la ricompensa a fine scontro"
+     ],
+     "loot": [
+      "[[Hunter's Chain Sickle]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Lo scrigno del quadrato rosso: [[Lingran's Pendant]]",
+     "text": "Viaggia alla campana [[The Beginning]] e vai all'angolo sud-est della mappa, dove c'erano i segni dell'arma di [[The Hunt]]. Usa il rampino per superare il burrone: sull'impalcatura c'è uno scrigno con [[Lingran's Pendant]] (-15% consumo di [[Sha-Chi]] delle combo [[Sha-Chi]]).",
+     "sid": "50",
+     "from": "Dalla [[Bell]] [[The Beginning]]",
+     "route": [
+      "Viaggia alla [[Bell]] [[The Beginning]]",
+      "Torna indietro lungo il torrente fino al punto del risveglio",
+      "Guarda oltre il burrone: c'è un punto di aggancio",
+      "Usa il rampino quando compare il comando",
+      "Sull'impalcatura apri lo scrigno"
+     ],
+     "loot": [
+      "[[Lingran's Pendant]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "La chiave in cima alla torre",
+     "text": "Viaggia a [[Valley Sha-Chi Tower Summit]]. Sali di nuovo sul tetto accanto al guardiano, cammina sul tubo e usa il rampino sul punto di aggancio vicino al segnalino di [[Deep in the Valley]]: raccogli la [[Sha-Chi Tower Base Camp Gate Key]] (oggetto rosso).",
+     "sid": "51",
+     "from": "Dalla [[Bell]] [[Valley Sha-Chi Tower Summit]]",
+     "route": [
+      "Viaggia alla [[Bell]] [[Valley Sha-Chi Tower Summit]]",
+      "Arrampicati sulla parete a destra del guardiano",
+      "Cammina sul tubo fino in fondo",
+      "Usa il rampino per salire alla parte più alta della torre",
+      "Raccogli la chiave (bagliore rosso)"
+     ],
+     "loot": [
+      "[[Sha-Chi Tower Base Camp Gate Key]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Apri il campo base",
+     "text": "Torna a [[Creek Valley Plains Entrance]] e apri il cancello accanto alla campana: [[Deep in the Valley]] si completa e si apre la grande zona centro-orientale della valle.",
+     "sid": "52",
+     "from": "Dalla [[Bell]] [[Creek Valley Plains Entrance]]",
+     "route": [
+      "Viaggia alla [[Bell]] [[Creek Valley Plains Entrance]]",
+      "Apri il cancello chiuso accanto alla campana"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Ansa del fiume e [[Mechanical Gear]]",
+     "text": "Scendendo a destra arrivi a un'ansa del fiume con due nemici e [[Remnant Dust]]. Poi vai nella direzione opposta, elimina altri due nemici, arrampicati sulla parete a sinistra e prendi i [[Mechanical Gear]] sull'impalcatura.",
+     "sid": "53",
+     "from": "Dal cancello del campo base, accanto a [[Creek Valley Plains Entrance]]",
+     "route": [
+      "Oltre il cancello scendi a destra fino all'ansa del fiume",
+      "Elimina i due nemici e prendi il [[Remnant Dust]]",
+      "Torna indietro e vai nella direzione opposta: altri due nemici",
+      "Arrampicati sulla parete a sinistra",
+      "Sull'impalcatura prendi il materiale"
+     ],
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Mechanical Gear]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Crane Bell]]: [[Lóng Pillar Overlook]]",
+     "text": "All'incrocio del falò vai dritto o a destra per ripulire il villaggio, poi raggiungi la casa in fondo: c'è la seconda [[Crane Bell]], [[Lóng Pillar Overlook]] (ricordo del passato).",
+     "sid": "54",
+     "from": "Dall'impalcatura dei [[Mechanical Gear]]",
+     "route": [
+      "Arrivi a un incrocio con un falò",
+      "Vai dritto o a destra ed elimina i nemici del villaggio",
+      "Raggiungi la casa in fondo, subito prima del ponte",
+      "Dentro suona la [[Crane Bell]] [[Lóng Pillar Overlook]]"
+     ],
+     "see": "Una piccola casa all'imbocco di un ponte di legno.",
+     "loot": []
+    },
+    {
+     "k": "rare",
+     "title": "Chiave: [[Rusted Loong Key]]",
+     "text": "Accanto alla campana c'è un libro sul [[Lóng Pillar]] ([[What's Sealed Within the Long Pillar?]]) e uno scrigno dorato con la [[Rusted Loong Key]]: apre una porta di metallo più avanti.",
+     "sid": "55",
+     "from": "Dalla [[Crane Bell]] [[Lóng Pillar Overlook]]",
+     "route": [
+      "Accanto alla campana prendi il libro",
+      "Apri lo scrigno dorato proprio dietro la campana"
+     ],
+     "loot": [
+      "[[What's Sealed Within the Long Pillar?]]",
+      "[[Rusted Loong Key]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Lo spadaccino in blu: fine di [[Festering Secret]]",
+     "text": "Nella casa vicina (segnalino sulla mappa) parla con il [[Blue-Robed Swordsman]]: ti dà [[Gu Lingran's Letter to Sect Leader Ming]], prova dei crimini di [[Gu Lingran]] e nuovo file di [[Four Fierce Axes]]. Per chiudere [[Festering Secret]] vedi il passo successivo.",
+     "sid": "56",
+     "from": "Dalla [[Crane Bell]] [[Lóng Pillar Overlook]]",
+     "route": [
+      "Esci e raggiungi la casupola vicina con il segnalino",
+      "Parla con il [[Blue-Robed Swordsman]]"
+     ],
+     "loot": [
+      "[[Gu Lingran's Letter to Sect Leader Ming]]"
+     ]
+    },
+    {
+     "sid": "new",
+     "k": "tale",
+     "title": "Chiudi [[Festering Secret]] con lo [[Swordsman Captain]]",
+     "text": "Viaggia all'[[Outpost]] e parla di nuovo con lo [[Swordsman Captain]] all'ingresso per completare [[Festering Secret]]. <b>Mancabile</b> dopo [[Bai Chilian]].",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Viaggia con <b>Traverse</b> alla [[Bell]] [[Outpost]]",
+      "Scendi fino all'ingresso dell'[[Outpost]], vicino al primo portone",
+      "Parla con lo [[Swordsman Captain]] seduto sulla roccia e consegnagli la lettera"
+     ],
+     "loot": []
+    },
+    {
+     "k": "secret",
+     "title": "Il muro fragile sotto la torre",
+     "text": "Torna a [[Lóng Pillar Overlook]] e poi al falò. Prendi la deviazione che va sotto la torre: elimina i nemici e, a sinistra dell'ingresso, c'è un libro ([[A Wulin Fighter's Pledge]], il giuramento di un combattente del [[Wulin]]). Più avanti, in una zona illuminata a sinistra, [[Soul]] parla di attirare un portabombe: un [[Maskwalker Powderkeg]] esce da una macchina a destra. Fallo arrivare vicino al muro fragile alla base della torre ed esplodere: si apre l'accesso a un ascensore (non usarlo ancora; se il kamikaze muore lontano, ricompare dopo pochi secondi). Secondo PowerPyx l'ostacolo da far saltare è la grande gabbia di metallo al centro della zona.",
+     "sid": "57",
+     "from": "Dalla [[Crane Bell]] [[Lóng Pillar Overlook]]",
+     "route": [
+      "Torna all'incrocio del falò",
+      "Prendi la deviazione che passa sotto la torre, tra le colonne",
+      "Elimina i nemici e guarda a sinistra dell'ingresso: c'è il libro",
+      "Più avanti, nella zona illuminata a sinistra, [[Soul]] parla di un portabombe",
+      "Il [[Maskwalker Powderkeg]] esce da una macchina a destra: attiralo fino all'ostacolo (la grande gabbia di metallo)",
+      "Quando esplode si libera l'ascensore: non usarlo ancora"
+     ],
+     "loot": [
+      "[[A Wulin Fighter's Pledge]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Sotto la fornace: 3° [[Blackstone Fragment]]",
+     "text": "Sali la discesa dietro l'ascensore e le scale fino a una zona sotto il pianterreno della torre: tanti monaci di metallo (uomini di bronzo). Eliminandoli tutti ottieni il 3° [[Blackstone Fragment]]. Nella sala ci sono anche due documenti: le istruzioni per la fornace ([[Instructions for the Sha-Chi Furnace]]) su una tavola laterale e una risposta del capo della setta [[Ming]] ([[Response from Sect Leader Ming]], nuovo file di [[Four Fierce Axes]]) sul tavolo accanto alle scale.",
+     "sid": "58",
+     "from": "Dall'ascensore liberato sotto la torre",
+     "route": [
+      "Sali la discesa dietro l'ascensore",
+      "Sali le scale fino al seminterrato sotto il pianterreno",
+      "Elimina tutti i monaci di metallo",
+      "Su una tavola laterale prendi le istruzioni della fornace",
+      "Sul tavolo accanto alle scale prendi la risposta di [[Ming]]"
+     ],
+     "loot": [
+      "[[Blackstone Fragment]]",
+      "[[Instructions for the Sha-Chi Furnace]]",
+      "[[Response from Sect Leader Ming]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Valley Sha-Chi Tower Base]]",
+     "text": "Aggira la fornace e attiva [[Valley Sha-Chi Tower Base]]. Poco prima, su una cassa, c'è un libro sull'arte meccanica ([[Engine Art]]) (gira la telecamera dalla campana per vederne il bagliore). Su una delle terrazze, dietro delle casse, ci sono [[Exotic Copper Ingot]].",
+     "sid": "59",
+     "from": "Dal seminterrato dei monaci di metallo",
+     "route": [
+      "Aggira la fornace",
+      "Poco prima della campana c'è un libro su una cassa: gira la telecamera dalla campana per vederne il bagliore",
+      "Suona la [[Bell]] [[Valley Sha-Chi Tower Base]]",
+      "Su una delle terrazze, dietro delle casse, prendi gli [[Exotic Copper Ingot]]"
+     ],
+     "loot": [
+      "[[Engine Art]]",
+      "[[Exotic Copper Ingot]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Sportello della fornace: [[Reflex Device]]",
+     "text": "Accanto alla campana c'è un altro meccanismo per la [[Sha-Chi Furnace Inspection Crank]]: inseriscila, lo sportello si apre e prendi l'accessorio [[Reflex Device]] (+15% alla finestra di parata e di schivata perfetta: uno dei migliori accessori del gioco). Riprendi la manovella.",
+     "sid": "60",
+     "from": "Dalla [[Bell]] [[Valley Sha-Chi Tower Base]]",
+     "route": [
+      "Accanto alla campana trovi lo sportello della fornace con il meccanismo",
+      "Inserisci la manovella, prendi l'accessorio e riprendi la manovella"
+     ],
+     "loot": [
+      "[[Reflex Device]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Giro esterno della fornace",
+     "text": "Gira attorno alla torre fino a una parete da scalare e sali la scala a pioli. Aggira la fornace da sinistra: [[Broadplate Metal]] e [[Solvent]]. Da qui vedi un oggetto appeso: abbattilo con il [[Feather Bow]].",
+     "sid": "61",
+     "from": "Dalla [[Bell]] [[Valley Sha-Chi Tower Base]]",
+     "route": [
+      "Gira attorno alla torre fino alla parete da scalare",
+      "Sali la scala a pioli",
+      "Aggira la fornace da sinistra: [[Broadplate Metal]] e [[Solvent]]",
+      "Da qui abbatti con il [[Feather Bow]] l'oggetto appeso"
+     ],
+     "loot": [
+      "[[Broadplate Metal]]",
+      "[[Solvent]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Seconda scorciatoia e bottino caduto",
+     "text": "Aggira la fornace dall'altro lato e cammina sui tubi fino all'impalcatura: scendi la scala a pioli per aprire una scorciatoia. Elimina i kamikaze, prendi il [[Mechanical Gear]] sulla terrazza in fondo e l'oggetto che hai abbattuto ([[Ancient Timber]] e altri [[Mechanical Gear]]). Lì accanto uno scrigno con [[Broadplate Metal]], [[Twinned Metal]] e [[Remnant Dust]].",
+     "sid": "62",
+     "from": "Dal lato sinistro della fornace esterna",
+     "route": [
+      "Aggira la fornace dall'altro lato e cammina sui tubi fino all'impalcatura",
+      "Scendi la scala a pioli: si apre una scorciatoia",
+      "Elimina i kamikaze",
+      "Sulla terrazza in fondo prendi il [[Mechanical Gear]]",
+      "Raccogli l'oggetto che hai abbattuto e apri lo scrigno lì accanto"
+     ],
+     "loot": [
+      "[[Mechanical Gear]]",
+      "[[Ancient Timber]]",
+      "[[Mechanical Gear]] (oggetto abbattuto)",
+      "[[Broadplate Metal]]",
+      "[[Twinned Metal]]",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Dentro la fornace",
+     "text": "Sali le scale vicino al balcone, torna con la catena dove eri prima e abbatti con l'arco un secondo oggetto appeso: attraversa il tubo per prenderlo ([[Ancient Timber]] e [[Broadplate Metal]]). Su per le scale altra [[Ancient Timber]]. Cammina sul tubo per entrare nella fornace e prendi il [[Darkfire Charcoal]].",
+     "sid": "63",
+     "from": "Dallo scrigno della terrazza in fondo",
+     "route": [
+      "Sali le scale vicino al balcone",
+      "Usa la catena per tornare dove eri prima",
+      "Abbatti con l'arco il secondo oggetto appeso",
+      "Attraversa il tubo per raccoglierlo",
+      "Su per le scale prendi altra [[Ancient Timber]]",
+      "Cammina sul tubo che entra nella fornace e prendi il [[Darkfire Charcoal]]"
+     ],
+     "loot": [
+      "[[Ancient Timber]] x2",
+      "[[Broadplate Metal]]",
+      "[[Darkfire Charcoal]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Scrigno: [[Vessel Restorative]]",
+     "text": "Aggira la fornace, esci dall'altro lato, elimina i nemici e apri lo scrigno dorato: medicina [[Vessel Restorative]] (recupera il 70% di salute; poche cariche). Subito accanto c'è la porta che apre la scorciatoia verso l'ingresso della torre.",
+     "sid": "64",
+     "from": "Dall'interno della fornace",
+     "route": [
+      "Esci dall'altro lato della fornace",
+      "Elimina i due guardiani mascherati",
+      "Apri lo scrigno dorato",
+      "Apri la porta accanto: scorciatoia verso l'ingresso della torre"
+     ],
+     "loot": [
+      "[[Vessel Restorative]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Fondo del canyon: ultimo punto per il rampino",
+     "text": "Attraversa il ponte e scendi in fondo al dirupo sotto il ponte: c'è l'ultimo punto di aggancio della zona. Ti porta a uno scrigno con [[Mechanical Gear]], [[Forged Metal]] e [[Twinned Metal]].",
+     "sid": "65",
+     "from": "Dalla porta-scorciatoia verso l'ingresso della torre",
+     "route": [
+      "Attraversa il ponte",
+      "Scendi in fondo al dirupo sotto il ponte",
+      "Usa l'ultimo punto di aggancio della zona",
+      "Apri lo scrigno"
+     ],
+     "loot": [
+      "[[Mechanical Gear]]",
+      "[[Forged Metal]]",
+      "[[Twinned Metal]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Oltre il ponte di [[Lóng Pillar Overlook]]",
+     "text": "Torna a [[Lóng Pillar Overlook]] e attraversa il ponte di legno. Vicino a un falò c'è un nemico con lo scudo chiodato: <b>colpirlo ti fa male</b>, quindi distruggi prima lo scudo con la [[Dread Axe]]. Dopo, interagisci con il masso per farlo rotolare e schiacciare due nemici sotto, poi continua correndo sul muro.",
+     "sid": "66",
+     "from": "Dalla [[Crane Bell]] [[Lóng Pillar Overlook]]",
+     "route": [
+      "Viaggia alla [[Crane Bell]] [[Lóng Pillar Overlook]] e attraversa il ponte di legno",
+      "Al falò distruggi lo scudo chiodato con la [[Dread Axe]] prima di colpire",
+      "Supera la torretta di guardia",
+      "Interagisci con il masso: rotola e schiaccia i due nemici sotto",
+      "Continua correndo sul muro"
+     ],
+     "loot": []
+    },
+    {
+     "k": "tale",
+     "title": "Erba 2 di 3: [[Congealeaf]]",
+     "text": "Dopo altri nemici, lasciati cadere dalla scogliera, sali la scala sulle travi di legno e continua: accanto alla grande roccia brilla di rosso la [[Congealeaf]] per [[Apprentice Healer]].",
+     "sid": "67",
+     "from": "Dal masso fatto rotolare",
+     "route": [
+      "Elimina gli altri nemici",
+      "Lasciati cadere dalla scogliera",
+      "Sali la scala sulle travi di legno",
+      "Continua fino alla grande roccia: la foglia brilla di rosso accanto a un nemico"
+     ],
+     "see": "Una grande roccia isolata con un bagliore rosso ai piedi.",
+     "loot": [
+      "[[Congealeaf]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il villaggio basso",
+     "text": "Gira attorno al centro: un altro scudato, due nemici normali e un [[Traversal Talisman]] accanto a loro. Scendi al villaggio ed elimina i nemici. In una casa a sud ci sono [[Phantom Reforge Talisman]] x2; tutto a sud, dietro un kamikaze e una pazza con i picconi, c'è un [[Mechanical Gear]].",
+     "sid": "68",
+     "from": "Dalla grande roccia della [[Congealeaf]]",
+     "route": [
+      "Gira attorno al centro: scudato, due nemici normali e il [[Traversal Talisman]] accanto a loro",
+      "Scendi al villaggio ed elimina i nemici",
+      "In una casa a sud prendi i [[Phantom Reforge Talisman]]",
+      "Tutto a sud, dietro un kamikaze e una pazza con i picconi, c'è un [[Mechanical Gear]]"
+     ],
+     "loot": [
+      "[[Traversal Talisman]]",
+      "[[Phantom Reforge Talisman]] x2",
+      "[[Mechanical Gear]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "La cascata a nord: 4° [[Blackstone Fragment]]",
+     "text": "Vai a nord vicino alla cascata: c'è un gruppo di nemici piuttosto forti. Dopo averli battuti apri lo scrigno viola: 4° [[Blackstone Fragment]], che completa un [[Blackstone]] (+10% attacco e rottura della guardia). Non usare ancora i punti di aggancio qui.",
+     "sid": "69",
+     "from": "Dal villaggio basso oltre il ponte di [[Lóng Pillar Overlook]]",
+     "route": [
+      "Segui il fiume verso nord, fino alla cascata",
+      "Batti il gruppo di nemici forti",
+      "Apri lo scrigno viola presso le impalcature di legno (Vandal: sotto; PowerPyx: su una piattaforma col rampino)"
+     ],
+     "loot": [
+      "[[Blackstone Fragment]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "La porta di metallo",
+     "text": "Torna al villaggio e sali la scala: nell'angolo nord-est c'è una piccola porta di metallo nella roccia. Aprila con la [[Rusted Loong Key]].",
+     "sid": "70",
+     "from": "Dalla cascata a nord del villaggio",
+     "route": [
+      "Torna al villaggio e sali la scala",
+      "Nell'angolo nord-est, di fronte alla roccia della [[Congealeaf]], c'è la porticina di metallo",
+      "Aprila con la [[Rusted Loong Key]]"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Il tunnel: 4° [[Sha-Chi Amber Fragment]]",
+     "text": "Nel tunnel elimina tutti i nemici: uno lascia il 4° [[Sha-Chi Amber Fragment]], che completa uno [[Sha-Chi Amber]]. Per il [[Weapon Reforge Talisman]] dietro le gabbie: supera le gabbie, girati, arrampicati sulla parete e lasciati cadere sopra di esse.",
+     "sid": "71",
+     "from": "Dalla porta di metallo",
+     "route": [
+      "Nel tunnel elimina tutti i nemici: uno lascia il frammento",
+      "Per il talismano: supera le gabbie, girati, arrampicati sulla parete e lasciati cadere sopra le gabbie"
+     ],
+     "loot": [
+      "[[Sha-Chi Amber Fragment]]",
+      "[[Weapon Reforge Talisman]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Weeping Creek Lóng Pillar]]",
+     "text": "Continua nel tunnel e spacca le catene: campana [[Weeping Creek Lóng Pillar]]. Accanto c'è un documento ([[The Lóng Clan Scholar's Testament]], il testamento di un erudito del clan [[Lóng]]).",
+     "sid": "72",
+     "from": "Dal tunnel della porta di metallo",
+     "route": [
+      "Arriva in fondo al tunnel e spacca le catene con la [[Dread Axe]]",
+      "Suona la [[Bell]] [[Weeping Creek Lóng Pillar]]",
+      "Accanto alla campana prendi il documento"
+     ],
+     "see": "Un enorme pilastro con la testa di drago accanto alla campana.",
+     "loot": [
+      "[[The Lóng Clan Scholar's Testament]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Erba 3 di 3: [[Blemish Goldweed]]",
+     "text": "Segui il fiume oltre il pilastro, tutto a ovest: trovi la [[Blemish Goldweed]], l'ultima erba per [[Yu'er]]. Tutto a sud c'è una roccia che per ora non puoi rompere. Salendo la salita trovi un nemico, [[Darkfire Charcoal]] e una scorciatoia verso il ponte del belvedere.",
+     "sid": "73",
+     "from": "Dalla [[Bell]] [[Weeping Creek Lóng Pillar]]",
+     "route": [
+      "Segui il fiume oltre il pilastro, tutto a ovest",
+      "Raccogli l'erba in fondo al fiume",
+      "Ignora la roccia a sud: non si rompe ancora",
+      "Sali la salita: nemico, [[Darkfire Charcoal]] e scorciatoia verso il ponte del belvedere"
+     ],
+     "loot": [
+      "[[Blemish Goldweed]]",
+      "[[Darkfire Charcoal]]"
+     ]
+    },
+    {
+     "k": "note",
+     "title": "Salva prima del pilastro",
+     "text": "Fai un salvataggio manuale dal menu della campana prima del prossimo passo.",
+     "sid": "74",
+     "from": "Dalla [[Bell]] [[Weeping Creek Lóng Pillar]]",
+     "route": [
+      "Apri il menu della campana e salva a mano"
+     ],
+     "loot": []
+    },
+    {
+     "k": "boss",
+     "title": "Boss opzionale: [[The Gold-Masked One]]",
+     "text": "Interagisci con il pilastro a testa di drago ([[Lóng Pillar]]): avvia la missione viola [[Bloodline Awakening]] (5 pilastri nel mondo) e ti porta in un sogno contro [[The Gold-Masked One]]. Punisce chi è troppo aggressivo: para e contrattacca con calma. È fattibile ora ma molto duro: se non ce la fai, torna più avanti (se muori, nel sogno puoi attivare una campana per tornare nel mondo reale). Ricompensa: [[Counterstrike Bracers]] e molto [[Remnant Dust]] (circa 28.000 secondo una fonte). Se il pilastro non si distrugge dopo la vittoria, ricarica il salvataggio e ripeti.",
+     "sid": "75",
+     "from": "Dalla [[Bell]] [[Weeping Creek Lóng Pillar]]",
+     "route": [
+      "Il pilastro a testa di drago è accanto alla campana",
+      "Interagisci con il pilastro: parte il sogno"
+     ],
+     "loot": [
+      "[[Counterstrike Bracers]]",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Consegna le erbe: [[Medicine Case]]",
+     "text": "Viaggia all'[[Outpost]] e dai a [[Yu'er]] le tre erbe: ricevi l'accessorio [[Medicine Case]] (+20% cura delle medicine) e completi [[Apprentice Healer]]. Se non l'hai fatto, consegna anche i fiori di [[Flesh Lily]].",
+     "sid": "76",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Viaggia alla [[Bell]] [[Outpost]]",
+      "Parla con [[Yu'er]] accanto a [[Forge]] e consegna le erbe"
+     ],
+     "loot": [
+      "[[Medicine Case]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "L'ascensore sotto la torre: [[Crimson Manor]]",
+     "text": "Torna all'ascensore che hai liberato con il kamikaze sotto la torre e scendi: campana [[Crimson Manor]]. A sinistra della campana, presso un albero, c'è l'accessorio [[Ancient Armor Fragment]]. La porta della villa è chiusa: si avvia la missione viola [[Crimson Manor]].",
+     "sid": "77",
+     "from": "Dalla [[Crane Bell]] [[Lóng Pillar Overlook]]",
+     "route": [
+      "Torna all'incrocio del falò e passa sotto la torre, tra le colonne",
+      "Raggiungi l'ascensore liberato dal kamikaze e scendi",
+      "Avanza fino alla villa e suona la [[Bell]] [[Crimson Manor]]",
+      "A sinistra della campana, presso un albero, prendi l'accessorio"
+     ],
+     "see": "Una villa con il portone chiuso in fondo a un pozzo sotto la torre.",
+     "loot": [
+      "[[Ancient Armor Fragment]]"
+     ]
+    },
+    {
+     "k": "note",
+     "title": "Quando si apre [[Crimson Manor]]",
+     "text": "La porta si apre solo con la [[Puppet's Tongue]], che ottieni dalla marionetta a tre occhi dopo averla incontrata in tre portali (nel [[Village of Lu]] presso [[Puppet Testing Grounds]], alla fine del [[Mandate Encampment]] e alla fine del [[Mountain of Imprisonment]]). Succede circa verso la fine di [[The Heart's Trail]]: dentro ci sono il boss [[The Puppet Scavenger]] e l'[[Acolyte Hansui]]. Ne parla la parte 2 della guida.",
+     "sid": "78",
+     "from": "Dalla [[Bell]] [[Crimson Manor]]",
+     "route": [
+      "Per ora la porta della villa resta chiusa: torna più avanti"
+     ],
+     "loot": []
+    },
+    {
+     "k": "loot",
+     "title": "Grotta dietro la cascata: primo bivio",
+     "text": "Viaggia a [[Great Waterfall]] ed entra nella grotta dietro la cascata. Quando vedi un fuoco prendi la prima a destra e segui il ruscello fino in fondo: [[Exotic Copper Ingot]] e il documento [[Reply to a Request for Aid]].",
+     "sid": "79",
+     "from": "Dalla [[Bell]] [[Great Waterfall]]",
+     "route": [
+      "Viaggia alla [[Bell]] [[Great Waterfall]]",
+      "Arrampicati sulla sporgenza dell'arena ed entra nella grotta dietro la cascata",
+      "Al primo fuoco prendi a destra",
+      "Segui il ruscello fino al vicolo cieco"
+     ],
+     "loot": [
+      "[[Exotic Copper Ingot]]",
+      "[[Reply to a Request for Aid]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il santuario rovesciato: [[The Discordance]]",
+     "text": "Torna al fuoco e sali sulla parete graffiata. Lungo le sporgenze, presso un santuario rovesciato, c'è il libro [[The Discordance]]. Poi usa il rampino per raggiungere la sporgenza alta.",
+     "sid": "80",
+     "from": "Dal fuoco del primo bivio nella grotta",
+     "route": [
+      "Torna al fuoco e sali sulla parete graffiata",
+      "Segui le sporgenze fino al santuario rovesciato: prendi il libro",
+      "Usa il rampino per salire alla sporgenza alta"
+     ],
+     "loot": [
+      "[[The Discordance]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Ultimi oggetti della grotta",
+     "text": "In cima arrampicati sulla parete a sinistra: [[Twinned Metal]] a sinistra, poi [[Solvent]] x3 e [[Phantom Reforge Talisman]] x2 seguendo i fuochi. Dondola con la catena e prendi il [[Traversal Talisman]] sul santuario dall'altra parte.",
+     "sid": "81",
+     "from": "Dalla sporgenza alta raggiunta col rampino",
+     "route": [
+      "Arrampicati sulla parete a sinistra",
+      "A sinistra prendi il [[Twinned Metal]]",
+      "Segui i fuochi: [[Solvent]] e [[Phantom Reforge Talisman]]",
+      "Dondola con la catena sopra di te",
+      "Sul santuario dall'altra parte prendi il [[Traversal Talisman]]"
+     ],
+     "loot": [
+      "[[Twinned Metal]]",
+      "[[Solvent]] x3",
+      "[[Phantom Reforge Talisman]] x2",
+      "[[Traversal Talisman]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Verso la [[Crimson Forest]]",
+     "text": "Sali la pendenza verso l'uscita della grotta (puoi leggere delle scritte col sangue, solo storia). Parte un ricordo del giorno prima e arrivi nella [[Crimson Forest]]: il capitolo finisce e inizia [[Snake's Reflection]]. Potrai sempre tornare nella valle con le campane.",
+     "sid": "82",
+     "from": "Dal santuario del [[Traversal Talisman]]",
+     "route": [
+      "Sali la pendenza verso l'uscita della grotta",
+      "Leggi se vuoi le scritte col sangue (solo storia)",
+      "Guarda il ricordo: arrivi nella [[Crimson Forest]]"
+     ],
+     "loot": []
+    }
+   ],
+   "gearNow": {
+    "use": "Contro arcieri e bronzi tieni la [[Dread Axe]] pronta (colpo caricato). Contro [[Hua]] va bene [[Sanguine Reach]] per la portata; contro [[The Hunt]] la [[Scarlet Wraithblade]] (fiori che lo feriscono) affiancata a [[Jagged Steel]] o [[Sanguine Twin]]. Accessori consigliati: [[Reflex Device]] (finestra di parata più ampia), [[Token of Pursuit]], [[Hunter's Insight]], [[Lingran's Pendant]]; [[Medicine Case]] appena lo ottieni.",
+    "upgrade": "Porta le due armi principali almeno al livello 5-6 prima di [[The Hunt]] e la [[Dread Axe]] con [[Darkfire Charcoal]]. Il [[Feather Bow]] usa [[Ancient Timber]] e il [[Hunter's Chain Sickle]] usa [[Exotic Copper Ingot]]: potenziali solo se li usi in battaglia. Non serve potenziare un'arma a due mani in più: [[Broadplate Metal]] va solo su quella che usi davvero ([[Scarlet Wraithblade]] o [[Sanguine Reach]]).",
+    "skills": "[[Boundless Capacity]] Lv. 1 se non l'hai già presa; poi rami di [[Ascendance]] e [[Healing Art]]. Usa il primo [[Blackstone]] e il primo [[Sha-Chi Amber]] completati alla campana."
+   },
+   "beforeLeave": [
+    "Consegnate a [[Yu'er]] le 3 erbe ([[Blood-Stopper Vine]], [[Congealeaf]], [[Blemish Goldweed]]) → [[Medicine Case]] (scadenza: prima di [[Jing Ye, the Outlaw]]).",
+    "Consegnati a [[Yu'er]] i [[Twin Flesh Lilies]] e tenuto il [[Flesh Lily]] che ti restituisce.",
+    "Consegnata la [[Primal Stone]] al [[Watchful Shadow Warden]] ([[A Severed Mindseal]]).",
+    "Consegnato il [[Broken-String Bow]] al [[Brooding Old Archer]] → [[Feather Bow]]; abbattuti i fagotti appesi con l'arco.",
+    "[[Festering Secret]] chiuso con lo [[Swordsman Captain]] (lettera di [[Gu Lingran]]).",
+    "Presi: [[Lingran's Pendant]] (scrigno del quadrato rosso), [[Reflex Device]] e [[Vessel Restorative]] (campo base sotto la torre), [[Ancient Armor Fragment]] (campana [[Crimson Manor]]), [[Focus Pill]], [[Token of Pursuit]].",
+    "Completati i 4 [[Sha-Chi Amber Fragment]] e i 4 [[Blackstone Fragment]] della valle.",
+    "Facoltativo ma utile: [[The Gold-Masked One]] al [[Weeping Creek Lóng Pillar]] → [[Counterstrike Bracers]].",
+    "Facoltativo: [[Hua, Deadly Betrothed]] → [[Scarlet Wraithblade]] (se l'hai saltata).",
+    "Se ti mancano materiali, il [[Peddler]] dell'[[Outpost]] li vende.",
+    "Documenti della torre e dintorni: [[Battle Report]], [[Sha-Chi Tower Ruins]], [[Garrison Log]], [[Sha-Chi Tower Investigation Report]], [[Perfect Transcension]], [[Transcension]], [[What Is Sha-Chi?]], [[Comments on the Pillars of Kunlun]].",
+    "Le 7 lettere di [[Hua]]: [[To My Husband, Liu Shangli]], [[The Matchmaker's Advice]], [[A Reply From Hua's Father]], [[Letter from Hui]], [[To My Dear Husband, Huang Miao]], [[To My Dear Husband, Jia Qianqiu]], [[A Reckless Invitation]].",
+    "Documenti del campo base e della grotta: [[What's Sealed Within the Long Pillar?]], [[A Wulin Fighter's Pledge]], [[Instructions for the Sha-Chi Furnace]], [[Response from Sect Leader Ming]], [[Engine Art]], [[The Lóng Clan Scholar's Testament]], [[Reply to a Request for Aid]], [[The Discordance]].",
+    "In questo tratto ci sono 3 [[Traversal Talisman]]: dietro lo scrigno del belvedere a nord, accanto ai nemici prima del villaggio basso e sul santuario della grotta dietro la cascata."
+   ],
+   "end": [
+    "Sconfitti [[The Hunt]] (2 fasi) e, se vuoi, [[Hua, Deadly Betrothed]] e [[The Gold-Masked One]].",
+    "Campane attivate: [[Creek Valley Plains Entrance]], [[Ruthless Archer Camp]], [[Valley Sha-Chi Tower 1st Floor]], [[Flesh Lily Fields]], [[Valley Sha-Chi Tower Summit]], [[Waterfall Bridge]], [[Great Waterfall]], [[Lóng Pillar Overlook]], [[Valley Sha-Chi Tower Base]], [[Weeping Creek Lóng Pillar]], [[Crimson Manor]].",
+    "Missioni viola avviate: [[Deep in the Valley]] (completata), [[Pillars of Kunlun]], [[Bloodline Awakening]], [[Crimson Manor]].",
+    "Hai il [[Hunter's Chain Sickle]]: d'ora in poi controlla i punti di aggancio in ogni zona."
+   ],
+   "notes": [
+    "Passo 23 corretto: la lettera al pianterreno della torre è [[To My Husband, Liu Shangli]] (Vandal e Game8, coerenti con le loro liste dell'arena); [[To My Dear Husband, Huang Miao]] è tra quelle dell'arena.",
+    "Passo 56 diviso: la consegna allo [[Swordsman Captain]] all'[[Outpost]] è ora un passo a sé, perché avviene in un'altra zona della mappa.",
+    "Passi 55, 57, 58, 59, 72: aggiunti i nomi inglesi ufficiali dei documenti (elenco di metabot): [[What's Sealed Within the Long Pillar?]], [[A Wulin Fighter's Pledge]], [[Instructions for the Sha-Chi Furnace]], [[Response from Sect Leader Ming]], [[Engine Art]], [[The Lóng Clan Scholar's Testament]].",
+    "Passo 57: PowerPyx dice che il kamikaze va fatto esplodere contro una grande gabbia di metallo, non contro un muro; aggiunta la nota.",
+    "Dubbi aperti: posizione esatta dello scrigno del 4° [[Blackstone Fragment]] (sotto le impalcature per Vandal, su una piattaforma col rampino per PowerPyx); il talismano del capanno di [[Ruthless Archer Camp]] è un [[Weapon Reforge Talisman]] per IGN e Vandal, un [[Phantom Reforge Talisman]] per Game8; Vandal chiama «Colgante de caballería» l'accessorio del quadrato rosso, ma effetto e posizione coincidono con [[Lingran's Pendant]] (IGN, PowerPyx)."
+   ]
+  }
+ ]
+}

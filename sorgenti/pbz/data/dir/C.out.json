@@ -1,0 +1,2087 @@
+{
+ "chapters": [
+  {
+   "id": "c4",
+   "num": "Capitolo 3",
+   "en": "Heartless Remnants",
+   "region": "[[Village of Lu]] (con deviazioni in [[Crimson Forest]] e [[Weeping Creek Valley]])",
+   "summary": "[[Soul]] arriva nel [[Village of Lu]], invaso da marionette, e incontra [[Jewel]], la sorella di [[Forge]] che lucida gli accessori. Per aprire il tunnel dei contrabbandieri verso [[Pangzhen]] deve trovare e uccidere i corpi di tre maestri del [[Wulin]] che sigillano un pozzo. Sotto il villaggio lo aspettano [[Yuzan, No. 3 Musician Puppet]] e [[Mu Xiaokui, Young Mistress of the Order]].",
+   "warn": [
+    "<b>Raccogli tutti e 5 i nastri di [[Mu Xiaokui]] ([[Young Mistress]]) prima di prendere l'ascensore verso di lei</b>: senza, perdi la terza fase segreta, le [[Fiend Saws]] e il [[Fist Fragment: Core]].",
+    "<b>Dopo aver sconfitto [[Mu Xiaokui]] raccogli subito la [[Wild Oriole Sword]] sul molo</b> e lo scrigno vicino all'albero: secondo varie guide l'ascensore si rompe e non puoi più tornare (Game8 dice che si può ancora usare: non rischiare).",
+    "Consegna il [[Thief's Manual]] al [[Wounded Thief]] (ingresso del tunnel dei contrabbandieri) prima di sconfiggere [[Yuzan]], altrimenti muore e perdi [[Arrowward]].",
+    "Al [[Stately Monk]] del [[Survivor's Courtyard]] rispondi <b>Do not believe</b> (non credere): se dici di credere diventa di pietra e perdi le [[Agarwood Prayer Beads]].",
+    "Prima di entrare a [[Pangzhen]] torna da [[Lan Shaodi]] e da [[Old Man Gen]] per far avanzare [[Young Master Lan]] e [[The Journey Home]] (accetta subito la richiesta di [[Old Man Gen]] per avere la [[Old Man Gen's Brass Key]]).",
+    "Questo capitolo inizia subito dopo [[Bai Chilian]]: l'[[Outpost]] di [[Weeping Creek Valley]] e il [[Thieves' Camp]] della [[Crimson Forest]] ora sono pieni di nemici. Tornaci comunque: ci sono oggetti nuovi da prendere."
+   ],
+   "steps": [
+    {
+     "k": "main",
+     "title": "Il ponte e [[Jewel]]",
+     "text": "Dalla [[Place of Awakening]] attraversa il ponte e segui la strada fino alla scena con [[Jewel]], la sorella più giovane di [[Forge]]. Esaurisci i dialoghi: chiedi dell'[[Illusory Pipa]] (lo può riparare [[Myst]], che è a [[Pangzhen]]), del pianto lontano (avanza [[Whence the Weeping]]) e della lucidatura degli accessori. Da ora puoi potenziare gli accessori a ogni campana. Prima del ponte, a sinistra, ci sono le [[Bai Chilian's Notes]] (aggiornano [[Illusory Pipa]]).",
+     "sid": "0",
+     "from": "Dalla [[Bell]] [[Place of Awakening]]",
+     "route": [
+      "Prima di attraversare il ponte guarda a sinistra: raccogli [[Bai Chilian's Notes]]",
+      "Attraversa il ponte e segui l'unica strada",
+      "Alla scena incontri [[Jewel]] davanti al suo banco da lavoro"
+     ],
+     "see": "Un banco da lavoro sul bordo della scogliera con uno scrigno dorato alle spalle.",
+     "loot": [
+      "[[Bai Chilian's Notes]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Scrigno dietro [[Jewel]]: [[Jewel's Knot]]",
+     "text": "Dietro il banco di [[Jewel]] c'è uno scrigno dorato con [[Jewel's Knot]] (+15% salute massima).",
+     "sid": "1",
+     "from": "Dal banco di [[Jewel]]",
+     "route": [
+      "Gira dietro il banco di [[Jewel]]",
+      "Apri lo scrigno dorato: è impossibile non vederlo"
+     ],
+     "loot": [
+      "[[Jewel's Knot]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "I due oggetti viola",
+     "text": "A sinistra del banco, sul bordo della scogliera, c'è un [[Tainted Crystal Shard]]. A destra sali la scala: breve scena (la strada a sinistra porta al [[Village of Lu]], quella a destra al [[Mandate Encampment]]) e un [[Traversal Talisman]].",
+     "sid": "2",
+     "from": "Dal banco di [[Jewel]]",
+     "route": [
+      "A sinistra del banco vai verso il bordo della scogliera: oggetto viola a terra",
+      "Torna al banco e sali la scala alla sua destra",
+      "In cima raccogli l'altro oggetto viola: parte una breve scena"
+     ],
+     "see": "Nella scena [[Soul]] indica le due strade: villaggio a sinistra, accampamento a destra.",
+     "loot": [
+      "[[Tainted Crystal Shard]]",
+      "[[Traversal Talisman]]"
+     ]
+    },
+    {
+     "k": "build",
+     "title": "Lucida subito gli accessori",
+     "text": "La lucidatura usa [[Tainted Crystal Shard]] (e più avanti [[Refined Indigo Crystal]]) più [[Remnant Dust]]: gli effetti salgono molto, a volte di oltre il 10%. Dai priorità agli accessori che userai sempre, come [[Reflex Device]], [[Medicine Case]] o [[Jewel's Knot]]: i cristalli sono pochi e non conviene sprecarli.",
+     "sid": "3",
+     "from": "Da qualsiasi [[Bell]] (la prima è [[Crossroads]])",
+     "route": [
+      "Riposa alla campana e apri il menu di potenziamento",
+      "Scegli gli accessori e lucida quelli che userai sempre"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Crossroads]]",
+     "text": "Scendi lungo la strada principale: la campana [[Crossroads]] è sulla sinistra.",
+     "sid": "4",
+     "from": "Dalla scala dietro il banco di [[Jewel]]",
+     "route": [
+      "Torna sulla strada principale",
+      "Scendi lungo il fianco della montagna",
+      "La campana è sulla sinistra della strada"
+     ],
+     "see": "Poco oltre la campana la strada si divide: a destra sale verso il [[Mandate Encampment]], a sinistra scende al villaggio."
+    },
+    {
+     "k": "tale",
+     "title": "Il cancello del [[Mandate Encampment]]",
+     "text": "Segui la strada principale verso destra, ignorando scale e sporgenze a sinistra: arrivi alla campana [[Mandate Encampment Outer Gate]] davanti a un grande cancello chiuso. Accanto c'è un [[Memory Flower]] (avanza [[Pillars of Kunlun]]). Per entrare serve la [[Mandate Encampment Outer Gate Key]], che troverai a [[Pangzhen]]. Il fiore si chiama [[Parting Ways]]: è il 2° petalo del [[Memory Flower of Transcension Defyers]] (l'altro è nel [[Mandate Encampment]]; completo dà +5% salute).",
+     "sid": "5",
+     "from": "Dalla [[Bell]] [[Crossroads]]",
+     "route": [
+      "Prendi la strada a destra, verso il segnalino di [[Pillars of Kunlun]]",
+      "Segui la cresta senza scendere: ignora scale e sporgenze sulla sinistra",
+      "Arrivi sotto i gradini di una grande sala con un cancello chiuso: lì c'è la campana",
+      "Il fiore è a terra accanto alla campana, tra i fiori blu"
+     ],
+     "see": "Un grande cancello sbarrato in cima ai gradini e un cortile di fiori blu.",
+     "loot": [
+      "[[Memory Flower]]: [[Parting Ways]] ([[Memory Flower of Transcension Defyers]], 2° petalo)"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "La casa con le due statue",
+     "text": "Torna indietro verso il villaggio. Scendendo, ai piedi di una scala di legno, c'è una casa con una statua per lato della porta: dentro tre documenti, [[Joint Operation Plan]], [[Joint Oath Against Enemy]] e [[Wanted: Four Maskwalker Leaders]].",
+     "sid": "6",
+     "from": "Dalla [[Bell]] [[Mandate Encampment Outer Gate]]",
+     "route": [
+      "Torna indietro fino al bivio della [[Crossroads]]",
+      "Prendi la via di sinistra e scendi verso il villaggio",
+      "Ai piedi di una scala di legno trovi una casa con una statua per lato della porta",
+      "Entra: i tre documenti sono dentro, vicino all'altare"
+     ],
+     "see": "Due statue ai lati della porta, in fondo a una scala di legno.",
+     "loot": [
+      "[[Joint Operation Plan]]",
+      "[[Joint Oath Against Enemy]]",
+      "[[Wanted: Four Maskwalker Leaders]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Le marionette non sanguinano",
+     "text": "Il villaggio è pieno di marionette: non sanguinano e non ti fanno rubare vita, quindi [[Jagged Steel]] e [[Outlaw Warblade]] perdono il loro effetto speciale contro di loro. È il momento di provare altre armi (puoi recuperare i materiali con i [[Reforge Talisman]]). Più avanti troverai il [[Livingwood Talisman]], che rende utile il sanguinamento anche contro le marionette.",
+     "sid": "7",
+     "from": "Dalla casa con le due statue",
+     "route": [
+      "Se vuoi cambiare arma, alla prossima campana recupera i materiali con un [[Reforge Talisman]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il ponte che ribolle",
+     "text": "Sul ponte che porta al villaggio guarda a sinistra: l'acqua ribolle. Elimina i due uomini pesce che escono e apri lo scrigno dietro di loro: [[Polished Broadplate Metal]], il materiale per portare le armi a due mani oltre il livello 10.",
+     "sid": "8",
+     "from": "Dalla casa con le due statue",
+     "route": [
+      "Torna sulla strada principale e scendi fino al ponte che entra nel villaggio",
+      "Sul ponte guarda a sinistra: l'acqua ribolle",
+      "Elimina i due uomini pesce che emergono",
+      "Apri lo scrigno che c'era dietro di loro, nel fiume"
+     ],
+     "see": "Bolle sull'acqua a sinistra del ponte.",
+     "loot": [
+      "[[Polished Broadplate Metal]] x2"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Le marionette dall'albero",
+     "text": "Attraversa il ponticello di pietra: scena e scontro con due marionette che cadono da un albero. Attaccano solo agitando le braccia: travolgile con le combo.",
+     "sid": "9",
+     "from": "Dal ponte dell'acqua che ribolle",
+     "route": [
+      "Finisci di attraversare il ponte",
+      "Supera il ponticello di pietra che segue",
+      "Davanti al grande albero parte la scena: due marionette cadono dai rami"
+     ],
+     "see": "Un grande albero dove la strada si divide in tre."
+    },
+    {
+     "k": "loot",
+     "title": "I tre sentieri davanti al grande albero",
+     "text": "Davanti al grande albero la strada si divide. A sinistra: [[Remnant Dust]] e un uomo sconosciuto che ti invita a raggiungerlo. A destra, nel campo di mais con gli uccelli: [[Polished Twinned Metal]] x3, [[Remnant Dust]] e, nella capanna, uno scrigno con [[Polished Forged Metal]] e [[Concentrated Solvent]].",
+     "sid": "10",
+     "from": "Dal grande albero dove cadono le marionette",
+     "route": [
+      "Vai a sinistra dell'albero e raccogli la polvere: un uomo oltre lo steccato ti chiama",
+      "Torna all'albero e prendi a destra, nel campo di mais con gli uccelli",
+      "Raccogli il metallo e la polvere tra il mais",
+      "Entra nella capanna in fondo al campo e apri lo scrigno"
+     ],
+     "see": "Uccelli che si alzano dal campo di mais e una capanna di legno.",
+     "loot": [
+      "[[Remnant Dust]] (sinistra)",
+      "[[Polished Twinned Metal]] x3",
+      "[[Remnant Dust]] (campo)",
+      "[[Polished Forged Metal]] x2",
+      "[[Concentrated Solvent]] x8"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Salva [[Old Man Gen]]: [[The Journey Home]]",
+     "text": "Prendi il sentiero centrale ed elimina le marionette sotto la capanna per salvare [[Old Man Gen]], il vecchio del carro del prologo. Sali la scala a destra: campana [[Old Man Gen's Hideout]]. Parla con lui dentro la casa: ti dice che [[Yu'er]] è passata di qui da sola (avanza [[Flesh Lily]]) e ti chiede di liberare il tunnel dei contrabbandieri. Si avvia [[The Journey Home]]. Secondo IGN e Maxroll da lui parte anche [[Leave None Alive]], che ti manda a controllare l'[[Outpost]] e il [[Thieves' Camp]].",
+     "sid": "11",
+     "from": "Dal grande albero",
+     "route": [
+      "Prendi il sentiero centrale",
+      "Un vecchio urla da una capanna: sotto la capanna elimina le marionette",
+      "Sali la scala a pioli a destra: la campana è davanti a te",
+      "Entra nella casa e parla con [[Old Man Gen]]"
+     ],
+     "see": "Il vecchio del carro del prologo affacciato alla terrazza di una casa."
+    },
+    {
+     "k": "loot",
+     "title": "Il cavallo morto e la scogliera",
+     "text": "Torna sulla strada: prima del ponte di pietra successivo, vicino a un cavallo morto, c'è [[Remnant Dust]]. Dal ponte guarda a destra: una marionetta sta vicino alla scogliera. Avvicinati, elimina le due marionette che ti assalgono e prendi [[Tainted Crystal Shard]] x2.",
+     "sid": "12",
+     "from": "Dalla [[Bell]] [[Old Man Gen's Hideout]]",
+     "route": [
+      "Scendi la scala e torna sulla strada principale",
+      "Prima del ponte di pietra successivo, accanto al cavallo morto, raccogli la polvere",
+      "Sali sul ponte e guarda a destra: una marionetta immobile vicino alla scogliera",
+      "Avvicinati: due marionette ti assalgono, poi raccogli i cristalli"
+     ],
+     "see": "Un cavallo morto a lato della strada, poco prima del ponte di pietra.",
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Tainted Crystal Shard]] x2"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Il nascondiglio di [[Lan Shaodi]]",
+     "text": "Torna sotto il ponte e sali sulla parete di legno graffiata (oppure, dalla fossa vicino alla casa dalle luci blu, arrampicati verso sud): arrivi alla campana [[Young Master Lan's Hideout]]. Sul tavolo c'è il libro [[Village of Lu]]. Parla con [[Lan Shaodi]] e accetta la sua proposta: si avvia [[Young Master Lan]]. Dietro di lui, a sinistra, ci sono [[Otherworldly Copper]] x2 (per i [[Phantom Edge]] [[Martial]] oltre il livello 10).",
+     "sid": "13",
+     "from": "Dalla [[Bell]] [[Old Man Gen's Hideout]]",
+     "route": [
+      "Vai sul ponte di pietra del passo precedente",
+      "Lasciati cadere giù dal lato sinistro del ponte",
+      "Cerca la parete di legno graffiata dove le marionette stanno grattando",
+      "Arrampicati e segui il sentiero fino al piccolo nascondiglio",
+      "Attiva la campana e parla con il giovane vestito d'azzurro"
+     ],
+     "see": "Una stanzetta con un tavolo e un libro, e [[Lan Shaodi]] vestito di blu.",
+     "loot": [
+      "[[Village of Lu]] (libro)",
+      "[[Otherworldly Copper]] x2"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "La casa dalle luci blu: [[Secrets at the Heart of the Lake]]",
+     "text": "Dal ponte di pietra vai dritto verso la casa con le lanterne blu, entra saltando dalla finestra ed esci dal lato opposto: breve scena. Raccogli il [[Memory Flower]] tra i fiori blu, il primo della ragazza [[Firefly]]: si avvia la missione viola [[Secrets at the Heart of the Lake]], fondamentale per il finale migliore. I fiori di [[Firefly]] sono sei in tutto. Accanto c'è [[Remnant Dust]]. Il petalo si chiama [[Heart of the Lake]].",
+     "sid": "14",
+     "from": "Dalla [[Bell]] [[Young Master Lan's Hideout]] (sentiero alla destra di [[Lan Shaodi]]) o dal ponte di pietra",
+     "route": [
+      "Dal ponte di pietra vai dritto verso la casa con le lanterne blu",
+      "Entra saltando dalla finestra",
+      "Esci dal lato opposto: breve scena",
+      "Il fiore è al centro del prato di fiori blu; la polvere è lì accanto"
+     ],
+     "see": "Due bambine marionette che guardano il fiore; il prato è a sinistra della piazza di [[Zhuo Bi]].",
+     "loot": [
+      "[[Memory Flower]]: [[Heart of the Lake]] ([[Firefly]] 1/6)",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "La fossa sotto la casa",
+     "text": "Dalla casa salta nella fossa, elimina le marionette e segui il sentiero fino in fondo: sul bordo ci sono altri nemici e [[Tainted Crystal Shard]]. (Da verificare: Vandal descrive qui gli stessi cristalli che IGN fa prendere dal ponte, passo precedente sulla scogliera. Se li hai già presi, qui non trovi altro.)",
+     "sid": "15",
+     "from": "Dalla casa dalle luci blu",
+     "route": [
+      "Dall'interno della casa salta nella fossa (un canale sotto il pavimento)",
+      "Elimina le marionette",
+      "Segui il sentiero fino in fondo, sul bordo della scogliera",
+      "Elimina i nemici e raccogli i cristalli"
+     ],
+     "loot": [
+      "[[Tainted Crystal Shard]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Non saltare il guardiano",
+     "text": "Nella piazza del villaggio c'è un nemico gigante con lo scudo. Tecnicamente puoi evitarlo salendo una scala a sinistra dell'arena dal cortile dei fiori blu, ma non conviene: lascia un [[Phantom Edge]] importante.",
+     "sid": "16",
+     "from": "Dal prato dei fiori blu",
+     "route": [
+      "Passa dal piccolo varco del prato: davanti c'è la piazza del villaggio",
+      "Al centro della piazza aspetta il gigante con lo scudo"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Zhuo Bi, the Gatekeeper]]",
+     "text": "Ad ovest della campana di [[Old Man Gen]]. È lento ma colpisce forte e si ripara con uno scudo enorme. Usa [[Dread Axe]] o [[Iron Gauntlets]] con lo [[Shieldbreaker Talisman]]: quando la barra dello scudo è vuota premi il tasto a schermo per fargli abbassare lo scudo, poi scatena le combo mentre ricarica lo [[Sha-Chi]]. Schiva le spallate e le scivolate rosse, para le combo e le schiacciate blu. Se finisci le cariche dei [[Phantom Edge]], anche le parate blu e l'[[Outlaw Warblade]] consumano lo scudo.",
+     "sid": "17",
+     "from": "Dalla [[Bell]] [[Old Man Gen's Hideout]]",
+     "route": [
+      "Prepara armi e potenziamenti alla campana",
+      "Scendi e vai a ovest, nella grande radura oltre la casa di [[Old Man Gen]]",
+      "Avvicinati alla figura al centro della piazza: parte lo scontro"
+     ],
+     "see": "Una piazza recintata con cadaveri e un gigante con uno scudo enorme."
+    },
+    {
+     "k": "weapon",
+     "title": "[[Phantom Edge]]: [[Bastion]]",
+     "text": "Ricompensa: [[Bastion]] (tipo [[Artifice]]), un grande scudo che regge qualsiasi colpo, assorbe il danno e lo restituisce in un contrattacco. Consuma [[Sha-Chi]] mentre blocchi e si rompe se la barra si svuota. Blocca anche i dardi delle balestre: apre zone nascoste.",
+     "sid": "18",
+     "from": "Nell'arena di [[Zhuo Bi]]",
+     "route": [
+      "Lo ricevi in automatico alla fine dello scontro"
+     ],
+     "loot": [
+      "[[Bastion]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "1° [[Blackstone Fragment]] del villaggio",
+     "text": "Raccogli il [[Remnant Dust]] dai cadaveri attorno all'arena e apri lo scrigno: 1° [[Blackstone Fragment]] del [[Village of Lu]].",
+     "sid": "19",
+     "from": "Nell'arena di [[Zhuo Bi]]",
+     "route": [
+      "Raccogli la polvere dai cadaveri sparsi nella piazza",
+      "Apri lo scrigno viola nell'arena, dietro il punto dove stava il boss"
+     ],
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Blackstone Fragment]] (1/4)"
+     ]
+    },
+    {
+     "k": "note",
+     "title": "Deviazione: il mondo è cambiato",
+     "text": "Prima di continuare conviene fare un giro indietro. Dopo [[Bai Chilian]] l'[[Outpost]] e il [[Thieves' Camp]] sono stati invasi: quasi tutti i personaggi sono diventati [[Maskwalker]] ostili. Con il [[Bastion]] ci sono anche zone nuove da aprire.",
+     "sid": "20",
+     "from": "Dall'arena di [[Zhuo Bi]]",
+     "route": [
+      "Riposa a una campana e usa il viaggio rapido verso le regioni precedenti"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Il campo dei ladri invaso",
+     "text": "Viaggia alla [[Crane Bell]] [[Thieves' Camp]] ed elimina tutti i nemici: l'ultimo ladro lascia il [[Thief's Manual]] (serve per [[Leave None Alive]]). Il [[Maskwalker]] sul ponte lascia il [[Seal of Dugu]], se non l'avevi già preso dalla sorella di [[Lanlan]].",
+     "sid": "21",
+     "from": "Dalla [[Crane Bell]] [[Thieves' Camp]] ([[Crimson Forest]])",
+     "route": [
+      "Viaggia al [[Thieves' Camp]] ed elimina tutti i nemici del campo",
+      "Sul grande ponte di legno sconfiggi il [[Maskwalker]]",
+      "Vai verso il nascondiglio di [[Quick Hand Zhang]]: il nemico all'ingresso lascia il manuale"
+     ],
+     "see": "Il campo è pieno di nemici: resta solo [[Quick Hand Zhang]].",
+     "loot": [
+      "[[Thief's Manual]]",
+      "[[Seal of Dugu]] (se non l'avevi già)"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Prima trappola a balestra: [[Brass Chest Guard]]",
+     "text": "Entra nella prigione del campo (porta aperta con la [[Thieves' Camp Dungeon Key]]). Con il [[Bastion]] alzato attraversa il corridoio con la pedana e le balestre. Seguendo il tunnel dalla parte della fossa iniziale arrivi a uno scrigno con [[Brass Chest Guard]] (-30% consumo di [[Sha-Chi]] mentre tieni la guardia).",
+     "sid": "22",
+     "from": "Dalla [[Crane Bell]] [[Thieves' Camp]]",
+     "route": [
+      "Con la schiena alla campana, la prigione è a sinistra del ponte",
+      "Apri la porta con la [[Thieves' Camp Dungeon Key]] e scendi alla parte bassa",
+      "Alza il [[Bastion]] e avanza nel corridoio con la pedana e le balestre",
+      "Segui il tunnel dalla parte della fossa iniziale fino allo scrigno dorato"
+     ],
+     "see": "Un lungo corridoio con una pedana a pressione e dardi che partono dalle pareti.",
+     "loot": [
+      "[[Brass Chest Guard]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Seconda trappola: la zona nascosta della foresta",
+     "text": "Torna su, attraversa la fossa e supera la seconda trappola a balestra con il [[Bastion]]: arrivi in una parte della [[Crimson Forest]] prima irraggiungibile. In salita ci sono nemici e [[Remnant Dust]]. A destra, sul bordo di un dirupo, elimina il cavaliere e raccogli il [[Memory Flower]] [[Newfound Power]]: completa la serie [[On Perfect Transcension]].",
+     "sid": "23",
+     "from": "Dallo scrigno del [[Brass Chest Guard]]",
+     "route": [
+      "Sali la scala a pioli e attraversa la fossa",
+      "Supera la seconda trappola a balestra con il [[Bastion]] alzato",
+      "Esci all'aperto e risali il pendio eliminando i nemici",
+      "A destra, sul bordo del dirupo, c'è un cavaliere [[Maskwalker]]: abbattilo",
+      "Il fiore è nel prato accanto a dove stava il cavaliere"
+     ],
+     "see": "Un nemico a cavallo sul bordo di un dirupo.",
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Memory Flower]]: [[Newfound Power]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Lakeside Arch Bridge]]",
+     "text": "Vai a est attraversando il ponte (nella fossa sotto ci sono due nemici e una gola velenosa con uno scrigno di [[Remnant Dust]]): campana [[Lakeside Arch Bridge]].",
+     "sid": "24",
+     "from": "Dal cavaliere sul dirupo",
+     "route": [
+      "Vai a est verso il ponte di pietra ad arco",
+      "Facoltativo: nella fossa sotto il ponte due nemici e una gola velenosa con uno scrigno",
+      "La campana è sul ponte"
+     ],
+     "loot": [
+      "[[Remnant Dust]] (scrigno nella gola velenosa)"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Oltre il ponte ad arco",
+     "text": "Attraversa il ponte e vai a destra: nemici e uno scrigno con [[Forged Metal]] x8. Al bivio dall'altra parte vai a sinistra: un punto di aggancio porta a una capanna con [[Twinned Metal]] x9. Poi sali la salita verso la porta rossa: diversi nemici ti saltano addosso. In cima trovi altri nemici e molti materiali di potenziamento.",
+     "sid": "25",
+     "from": "Dalla [[Bell]] [[Lakeside Arch Bridge]]",
+     "route": [
+      "Attraversa il ponte e vai a destra: nemici e uno scrigno",
+      "Torna al bivio oltre il ponte e prendi a sinistra",
+      "Usa il rampino ([[Hunter's Chain Sickle]]) sul punto di aggancio: arrivi a una capanna",
+      "Risali il pendio verso la porta rossa: diversi nemici ti saltano addosso",
+      "Continua fino in cima: altri nemici e materiali"
+     ],
+     "see": "Una porta rossa in cima al pendio.",
+     "loot": [
+      "[[Forged Metal]] x8",
+      "[[Twinned Metal]] x9",
+      "materiali di potenziamento in cima (elenco non indicato dalle fonti)"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "L'[[Outpost]] invaso: le [[Prayer Beads]]",
+     "text": "Viaggia alla campana [[Outpost]] di [[Weeping Creek Valley]]: quasi tutti ora ti attaccano ([[Forge]] è ancora al suo posto). Elimina il monaco [[Huijue]] vicino all'ingresso: lascia le [[Prayer Beads]], che serviranno nel villaggio per [[Leave None Alive]].",
+     "sid": "26",
+     "from": "Dalla [[Bell]] [[Outpost]] ([[Weeping Creek Valley]])",
+     "route": [
+      "Viaggia all'[[Outpost]]: quasi tutti sono diventati ostili",
+      "Il monaco [[Huijue]] è vicino al negozio, verso l'ingresso",
+      "Sconfiggilo e raccogli quello che lascia"
+     ],
+     "see": "Restano amichevoli solo [[Forge]] e il vecchio arciere.",
+     "loot": [
+      "[[Prayer Beads]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Il ponte a sud-ovest dell'[[Outpost]]",
+     "text": "Il ponte accanto alla campana [[Outpost]], prima bloccato, ora si attraversa. Elimina i nemici ed esamina la bacheca a sinistra (due documenti). Arrivi a un villaggio pieno di nemici: ignora per ora la parete scalabile a sinistra, ripulisci la strada e vai in fondo verso la cascata. Ai piedi della cascata c'è una deviazione con materiali e una salita con un [[Reforge Talisman]] e un nemico. I due documenti della bacheca sono [[Missing Child]] e [[Village Advisory Notice]].",
+     "sid": "27",
+     "from": "Dalla [[Bell]] [[Outpost]]",
+     "route": [
+      "Accanto alla campana prendi il ponte a sud-ovest, prima sbarrato dai soldati del [[Mandate]]",
+      "Elimina i nemici ed esamina la bacheca di legno a sinistra della strada",
+      "Prosegui fino a un villaggio pieno di nemici",
+      "Ignora per ora la parete scalabile a sinistra e ripulisci la strada",
+      "In fondo, ai piedi della cascata, prendi la deviazione con i materiali",
+      "Sali il pendio vicino alla cascata: un nemico e il talismano"
+     ],
+     "see": "Una bacheca di legno con due fogli appesi, subito oltre il ponte.",
+     "loot": [
+      "[[Missing Child]]",
+      "[[Village Advisory Notice]]",
+      "materiali ai piedi della cascata",
+      "[[Reforge Talisman]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[The Lady's Cave]]",
+     "text": "Torna all'inizio del villaggio e sali la parete scalabile a sud-ovest. In cima spacca la barriera di catene con la [[Dread Axe]], attraversa il tunnel e attiva [[The Lady's Cave]].",
+     "sid": "28",
+     "from": "Dalla cascata in fondo al villaggio",
+     "route": [
+      "Torna all'inizio del villaggio",
+      "Sali la parete scalabile a sud-ovest (sull'edificio a sinistra della strada)",
+      "In cima spacca la barriera di catene con la [[Dread Axe]]",
+      "Attraversa il tunnel: la campana è in una stanza aperta della grotta"
+     ],
+     "see": "Una barriera di catene all'imbocco di una grotta, in cima al tetto."
+    },
+    {
+     "k": "rare",
+     "title": "La sporgenza: [[Shenji's Ring]]",
+     "text": "Segui il tunnel fino a una sporgenza: un nemico e uno scrigno dorato con [[Shenji's Ring]] (-20% consumo di [[Sha-Chi]] quando blocchi). Accanto, tra le girandole piantate a terra, raccogli la [[Colorful Pinwheel]] (oggetto di storia; il suo racconto risulta bloccato da un bug nella versione attuale).",
+     "sid": "29",
+     "from": "Dalla [[Bell]] [[The Lady's Cave]]",
+     "route": [
+      "Segui il tunnel fino all'uscita: sbuchi su una sporgenza",
+      "Elimina il nemico",
+      "Lo scrigno dorato è a destra dell'uscita",
+      "Tra le girandole piantate a terra interagisci con quella che brilla"
+     ],
+     "see": "Tante girandole colorate piantate nel terreno.",
+     "loot": [
+      "[[Shenji's Ring]]",
+      "[[Colorful Pinwheel]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "L'ultima prova delle [[Four Axes]]",
+     "text": "Usa il rampino sul ramo sopra la sporgenza: sull'impalcatura c'è [[Strategist Xu Feng's Secret Letter]], l'ultimo file di [[Four Fierce Axes]]. Lo consegnerai al [[Child of Insight]] a [[Pangzhen]]. Scivola lungo la parete per raggiungere un altro documento sui feriti del [[Mandate]]. Il documento sui feriti si chiama [[Injury Records of Mandate Disciples]].",
+     "sid": "30",
+     "from": "Dallo scrigno di [[Shenji's Ring]]",
+     "route": [
+      "Guarda in alto: usa il rampino sul ramo sopra la sporgenza",
+      "Sull'impalcatura di legno la lettera è ai tuoi piedi",
+      "Scivola giù lungo la parete vicino all'impalcatura",
+      "In basso, su un cadavere, c'è l'altro documento"
+     ],
+     "loot": [
+      "[[Strategist Xu Feng's Secret Letter]]",
+      "[[Injury Records of Mandate Disciples]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Il cancello illuminato di rosso",
+     "text": "Torna nel [[Village of Lu]], nella piazza di [[Zhuo Bi]], e passa dal cancello illuminato di rosso a ovest: ora inizia ufficialmente la missione [[Heartless Remnants]] (trovare il tunnel dei contrabbandieri).",
+     "sid": "31",
+     "from": "Dalla [[Bell]] [[Old Man Gen's Hideout]]",
+     "route": [
+      "Torna nella piazza dove hai battuto [[Zhuo Bi]]",
+      "Passa dal cancello illuminato di rosso a ovest, sopra l'arena"
+     ],
+     "see": "Un cancello con luci rosse che porta verso un ponte."
+    },
+    {
+     "k": "miss",
+     "title": "1° nastro: [[Young Mistress]]",
+     "text": "Avvicinandoti al ponte [[Soul]] nota un nastro legato a un albero: esaminalo. L'ha legato [[Mu Xiaokui]]: si avvia la missione collezionabile [[Young Mistress]]. I nastri sono cinque: tutti e cinque sbloccano una terza fase segreta contro il boss finale del capitolo e un'arma speciale.",
+     "sid": "32",
+     "from": "Dal cancello rosso sopra l'arena di [[Zhuo Bi]]",
+     "route": [
+      "Avanza verso il ponte",
+      "[[Soul]] si ferma da solo: il nastro è su un albero a destra del ponte",
+      "Esaminalo"
+     ],
+     "loot": [
+      "1° nastro di [[Mu Xiaokui]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Well of the Three Puppets]]",
+     "text": "Attraversa il ponte: campana [[Well of the Three Puppets]], al centro di un incrocio. Nella baracca dall'altra parte del ponte, sulla parete, c'è [[Well Closure Notice]].",
+     "sid": "33",
+     "from": "Dal nastro vicino al ponte",
+     "route": [
+      "Attraversa il ponte",
+      "La campana è sulla sinistra, al centro dell'incrocio accanto al grande pozzo",
+      "Nella baracca malandata dall'altra parte del ponte, sulla parete, c'è l'avviso"
+     ],
+     "see": "Un grande pozzo coperto di fili con tre marionette bianche sedute accanto.",
+     "loot": [
+      "[[Well Closure Notice]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Le tre marionette bianche",
+     "text": "Parla con le marionette bianche sedute accanto al grande pozzo: sono tre maestri del [[Wulin]] che hanno fermato a metà un rituale. Devi trovare i loro veri corpi e ucciderli per togliere i fili che coprono il pozzo, l'unica via per il tunnel.",
+     "sid": "34",
+     "from": "Dalla [[Bell]] [[Well of the Three Puppets]]",
+     "route": [
+      "Avvicinati al grande pozzo",
+      "Parla con le marionette bianche sedute accanto"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Sotto il ponte: [[Phantom Art Illusionist's Settlement]]",
+     "text": "Guarda giù dal ponte e scendi nel ruscello a destra: ci sono marionette, [[Remnant Dust]] e un [[Traversal Talisman]]. A nord, tra le casse vicino alla cascata, c'è il [[Memory Flower]] di [[Firefly]] [[Phantom Art Illusionist's Settlement]] (2° di 6).",
+     "sid": "35",
+     "from": "Dalla [[Bell]] [[Well of the Three Puppets]]",
+     "route": [
+      "Girati a destra e salta giù nel ruscello basso (oltre il ponticello)",
+      "Elimina le marionette nel letto del fiume",
+      "Vai verso nord, verso la cascata",
+      "Il fiore è tra le casse di legno, nei fiori blu sotto il ponte rotto"
+     ],
+     "see": "Una piccola cascata, casse di legno e fiori blu sotto il ponte.",
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Traversal Talisman]]",
+      "[[Memory Flower]]: [[Phantom Art Illusionist's Settlement]] ([[Firefly]] 2/6)"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il marito disperato: [[Lover's Reunion]]",
+     "text": "Percorri il letto del fiume verso sud fino in fondo. Sotto il ponte c'è un uomo con la moglie morta: parlagli. In fondo elimina la marionetta e raccogli il [[Memory Flower]] [[Lover's Reunion]] (1° dei [[Villagers of Lu]]), con uno scrigno di [[Reforge Talisman]] e un [[Traversal Talisman]]. Torna dall'uomo sotto il ponte e riparlagli: ti dà il 1° [[Sha-Chi Amber Fragment]] del villaggio.",
+     "sid": "36",
+     "from": "Dalla cascata del ruscello",
+     "route": [
+      "Percorri il letto del fiume verso sud",
+      "Sotto il ponte di pietra c'è un uomo che stringe la moglie morta: parlagli",
+      "Prosegui fino in fondo, salta il tronco",
+      "Elimina la marionetta davanti allo scrigno: compare il fiore",
+      "Torna dall'uomo sotto il ponte e riparlagli"
+     ],
+     "see": "Un uomo inginocchiato accanto al corpo della moglie, sotto il ponte.",
+     "loot": [
+      "[[Memory Flower]]: [[Lover's Reunion]] ([[Villagers of Lu]] 1/4)",
+      "[[Weapon Reforge Talisman]] (scrigno)",
+      "[[Traversal Talisman]]",
+      "[[Sha-Chi Amber Fragment]] (1/4, dall'uomo)"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "La casa rossa a sud-est: [[A Dream of Motherhood]]",
+     "text": "Risali dalla salita a est del letto del fiume (non serve il rampino sulle assi). La casa con decorazioni rosse a sud-est ha nel cortile uno scrigno con [[Concentrated Solvent]] e [[Precision Mechanical Gear]]; dentro c'è [[Illusory Incense Ash]] e, nella stanza opposta, il libro [[The Lady's Edict]]. Parla con la donna che desidera un figlio: si avvia [[A Dream of Motherhood]].",
+     "sid": "37",
+     "from": "Dall'uomo sotto il ponte",
+     "route": [
+      "Risali dalla salita a est del letto del fiume (non dalle assi col rampino)",
+      "Al bivio della piccola rampa prendi il sentiero di destra",
+      "La casa con decorazioni rosse e targhe sulla porta è a sud-est",
+      "Apri lo scrigno nel cortile, poi entra",
+      "Il libro è nella stanza opposta; la donna è a letto"
+     ],
+     "see": "Una casa con decorazioni rosse in fondo a un vicolo cieco.",
+     "loot": [
+      "[[Concentrated Solvent]] x9",
+      "[[Precision Mechanical Gear]] x2",
+      "[[Illusory Incense Ash]] x2",
+      "[[The Lady's Edict]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Temple of Blue Fireflies]]",
+     "text": "Torna indietro e segui a nord le lanterne blu, oltre il ponte di pietra e la radura con marionette pacifiche ([[Twinned Metal]] x13): campana [[Temple of Blue Fireflies]].",
+     "sid": "38",
+     "from": "Dalla casa rossa",
+     "route": [
+      "Torna al bivio della piccola rampa e prendi l'altro sentiero, in salita",
+      "Segui le lanterne blu verso nord",
+      "Attraversa la radura con le marionette pacifiche e raccogli il metallo",
+      "In cima la campana è accanto al tempio"
+     ],
+     "see": "Lanterne blu lungo il sentiero e marionette che non attaccano.",
+     "loot": [
+      "[[Twinned Metal]] x13"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "La marionetta cantante: [[A Puppet's Wooden Heart]]",
+     "text": "Avvicinati alla [[Songstress Puppet]] in bianco vicino all'altare e ascolta tutta la canzone: si avvia [[A Puppet's Wooden Heart]]. Poi riposa a una campana e riparlale: ti affida una lettera per [[Pei]].",
+     "sid": "39",
+     "from": "Dalla [[Bell]] [[Temple of Blue Fireflies]]",
+     "route": [
+      "Avvicinati alla marionetta in bianco vicino al piccolo altare",
+      "Aspetta che finisca tutta la canzone",
+      "Riposa alla campana e torna a parlarle: se non risponde aspetta che si giri"
+     ],
+     "loot": [
+      "lettera della [[Songstress Puppet]] per [[Pei]]"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "2° nastro e il tempio",
+     "text": "Il 2° nastro di [[Mu Xiaokui]] è legato all'albero appena fuori dal tempio. Dentro, sull'altare lungo coperto di candele, ci sono [[Abandoned Puppet's Letter]] e il [[Memory Flower]] di [[Firefly]] [[The Acolyte]]. Sul retro del tempio c'è una barriera di nebbia: si apre solo con tutti e sei i fiori di [[Firefly]].",
+     "sid": "40",
+     "from": "Dalla [[Bell]] [[Temple of Blue Fireflies]]",
+     "route": [
+      "Il nastro è sull'albero appena fuori dal tempio, accanto alla campana",
+      "Entra nel tempio: il fiore e la lettera sono sull'altare lungo coperto di candele, a destra",
+      "Nota la barriera di nebbia sul retro del tempio: tornerai più tardi"
+     ],
+     "see": "Un altare lungo pieno di candele accese.",
+     "loot": [
+      "2° nastro di [[Mu Xiaokui]]",
+      "[[Abandoned Puppet's Letter]]",
+      "[[Memory Flower]]: [[The Acolyte]] ([[Firefly]] 6/6)"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Ovest del pozzo: il bivio",
+     "text": "Torna al pozzo e prendi le scale a ovest, eliminando le marionette. Esamina i santuari illuminati di rosso lungo la strada per un po' di [[Remnant Dust]]. Arrivi a un incrocio a tre vie.",
+     "sid": "41",
+     "from": "Dalla [[Bell]] [[Well of the Three Puppets]]",
+     "route": [
+      "Dal pozzo prendi le scale verso ovest, in salita",
+      "Elimina le marionette lungo la via",
+      "Esamina i santuari illuminati di rosso a lato della strada: danno polvere",
+      "Continua fino all'incrocio a tre vie"
+     ],
+     "loot": [
+      "[[Remnant Dust]] (santuari rossi)"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Bivio, destra: [[Mechanical Gear]]",
+     "text": "A destra tre marionette custodiscono [[Remnant Dust]] e uno scrigno con [[Mechanical Gear]] x9 e [[Twinned Metal]] x17.",
+     "sid": "42",
+     "from": "Dall'incrocio a tre vie a ovest del pozzo",
+     "route": [
+      "Prendi la via di destra",
+      "Elimina le tre marionette",
+      "Apri lo scrigno che sorvegliano"
+     ],
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Mechanical Gear]] x9",
+      "[[Twinned Metal]] x17"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Bivio, sinistra: la botola e lo [[Spirit-Returning Broth]]",
+     "text": "A sinistra, in un cortile, ci sono [[Camphor Timber]] x2 (materiale nuovo). Entra nella casa del cortile: c'è il diario [[(Diary of a Villager Who Stayed) Mid-Autumn]] e una botola verso una cantina. Scendi, elimina il nemico e prendi la medicina [[Spirit-Returning Broth]] (+10% rottura della guardia per 30 secondi e 20% di salute).",
+     "sid": "43",
+     "from": "Dall'incrocio a tre vie a ovest del pozzo",
+     "route": [
+      "Prendi la prima via a sinistra: entri in un piccolo cortile",
+      "Raccogli il legno nell'angolo del cortile",
+      "Entra nella casa a sinistra: il diario è sul tavolo",
+      "Accanto al libro apri la botola e scendi in cantina",
+      "Elimina il nemico: la medicina è davanti a un piccolo santuario sotterraneo"
+     ],
+     "loot": [
+      "[[Camphor Timber]] x2",
+      "[[(Diary of a Villager Who Stayed) Mid-Autumn]]",
+      "[[Spirit-Returning Broth]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Bivio, dritto: la zia marionetta",
+     "text": "Dritto si sale a una grande casa. Al primo piano c'è una marionetta materna che evoca bambini: concentrati su di lei. Ricompensa: [[Mother's Talisman]] (recuperi il 10% di salute quando ti rompono la guardia). Così liberi anche l'anima della tessitrice per [[A Dream of Motherhood]].",
+     "sid": "44",
+     "from": "Dall'incrocio a tre vie a ovest del pozzo",
+     "route": [
+      "Prendi la via centrale e sali le scale fino alla grande casa coperta di fili rossi",
+      "Entra: al pianterreno c'è la marionetta alta (la [[Village Auntie]]) che evoca bambini",
+      "Concentrati su di lei finché non cade"
+     ],
+     "see": "Un grande edificio avvolto da fili rossi in cima alla salita.",
+     "loot": [
+      "[[Mother's Talisman]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "La casa: primo tesoro di [[Zhang]] nel villaggio",
+     "text": "Al santuario del primo piano prendi [[Otherworldly Copper]] x2 e nella stanza dopo [[Polished Forged Metal]] x2. Sali la scala a pioli al secondo piano: le marionette sedute non ti attaccano. In fondo al corridoio c'è [[Ritual Notice: How to Meet the Lady]] e, a sinistra, uno scrigno verde con le [[Wedding Candles]], primo tesoro del villaggio per [[Quick Hand Zhang]]. C'è anche [[Remnant Dust]].",
+     "sid": "45",
+     "from": "Dalla stanza della [[Village Auntie]]",
+     "route": [
+      "Prendi il rame dal santuario del primo piano",
+      "Nella stanza laterale raccogli il metallo",
+      "Sali la scala a pioli al piano di sopra: le marionette sedute non attaccano",
+      "Attraversa la grande stanza: in fondo il foglio del rituale",
+      "Lo scrigno verde è sul lato sinistro, verso il fondo della stanza"
+     ],
+     "loot": [
+      "[[Otherworldly Copper]] x2",
+      "[[Polished Forged Metal]] x2",
+      "[[Ritual Notice: How to Meet the Lady]]",
+      "[[Wedding Candles]] (tesoro di [[Zhang]] 1/3)",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Covered Bridge]]",
+     "text": "Dal balcone (o dal buco nella casa) scendi lungo la strada fino alla campana [[Covered Bridge]]. Il ponte a sinistra è coperto di fili rossi e non si passa ancora.",
+     "sid": "46",
+     "from": "Dallo scrigno delle [[Wedding Candles]]",
+     "route": [
+      "Esci dal buco nella parete o dal balcone del piano alto",
+      "Scendi lungo la strada",
+      "La campana è accanto a un ponte coperto di fili rossi, sulla sinistra"
+     ],
+     "see": "Un ponte coperto avvolto da fili rossi che non si può attraversare."
+    },
+    {
+     "k": "loot",
+     "title": "Il vecchio mendicante e le scale a pioli",
+     "text": "Entra dalla porta aperta a destra: c'è l'[[Old Beggar]], che ti parla del tesoro dello zio [[Lu]]. Sali la scala accanto a lui: scrigno con [[Polished Twinned Metal]] x2 e [[Forged Metal]] x4. Nell'edificio aperto successivo un'altra scala porta a tre marionette con [[Polished Broadplate Metal]] x2, [[Blazing Darkfire Charcoal]] x2 e [[Forged Metal]] x14.",
+     "sid": "47",
+     "from": "Dalla [[Bell]] [[Covered Bridge]]",
+     "route": [
+      "Passa la porta aperta a destra della campana (dietro di te)",
+      "Nel cortile entra nella casa: a destra c'è il vecchio mendicante",
+      "Sali la scala a pioli accanto a lui: scrigno",
+      "Torna giù, scendi la via ed entra nel successivo edificio aperto",
+      "Sali la sua scala a pioli: tre marionette sorvegliano i materiali"
+     ],
+     "loot": [
+      "[[Polished Twinned Metal]] x2",
+      "[[Forged Metal]] x4",
+      "[[Polished Broadplate Metal]] x2",
+      "[[Blazing Darkfire Charcoal]] x2",
+      "[[Forged Metal]] x14"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "La casa col nastro rosso",
+     "text": "Nella casa successiva a destra, con un nastro rosso attorno alla porta, ci sono [[Remnant Dust]] e un uomo colpito dalla malattia di cui parlavano [[Yu'er]] e [[Old Man Gen]].",
+     "sid": "48",
+     "from": "Dalla casa del vecchio mendicante",
+     "route": [
+      "Torna sulla via principale",
+      "Entra nella casa successiva a destra: ha un nastro rosso attorno alla porta",
+      "Raccogli la polvere vicino al malato"
+     ],
+     "see": "Una porta incorniciata da un nastro rosso.",
+     "loot": [
+      "[[Remnant Dust]] x1542"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Il campo dello spaventapasseri",
+     "text": "Nel campo aperto (a nord del pozzo) ti attaccano molte marionette e corvi giganti: elimina prima la marionetta sulla sporgenza alta a sinistra. Raccogli [[Broadplate Metal]] x12 e [[Remnant Dust]].",
+     "sid": "49",
+     "from": "Dalla casa col nastro rosso",
+     "route": [
+      "Scendi la via fino al campo aperto con lo spaventapasseri al centro",
+      "Elimina per prima la marionetta sulla sporgenza alta a sinistra",
+      "Poi elimina le altre marionette e i corvi giganti",
+      "Raccogli metallo e polvere nel campo"
+     ],
+     "see": "Uno spaventapasseri al centro del campo: da qui partono tre strade (catene a sinistra, grotta al centro, porta verso il pozzo a destra).",
+     "loot": [
+      "[[Broadplate Metal]] x12",
+      "[[Remnant Dust]] x2101"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il santuario: [[The Herald]]",
+     "text": "A nord-est del campo, davanti a un piccolo altare accanto a una barriera di catene, c'è il [[Memory Flower]] di [[Firefly]] [[The Herald]]. Prima di proseguire, a sud-sud-est del campo apri la scorciatoia verso il pozzo.",
+     "sid": "50",
+     "from": "Dal campo dello spaventapasseri",
+     "route": [
+      "Esci dal campo verso est: marionette in preghiera attorno a un piccolo altare",
+      "Elimina le marionette e prendi il fiore davanti all'altare",
+      "A sinistra vedi la barriera di catene: per ora lasciala",
+      "A destra, a sud-sud-est, la via che scende verso il pozzo: apri la porta (scorciatoia)"
+     ],
+     "see": "Un piccolo altare con circa cinque marionette inginocchiate e, accanto, un muro di catene.",
+     "loot": [
+      "[[Memory Flower]]: [[The Herald]] ([[Firefly]] 3/6)"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Il fiume sotto il santuario",
+     "text": "Salta nel fiume a destra del santuario: uomini pesce, [[Remnant Dust]], [[Blazing Darkfire Charcoal]] x2, [[Polished Forged Metal]] x4, [[Concentrated Solvent]] x8 e uno scrigno. Vicino alla piccola cascata c'è un passaggio nascosto sotto il santuario: è un tunnel.",
+     "sid": "51",
+     "from": "Dall'altare di [[The Herald]]",
+     "route": [
+      "Salta nel fiume a destra del santuario",
+      "Elimina gli uomini pesce e raccogli i materiali",
+      "Segui l'acqua verso nord fino alla piccola cascata",
+      "Subito a sinistra della cascata c'è l'imbocco stretto di una grotta, sotto il santuario"
+     ],
+     "see": "Un coltello da lancio con monete d'oro appese: è il segno di [[Zhang]].",
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Blazing Darkfire Charcoal]] x2",
+      "[[Polished Forged Metal]] x4",
+      "[[Concentrated Solvent]] x8"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Zhang's Hideout (Village of Lu)]]",
+     "text": "Il tunnel porta alla campana [[Zhang's Hideout (Village of Lu)]]. Parla con [[Quick Hand Zhang]]: ricevi [[Lost Treasures in Village of Lu]] (tre tesori da trovare: le [[Wedding Candles]] le hai già). Dietro di lui ci sono [[Remnant Dust]], un [[Weapon Reforge Talisman]], un [[Phantom Reforge Talisman]] e [[Solvent]] x12. Vende materiali; secondo Vandal anche un [[The Banyan's Heart]] (da verificare). Maxroll e Vandal confermano che vende anche un [[The Banyan's Heart]].",
+     "sid": "52",
+     "from": "Dall'imbocco della grotta sotto il santuario",
+     "route": [
+      "Percorri la grotta seguendo i coltelli con le monete",
+      "Al punto di aggancio usa il rampino per salire sulla sporgenza",
+      "In fondo al passaggio trovi la campana e [[Quick Hand Zhang]]",
+      "Gli oggetti sono dietro di lui"
+     ],
+     "loot": [
+      "[[Lost Treasures in Village of Lu]]",
+      "[[Remnant Dust]] x1028",
+      "[[Weapon Reforge Talisman]]",
+      "[[Phantom Reforge Talisman]]",
+      "[[Solvent]] x12"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Torna dalla madre",
+     "text": "Torna alla casa rossa a sud-est: la donna ha già ceduto alla malattia e [[A Dream of Motherhood]] si chiude così.",
+     "sid": "53",
+     "from": "Dalla [[Bell]] [[Temple of Blue Fireflies]]",
+     "route": [
+      "Prendi il sentiero a destra della campana verso sud",
+      "Scendi fino alla casa con decorazioni rosse in fondo al vicolo",
+      "Entra e guarda la donna"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "La barriera di catene: il lago",
+     "text": "Torna alla barriera di catene vicino a [[The Herald]] e spaccala con la [[Dread Axe]]. Segui il filo rosso nell'aria e cadi in un lago pieno di uomini pesce. Quando li hai uccisi tutti, da una bara esce una marionetta con lancia e scudo: abbatterla taglia i fili del ponte coperto.",
+     "sid": "54",
+     "from": "Dalla [[Bell]] [[Covered Bridge]]",
+     "route": [
+      "Torna al campo dello spaventapasseri e all'altare di [[The Herald]]",
+      "Spacca la barriera di catene con la [[Dread Axe]]",
+      "Segui il filo rosso teso nell'aria e lasciati cadere nel lago",
+      "Elimina tutti gli uomini pesce",
+      "Dalla bara vicino all'albero esce la marionetta con lancia e scudo: abbattila"
+     ],
+     "see": "Un filo rosso sospeso che scende verso un lago con una bara in piedi accanto a un albero."
+    },
+    {
+     "k": "loot",
+     "title": "La bara: 2° [[Blackstone Fragment]]",
+     "text": "Dalla bara da cui è uscita la marionetta prendi il 2° [[Blackstone Fragment]]. A destra della bara c'è il [[Funeral Register]]; nel lago anche [[Polished Twinned Metal]] x3, [[Polished Broadplate Metal]] x2 e, dietro la bara vicino alla cascata, altro [[Remnant Dust]].",
+     "sid": "55",
+     "from": "Dal lago della bara",
+     "route": [
+      "Interagisci con la bara da cui è uscita la marionetta",
+      "Il registro è a destra della bara",
+      "Raccogli i materiali sparsi nel lago",
+      "Dietro la bara, vicino alla cascata, altra polvere"
+     ],
+     "loot": [
+      "[[Blackstone Fragment]] (2/4)",
+      "[[Funeral Register]]",
+      "[[Polished Twinned Metal]] x3",
+      "[[Remnant Dust]] x529",
+      "[[Polished Broadplate Metal]] x2",
+      "[[Remnant Dust]] x2076"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "La torre: [[Forbidden Concoction]]",
+     "text": "Esci dal lago a sud-ovest salendo pareti e scale. In cima, prima di uscire, sali la scala a pioli a destra: c'è la medicina [[Forbidden Concoction]] (+10% danni dei [[Phantom Edge]] per 15 secondi e 20% di salute).",
+     "sid": "56",
+     "from": "Dal lago della bara",
+     "route": [
+      "Esci dal lago verso sud-ovest, dalla zona del santuario rosso di fronte all'albero",
+      "Sali pareti, sporgenze e scale",
+      "In cima apri la porta della casa (una torre accanto al ponte in rovina)",
+      "Prima di uscire, sali la scala a pioli a destra: la medicina è sul mobile"
+     ],
+     "loot": [
+      "[[Forbidden Concoction]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Black Serpent House]]",
+     "text": "Fuori elimina le marionette e attiva [[Black Serpent House]]. A destra della campana c'è un [[Weapon Reforge Talisman]]; tornando verso la casa da cui sei uscito, in un cortiletto, uno scrigno con [[Remnant Dust]], [[Incense Ash]] x9 e [[Broadplate Metal]] x12. In fondo alla strada c'è un combattente del [[Wulin]]. I rovi sulla scala si bruciano solo più avanti ([[The Four Serpent Houses]]).",
+     "sid": "57",
+     "from": "Dalla torre del [[Forbidden Concoction]]",
+     "route": [
+      "Esci all'aperto ed elimina il gruppo di marionette",
+      "Attiva la campana",
+      "Prendi il talismano a destra della campana",
+      "Torna verso la casa da cui sei uscito: nel cortiletto (il garage) c'è lo scrigno",
+      "In fondo alla strada c'è un combattente del [[Wulin]]: i rovi sulla scala restano per dopo"
+     ],
+     "see": "Una scala bloccata da rovi: servirà la [[Flaming Mane]].",
+     "loot": [
+      "[[Weapon Reforge Talisman]]",
+      "[[Remnant Dust]] x519",
+      "[[Incense Ash]] x9",
+      "[[Broadplate Metal]] x12"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "La bottega e la corda",
+     "text": "Vai a sud: nella bottega sul lato destro della strada c'è un [[Tainted Crystal Shard]]. Poi scivola lungo la corda di fronte per scendere alla campana [[Covered Bridge]].",
+     "sid": "58",
+     "from": "Dalla [[Bell]] [[Black Serpent House]]",
+     "route": [
+      "Vai a sud lungo la strada",
+      "Entra nella bottega sul lato destro: cristallo",
+      "Di fronte alla bottega c'è una corda: scivola giù",
+      "Atterri vicino alla campana [[Covered Bridge]]"
+     ],
+     "loot": [
+      "[[Tainted Crystal Shard]]"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Il ponte liberato: 3° nastro",
+     "text": "Attraversa il ponte prima coperto ed elimina un'altra marionetta con lancia. A sinistra, vicino alla rottura del ponte, c'è uno scrigno con [[Remnant Dust]] e [[Darkfire Charcoal]] x9. Usa il rampino per passare sull'altra metà del ponte: lì c'è il 3° nastro di [[Mu Xiaokui]].",
+     "sid": "59",
+     "from": "Dalla [[Bell]] [[Covered Bridge]]",
+     "route": [
+      "Attraversa il ponte coperto, ora libero dai fili",
+      "Elimina la marionetta con lancia e scudo",
+      "Vicino alla rottura del ponte gira a sinistra: scrigno",
+      "Usa il rampino per passare sull'altra metà del ponte",
+      "Il nastro è legato a un palo a metà ponte"
+     ],
+     "loot": [
+      "[[Remnant Dust]] x1028",
+      "[[Darkfire Charcoal]] x9",
+      "3° nastro di [[Mu Xiaokui]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il falò delle marionette",
+     "text": "Dall'altra parte salta il tronco a destra: alcune marionette attorno a un falò custodiscono [[Ancient Timber]] x8 e [[Remnant Dust]].",
+     "sid": "60",
+     "from": "Dalla fine del ponte coperto",
+     "route": [
+      "Scendi dal ponte e guarda a destra",
+      "Salta il tronco: marionette attorno a un falò",
+      "Eliminale e raccogli i materiali"
+     ],
+     "loot": [
+      "[[Ancient Timber]] x8",
+      "[[Remnant Dust]] x1058"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il granaio: [[No Word]] e 2° [[Sha-Chi Amber Fragment]]",
+     "text": "Torna sulla strada, sali i gradini e gira a destra appena puoi: davanti a un granaio ci sono marionette (una gigante e una che lancia bombe). Dentro c'è [[(Diary of a Villager Who Stayed) Frost Descent]] e uno scrigno con [[Polished Broadplate Metal]] x4. Scendi la scala interna: [[Exotic Copper Ingot]] x8, il [[Memory Flower]] di [[Firefly]] [[No Word]] e uno scrigno con il 2° [[Sha-Chi Amber Fragment]].",
+     "sid": "61",
+     "from": "Dal falò delle marionette",
+     "route": [
+      "Torna sulla strada e sali i gradini",
+      "Al bivio gira subito a destra",
+      "Davanti al granaio elimina la grande donna sulla porta e il lanciabombe",
+      "Dentro prendi il diario e apri lo scrigno",
+      "Scendi la scala a pioli interna ed esci dal buco nel muro",
+      "Fuori, sulla cresta della scogliera, ci sono il fiore e lo scrigno viola"
+     ],
+     "see": "Un buco nel muro del seminterrato che dà sulla scogliera.",
+     "loot": [
+      "[[(Diary of a Villager Who Stayed) Frost Descent]]",
+      "[[Polished Broadplate Metal]] x4",
+      "[[Exotic Copper Ingot]] x8",
+      "[[Memory Flower]]: [[No Word]] ([[Firefly]] 5/6)",
+      "[[Sha-Chi Amber Fragment]] (2/4)"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il cortile prima della scalinata",
+     "text": "Torna al cortile dove la strada si divideva: a nord c'è una porta chiusa sorvegliata da marionette. Gira a sinistra prima della scalinata più lunga: nel piccolo cortile a destra della porta nord trovi [[Remnant Dust]] e uno scrigno con [[Broadplate Metal]] x12 e [[Forged Metal]] x13.",
+     "sid": "62",
+     "from": "Dal granaio",
+     "route": [
+      "Torna al cortile dove la strada si divideva",
+      "A nord vedi una porta chiusa sorvegliata da marionette",
+      "Prima della scalinata più lunga gira a sinistra: piccolo cortile a destra della porta nord",
+      "Apri lo scrigno nell'angolo"
+     ],
+     "loot": [
+      "[[Remnant Dust]] x2092",
+      "[[Broadplate Metal]] x12",
+      "[[Forged Metal]] x13"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Statue Grounds Entrance]]",
+     "text": "Sali la scalinata a est: campana [[Statue Grounds Entrance]]. Nella casa a sinistra c'è uno scrigno con [[Incense Ash]] x9 e [[Remnant Dust]]. Preparati: nel cortile coperto di fili davanti c'è il primo maestro.",
+     "sid": "63",
+     "from": "Dal cortiletto a destra della porta nord",
+     "route": [
+      "Sali la scalinata verso est",
+      "In cima attiva la campana",
+      "Entra nella casa a sinistra della campana e apri lo scrigno"
+     ],
+     "see": "Davanti alla campana c'è un cortile coperto di fili: lì aspetta il boss.",
+     "loot": [
+      "[[Incense Ash]] x9",
+      "[[Remnant Dust]] x515"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Master Bi Yuan of the Tianxuan Sect]]",
+     "text": "È una persona vera, non una marionetta: [[Jagged Steel]] e [[Outlaw Warblade]] funzionano. È lento ma colpisce fortissimo, anche i colpi normali svuotano lo [[Sha-Chi]]. Il suo attacco scuro (ti stordisce) va schivato sempre, anche una parata può costarti la vita. Non attaccarlo quando tiene la spada davanti al viso (posizione di parata). Il [[Bastion]] blocca i suoi proiettili verdi.",
+     "sid": "64",
+     "from": "Dalla [[Bell]] [[Statue Grounds Entrance]]",
+     "route": [
+      "Potenzia l'equipaggiamento alla campana",
+      "Sali i gradini verso il cortile coperto di fili: parte lo scontro"
+     ]
+    },
+    {
+     "k": "weapon",
+     "title": "Arma: [[Tianxuan Bronze Sword]]",
+     "text": "Ricompensa: [[Tianxuan Bronze Sword]] (una mano): consuma meno [[Sha-Chi]] in guardia ma non permette di parare; ha un attacco pesante caricabile e un [[Power Surge]] a media e lunga distanza. Ottima con il [[Bastion]] se preferisci bloccare.",
+     "sid": "65",
+     "from": "Nell'arena di [[Bi Yuan]]",
+     "route": [
+      "La ricevi in automatico alla fine dello scontro"
+     ],
+     "loot": [
+      "[[Tianxuan Bronze Sword]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Crane Bell]]: [[The Lady Grounds]] e 4° nastro",
+     "text": "Nell'arena compare la [[Crane Bell]] [[The Lady Grounds]]: suonala per un ricordo di [[Soul]] e [[Mu Xiaokui]] che si allenano 16 anni fa. Dopo il ricordo ricevi in automatico il 4° nastro di [[Mu Xiaokui]]. Accanto c'è il [[Memory Flower]] [[The Righteous and Evil]] (1° dei tre maestri del [[Mandate]]).",
+     "sid": "66",
+     "from": "Nell'arena di [[Bi Yuan]]",
+     "route": [
+      "Suona la campana a forma di gru che compare nell'arena",
+      "Guarda il ricordo: alla fine ricevi il nastro",
+      "Il fiore è a terra accanto alla campana; sotto il tavolo a sinistra c'è polvere"
+     ],
+     "loot": [
+      "4° nastro di [[Mu Xiaokui]]",
+      "[[Memory Flower]]: [[The Righteous and Evil]] ([[Mandate]] 1/3)",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Sopra l'arena: [[Unveiled Statue]]",
+     "text": "Attraversa la casa sul lato sud-est del cortile e arrampicati sulla parete: arrivi sopra l'arena, dove c'è uno scrigno verde con la [[Unveiled Statue]], secondo tesoro di [[Zhang]] nel villaggio.",
+     "sid": "67",
+     "from": "Dalla [[Crane Bell]] [[The Lady Grounds]]",
+     "route": [
+      "Entra nella casa sul lato sud-est del cortile (dalla porta guardano dei bambini)",
+      "Esci dal retro e arrampicati sulla parete a sinistra",
+      "Segui il sentiero rialzato tra le statue, sopra l'arena",
+      "Lo scrigno verde è dritto davanti a te"
+     ],
+     "see": "Un gruppo di statue su una terrazza che guarda l'arena dall'alto.",
+     "loot": [
+      "[[Unveiled Statue]] (tesoro di [[Zhang]] 2/3)"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "La casa nord: [[Where Lies Hope?]]",
+     "text": "Continua fino al piano alto dell'edificio a nord del cortile: due nemici (uno è un paio di gambe senza busto) e uno scrigno con [[Remnant Dust]], [[Ancient Timber]] x8 e [[Camphor Timber]] x2. Lasciati cadere al pianterreno: [[Memory Flower]] [[Where Lies Hope?]] (1° di 2 dei combattenti del [[Wulin]]), il libro [[Prayer to the Lady]] e un [[Tainted Crystal Shard]] sul santuario. Esci dalla porta nord-ovest.",
+     "sid": "68",
+     "from": "Dallo scrigno della [[Unveiled Statue]]",
+     "route": [
+      "Continua lungo il sentiero fino al piano alto dell'edificio a nord del cortile",
+      "Elimina i due nemici (uno è un paio di gambe senza busto) e apri lo scrigno",
+      "Lasciati cadere al pianterreno: il fiore è nella stanza coi petali blu",
+      "Accanto al fiore il libro; sul santuario il cristallo",
+      "Esci dalla porta a nord-ovest"
+     ],
+     "loot": [
+      "[[Remnant Dust]] x1022",
+      "[[Ancient Timber]] x8",
+      "[[Camphor Timber]] x2",
+      "[[Memory Flower]]: [[Where Lies Hope?]] ([[Wulin]] 1/2)",
+      "[[Prayer to the Lady]]",
+      "[[Tainted Crystal Shard]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il cortile dei ladri",
+     "text": "Nel cortile dietro la casa una scala porta a una zona piena di ladri e marionette: eliminali tutti. Sul lato sinistro c'è uno scrigno con [[Remnant Dust]], [[Broadplate Metal]] x12 e [[Polished Twinned Metal]] x3; vicino anche [[Precision Mechanical Gear]] x2.",
+     "sid": "69",
+     "from": "Dalla porta nord-ovest dell'edificio",
+     "route": [
+      "Nel cortile dietro la casa scendi la scala a pioli",
+      "Elimina ladri e marionette della zona sotto",
+      "Sul lato sinistro apri lo scrigno",
+      "Raccogli gli ingranaggi e la polvere lì vicino"
+     ],
+     "loot": [
+      "[[Remnant Dust]] x1028",
+      "[[Broadplate Metal]] x12",
+      "[[Polished Twinned Metal]] x3",
+      "[[Precision Mechanical Gear]] x2",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Smuggler's Treasure Cellar]]",
+     "text": "Sali i gradini verso il campo successivo ma non scendere con la corda a sinistra: vai a destra fino alla campana [[Smuggler's Treasure Cellar]]. Accanto una scala porta a una porta chiusa: serve la [[Village of Lu Cellar Key]], che otterrai alla fine del capitolo.",
+     "sid": "70",
+     "from": "Dal cortile dei ladri",
+     "route": [
+      "Sali i gradini verso il campo successivo",
+      "Passa il piccolo cancello ad arco",
+      "Non scendere con la corda a sinistra: vai a destra",
+      "La campana è in cima alle scale"
+     ],
+     "see": "Accanto alla campana una scala a pioli scende a una porta chiusa (la cantina dello zio [[Lu]])."
+    },
+    {
+     "k": "rare",
+     "title": "La corda e la casa: [[Livingwood Talisman]]",
+     "text": "Torna indietro e scivola con la corda nel cortile basso pieno di ladri e marionette. Dalla base hai tre direzioni: a sinistra apri una porta bloccata (scorciatoia verso sud); davanti c'è una casa con uno scrigno di materiali ([[Illusory Incense Ash]], [[Broadplate Metal]], [[Remnant Dust]]); oltre la casa scendi nel cortiletto inferiore, dove nel magazzino c'è lo scrigno dorato con il [[Livingwood Talisman]] (sanguinamento e furto di vita efficaci al 50% contro marionette, fantasmi e corpi d'oro). Ignora per ora il tunnel a destra della casa: è lo stesso che prenderai dal cortiletto.",
+     "sid": "71",
+     "from": "Dalla [[Bell]] [[Smuggler's Treasure Cellar]]",
+     "route": [
+      "Torna all'arco e scivola con la corda a sinistra nel cortile basso",
+      "Elimina ladri e marionette",
+      "A sinistra apri la porta bloccata: scorciatoia verso sud",
+      "Entra nella casa davanti (anche dalla finestra): scrigno di materiali",
+      "Oltre la casa scendi la scala nel cortiletto inferiore",
+      "Nel magazzino del cortiletto c'è lo scrigno dorato"
+     ],
+     "see": "Un cortiletto più in basso con un magazzino e l'imbocco di un tunnel.",
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Illusory Incense Ash]]",
+      "[[Broadplate Metal]]",
+      "[[Ancient Timber]]",
+      "[[Livingwood Talisman]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Verso il secondo maestro: [[Smuggler's Tunnel Entrance]]",
+     "text": "Dal cortiletto inferiore attraversa il tunnel dall'altra parte (è lo stesso a cui portava la casa di sopra). Poco prima della campana [[Smuggler's Tunnel Entrance]] c'è uno scrigno e davanti alla campana un altro: in tutto [[Twinned Metal]] x17, [[Solvent]] x12, [[Mechanical Gear]] x9 e [[Remnant Dust]]. Potenzia armi, [[Phantom Edge]] e accessori: davanti c'è un boss.",
+     "sid": "72",
+     "from": "Dal magazzino del [[Livingwood Talisman]]",
+     "route": [
+      "Entra nel tunnel accanto alla scala, dall'altra parte del cortiletto",
+      "Scavalca il muretto di legno",
+      "Al bivio del passaggio tieni la destra",
+      "Poco prima della campana c'è uno scrigno, un altro è davanti alla campana"
+     ],
+     "loot": [
+      "[[Darkfire Charcoal]]",
+      "[[Twinned Metal]] x17",
+      "[[Solvent]] x12",
+      "[[Mechanical Gear]] x9",
+      "[[Remnant Dust]] x1053"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Il ladro ferito: [[Leave None Alive]]",
+     "text": "Entra nella zona paludosa: scena con il [[Wounded Thief]], che ti dice che [[Yu'er]] è stata presa e che per salvarla devi entrare nel pozzo. Chiedigli se ha un'ultima richiesta: si aggiorna [[Leave None Alive]]. Se hai il [[Thief's Manual]] del campo dei ladri, consegnaglielo (opzione sulle reliquie del ladro): ricevi [[Arrowward]], poi muore. <b>Fallo prima di sconfiggere [[Yuzan]]</b>. Accanto a lui c'è un [[Traversal Talisman]].",
+     "sid": "73",
+     "from": "Dalla [[Bell]] [[Smuggler's Tunnel Entrance]]",
+     "route": [
+      "Esci verso la zona paludosa aperta: parte la scena",
+      "Il ladro ferito è vicino al cancello di ferro",
+      "Esaurisci il dialogo e scegli <b>Any Other Requests?</b> (ultime richieste)",
+      "Con il [[Thief's Manual]] scegli l'opzione sulle reliquie del ladro",
+      "Il talismano è su una cassa accanto al cancello"
+     ],
+     "loot": [
+      "[[Arrowward]] (se consegni il [[Thief's Manual]])",
+      "[[Traversal Talisman]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Master Bi Hai of Kuye Temple]]",
+     "text": "Tornando verso la campana parte lo scontro. Combatte in difesa: evoca uomini di bronzo e copie di sé mentre si chiude in una barriera d'oro. Distruggi subito la barriera con un'arma che rompe gli scudi ([[Dread Axe]] o [[Iron Gauntlets]], meglio con [[Shieldbreaker Talisman]]): copie e discepoli spariscono. Non perdere tempo con gli altri. Senza barriera è debole: ha poche combo e un'area di luce dorata con lampo rosso che puoi interrompere colpendolo.",
+     "sid": "74",
+     "from": "Dal ladro ferito",
+     "route": [
+      "Girati e torna un po' indietro verso sinistra",
+      "Al centro dello stagno compare il secondo maestro"
+     ]
+    },
+    {
+     "k": "weapon",
+     "title": "[[Phantom Edge]]: [[Kuye Temple Prayer Beads]]",
+     "text": "Ricompensa: [[Kuye Temple Prayer Beads]] (tipo [[Summon]]): evoca tre uomini di bronzo che combattono con te per 15 secondi, solo quando l'icona brilla nelle zone dense di [[Sha-Chi]]. Vandal consiglia di potenziarle: tengono fermi i boss.",
+     "sid": "75",
+     "from": "Nello stagno di [[Bi Hai]]",
+     "route": [
+      "Le ricevi in automatico alla fine dello scontro"
+     ],
+     "loot": [
+      "[[Kuye Temple Prayer Beads]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Dopo [[Bi Hai]]: [[A Wish]] e 3° [[Blackstone Fragment]]",
+     "text": "Al centro dell'arena raccogli il [[Memory Flower]] [[A Wish]] (2° maestro del [[Mandate]]). Se segui l'obiettivo, qui compare anche il segnalino per consegnare il [[Thief's Manual]]. Poco più a nord, risalendo il fiume, c'è lo scrigno con il 3° [[Blackstone Fragment]]. Più avanti, sotto il ponte, trovi un [[Memory Flower]] dei [[Villagers of Lu]], un altro scrigno e [[Remnant Dust]] (passo successivo).",
+     "sid": "76",
+     "from": "Nello stagno di [[Bi Hai]]",
+     "route": [
+      "Raccogli il fiore al centro dell'arena",
+      "Risali il fiume verso nord, sulla destra",
+      "Poco più avanti c'è lo scrigno viola (su un carro, nel fiume)"
+     ],
+     "loot": [
+      "[[Memory Flower]]: [[A Wish]] ([[Mandate]] 2/3)",
+      "[[Blackstone Fragment]] (3/4)",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "sid": "new",
+     "k": "main",
+     "title": "Fino alla cascata: [[Is That My Son?]]",
+     "text": "Dallo scrigno del [[Blackstone Fragment]] continua a risalire il fiume e passa sotto il ponte di legno: sopra ci sono marionette e sotto una marionetta gigante. In fondo al fiume, su una pietra davanti alla cascata (un lembo di terra asciutta nell'acqua), c'è il [[Memory Flower]] [[Is That My Son?]] (2° dei [[Villagers of Lu]]). Accanto ci sono uno scrigno di materiali e [[Remnant Dust]].",
+     "from": "Dallo scrigno viola del 3° [[Blackstone Fragment]]",
+     "route": [
+      "Continua a risalire il fiume verso nord",
+      "Passa sotto il ponte di legno: elimina la marionetta gigante che sta sotto",
+      "Arriva in fondo, davanti alla cascata",
+      "Il fiore è su una pietra nell'acqua; lo scrigno è lì accanto"
+     ],
+     "see": "Una cascata che chiude il fiume; il ponte di legno è alle tue spalle.",
+     "loot": [
+      "[[Memory Flower]]: [[Is That My Son?]] ([[Villagers of Lu]] 2/4)",
+      "[[Forged Metal]] e [[Polished Forged Metal]] (scrigno, secondo Fextralife)",
+      "[[Remnant Dust]] x1046"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Il ponte del terzo maestro",
+     "text": "Risali le sporgenze sul lato sinistro fino al ponte di legno: elimina le marionette sopra e quella gigante sotto. Sali una scala, attraversa un edificio e attiva [[Terraces]].",
+     "sid": "77",
+     "from": "Dalla fine del fiume (fiore [[Is That My Son?]])",
+     "route": [
+      "Torna indietro fino al ponte di legno",
+      "Risali le rocce e le sporgenze sul lato sinistro fino al ponte",
+      "Elimina le marionette sul ponte e attraversalo",
+      "Segui la collina, sali le scale attraverso la piccola casa e girale intorno"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Terraces]]",
+     "text": "Campana [[Terraces]]. Il terzo maestro è a est, dove vedi i corvi girare in cielo.",
+     "sid": "78",
+     "from": "Dal ponte di legno",
+     "route": [
+      "In cima alle scale, dietro la piccola casa, attiva la campana"
+     ],
+     "see": "Un'area aperta di risaie a terrazze; a est dei corvi girano in cielo sopra una grande casa."
+    },
+    {
+     "k": "loot",
+     "title": "La casa e la risaia",
+     "text": "Nella casa a sud-sud-est della campana c'è un altro [[Memory Flower]] dei [[Villagers of Lu]]. Sali verso la risaia: ti attaccano molte marionette. Nella risaia c'è uno scrigno con [[Otherworldly Copper]] x2, [[Polished Twinned Metal]] x2 e [[Polished Broadplate Metal]] x2. Il fiore della casa si chiama [[That Is Not My Father!]].",
+     "sid": "79",
+     "from": "Dalla [[Bell]] [[Terraces]]",
+     "route": [
+      "Entra nella casa a destra della campana (a sud-sud-est): il fiore è sul tavolo",
+      "Esci e sali verso la risaia: ti attaccano molte marionette",
+      "Apri lo scrigno nella risaia; vicino allo steccato di un piccolo accampamento c'è polvere"
+     ],
+     "loot": [
+      "[[Memory Flower]]: [[That Is Not My Father!]] ([[Villagers of Lu]] 4/4)",
+      "[[Otherworldly Copper]] x2",
+      "[[Polished Twinned Metal]] x2",
+      "[[Polished Broadplate Metal]] x2",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Prova le [[Kuye Temple Prayer Beads]]",
+     "text": "Contro la marionetta con lancia e scudo della risaia prova a evocare gli uomini di bronzo: la tengono ferma attaccando tutti insieme.",
+     "sid": "80",
+     "from": "Nella risaia sopra la [[Bell]] [[Terraces]]",
+     "route": [
+      "Elimina prima le marionette piccole",
+      "Contro la marionetta con lancia e scudo evoca gli uomini di bronzo quando l'icona brilla"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Lo spaventapasseri luminoso: [[Acolyte Yanru]]",
+     "text": "A metà della salita, sotto la grande casa in cima, dei corvi girano sopra un albero: alla base c'è uno spaventapasseri con un'aura rossa (tra [[Terraces]] ed [[Engine Giant Remains]], verso sinistra in una palude). Elimina la marionetta gigante vicina e interagisci: affronti il boss opzionale [[Acolyte Yanru]] ([[Secrets at the Heart of the Lake]]). Fa danni da fuoco con fosse, palle e cerchi di fiamme e non ha attacchi da parare: schiva, resta alle sue spalle e stordiscila con combo pesanti. L'[[Outlaw Warblade]] ti fa recuperare la salute. Armi consigliate tra il livello 8 e 12.",
+     "sid": "81",
+     "from": "Dalla [[Bell]] [[Terraces]] (oppure scendendo a sud dalla [[Engine Giant Remains]], tenendo la sinistra)",
+     "route": [
+      "Sali le risaie verso la grande casa in cima alla collina",
+      "Dopo le due marionette con lancia e scudo del sentiero, girati e tieni la sinistra",
+      "Scendi verso l'albero sotto la grande casa, in una piccola palude: corvi girano sopra",
+      "Alla base c'è lo spaventapasseri con l'aura rossa: elimina la marionetta gigante vicina",
+      "Interagisci con lo spaventapasseri: vieni trasportato nell'arena"
+     ],
+     "see": "Uno spaventapasseri che brilla di rosso sotto un albero con i corvi."
+    },
+    {
+     "k": "rare",
+     "title": "Ricompensa: [[Yanru's Blazing Mask]]",
+     "text": "Vincendo ottieni la [[Yanru's Blazing Mask]], la prima delle quattro maschere delle accolite: serve per un contenuto avanzato legato al finale migliore. Conservala.",
+     "sid": "82",
+     "from": "Dall'arena di [[Acolyte Yanru]]",
+     "route": [
+      "La ricevi in automatico alla fine dello scontro"
+     ],
+     "loot": [
+      "[[Yanru's Blazing Mask]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Engine Giant Remains]]",
+     "text": "Sali la parete in fondo alla risaia (cortiletto con due marionette e uno scrigno di materiali), poi il sentiero in salita con due marionette con lancia e scudo e la scala a pioli: arrivi alla campana [[Engine Giant Remains]] fuori dalla grande casa.",
+     "sid": "83",
+     "from": "Dalla risaia sopra la [[Bell]] [[Terraces]]",
+     "route": [
+      "Sali la parete in fondo alla risaia",
+      "Nel cortiletto elimina due marionette e apri lo scrigno",
+      "Segui l'unico sentiero in salita: due marionette con lancia e scudo",
+      "Sali la scala a pioli: la campana è fuori dalla grande casa"
+     ],
+     "see": "La grande casa in cima alla collina, con i corvi sopra il tetto.",
+     "loot": [
+      "materiali (scrigno del cortiletto)"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Il terzo maestro",
+     "text": "Entra nella casa: il terzo maestro aspetta la morte nella prima stanza, non c'è combattimento. Ucciderlo libera il pozzo. Raccogli il [[Memory Flower]] [[The Conspiracy]] (3° maestro del [[Mandate]]).",
+     "sid": "84",
+     "from": "Dalla [[Bell]] [[Engine Giant Remains]]",
+     "route": [
+      "Entra nella casa attraverso la sala rossa",
+      "Nella prima stanza un corpo umano conficca una lancia in una creatura gigante: è il terzo maestro",
+      "Colpiscilo: non si difende",
+      "Raccogli il fiore che lascia"
+     ],
+     "see": "Una statua umana che trafigge con una lancia un enorme mostro meccanico.",
+     "loot": [
+      "[[Memory Flower]]: [[The Conspiracy]] ([[Mandate]] 3/3)"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il soppalco",
+     "text": "Girati e sali la scala a pioli vicino alla porta: sul soppalco c'è un [[Weapon Reforge Talisman]] e uno scrigno con [[Solvent]] x12, [[Polished Twinned Metal]] x2 e [[Concentrated Solvent]] x9.",
+     "sid": "85",
+     "from": "Dalla stanza del terzo maestro",
+     "route": [
+      "Girati verso la porta da cui sei entrato",
+      "Sali la scala a pioli: il talismano è nell'angolo del soppalco, accanto allo scrigno"
+     ],
+     "loot": [
+      "[[Weapon Reforge Talisman]]",
+      "[[Solvent]] x12",
+      "[[Polished Twinned Metal]] x2",
+      "[[Concentrated Solvent]] x9"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Il buco nella stanza: l'ultimo fiore di [[Firefly]]",
+     "text": "Lasciati cadere nel buco in fondo alla stanza: attraversi una grotta ed esci su una piattaforma di legno sopra un cortile di pietra. Elimina i nemici e raccogli l'ultimo [[Memory Flower]] di [[Firefly]] (scena con [[Firefly]] e [[Dusk]]): completi la prima parte di [[Secrets at the Heart of the Lake]]. A destra del fiore c'è uno scrigno con [[Exotic Copper Ingot]] x7 e [[Precision Mechanical Gear]] x2. Il petalo si chiama [[The Source of Calamity]].",
+     "sid": "86",
+     "from": "Dalla stanza del terzo maestro ([[Engine Giant Remains]])",
+     "route": [
+      "Lasciati cadere nel buco in fondo alla stanza",
+      "Nel livello di sotto raccogli la polvere da un cadavere ed esci dal tunnel",
+      "Segui il sentiero di terra a sinistra e scavalca il tronco caduto coperto di muschio",
+      "Scendi il sentiero: altra polvere interagendo con una statua",
+      "In fondo, leggermente a destra, il fiore è sul bordo della piattaforma di legno"
+     ],
+     "see": "Casse accatastate e una piattaforma di legno affacciata su un cortile di pietra.",
+     "loot": [
+      "[[Remnant Dust]] (cadavere, tunnel, statua)",
+      "[[Memory Flower]]: [[The Source of Calamity]] ([[Firefly]] 4/6)",
+      "[[Exotic Copper Ingot]] x7",
+      "[[Precision Mechanical Gear]] x2"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "La teleferica: [[Survivor's Courtyard]]",
+     "text": "Usa la teleferica/corda accanto al fiore per scendere in una nuova parte del villaggio. Delle marionette, guidate da una marionetta con spada e scudo, stanno sfondando una porta: eliminale ed esamina la porta, ti aprono da dentro. Campana [[Survivor's Courtyard]]. Il gruppo davanti al cancello comprende una [[Swordshield Puppet]] e un [[Mad Scholar]].",
+     "sid": "87",
+     "from": "Dal fiore [[The Source of Calamity]]",
+     "route": [
+      "Prosegui circa 30 metri fino al bordo della scogliera",
+      "Aggrappati alla corda che scende verso i tetti del villaggio",
+      "Atterri su un tetto di tegole: scendi dal bordo più lontano",
+      "Elimina il gruppo di sei marionette guidato da una marionetta con spada e scudo",
+      "Esamina il grande doppio cancello di legno: ti aprono da dentro",
+      "La campana è sotto l'albero secco"
+     ],
+     "see": "Un doppio cancello di legno con marionette che cercano di sfondarlo."
+    },
+    {
+     "k": "tale",
+     "title": "[[Pei Lang]] nel cortile",
+     "text": "Seduto su una balla di fieno c'è [[Pei Lang]], il letterato che piange: dagli la lettera della [[Songstress Puppet]]. Scappa spaventato: lo ritroverai più tardi.",
+     "sid": "88",
+     "from": "Dalla [[Bell]] [[Survivor's Courtyard]]",
+     "route": [
+      "Cerca l'uomo in viola seduto su una balla di fieno, in fondo a destra",
+      "Dagli la lettera della [[Songstress Puppet]]"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Il monaco: rispondi \"non credere\"",
+     "text": "In fondo al cortile, vicino all'albero secco, c'è lo [[Stately Monk]] del tempio [[Kuye]]. Quando ti chiede se credi nella Signora rispondi <b>Do not believe</b>. Poi dagli le [[Prayer Beads]] di [[Huijue]] (prese all'[[Outpost]]): ricevi le [[Agarwood Prayer Beads]] (-15% tempo di recupero dopo la guardia rotta) e [[Leave None Alive]] si completa. Se rispondi di credere diventa di pietra e perdi la ricompensa. Dietro di lui c'è uno scrigno con [[Remnant Dust]] e un [[Weapon Reforge Talisman]] (secondo Fextralife).",
+     "sid": "89",
+     "from": "Dalla [[Bell]] [[Survivor's Courtyard]]",
+     "route": [
+      "Vai in fondo al cortile, vicino all'albero secco",
+      "Parla con il monaco che medita",
+      "Alla domanda scegli <b>Do not believe</b>",
+      "Poi consegnagli le [[Prayer Beads]]",
+      "Dietro il monaco apri lo scrigno"
+     ],
+     "loot": [
+      "[[Agarwood Prayer Beads]]",
+      "[[Remnant Dust]] (scrigno dietro il monaco)",
+      "[[Weapon Reforge Talisman]] (scrigno dietro il monaco)"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "La casa a nord-est: [[Dahuang]]",
+     "text": "Esci dal cortile e guarda a nord-est: sali alla casa e parla con l'uomo dentro. Ti parla del suo cane e ti dà il [[Hunter's Dog Bell]]: si avvia [[Dahuang]].",
+     "sid": "90",
+     "from": "Dalla [[Bell]] [[Survivor's Courtyard]]",
+     "route": [
+      "Esci dal doppio cancello",
+      "Guarda a nord-est: una casa poco sopra il cortile, accanto all'ingresso",
+      "Sali ed entra: l'uomo è sdraiato sul letto"
+     ],
+     "loot": [
+      "[[Hunter's Dog Bell]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "La piattaforma: 3° [[Sha-Chi Amber Fragment]]",
+     "text": "Dalla casa di [[Dahuang]] usa le scale per saltare sulla piattaforma di legno rialzata: scrigno con il 3° [[Sha-Chi Amber Fragment]]. In questa zona opzionale ci sono anche l'ultimo [[Memory Flower]] dei [[Villagers of Lu]], materiali e il terzo tesoro di [[Zhang]], i [[White Jade Twins]]: li trovi nel passo successivo.",
+     "sid": "91",
+     "from": "Dalla casa di [[Dahuang]]",
+     "route": [
+      "Prima di entrare (o uscendo) guarda a sinistra",
+      "Dai gradini salta sulla piattaforma di legno rialzata",
+      "Apri lo scrigno viola sulla piattaforma"
+     ],
+     "loot": [
+      "[[Sha-Chi Amber Fragment]] (3/4)"
+     ]
+    },
+    {
+     "sid": "new",
+     "k": "loot",
+     "title": "Il tetto e lo scrigno sotto il cortile",
+     "text": "Secondo Fextralife, salendo sul tetto accanto al monaco del [[Survivor's Courtyard]] e scendendo col rampino al livello inferiore, a destra c'è uno scrigno con [[Twinned Metal]] e [[Polished Twinned Metal]], più un po' di [[Remnant Dust]]. Sempre secondo Fextralife, nelle case vicino al tetto dove atterri con la corda ci sono [[Incense Ash]] e [[Forged Metal]] (da verificare). Dal livello inferiore puoi scendere i gradini verso il fiore del passo successivo.",
+     "from": "Dalla [[Bell]] [[Survivor's Courtyard]]",
+     "route": [
+      "Vai dal monaco vicino all'albero secco",
+      "Sali sul tetto accanto a lui",
+      "Usa il rampino per scendere al livello inferiore",
+      "Lo scrigno è sulla destra"
+     ],
+     "loot": [
+      "[[Twinned Metal]]",
+      "[[Polished Twinned Metal]]",
+      "[[Remnant Dust]]",
+      "[[Incense Ash]] (da verificare)",
+      "[[Forged Metal]] (da verificare)"
+     ]
+    },
+    {
+     "sid": "new",
+     "k": "loot",
+     "title": "La fossa crollata: [[A Solitary Release]] e [[White Jade Twins]]",
+     "text": "Esci dal doppio cancello del [[Survivor's Courtyard]] (oppure arriva dal tetto del passo precedente) e scendi nella zona più bassa, dove una scala porta giù verso il [[Temple of Blue Fireflies]] (puoi calciarla giù: è una scorciatoia). Prima di scendere girati: su un banco da lavoro di legno accanto a una grande fossa aperta (una cantina crollata) c'è il [[Memory Flower]] [[A Solitary Release]], l'ultimo dei [[Villagers of Lu]]. Scendi nella fossa con la corda (circa 23 metri): sul fondo ti aspettano quattro [[Blackwater Crew Disciple]] armati di coltello. Su una piattaforma di assi c'è lo scrigno di giada con i [[White Jade Twins]], terzo tesoro di [[Zhang]] del villaggio. Attenzione al bordo senza protezione vicino alla corda: cadere nella fossa è mortale.",
+     "from": "Dalla [[Bell]] [[Survivor's Courtyard]]",
+     "route": [
+      "Esci dal doppio cancello e attraversa il cortile superiore",
+      "Dalla parte opposta scendi la rampa (o le scale a sinistra) fino in fondo",
+      "Nella zona bassa trovi la scala che scende al [[Temple of Blue Fireflies]]: calciala giù",
+      "Girati: il fiore è su un banco da lavoro accanto alla grande fossa",
+      "Aggrappati alla corda e scendi nella fossa",
+      "Elimina i quattro nemici e apri lo scrigno di giada sulla piattaforma di assi"
+     ],
+     "see": "Una grande fossa aperta, come una cantina crollata, con una corda che pende dentro.",
+     "loot": [
+      "[[Memory Flower]]: [[A Solitary Release]] ([[Villagers of Lu]] 3/4)",
+      "[[Remnant Dust]] (cadavere nella fossa)",
+      "[[White Jade Twins]] (tesoro di [[Zhang]] 3/3)"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Consegna i tesori del villaggio",
+     "text": "Con [[Wedding Candles]], [[Unveiled Statue]] e [[White Jade Twins]] torna da [[Quick Hand Zhang]] al suo nascondiglio del villaggio e consegnali: ricevi l'accessorio [[Fine Thread]] (secondo Game8). Anche PowerPyx conferma il [[Fine Thread]]; un giocatore segnala che a volte l'opzione per consegnarli non compare.",
+     "sid": "92",
+     "from": "Dalla [[Bell]] [[Zhang's Hideout (Village of Lu)]]",
+     "route": [
+      "Viaggia alla campana del nascondiglio",
+      "Parla con [[Quick Hand Zhang]] e consegna i tre tesori del villaggio"
+     ],
+     "loot": [
+      "[[Fine Thread]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Il corpo di [[Pei]]",
+     "text": "Torna al [[Temple of Blue Fireflies]]: accanto alla cantante ora c'è una marionetta, il corpo di [[Pei]] è sparito. Apri la mappa: il segnalino di [[A Puppet's Wooden Heart]] è all'estremo nord (viaggia a [[Engine Giant Remains]] e torna indietro: vicino al fuoco nella palude). Esamina il corpo di [[Pei Lang]]: [[Songstress Puppet's Letter]]. Torna al tempio: i due sono immobili insieme e sui loro corpi prendi l'accessorio [[A Puppet's Wooden Heart]] (+25% durata delle evocazioni).",
+     "sid": "93",
+     "from": "Dalla [[Bell]] [[Temple of Blue Fireflies]]",
+     "route": [
+      "Al tempio parla con la marionetta che ora sta accanto alla cantante",
+      "Viaggia alla [[Bell]] [[Engine Giant Remains]]",
+      "Scendi nelle risaie sotto la grande casa, verso la palude",
+      "Il corpo è accanto al falò: esaminalo",
+      "Torna al tempio e riparla con la cantante"
+     ],
+     "see": "Un falò acceso nella palude, poco sotto la grande casa.",
+     "loot": [
+      "[[Songstress Puppet's Letter]]",
+      "[[A Puppet's Wooden Heart]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "La nebbia dietro il tempio",
+     "text": "Con i sei fiori di [[Firefly]] esci dal retro del tempio azzurro: puoi dissolvere la barriera di nebbia. Avanza su sporgenze e discese fino alla campana [[Broken Puppet Pit Entrance]]. Una marionetta ti dice di saltare.",
+     "sid": "94",
+     "from": "Dalla [[Bell]] [[Temple of Blue Fireflies]]",
+     "route": [
+      "Attraversa il tempio ed esci dal retro: interagisci con la nebbia",
+      "Scendi nel canyon e tieni il lato destro delle piattaforme",
+      "Vicino alla cascata apri lo scrigno",
+      "Attraversa i ponti e scendi: la campana è accanto a una marionetta che pesca"
+     ],
+     "see": "Una marionetta seduta che pesca sul bordo di una fenditura.",
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Traversal Talisman]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Boss opzionale: [[Dusk, the Puppeteer]]",
+     "text": "Salta dall'impalcatura nella fenditura: scena e scontro con [[Dusk]]. È duro: consigliate armi tra 11 e 15, molti lo rimandano a dopo [[Pangzhen]] (le [[Fiend Saws]] di [[Mu Xiaokui]] lo stordiscono di continuo). Elimina in fretta le marionette che evoca. Blocca le sue artigliate e poi schiva l'attacco di fili imparabile che segue; se invece segue un attacco blu, paralo. Intorno al 40% di salute la vita gli torna piena e crea un doppio: concentrati su uno solo, quando uno muore l'altro perde molta salute.",
+     "sid": "95",
+     "from": "Dalla [[Bell]] [[Broken Puppet Pit Entrance]]",
+     "route": [
+      "Potenzia l'equipaggiamento alla campana",
+      "Dall'impalcatura accanto al pescatore salta nella fenditura"
+     ]
+    },
+    {
+     "k": "weapon",
+     "title": "Ricompense di [[Dusk]]",
+     "text": "Ottieni il [[Phantom Edge]] [[Puppeteer's Bell]] (tipo [[Summon]]) e la [[Illusory Pipa Head]], pezzo per riparare il liuto di [[Illusory Pipa]]. Dopo la scena raccogli il [[Tainted Crystal Shard]] in fondo e attiva [[Broken Puppet Pit Bottom]].",
+     "sid": "96",
+     "from": "Nell'arena di [[Dusk]]",
+     "route": [
+      "Le ricompense arrivano dopo lo scontro",
+      "Dopo la scena avanza in fondo: raccogli il cristallo",
+      "Attiva la campana poco più avanti"
+     ],
+     "loot": [
+      "[[Puppeteer's Bell]]",
+      "[[Illusory Pipa Head]]",
+      "[[Tainted Crystal Shard]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Entra nel pozzo",
+     "text": "Con i tre maestri morti, torna a [[Well of the Three Puppets]]: i fili sono spariti. Salta nel pozzo: appena atterri c'è il [[Memory Flower]] [[Live and Die Together]] (2° dei combattenti del [[Wulin]]).",
+     "sid": "97",
+     "from": "Dalla [[Bell]] [[Well of the Three Puppets]]",
+     "route": [
+      "Controlla che i fili sopra il pozzo siano spariti",
+      "Salta nel pozzo",
+      "Appena atterri il fiore è davanti a te, leggermente a destra"
+     ],
+     "loot": [
+      "[[Memory Flower]]: [[Live and Die Together]] ([[Wulin]] 2/2)"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Beneath the Well]]",
+     "text": "Poco avanti attiva [[Beneath the Well]].",
+     "sid": "98",
+     "from": "Dal fondo del pozzo",
+     "route": [
+      "Avanza di pochi passi: la campana è proprio davanti a te"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "5° nastro: [[Young Mistress]] completa",
+     "text": "Passa la porta: accanto al piccolo fuoco dopo il portale c'è l'ultimo nastro di [[Mu Xiaokui]]. Con tutti e cinque completi [[Young Mistress]]: la terza fase segreta del boss finale è sbloccata.",
+     "sid": "99",
+     "from": "Dalla [[Bell]] [[Beneath the Well]]",
+     "route": [
+      "Passa la porta davanti alla campana",
+      "Entri in un'area aperta con un ruscello e un ponticello",
+      "Il nastro è legato a un palo del ponte, vicino al piccolo fuoco"
+     ],
+     "loot": [
+      "5° nastro di [[Mu Xiaokui]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Yuzan, No. 3 Musician Puppet]]",
+     "text": "Oltre il ruscello. Attacca quasi solo da lontano con lo strumento: para i proiettili blu e bianchi (li rimandi contro di lei e le togli [[Sha-Chi]]) e schiva quelli rossi, quasi come in un gioco musicale. Da vicino è sfuggente e ti respinge: è più sicuro combattere a distanza finché la sua barra [[Sha-Chi]] è vuota, poi attaccare. Il [[Bastion]] para i proiettili; con armi da sanguinamento equipaggia il [[Livingwood Talisman]]. Ricorda: [[Thief's Manual]] già consegnato?",
+     "sid": "100",
+     "from": "Dalla [[Bell]] [[Beneath the Well]]",
+     "route": [
+      "Dal nastro attraversa il ruscello",
+      "Nella caverna oltre l'acqua parte lo scontro"
+     ]
+    },
+    {
+     "k": "weapon",
+     "title": "[[Phantom Edge]]: [[Heartrend Pipa]]",
+     "text": "Ricompensa: [[Heartrend Pipa]] (tipo [[Artifice]]): spara lame sonore blu (svuotano [[Sha-Chi]]) e rosse (danno che ignora le difese), entrambe imparabili.",
+     "sid": "101",
+     "from": "Nell'arena di [[Yuzan]]",
+     "route": [
+      "Lo ricevi in automatico alla fine dello scontro"
+     ],
+     "loot": [
+      "[[Heartrend Pipa]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Crane Bell]]: [[Puppet Testing Grounds]]",
+     "text": "Suona la [[Crane Bell]] [[Puppet Testing Grounds]]: ricordo di [[Zuo Shang]] e [[Mu Tianmiao]] sulla fondazione dell'[[Order]].",
+     "sid": "102",
+     "from": "Nell'arena di [[Yuzan]]",
+     "route": [
+      "Suona la campana a forma di gru che compare nell'arena"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il progetto della marionetta: [[Crimson Manor]]",
+     "text": "Sali i gradini accanto: tra le marionette rotte c'è [[Puppet's Mute Blueprint]], che aggiorna la missione viola [[Crimson Manor]]. Raccogli [[Blazing Darkfire Charcoal]] x2 e apri lo scrigno con [[Exotic Copper Ingot]] x8 e [[Precision Mechanical Gear]] x2.",
+     "sid": "103",
+     "from": "Dalla [[Crane Bell]] [[Puppet Testing Grounds]]",
+     "route": [
+      "Sali i gradini accanto alla campana",
+      "Tra le marionette rotte, sul tavolo, c'è il progetto",
+      "Raccogli il carbone e apri lo scrigno lì vicino"
+     ],
+     "loot": [
+      "[[Puppet's Mute Blueprint]]",
+      "[[Blazing Darkfire Charcoal]] x2",
+      "[[Exotic Copper Ingot]] x8",
+      "[[Precision Mechanical Gear]] x2"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "La bambina marionetta: [[Cui]]",
+     "text": "Nell'altra zona con i gradini, sotto la luce rossa vicino alla campana, parla con la bambina marionetta [[Cui]] seduta tra le candele: ti dà [[Cui's Red Ribbon]] e si avvia [[Cui]].",
+     "sid": "104",
+     "from": "Dalla [[Crane Bell]] [[Puppet Testing Grounds]]",
+     "route": [
+      "Vai verso il palco illuminato di rosso vicino all'ingresso dell'arena: senti la voce di una bambina",
+      "Sali gli altri gradini: la bambina marionetta è seduta nell'angolo tra le candele",
+      "Parlale"
+     ],
+     "loot": [
+      "[[Cui's Red Ribbon]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Il portale nella grotta: [[The Herald's Illusion]]",
+     "text": "Ignora per ora la porta e cerca un tunnel con qualcosa di luminoso in fondo: c'è il libro [[Soul Displacement Puppets]]. Attraversa il portale: si avvia la missione viola [[The Herald's Illusion]]. Dentro c'è una marionetta con tre occhi appesa: interagisci e torna indietro. È il primo dei tre portali che servono per aprire [[Crimson Manor]].",
+     "sid": "105",
+     "from": "Dalla [[Crane Bell]] [[Puppet Testing Grounds]]",
+     "route": [
+      "Ignora per ora la porta col volto di marionetta",
+      "Entra nell'area aperta a sinistra: un tunnel con una luce in fondo",
+      "Raccogli il libro vicino al portale",
+      "Attraversa il portale e interagisci con la marionetta a tre occhi al centro",
+      "Torna indietro alla campana"
+     ],
+     "see": "Una grande marionetta a tre occhi appesa al centro di una zona inquietante.",
+     "loot": [
+      "[[Soul Displacement Puppets]]"
+     ]
+    },
+    {
+     "k": "ponr",
+     "title": "Controllo prima dell'ascensore",
+     "text": "Prima di salire: hai i 5 nastri? Hai dato il [[Thief's Manual]] al [[Wounded Thief]]? Hai finito i [[Tale]] del villaggio che vuoi chiudere? Fai un salvataggio manuale. Dopo il boss dovrai raccogliere tutto sul molo prima di scendere.",
+     "sid": "106",
+     "from": "Dalla [[Crane Bell]] [[Puppet Testing Grounds]]",
+     "route": [
+      "Apri il menu e controlla nastri e [[Tale]]",
+      "Salva dal menu della campana prima di toccare la porta col volto"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "La porta con il volto: [[Lakeside]]",
+     "text": "Interagisci con la porta a forma di volto di marionetta davanti alla [[Crane Bell]] (porta sud): scende un ascensore. Usalo per salire alla campana [[Lakeside]].",
+     "sid": "107",
+     "from": "Dalla [[Crane Bell]] [[Puppet Testing Grounds]]",
+     "route": [
+      "Davanti alla campana tocca la porta rossa col volto di marionetta senza un occhio",
+      "Scende un ascensore lì accanto: salici",
+      "In cima attiva la campana prima di andare verso il campo"
+     ],
+     "see": "Un campo in riva al lago con un molo di legno e un albero storto."
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Mu Xiaokui, Young Mistress of the Order]]",
+     "text": "Togli il [[Livingwood Talisman]]: lei è umana. Utili [[Hunter's Insight]] e [[Counterstrike Bracers]]. Fase 1: duello di spada con poche sorprese; lancia proiettili e subito dopo attacca da vicino con lampi rossi o scuri (l'attacco blu è raro). Para e contrattacca con pochi colpi, tieni le combo lunghe per quando ha lo [[Sha-Chi]] vuoto.",
+     "sid": "108",
+     "from": "Dalla [[Bell]] [[Lakeside]]",
+     "route": [
+      "Togli il [[Livingwood Talisman]] e metti gli accessori consigliati",
+      "Avanza nel campo in riva al lago: parte lo scontro"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Fase 2: [[Mu Xiaokui, Queen of Iron and Jade]]",
+     "text": "Ripone la spada e combatte a mani nude, evocando i suoi due alleati per attacchi due contro uno. La mossa più pericolosa è la presa con lampo rosso, veloce e mescolata a caso nelle combo: schivala. Il [[Power Surge]] dell'[[Outlaw Warblade]] ti cura e interrompe quasi tutte le sue combo.",
+     "sid": "109",
+     "from": "Nel campo in riva al lago",
+     "route": [
+      "La seconda fase parte subito dopo la prima"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Fase 3 segreta: [[Jade Dancer]] e [[Iron Fiend]]",
+     "text": "Solo con i 5 nastri: [[Mu Xiaokui]] manda [[Jade Dancer]] e [[Iron Fiend]], le sue guardiane, e guarda da lontano. Attaccano insieme: tienile entrambe davanti a te e concentrati su una alla volta. [[Jade Dancer]] usa più attacchi blu, [[Iron Fiend]] più attacchi rossi e scuri, attacchi a distanza e una presa rossa. Le parate blu e le schivate rosse svuotano molto il loro [[Sha-Chi]]. Alla fine c'è una scena con tasti a schermo: se li sbagli puoi morire.",
+     "sid": "110",
+     "from": "Nel campo in riva al lago",
+     "route": [
+      "La terza fase parte con una scena, solo se hai i 5 nastri"
+     ]
+    },
+    {
+     "k": "weapon",
+     "title": "Ricompense di [[Mu Xiaokui]]",
+     "text": "Ricevi [[Puppet No. 44's Eye]] (oggetto di storia), il materiale [[Fist Fragment: Core]] e le lame doppie [[Fiend Saws]]: erodono la salute del bersaglio ([[Erosion]]) e con il [[Power Surge]] entri in [[Fiend Form]], con tutti gli attacchi imparabili per 10 secondi. Sono tra le armi più forti del gioco.",
+     "sid": "111",
+     "from": "Nel campo in riva al lago",
+     "route": [
+      "Le ricompense arrivano in automatico alla fine dello scontro"
+     ],
+     "loot": [
+      "[[Puppet No. 44's Eye]]",
+      "[[Fist Fragment: Core]]",
+      "[[Fiend Saws]]"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Sul molo: [[Wild Oriole Sword]]",
+     "text": "<b>Non andartene subito</b>. Vai in fondo al molo e raccogli la [[Wild Oriole Sword]] (una mano: consuma [[Sha-Chi]] per lanciare onde di lama a distanza). Vicino all'albero a sinistra del molo apri lo scrigno con il 4° [[Sha-Chi Amber Fragment]] (completi uno [[Sha-Chi Amber]]) e prendi il libro [[Engine Boats and Docks]].",
+     "sid": "112",
+     "from": "Dal campo di [[Mu Xiaokui]] ([[Bell]] [[Lakeside]])",
+     "route": [
+      "Vai in fondo al molo: la spada è a terra sul bordo",
+      "Torna indietro: a sinistra del molo c'è un albero storto",
+      "Sotto l'albero apri lo scrigno viola e prendi il libro"
+     ],
+     "loot": [
+      "[[Wild Oriole Sword]]",
+      "[[Sha-Chi Amber Fragment]] (4/4)",
+      "[[Engine Boats and Docks]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "La porta della marionetta n. 44",
+     "text": "Riprendi l'ascensore e scendi al tunnel: scena. Ora con [[Puppet No. 44's Eye]] puoi aprire la porta con il volto di marionetta, <b>ma non attraversarla ancora</b>.",
+     "sid": "113",
+     "from": "Dalla [[Bell]] [[Lakeside]]",
+     "route": [
+      "Riprendi l'ascensore e scendi al tunnel",
+      "Dopo la scena usa l'occhio sulla porta col volto (a destra) e aprila",
+      "Non attraversarla ancora"
+     ]
+    },
+    {
+     "k": "miss",
+     "title": "Avvisa [[Lan Shaodi]] e [[Old Man Gen]]",
+     "text": "I segnalini di [[Lan Shaodi]] e [[Old Man Gen]] si sono spostati nella parte est del villaggio. Parla con entrambi per dire che la via per [[Pangzhen]] è libera: avanzano [[Young Master Lan]] e [[The Journey Home]]. Con [[Old Man Gen]] scegli di accettare subito la sua richiesta: ricevi la [[Old Man Gen's Brass Key]] (servirà a [[Pangzhen]]).",
+     "sid": "114",
+     "from": "Dalle [[Bell]] [[Young Master Lan's Hideout]] e [[Old Man Gen's Hideout]]",
+     "route": [
+      "Apri la mappa: i segnalini di [[Lan Shaodi]] e [[Old Man Gen]] sono a est",
+      "Viaggia alla campana più vicina a ogni segnalino e parla con entrambi",
+      "Con [[Old Man Gen]] scegli <b>Immediately agree to Old Man Gen's request</b>"
+     ],
+     "loot": [
+      "[[Old Man Gen's Brass Key]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Il tunnel dei contrabbandieri",
+     "text": "Torna al tunnel e attraversa la porta della marionetta. Ai bivi gira due volte a destra: in una sala c'è una marionetta con spada e scudo. Uccidila per tagliare i fili che bloccano il passaggio più avanti.",
+     "sid": "115",
+     "from": "Dalla [[Crane Bell]] [[Puppet Testing Grounds]]",
+     "route": [
+      "Attraversa la porta col volto di marionetta",
+      "Prendi la passerella di assi dietro lo steccato di legno",
+      "A metà passerella entra nel passaggio illuminato da candele, con fili rossi sopra (la via di destra)",
+      "La via di sinistra è bloccata da fili rossi e da una marionetta tagliata",
+      "Nella lunga sala elimina la marionetta con spada e scudo"
+     ],
+     "see": "Una lunga sala con stendardi rossi e rastrelliere piene di pezzi di marionette."
+    },
+    {
+     "k": "loot",
+     "title": "La sala dei documenti",
+     "text": "Nella sala trovi [[Polished Twinned Metal]] x2, il 4° [[Blackstone Fragment]], [[Polished Broadplate Metal]] x2, [[Remnant Dust]], un [[Refined Indigo Crystal]] e, salendo i gradini a sinistra dell'ingresso, la [[Tunnel Cage Key]]. Nella stanza a destra ci sono sette documenti: [[(Puppet Base Ledger) Expansion]], [[Unfinished \"Scripture of the Lady\"]], [[Secret Report on Dusk]], [[Thread-Binding Sect Member's Letter]], [[The Sevenfold Medicinal Journal]], [[Letter from the High Elder]] e [[Letter to the High Elder]], più uno scrigno di materiali.",
+     "sid": "116",
+     "from": "Dalla sala degli stendardi rossi",
+     "route": [
+      "In fondo alla sala, sull'altare coperto di stoffa rossa con un bagliore viola, c'è il frammento",
+      "Sali i gradini a sinistra dell'ingresso: la chiave è su un tavolo",
+      "Entra nella stanza a destra (le bambole appese ai fili) e nell'ufficio rialzato: sette documenti",
+      "Oltre i documenti apri lo scrigno"
+     ],
+     "loot": [
+      "[[Polished Twinned Metal]] x2",
+      "[[Blackstone Fragment]] (4/4)",
+      "[[Polished Broadplate Metal]] x2",
+      "[[Remnant Dust]] x2048",
+      "[[Refined Indigo Crystal]]",
+      "[[Tunnel Cage Key]]",
+      "[[(Puppet Base Ledger) Expansion]]",
+      "[[Unfinished \"Scripture of the Lady\"]]",
+      "[[Secret Report on Dusk]]",
+      "[[Thread-Binding Sect Member's Letter]]",
+      "[[The Sevenfold Medicinal Journal]]",
+      "[[Letter from the High Elder]]",
+      "[[Letter to the High Elder]]",
+      "materiali (scrigno dopo i documenti)"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Le celle: [[Village of Lu Cellar Key]]",
+     "text": "Torna indietro e prendi la strada a sinistra. Elimina alcune marionette e, al bivio successivo, guarda a destra: c'è una cella chiusa. Aprila con la [[Tunnel Cage Key]]: il ladro prigioniero ti dà la [[Village of Lu Cellar Key]]. Nella cella in fondo alla stanza c'è una marionetta che sorveglia [[Camphor Timber]] x2 e uno scrigno con [[Solvent]] x12 e [[Polished Twinned Metal]] x2.",
+     "sid": "117",
+     "from": "Dalla sala degli stendardi rossi",
+     "route": [
+      "Torna allo steccato di legno e prendi il passaggio della miniera (a sinistra)",
+      "Elimina alcune marionette",
+      "Al bivio successivo, vicino alle scale, guarda a destra: una cella chiusa",
+      "Aprila con la [[Tunnel Cage Key]] e parla con il ladro",
+      "Apri anche la cella in fondo alla stanza: marionetta e scrigno"
+     ],
+     "loot": [
+      "[[Village of Lu Cellar Key]]",
+      "[[Camphor Timber]] x2",
+      "[[Solvent]] x12",
+      "[[Polished Twinned Metal]] x2"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il piano di sopra",
+     "text": "Sali le scale al secondo piano: [[Illusory Incense Ash]] x2 e due documenti, [[Puppet Base Construction Notes]] e [[(Puppet Base Ledger) First Experimental Base]].",
+     "sid": "118",
+     "from": "Dalle celle del tunnel",
+     "route": [
+      "Sali le scale al piano di sopra",
+      "Raccogli i materiali e i due documenti nella stanza"
+     ],
+     "loot": [
+      "[[Illusory Incense Ash]] x2",
+      "[[Puppet Base Construction Notes]]",
+      "[[(Puppet Base Ledger) First Experimental Base]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "La cantina dello zio [[Lu]]: [[Remnant Spark Cage]]",
+     "text": "Non usare ancora l'ascensore. Viaggia a [[Smuggler's Treasure Cellar]] (estremo nord del villaggio), scendi e apri la porta con la [[Village of Lu Cellar Key]]. Una marionetta con spada e scudo sorveglia lo scrigno dorato con [[Remnant Spark Cage]]. Ci sono anche un [[Traversal Talisman]], un [[Phantom Reforge Talisman]], [[Solvent]] x12, [[Remnant Dust]] e [[Incense Ash]] x9. Il villaggio ora è completo.",
+     "sid": "119",
+     "from": "Dalla [[Bell]] [[Smuggler's Treasure Cellar]]",
+     "route": [
+      "Non prendere ancora l'ascensore: viaggia alla campana all'estremo nord del villaggio",
+      "Scendi la scala a pioli accanto alla campana fino alla porta chiusa, appena a nord",
+      "Aprila con la [[Village of Lu Cellar Key]]",
+      "Elimina la marionetta con spada e scudo e apri lo scrigno dorato",
+      "Raccogli gli altri oggetti della cantina"
+     ],
+     "loot": [
+      "[[Remnant Spark Cage]]",
+      "[[Traversal Talisman]]",
+      "[[Phantom Reforge Talisman]]",
+      "[[Solvent]] x12",
+      "[[Remnant Dust]] x2107",
+      "[[Incense Ash]] x9"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "L'ascensore e la scorciatoia",
+     "text": "Torna nel tunnel e usa l'ascensore. Nella sala successiva vai prima a sinistra: uno scrigno e una scorciatoia verso lo stagno dove hai battuto [[Bi Hai]].",
+     "sid": "120",
+     "from": "Dalla [[Crane Bell]] [[Puppet Testing Grounds]]",
+     "route": [
+      "Riattraversa la porta col volto e torna alle celle",
+      "Sali le scale e prendi l'ascensore",
+      "Nella sala successiva vai prima a sinistra: scrigno e porta-scorciatoia verso lo stagno di [[Bi Hai]]"
+     ],
+     "loot": [
+      "materiali (scrigno a sinistra)"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "[[Bell]]: [[Hidden Passage to Pangzhen]]",
+     "text": "Torna indietro e attraversa la passerella verso nord-est: campana [[Hidden Passage to Pangzhen]]. La porta al livello più basso della grotta è una scorciatoia.",
+     "sid": "121",
+     "from": "Dalla sala dopo l'ascensore",
+     "route": [
+      "Torna indietro e attraversa la passerella di legno verso nord-est",
+      "La campana è una croce di legno con drappo rosso, su una pedana con bracieri"
+     ],
+     "see": "Candele a forma di teschio alla base della croce."
+    },
+    {
+     "k": "ponr",
+     "title": "Verso [[Pangzhen]]",
+     "text": "Sali i gradini e apri la porta davanti alla campana: ricordo di tre anni fa tra lo zio [[Zhong]] e [[Zuo Shang]], poi [[Zuo Shang]] che entra a [[Pangzhen]] un giorno prima di te. Il capitolo [[Heartless Remnants]] finisce e inizia [[Town of Death]]. Puoi tornare al villaggio con le campane, ma la riva di [[Mu Xiaokui]] potrebbe non essere più raggiungibile.",
+     "sid": "122",
+     "from": "Dalla [[Bell]] [[Hidden Passage to Pangzhen]]",
+     "route": [
+      "Sali le rampe di assi dietro la pedana della campana",
+      "Arrivi a una baracca di legno: avvicinati bene alla porta sbarrata",
+      "Aprila: parte il ricordo, poi sei a [[Pangzhen]]"
+     ]
+    }
+   ],
+   "gearNow": {
+    "use": "Contro le marionette usa armi senza effetti di sangue, oppure tieni [[Jagged Steel]] o [[Outlaw Warblade]] con il [[Livingwood Talisman]]. Contro gli umani ([[Bi Yuan]], [[Mu Xiaokui]]) toglilo e torna al sanguinamento e al furto di vita. [[Dread Axe]] o [[Iron Gauntlets]] + [[Shieldbreaker Talisman]] per [[Zhuo Bi]] e [[Bi Hai]]; [[Bastion]] per i proiettili di [[Bi Yuan]] e [[Yuzan]]. Per [[Mu Xiaokui]]: [[Outlaw Warblade]] (cura col [[Power Surge]]), [[Hunter's Insight]], [[Counterstrike Bracers]]. Dopo il capitolo prova le [[Fiend Saws]]: sono fortissime.",
+    "upgrade": "Qui trovi i materiali per superare il livello 10: [[Polished Forged Metal]], [[Polished Twinned Metal]], [[Polished Broadplate Metal]], [[Concentrated Solvent]] per le armi; [[Otherworldly Copper]], [[Blazing Darkfire Charcoal]], [[Precision Mechanical Gear]], [[Camphor Timber]], [[Illusory Incense Ash]] per i [[Phantom Edge]]. Attenzione: oltre il livello 10 per recuperare i materiali di un'arma serve un [[Reforge Talisman]], quindi scegli bene su cosa investire (le due armi principali e la [[Dread Axe]]). Lucida con [[Jewel]] gli accessori che usi sempre ([[Reflex Device]], [[Medicine Case]], [[Jewel's Knot]]) e non disperdere [[Tainted Crystal Shard]] e [[Refined Indigo Crystal]]. Potenzia le [[Kuye Temple Prayer Beads]] se ti piacciono le evocazioni.",
+    "skills": "Usa [[Blackstone]] e [[Sha-Chi Amber]] completati (qui ne chiudi uno per tipo) e l'eventuale [[The Banyan's Heart]] comprato da [[Zhang]]. I tanti [[Memory Flower]] del villaggio alzano la salute: completali tutti."
+   },
+   "beforeLeave": [
+    "5 nastri di [[Mu Xiaokui]] presi prima dell'ascensore; [[Wild Oriole Sword]] e scrigno dell'albero sul molo raccolti.",
+    "[[Leave None Alive]]: [[Thief's Manual]] al [[Wounded Thief]] ([[Arrowward]]) e [[Prayer Beads]] allo [[Stately Monk]] rispondendo \"non credere\" ([[Agarwood Prayer Beads]]).",
+    "[[Lan Shaodi]] e [[Old Man Gen]] avvisati dopo [[Mu Xiaokui]]; presa la [[Old Man Gen's Brass Key]].",
+    "[[Secrets at the Heart of the Lake]]: 6 fiori di [[Firefly]], [[Acolyte Yanru]] sconfitta ([[Yanru's Blazing Mask]]); facoltativo ma utile [[Dusk, the Puppeteer]] ([[Illusory Pipa Head]], [[Puppeteer's Bell]]).",
+    "[[A Puppet's Wooden Heart]], [[A Dream of Motherhood]], [[Dahuang]] avviato ([[Hunter's Dog Bell]]), [[Cui]] avviato ([[Cui's Red Ribbon]]).",
+    "Tesori di [[Zhang]] del villaggio: [[Wedding Candles]], [[Unveiled Statue]], [[White Jade Twins]] consegnati.",
+    "Portale della marionetta a tre occhi visitato ([[The Herald's Illusion]], 1 di 3 per [[Crimson Manor]]).",
+    "Deviazioni fatte: [[Brass Chest Guard]] e [[Newfound Power]] nella [[Crimson Forest]] (con il [[Bastion]]), [[Lakeside Arch Bridge]], [[The Lady's Cave]] con [[Shenji's Ring]] e [[Strategist Xu Feng's Secret Letter]], [[Seal of Dugu]].",
+    "Cantina dello zio [[Lu]] aperta: [[Remnant Spark Cage]].",
+    "4 [[Blackstone Fragment]] e 4 [[Sha-Chi Amber Fragment]] del villaggio; tutti i [[Memory Flower]] (maestri del [[Mandate]] 3, combattenti del [[Wulin]] 2, [[Villagers of Lu]] 4, [[Firefly]] 6, più quello del cancello del [[Mandate Encampment]]).",
+    "Accessori e medicine: [[Jewel's Knot]], [[Mother's Talisman]], [[Livingwood Talisman]], [[A Puppet's Wooden Heart]], [[Spirit-Returning Broth]], [[Forbidden Concoction]].",
+    "[[Triple Threat]] ([[Aberrant Three-Faced Puppet]]) si può affrontare appena arrivi a [[Pangzhen]]: tornare a [[The Lady's Rift]] quando le armi sono intorno al livello 10-15.",
+    "Documenti delle deviazioni: [[Bai Chilian's Notes]] (alla [[Place of Awakening]]), [[Missing Child]] e [[Village Advisory Notice]] (bacheca oltre il ponte dell'[[Outpost]]), [[Injury Records of Mandate Disciples]] (sotto l'impalcatura della [[The Lady's Cave]]).",
+    "Scorciatoie aperte: porta nord del pozzo (dal campo dello spaventapasseri), porta bloccata del cortile dei ladri sotto la [[Smuggler's Treasure Cellar]], scala dal [[Survivor's Courtyard]] al [[Temple of Blue Fireflies]], porta dalla sala dopo l'ascensore allo stagno di [[Bi Hai]].",
+    "Da fare più avanti (ritorno): con la [[Flaming Mane]] brucia i rovi sulla scala della [[Black Serpent House]] ([[Black Serpent Fang]], [[Loong Emblem (Yang)]], [[Reinforced Bowstring]], [[Serpent Venom Sac: Black]]; lì vicino ci sono anche due documenti della setta, da verificare); con il [[Bashpole]] rompi la crepa nel terreno a destra della [[Young Master Lan's Hideout]] ([[Border Banner]]); con il [[Tiger Cannon]] fai saltare il muro scendendo a destra dalla [[Hidden Passage to Pangzhen]] ([[Border Poems]]); con la [[Mandate Encampment Outer Gate Key]] apri il cancello del [[Mandate Encampment]]."
+   ],
+   "end": [
+    "Sconfitti [[Zhuo Bi, the Gatekeeper]], [[Master Bi Yuan of the Tianxuan Sect]], [[Master Bi Hai of Kuye Temple]], [[Yuzan, No. 3 Musician Puppet]] e [[Mu Xiaokui]] (3 fasi); opzionali [[Acolyte Yanru]] e [[Dusk, the Puppeteer]].",
+    "Campane del villaggio: [[Crossroads]], [[Mandate Encampment Outer Gate]], [[Old Man Gen's Hideout]], [[Young Master Lan's Hideout]], [[Well of the Three Puppets]], [[Temple of Blue Fireflies]], [[Covered Bridge]], [[Zhang's Hideout (Village of Lu)]], [[Black Serpent House]], [[Statue Grounds Entrance]], [[The Lady Grounds]], [[Smuggler's Treasure Cellar]], [[Smuggler's Tunnel Entrance]], [[Terraces]], [[Engine Giant Remains]], [[Survivor's Courtyard]], [[Broken Puppet Pit Entrance]], [[Broken Puppet Pit Bottom]], [[Beneath the Well]], [[Puppet Testing Grounds]], [[Lakeside]], [[Hidden Passage to Pangzhen]].",
+    "Arrivo a [[Pangzhen]]: inizia [[Town of Death]] (parte 2 della guida).",
+    "Conta come campana del villaggio anche la [[Place of Awakening]], dove inizia il capitolo."
+   ],
+   "notes": [
+    "Livingwood Talisman (passi 71-72): IGN lo mette nella prima casa del cortile basso; Vandal, PowerPyx, Maxroll e Fextralife lo mettono nel magazzino del cortiletto inferiore, mentre la prima casa ha uno scrigno di materiali. Testo corretto secondo la maggioranza.",
+    "Passo 76 diviso: il fiore dei Villagers of Lu del fiume ([[Is That My Son?]]) non è nello scrigno del Blackstone ma in fondo al fiume, sotto il ponte di legno, su una pietra davanti alla cascata (nuovo passo).",
+    "Passo 91 diviso: posizione dei [[White Jade Twins]] ora confermata (fossa crollata accanto al banco da lavoro del fiore [[A Solitary Release]], sotto il cortile; IGN, Maxroll, Game8, allthings.how, Fextralife). Aggiunto anche un passo con lo scrigno del tetto (solo Fextralife, da verificare).",
+    "Nomi dei petali aggiunti: [[Heart of the Lake]], [[The Source of Calamity]] (Firefly), [[Is That My Son?]], [[A Solitary Release]], [[That Is Not My Father!]] (Villagers of Lu), [[Parting Ways]] (Transcension Defyers). Il primo fiore dei villagers è scritto «Lovers' Reunion» da wikily e Fextralife; qui resta [[Lover's Reunion]] come nel glossario (da verificare).",
+    "Passo 15: i cristalli sul bordo della fossa sono probabilmente gli stessi del passo 12 (IGN dal ponte, Vandal dalla fossa): segnato come da verificare.",
+    "Scrigno della capanna nel campo di mais (passo 10): IGN dice Polished Forged Metal x2 e Concentrated Solvent x8, Fextralife dice Solvent x12 e Polished Forged Metal x2. Lasciati i dati IGN.",
+    "Maxroll chiama il Phantom Edge di Dusk «Abyssal Bell»: è il nome della sua abilità; l'oggetto è [[Puppeteer's Bell]].",
+    "Numerazione dei nastri: IGN chiama «quinto» quello della [[The Lady Grounds]] e PowerPyx ne conta 4 oltre il primo; la guida segue Vandal (4° alla [[The Lady Grounds]], 5° sotto il pozzo)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2176 @@
+{
+ "chapters": [
+  {
+   "id": "c4c",
+   "num": "Capitolo 4 · Missione 3 (punto di non ritorno)",
+   "en": "[[The Four Serpent Houses]]",
+   "region": "[[Pangzhen]] · [[Green Serpent House]]",
+   "summary": "Con [[Red Serpent Tongue]], [[Black Serpent Fang]] e [[White Serpent Eye]] apri il passaggio segreto della [[Green Serpent House]] verso la [[Mirage Estate]]. È il primo grande taglio del gioco: oltre il ponte la [[Crimson Forest]] cambia per sempre e alcune missioni si chiudono. Fai qui il controllo finale.",
+   "warn": [
+    "<b>Punto di non ritorno parziale.</b> Attraversando il ponte verso la [[Mirage Estate]] la [[Crimson Forest]] diventa invernale: 9 campane si disattivano (tra cui il [[Lóng Pillar]] di [[Mirrorwood]] e il [[Human-Faced Banyan]]) e [[Whence the Weeping]] non si può più completare.",
+    "Secondo Vandal, oltre questo punto falliscono tutti i racconti ancora attivi tranne [[Cui]], [[A Severed Mindseal]], [[Triple Threat]], [[Quick Hand's Request]] e [[The Wily Hare's Three Dens]].",
+    "Fai un <b>salvataggio manuale</b> prima di inserire i pezzi di serpente."
+   ],
+   "steps": [
+    {
+     "k": "note",
+     "title": "Controllo della scheda Storia",
+     "sid": "0",
+     "from": "Da qualsiasi [[Bell]], prima di partire per [[Pangzhen]]",
+     "route": [
+      "Apri il menu Missioni e scegli la scheda Storia",
+      "Controlla una per una le missioni dell'elenco qui sotto",
+      "Se ne manca una, completala prima di inserire i pezzi"
+     ],
+     "see": "Nella scheda Storia resta aperta solo [[Bloodline Awakening]].",
+     "text": "Apri Missioni › Storia. Devono essere completate: [[Deep in the Valley]], [[Illusion of Inanis]], [[Sha-Chi Powered Boat]], [[Allure of Vanity]], [[Illusory Pipa]], [[Pillars of Kunlun]], [[Whence the Weeping]], [[The Herald's Illusion]], [[Crimson Manor]], [[Secrets at the Heart of the Lake]]. Solo [[Bloodline Awakening]] può restare aperta (il quinto pilastro è nella [[Mirage Estate]])."
+    },
+    {
+     "k": "miss",
+     "title": "Ultimo giro nella [[Crimson Forest]]",
+     "sid": "1",
+     "from": "Dalla [[Bell]] [[Mirrorwood Entrance]] ([[Crimson Forest]])",
+     "route": [
+      "Apri l'Archivio e controlla i fiori della memoria della [[Crimson Forest]]",
+      "Petalo 1 di [[Inanis' Memory Flower]]: nella grotta a est di [[Mirrorwood Entrance]], all'incrocio",
+      "Petalo 2: accanto alla tomba vicino alla campana [[Burial Grounds]]",
+      "Petalo 3: sotto una luce nella foresta nebbiosa",
+      "Petalo 4: fuori dall'uscita della grotta nord, oltre [[Parting Mists]]",
+      "Petalo 5: accanto alla campana [[Mirrorwood Depths]]",
+      "Petalo 6: sul sentiero centrale, tra il primo gruppo di specchi",
+      "[[Stone Hand Iron Fever's Memory Flower]]: uno accanto alla campana, uno sul crinale a nord dell'arena"
+     ],
+     "see": "Petali di [[Inanis' Memory Flower]] 6 su 6 e di [[Stone Hand Iron Fever's Memory Flower]] 2 su 2.",
+     "text": "Dopo il ponte la foresta cambia. Prima controlla di avere: tutti e 6 i petali di [[Inanis' Memory Flower]], i 2 petali di [[Stone Hand Iron Fever's Memory Flower]], il [[Lóng Pillar]] di [[Mirrorwood]] vinto e il Banyan della foresta fatto."
+    },
+    {
+     "k": "miss",
+     "title": "Racconti ancora aperti",
+     "sid": "2",
+     "from": "Da qualsiasi [[Bell]]",
+     "route": [
+      "Apri il menu Missioni e scegli la scheda dei racconti",
+      "Segna i racconti attivi che non sono nell'elenco dei cinque sicuri",
+      "Chiudili o falli avanzare adesso"
+     ],
+     "text": "Chiudi ora ogni racconto attivo che non sia [[Cui]], [[A Severed Mindseal]], [[Triple Threat]], [[Quick Hand's Request]] o [[The Wily Hare's Three Dens]]. Vandal segnala un problema con [[Daughter of the Dark Sect]]: se è ancora aperto, fallo avanzare prima di proseguire (da verificare cosa serve esattamente)."
+    },
+    {
+     "k": "note",
+     "title": "Opzionale ma consigliato",
+     "sid": "3",
+     "from": "Da qualsiasi [[Bell]]",
+     "route": [
+      "Se vuoi, batti ora i due boss facoltativi",
+      "Consegna a [[Quick Hand Zhang]] i tesori che hai già"
+     ],
+     "text": "Molte guide consigliano anche di aver battuto [[Zhu Yuan, the Searing Blade]] e [[Bi Feng, Giant Saber Commander]] e di aver fatto le richieste di [[Quick Hand Zhang]]. Secondo i dati del gioco (Metabot) non influiscono sul finale, ma farle ora non costa nulla."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Green Serpent House]]",
+     "sid": "4",
+     "from": "Da qualsiasi [[Bell]] (viaggio rapido)",
+     "route": [
+      "Dal menu della campana scegli il viaggio verso la mappa di [[Pangzhen]]",
+      "Seleziona la campana [[Green Serpent House]], nei vicoli posteriori",
+      "Suonala e <b>fai subito un salvataggio manuale</b>",
+      "Entra nell'edificio accanto alla campana: c'è il bancone dell'apprendista ([[Xie Xiaorong]])"
+     ],
+     "see": "La porta del serpente è dentro la casa, accanto al bancone, a circa 30 metri dalla campana.",
+     "text": "Viaggia alla campana [[Green Serpent House]] nei vicoli di [[Pangzhen]] ed entra nella casa."
+    },
+    {
+     "k": "main",
+     "title": "Inserisci i tre pezzi",
+     "sid": "5",
+     "from": "Dalla [[Bell]] [[Green Serpent House]]",
+     "route": [
+      "Entra nella casa e passa accanto al bancone",
+      "Raggiungi la sala dell'altare verde, a circa 30 metri",
+      "Fermati sul tappeto davanti alla porta dipinta",
+      "Guarda la testa di serpente di bronzo: interagisci",
+      "Scegli i tre inserimenti uno dopo l'altro"
+     ],
+     "see": "Dopo il primo pezzo la lingua del serpente scatta fuori dalla testa di bronzo.",
+     "text": "Nella sala dell'altare verde, sul tappeto davanti alla porta dipinta con la testa di serpente di bronzo, interagisci e scegli: «Insert the Serpent Tongue», «Insert the Serpent Fang», «Insert the Serpent Eye» (ordine libero). Game8 segnala nella casa anche [[Serpent Gall: Green]] e [[Serpent's Memory]] (materiali): se non li hai, guardati intorno prima di andare avanti (da verificare)."
+    },
+    {
+     "k": "main",
+     "title": "Fine di [[The Heart's Trail]]",
+     "sid": "6",
+     "from": "Dalla porta del serpente, dopo il terzo pezzo",
+     "route": [
+      "Guarda la porta che si apre su una scala illuminata di rosso",
+      "Aspetta la schermata di fine capitolo"
+     ],
+     "see": "Schermata THE HEART'S TRAIL · fine capitolo e trofeo [[A World Gone Hollow]].",
+     "text": "Con il terzo pezzo la porta si apre su una scala illuminata di rosso. Compare THE HEART'S TRAIL · fine capitolo e il trofeo [[A World Gone Hollow]]."
+    },
+    {
+     "k": "ponr",
+     "title": "Il ponte verso la [[Mirage Estate]]",
+     "sid": "7",
+     "from": "Dalla porta del serpente aperta",
+     "route": [
+      "Sali la scala illuminata di rosso: non ci sono nemici",
+      "In cima arrivi a un piazzale davanti a un cancello rosso",
+      "Il cancello è coperto di fili rossi e ha una lunga scala dietro",
+      "Qui la voce di [[Inanis]] ti avverte e ti fa scegliere",
+      "Se hai ancora dubbi scegli «There's still unfinished business. Return later.»"
+     ],
+     "see": "Cancello rosso coperto di fili rossi, con una lunga scala dietro.",
+     "text": "La scala porta a un cortile con un cancello rosso coperto di fili, a circa 120 metri dalla campana. Se [[Secrets at the Heart of the Lake]] non è finito, la voce di [[Inanis]] ti avverte: «To proceed rashly... may only invite disaster». Scegli «There's still unfinished business. Return later.» per tornare indietro senza conseguenze, oppure «No turning back now. Forward it is!» per andare avanti. Se il lago è completo, nessun avviso: attraversi direttamente."
+    },
+    {
+     "k": "main",
+     "title": "Inizia [[The Way Forward]]",
+     "sid": "8",
+     "from": "Dal cancello rosso con i fili rossi",
+     "route": [
+      "Attraversa il cancello rosso e sali la lunga scala dietro di esso",
+      "Compare il riquadro della missione e parte la scena «One Day Before»"
+     ],
+     "see": "Nel registro compare [[The Way Forward]] con l'obiettivo «Enter the Mirage Estate».",
+     "text": "Oltre il ponte parte la missione principale [[The Way Forward]] con l'obiettivo «Enter the Mirage Estate»."
+    }
+   ],
+   "end": [
+    "Tutte le missioni viola completate tranne [[Bloodline Awakening]].",
+    "Petali di [[Inanis' Memory Flower]] e [[Stone Hand Iron Fever's Memory Flower]] presi; [[Lóng Pillar]] di [[Mirrorwood]] vinto.",
+    "Salvataggio manuale fatto prima del ponte."
+   ],
+   "gearNow": {
+    "use": "Porta l'equipaggiamento migliore: nella [[Mirage Estate]] i nemici sono di livello 22-24 e compaiono marionette elettriche molto rapide. [[Thunderward]] può essere utile contro di loro (consiglio generale).",
+    "upgrade": "Spendi ora [[Remnant Dust]] e materiali accumulati: nella [[Mirage Estate]] avrai comunque accesso alle campane, ma conviene arrivare forti.",
+    "skills": "Usa tutti i frammenti e i [[The Banyan's Heart]] rimasti."
+   },
+   "beforeLeave": [
+    "Salvataggio manuale.",
+    "Scheda Storia: solo [[Bloodline Awakening]] aperta.",
+    "Petali e attività della [[Crimson Forest]] finiti (la foresta cambia).",
+    "Racconti attivi chiusi, salvo [[Cui]], [[A Severed Mindseal]], [[Triple Threat]], [[Quick Hand's Request]], [[The Wily Hare's Three Dens]].",
+    "<b>Dove si decide</b>: il punto di non ritorno è la scelta «No turning back now. Forward it is!» davanti al cancello rosso, dopo la scala. Inserire i pezzi e salire la scala non blocca ancora nulla.",
+    "<b>Salva a mano alla campana [[Green Serpent House]] prima di inserire il terzo pezzo</b>: è il salvataggio da ricaricare se dimentichi qualcosa nella [[Crimson Forest]].",
+    "Se non sei sicuro, scegli «There's still unfinished business. Return later.»: torni indietro senza perdere nulla e puoi ripresentarti quando vuoi.",
+    "Dopo il ponte puoi ancora viaggiare con le campane nelle altre regioni, ma la [[Crimson Forest]] diventa innevata: alcune campane vanno risuonate e [[Whence the Weeping]] non si chiude più."
+   ],
+   "notes": [
+    "Percorso dalla campana alla porta: allthings.how (porta a circa 30 metri dalla campana, sala dell'altare verde, scala illuminata di rosso, cancello con fili rossi senza nemici).",
+    "Posizioni dei petali di [[Inanis' Memory Flower]] e di [[Stone Hand Iron Fever's Memory Flower]] da phantombladezero-wiki.info e IGN, aggiunte come promemoria nel passo sid 1.",
+    "Game8 dice che nella casa si raccolgono anche [[Serpent Gall: Green]] e [[Serpent's Memory]]: non è chiaro se prima o dopo la porta, per questo sono citati nel testo ma non nel bottino (da verificare)."
+   ]
+  },
+  {
+   "id": "c8",
+   "num": "Capitolo 8",
+   "en": "[[The Way Forward]]",
+   "region": "[[Mirage Estate]] (parte alta di [[Pangzhen]])",
+   "summary": "La villa del [[The Herald]] è un labirinto di cortili, pagode, un teatro d'ombre e laboratori. Cerchi il [[Perfect Vessel]] dove si trova il [[Radiant Heart]], affronti [[Lei Dang]] e ottieni [[Tiger Cannon]], l'ultimo strumento per esplorare. Qui c'è anche il quinto e ultimo [[Lóng Pillar]].",
+   "warn": [
+    "Il quinto [[Lóng Pillar]] ([[Mirage Estate Lóng Pillar]]) chiude [[Bloodline Awakening]]: è la seconda condizione del finale [[Final Battle]]. Non saltarlo.",
+    "[[Triple Threat]]: [[Yucong, No. 34 Twisted Puppet]] nella foresta ghiacciata va battuto con [[Blazing Edge]] come arma principale (vedi capitolo seguente). Puoi farlo appena entri qui.",
+    "Dopo [[Lei Dang]] il muro del [[Mourning Hall]] porta a [[Mount Soulrend]]. Lì puoi ancora viaggiare con le campane fino a [[The Last Chance]], ma conviene finire prima i muri di [[Tiger Cannon]] nelle vecchie regioni."
+   ],
+   "steps": [
+    {
+     "k": "shrine",
+     "title": "Campana [[Estate Rear Gate]]",
+     "sid": "0",
+     "from": "Dal cancello rosso oltre la [[Green Serpent House]]",
+     "route": [
+      "Dopo la scena «One Day Before» sei a circa 39 metri dalla campana",
+      "Attraversa il breve ponte di pietra davanti a te: non ci sono nemici",
+      "Sali il pendio di terra e poi i gradini",
+      "Suona la campana [[Estate Rear Gate]] (sta sulla mappa di [[Pangzhen]])"
+     ],
+     "see": "Nel registro compare «Quest tracking is not available yet. Explore for now.»: da qui niente indicatore.",
+     "text": "Segui l'unico percorso fino a una scena. Su per le scale, a destra, c'è la campana [[Estate Rear Gate]]. Entrare qui apre una nuova zona invernale nella [[Crimson Forest]] (capitolo seguente)."
+    },
+    {
+     "k": "loot",
+     "title": "Petalo Struggle",
+     "sid": "1",
+     "from": "Dalla [[Bell]] [[Estate Rear Gate]]",
+     "route": [
+      "Sali verso il piazzale: tutte le uscite sono chiuse tranne una",
+      "Apri la grande porta rossa doppia tra due statue di drago",
+      "Elimina lo [[Shadow Assassin]] e la mezza marionetta che escono",
+      "Sali la lunga scala di pietra fino al cortile",
+      "Vai verso l'altare in fondo: il petalo è vicino al tavolo rotto",
+      "Nel magazzino con sacchi e giare, dietro la sala, apri lo scrigno"
+     ],
+     "see": "Il ricordo mostra [[Leng Tu]] che parla della polvere che sposta le anime e delle sue marionette.",
+     "text": "Nel cortile elimina i nemici e vai all'altare in fondo, dove stava il cattivo: petalo I «Struggle» di [[Yu'er's Memory Flower]].",
+     "loot": [
+      "[[Yu'er's Memory Flower]]",
+      "[[Remnant Dust]]",
+      "[[Universal Solvent]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Petalo Thread-Binding Sect",
+     "sid": "2",
+     "from": "Dal cortile del petalo «Struggle»",
+     "route": [
+      "Prendi l'altra uscita del cortile (il passaggio a sinistra)",
+      "Gira intorno all'edificio accanto tenendolo a sinistra",
+      "Apri la porta ed elimina le marionette dentro",
+      "Il petalo è su un tavolo al centro dell'edificio",
+      "Fuori, a destra della porta da attraversare, raccogli i materiali"
+     ],
+     "text": "Prendi l'altra uscita del cortile e apri la porta dell'edificio accanto: marionette, materiali e il petalo I «Thread-Binding Sect» di [[Patron Gao's Memory Flower]]. A destra della porta da attraversare ci sono altri materiali.",
+     "loot": [
+      "[[Patron Gao's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Nuo Mask Altar]]",
+     "sid": "3",
+     "from": "Dall'edificio del petalo «Thread-Binding Sect»",
+     "route": [
+      "Prosegui fino al cortile chiuso con lo stagno di loto al centro",
+      "Se cadi in acqua, raggiungi il bordo di pietra e risali",
+      "Nel cortile seguente elimina i nemici: ci sono due scale",
+      "Prendi la scala di destra, quella che sale (la principale è a sinistra)",
+      "Apri lo scrigno a sinistra; il petalo è davanti all'edificio",
+      "Sali le scale a destra fino alla strada degli altari",
+      "Suona la campana tra le candele rosse"
+     ],
+     "see": "Strada di altari con vesti Nuo e bauli dipinti appesi; una voce dice «Wear the Nuo mask, take the Nuo form.»",
+     "text": "Nel cortile seguente ci sono due scale: prendi quella a destra che sale. Trovi nemici, uno scrigno a sinistra, il petalo I di [[Thread-binding Disciple's Memory Flower]] e, in cima, la campana [[Nuo Mask Altar]]. Qui c'è l'[[Old Beggar]]: tornerai con i tre pezzi della maschera.",
+     "loot": [
+      "[[Thread-binding Disciple's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "note",
+     "title": "Deviazione: la foresta ghiacciata",
+     "sid": "4",
+     "from": "Dalla [[Bell]] [[Nuo Mask Altar]]",
+     "route": [
+      "Se vuoi fare subito la foresta, viaggia a [[Mirrorwood Entrance]] ([[Crimson Forest]])",
+      "Quando hai finito, torna con le campane a [[Nuo Mask Altar]]"
+     ],
+     "text": "Senza avvisi si è aperta la zona invernale della [[Crimson Forest]]. Conviene farla ora (vedi capitolo «Frozen Mirrorwood»), poi tornare a [[Nuo Mask Altar]]. Torre e campane si possono fare subito; per far comparire [[Yucong, No. 34 Twisted Puppet]] potrebbero servire i 3 petali dell'[[Aberrant Three-faced Puppet]] che trovi più avanti nella villa (GameSpot, da verificare)."
+    },
+    {
+     "k": "loot",
+     "title": "La sala dietro la grata rossa",
+     "sid": "new",
+     "from": "Dalla [[Bell]] [[Nuo Mask Altar]]",
+     "route": [
+      "Torna al cortile dello stagno di loto e scendi al livello inferiore",
+      "Cerca una parete a grata rossa con un pannello",
+      "Interagisci: il pannello scorre e mostra una sala illuminata",
+      "Entra piano: dentro ci sono una [[Yin Puppet]] e una [[Yang Puppet]]",
+      "In fondo alla sala raccogli l'oggetto che luccica di blu"
+     ],
+     "text": "Stanza facoltativa segnalata da allthings.how. Le due marionette si svegliano quando sei a un paio di metri e insieme fanno moltissimo danno: entra pronto a combattere. Il contenuto del luccichio blu non è indicato (da verificare)."
+    },
+    {
+     "k": "main",
+     "title": "La terrazza",
+     "sid": "5",
+     "from": "Dalla [[Bell]] [[Nuo Mask Altar]]",
+     "route": [
+      "Scendi le scale e gira a destra",
+      "Sulla terrazza parte una scena",
+      "Lungo il tratto seguente compare il nuovo obiettivo"
+     ],
+     "text": "Da [[Nuo Mask Altar]] scendi le scale e gira a destra: sulla terrazza c'è una scena. Obiettivo: «Search for the Perfect Vessel where the Radiant Heart lies»."
+    },
+    {
+     "k": "secret",
+     "title": "In cima alla pagoda",
+     "sid": "6",
+     "from": "Dalla terrazza della scena",
+     "route": [
+      "Vai verso la grande pagoda",
+      "Non calarti ancora con la corda nella sala sotto",
+      "Gira a sinistra lungo la ringhiera: sul retro c'è un sentiero nascosto",
+      "Il ponte ti porta sulla parete della montagna: arrampicati sulle rocce",
+      "Usa il rampino (<b>R2</b> / Ctrl sinistro) per salire al piano alto",
+      "Elimina i nemici e apri lo scrigno viola sul tetto",
+      "Prendi la teleferica per tornare alla corda"
+     ],
+     "see": "Scendendo con la corda incontri urlatori giganti e maschere fluttuanti.",
+     "text": "Vai alla pagoda ma NON scendere subito con la catena. Gira intorno alla ringhiera: un ponte riporta sulla parete della montagna. Arrampicati fino in cima alla pagoda, elimina i nemici e apri lo scrigno viola: [[Blackstone Fragment]]. Prendi la teleferica per tornare alla catena e scendi (urlatori giganti e maschere fluttuanti).",
+     "loot": [
+      "[[Blackstone Fragment]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Below the Fire Tower]]",
+     "sid": "7",
+     "from": "Dalla corda sotto la pagoda",
+     "route": [
+      "Calati con la corda dalla galleria nella sala quadrata di legno",
+      "Batti lo [[Shadow Assassin]] e la [[Floating Head]] che sono dentro",
+      "Ignora il balcone: da lì non si scende",
+      "Esci dalla porta opposta al balcone, sulla passerella di assi lungo la parete",
+      "In fondo lasciati cadere (circa 7 metri, nessun danno)",
+      "Scendi la scala a pioli fino al cortile buio alla base della pagoda",
+      "Passa a distanza dalle tre marionette ferme: non attaccano",
+      "Suona la campana tra le due grandi vasche di loto"
+     ],
+     "text": "Scendi la scala a pioli fino alla base della pagoda: campana [[Below the Fire Tower]]."
+    },
+    {
+     "k": "rare",
+     "title": "[[Feather Fan Plume]]",
+     "sid": "8",
+     "from": "Dalla [[Bell]] [[Below the Fire Tower]]",
+     "route": [
+      "Sali la breve rampa accanto alla campana",
+      "In cima c'è un corpo a terra davanti a un'alta porta di legno scuro: aprila",
+      "Elimina la [[Spear-Shield Puppet]] che fa la guardia",
+      "Prendi l'accessorio sul tavolo da scrittura",
+      "Tra barili e sacchi raccogli la [[Ying Mechanical Gear]]"
+     ],
+     "text": "Apri la porta del piano terra, elimina i nemici e prendi in fondo l'accessorio [[Feather Fan Plume]]: +20% ai danni di ghiaccio, fuoco e fulmine che infliggi.",
+     "loot": [
+      "[[Feather Fan Plume]]",
+      "[[Ying Mechanical Gear]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Le marionette elettriche",
+     "sid": "9",
+     "from": "Dalla [[Bell]] [[Below the Fire Tower]]",
+     "route": [
+      "Vai al bordo della piattaforma di legno, tra due pali legati con una corda",
+      "Avvicinati alla catena sospesa sul vuoto e afferrala (<b>X</b> / Spazio)",
+      "Dopo circa 3 secondi atterri in un cortile con file di lanterne rosse",
+      "Qui ti aspetta una [[Golden Assassin Puppet]]: battila",
+      "Lo scrigno è sulla terrazza di pietra al bordo del cortile, con tavolo e sgabelli"
+     ],
+     "see": "Davanti a te c'è un portale di tempio con porta rossa doppia e due leoni di pietra.",
+     "text": "Attraversa con la catena: arriva una marionetta elettrica che si teletrasporta. È velocissima e attacca senza sosta, ma <b>la sua guardia si rompe presto</b>: attacca con decisione. A sinistra della porta c'è uno scrigno."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Back Hill]]",
+     "sid": "10",
+     "from": "Dal cortile con le lanterne rosse",
+     "route": [
+      "Vai al portale del tempio davanti a te",
+      "Apri le due porte rosse con i battenti a testa di leone",
+      "Sulla terrazza c'è un padiglione esagonale tra i bambù",
+      "Suona la campana a croce accanto al palo con le lanterne rosse"
+     ],
+     "text": "Apri la porta: campana [[Back Hill]]."
+    },
+    {
+     "k": "loot",
+     "title": "[[Nuo Mask Fragment: Sorrow]]",
+     "sid": "11",
+     "from": "Dalla [[Bell]] [[Back Hill]]",
+     "route": [
+      "Segui le passerelle di legno verso est",
+      "Al bivio della passerella vai prima a sinistra (due marionette e materiali)",
+      "Torna al bivio e vai a destra",
+      "Attraversa il cortile delle pagode di pietra ed entra nella sala di legno",
+      "Dentro gira a sinistra e segui la passerella di bambù verso nord",
+      "Batti la marionetta elettrica nel cortile in fondo",
+      "Sul tavolo delle offerte dell'altare Nuo rosso prendi il frammento",
+      "Apri lo scrigno bianco a circa 5 metri, a destra dell'altare"
+     ],
+     "see": "Un altare rosso pieno di teste Nuo, a circa 145 metri dalla campana.",
+     "text": "Al bivio sulla passerella di legno vai prima a sinistra (due marionette e materiali), poi a destra. Nell'edificio gira a sinistra, segui la passerella fino a un cortile con un'altra marionetta elettrica. In fondo c'è il [[Nuo Mask Fragment: Sorrow]] e uno scrigno con un [[Sha-Chi Amber Fragment]].",
+     "loot": [
+      "[[Nuo Mask Fragment: Sorrow]]",
+      "[[Sha-Chi Amber Fragment]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Shaded Bamboo Path]]",
+     "sid": "12",
+     "from": "Dall'altare Nuo rosso del frammento «Sorrow»",
+     "route": [
+      "Torna nella sala di legno ed esci dall'altra porta, sull'altopiano",
+      "Attento: due [[Shadow Assassin]] ti attaccano sul bordo dell'altopiano",
+      "Segui la passerella di legno fino in fondo all'altopiano",
+      "Apri lo scrigno contro il muro di un edificio",
+      "Sali sul terreno più alto e seguilo",
+      "Scendi le scale: la campana è a sinistra, un po' nascosta"
+     ],
+     "text": "Torna nell'edificio, esci dall'altra porta e scendi le scale: campana [[Shaded Bamboo Path]].",
+     "loot": [
+      "[[Ying Mechanical Gear]]",
+      "[[Universal Solvent]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Petalo Gone Without a Trace",
+     "sid": "13",
+     "from": "Dalla [[Bell]] [[Shaded Bamboo Path]]",
+     "route": [
+      "Vai a sud-est e scendi nel cortile basso",
+      "Elimina i nemici: [[Shadow Assassin]], marionette senz'arma e una [[Alloy Cannon Puppet]]",
+      "Vai a sinistra, dove sta la marionetta con il cannone: lì c'è il petalo"
+     ],
+     "text": "Scendi nel cortile, elimina i nemici e vai a sinistra (dove c'è la marionetta con il cannone): petalo «Gone Without a Trace» di [[Thread-binding Disciple's Memory Flower]].",
+     "loot": [
+      "[[Thread-binding Disciple's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Verso il nascondiglio di Zhang",
+     "sid": "14",
+     "from": "Dal cortile del petalo «Gone Without a Trace»",
+     "route": [
+      "Attraversa l'edificio in fondo al cortile",
+      "Segui la passerella (nemici minori) e scendi la scala",
+      "Ripulisci la sala e apri lo scrigno",
+      "In una stanza oltre il salto raccogli il [[Traversal Talisman]]",
+      "Esci: nel cortile sotto c'è un'altra marionetta elettrica con altri nemici",
+      "Per ora lascia stare il portone rosso"
+     ],
+     "see": "Nel cortile ci sono alberi in fiamme; il nascondiglio di Zhang è a sinistra.",
+     "text": "Attraversa l'edificio in fondo: passerella, nemici minori, una scala che scende. Ripulisci la sala, apri lo scrigno ed esci: nel cortile sotto c'è un'altra marionetta elettrica in compagnia. Ignora per ora il portone rosso.",
+     "loot": [
+      "[[Traversal Talisman]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Zhang's Hideout (Mirage Estate)]]",
+     "sid": "15",
+     "from": "Dal cortile con gli alberi in fiamme e il portone rosso",
+     "route": [
+      "Prendi il sentiero a sinistra e sali le altre scale",
+      "La campana è a un livello basso, sotto una grande sala di lanterne con galleria",
+      "Suona la campana [[Zhang's Hideout (Mirage Estate)]]",
+      "Entra nella grotta dietro la campana: Zhang è a circa 70 metri"
+     ],
+     "text": "Sali le altre scale: campana [[Zhang's Hideout (Mirage Estate)]]. Entra e parla con [[Quick Hand Zhang]]: si apre la quinta parte di [[Quick Hand's Request]]. <b>Compra tutto quello che ti serve</b>."
+    },
+    {
+     "k": "rare",
+     "title": "[[Maintenance Oil]]",
+     "sid": "16",
+     "from": "Da [[Quick Hand Zhang]] nella grotta dietro la campana",
+     "route": [
+      "Parla con Zhang fino alla fine del dialogo",
+      "Controlla nell'inventario se è arrivato il [[Maintenance Oil]]"
+     ],
+     "text": "Uscendo dalla conversazione, se lo hai trovato in tutti e 5 i nascondigli, ricevi il [[Maintenance Oil]] (materiale di [[Soul Tempering]]) e si chiude [[The Wily Hare's Three Dens]].",
+     "loot": [
+      "[[Maintenance Oil]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Lo scrigno nella gola oltre Zhang",
+     "sid": "new",
+     "from": "Da [[Quick Hand Zhang]] nella grotta dei tesori",
+     "route": [
+      "Supera Zhang e continua nella grotta",
+      "Esci dalla bocca della grotta sul fondo nebbioso della gola",
+      "Accanto alle rocce, a circa 42 metri da Zhang, apri lo scrigno di pietra viola"
+     ],
+     "text": "Scrigno facile da saltare: contiene molta [[Remnant Dust]] (circa 36.000), un [[Master Healer's Memory]] per potenziare le medicine e un [[Phantom Reforge Talisman]].",
+     "loot": [
+      "[[Remnant Dust]]",
+      "[[Master Healer's Memory]]",
+      "[[Phantom Reforge Talisman]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Opera House]]",
+     "sid": "17",
+     "from": "Dalla [[Bell]] [[Zhang's Hideout (Mirage Estate)]]",
+     "route": [
+      "Torna nel cortile e scendi le scale",
+      "Attraversa il cortile con le lanterne rosse ([[Golden Assassin Puppet]] e [[Floating Head]])",
+      "Apri il portone rosso con il chiavistello",
+      "Davanti c'è uno stagno con lanterne galleggianti",
+      "Suona la campana nel padiglione accanto allo stagno (circa 120 metri dalla campana di Zhang)",
+      "Attento: a circa 30 metri c'è una [[Halberd War Puppet]]"
+     ],
+     "see": "Oltre lo stagno le porte rosse del teatro con due leoni bianchi e una maschera cornuta rossa e verde.",
+     "text": "Torna nel cortile, apri il portone rosso ed esci su uno stagno pieno di lanterne: campana [[Opera House]]. La porta del teatro è chiusa: entra in quella dove c'è la marionetta pattinatrice, salendo pochi gradini."
+    },
+    {
+     "k": "loot",
+     "title": "La scalinata e la grotta",
+     "sid": "18",
+     "from": "Dalla [[Bell]] [[Opera House]]",
+     "route": [
+      "Sali i pochi gradini fino alla porta della marionetta pattinatrice",
+      "A destra della porta parte una strada aperta verso sud-sud-est",
+      "Prima della scalinata passa dietro: c'è una grotta con materiali",
+      "Sali la scalinata ed elimina i nemici in cima",
+      "Per ora ignora le scale e vai avanti verso la zona bassa"
+     ],
+     "text": "A destra della porta c'è una strada aperta verso sud-sud-est. Prima di salire la scalinata passa dietro: grotta con materiali. In cima elimina i nemici: per ora ignora le scale e vai avanti verso la zona bassa."
+    },
+    {
+     "k": "loot",
+     "title": "[[Blackstone Fragment]] nel gazebo",
+     "sid": "19",
+     "from": "Dalla cima della scalinata",
+     "route": [
+      "Scendi verso la zona d'acqua bassa con i nemici, a est",
+      "Al centro dell'acqua c'è un piccolo gazebo con una marionetta cannoniera",
+      "Elimina la marionetta e apri lo scrigno viola"
+     ],
+     "text": "Nello stagno con i nemici, nel piccolo gazebo dove c'è la marionetta con il cannone, c'è uno scrigno con un [[Blackstone Fragment]].",
+     "loot": [
+      "[[Blackstone Fragment]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "La stanza nel canale: [[Ritual Wine]]",
+     "sid": "20",
+     "from": "Dal gazebo nell'acqua bassa",
+     "route": [
+      "Torna verso il punto da cui sei sceso",
+      "Scavalca il tronco caduto (a destra)",
+      "Nel muro a destra cerca la crepa e saltaci dentro: sei nel canale",
+      "Segui il fiume fino alla stanza nascosta, sotto una casa",
+      "Elimina le marionette e prendi la medicina dall'altare"
+     ],
+     "text": "Cerca una crepa nel muro a destra da dove sei sceso (oltre il tronco caduto). Salta nel canale: c'è una stanza nascosta. Elimina le marionette e prendi la medicina [[Ritual Wine]].",
+     "loot": [
+      "[[Ritual Wine]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "[[Executioner's Headscarf]]",
+     "sid": "21",
+     "from": "Dalla stanza della [[Ritual Wine]]",
+     "route": [
+      "In fondo alla stanza sali la scala a pioli",
+      "Elimina la marionetta con l'ombrello ([[Iron Umbrella Puppet]])",
+      "All'ultimo piano apri lo scrigno d'oro",
+      "Torna indietro aggrappandoti alla catena a destra"
+     ],
+     "text": "In fondo alla stanza sali la scala a pioli, elimina un nuovo tipo di marionetta e apri lo scrigno dorato: accessorio [[Executioner's Headscarf]]. Torna indietro con la catena.",
+     "loot": [
+      "[[Executioner's Headscarf]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Training Grounds]] ([[Mirage Estate]])",
+     "sid": "22",
+     "from": "Dal tronco caduto, tornato con la catena",
+     "route": [
+      "A destra dello stagno attraversa la porta circolare (scena)",
+      "Segui il sentiero stretto tra le rocce e una ringhiera di pietra",
+      "Lungo questo sentiero fruga il corpo di marionetta accanto alla ringhiera",
+      "Sulla cresta ci sono due [[Shadow Assassin]] e altre marionette",
+      "Oltre il belvedere, sul bordo della scogliera, scendi con la corda",
+      "Apri lo scrigno a sinistra, poi prendi il sentiero di destra",
+      "Suona la campana (circa 40 metri dalla scogliera)"
+     ],
+     "text": "A destra dello stagno attraversa la porta circolare (scena). Segui il sentiero fino a una corda, scendi, elimina la marionetta e apri lo scrigno a sinistra. Poco dopo c'è la campana [[Training Grounds]] della villa. A sinistra c'è un libro su un addestramento abbandonato.",
+     "loot": [
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Le seconde scale e la maschera Wrath",
+     "sid": "23",
+     "from": "Dalla [[Bell]] [[Opera House]]",
+     "route": [
+      "Ripassa la porta a destra e sali la scalinata",
+      "Stavolta prendi anche le scale seguenti, a sinistra",
+      "Elimina il gruppo e la marionetta elettrica",
+      "Nella casa in cima alla collina apri lo scrigno viola",
+      "Esci, guarda a sinistra e gira intorno al muro",
+      "Dietro la zona del falò, a sinistra del cartello, lasciati cadere",
+      "Sulla sporgenza sotto una parete grigia, tra gli alberi, c'è l'altare Nuo rosso"
+     ],
+     "see": "La sporgenza domina il cortile delle marionette, circa 11 metri sopra la campana.",
+     "text": "Torna al teatro, ripassa la porta a destra, sali le scale e stavolta prendi anche le scale seguenti. Elimina il gruppo e la marionetta elettrica: nello scrigno in fondo c'è un [[Sha-Chi Amber Fragment]]. Dietro la zona del falò, a sinistra del cartello, c'è un sentiero nascosto: lasciati cadere e trovi sull'altare il [[Nuo Mask Fragment: Wrath]].",
+     "loot": [
+      "[[Sha-Chi Amber Fragment]]",
+      "[[Nuo Mask Fragment: Wrath]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Boss: Yuding",
+     "sid": "24",
+     "from": "Dalla [[Bell]] [[Training Grounds]]",
+     "route": [
+      "Sali la scalinata di pietra (circa 60 metri)",
+      "Nel cortile di addestramento arrivano 5 ondate di marionette, senza pausa",
+      "Dalla quarta ondata una bambola dalla testa grossa collega raggi viola agli altri",
+      "Colpisci i nemici collegati: lei è immune finché il raggio regge",
+      "Dopo l'ultima ondata arriva il boss"
+     ],
+     "text": "Dalla campana [[Training Grounds]] sali la scalinata: ondate di nemici e poi [[Yuding, No.12, Crescent Blade Puppet]]. Quando fa il fendente laterale di giada <b>schivalo</b>: se ti congela nel tempo non puoi evitare l'attacco rosso che segue. Ricompensa: l'arma [[Crescent Blade]].",
+     "loot": [
+      "[[Crescent Blade]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "[[Opera Ticket]]",
+     "sid": "25",
+     "from": "Dall'arena di [[Yuding, No.12, Crescent Blade Puppet]]",
+     "route": [
+      "Vai sul lato nord del cortile",
+      "Sali la scala con il tappeto rosso",
+      "Prendi il biglietto dal tavolo-altare illuminato, in un nido di corde rosse"
+     ],
+     "text": "Sali le scale dell'arena: sull'altare illuminato c'è l'[[Opera Ticket]]. Obiettivo: «Use the Opera Ticket to unlock the Opera House».",
+     "loot": [
+      "[[Opera Ticket]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Petalo The Wandering Healer",
+     "sid": "26",
+     "from": "Dall'altare dell'[[Opera Ticket]]",
+     "route": [
+      "Sali le scale a destra",
+      "Gira ancora a destra per un'altra rampa",
+      "Sulla piattaforma alta del lato est prendi il petalo",
+      "Apri lo scrigno di materiali accanto"
+     ],
+     "text": "Sali le scale a destra e gira ancora a destra per un'altra rampa: petalo «The Wandering Healer» di [[Memory Flower of the Aberrant Three-faced Puppet]] e uno scrigno di materiali.",
+     "loot": [
+      "[[Memory Flower of the Aberrant Three-faced Puppet]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Il nemico dei fili viola",
+     "sid": "27",
+     "from": "Dalla piattaforma del petalo «The Wandering Healer»",
+     "route": [
+      "Attraversa la porta in cima alle scale",
+      "Nella piazza parte una scena: il [[The Herald]] ti parla di nuovo",
+      "Elimina prima i nemici collegati dai fili viola"
+     ],
+     "see": "Sei proprio a sud della porta chiusa del teatro.",
+     "text": "Attraversa la porta in cima alle scale: scena in una piazza e nemici, tra cui uno con fili viola. <b>Elimina prima i nemici collegati</b>: il capo non subisce danni finché loro sono vivi. Sei proprio a sud della porta chiusa del teatro."
+    },
+    {
+     "k": "loot",
+     "title": "[[Sha-Chi Amber Fragment]] nel cortile sud",
+     "sid": "28",
+     "from": "Dalla piazza dei fili viola",
+     "route": [
+      "Attraversa l'arco verso la facciata ovest",
+      "Vai prima a ovest e poi a sud: oltre una porta un nemico ti attacca",
+      "Scendi nel piccolo cortile laterale e apri lo scrigno"
+     ],
+     "text": "Attraversa l'arco verso la facciata ovest. Vai prima a sud: oltre una porta (ti attacca un nemico) scendi in un cortile con uno scrigno: [[Sha-Chi Amber Fragment]].",
+     "loot": [
+      "[[Sha-Chi Amber Fragment]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il palazzo a nord: petali",
+     "sid": "29",
+     "from": "Dall'arco della facciata ovest",
+     "route": [
+      "Torna indietro e vai a nord, lato ovest del palazzo",
+      "È l'edificio sul cui balcone stava il [[The Herald]]",
+      "Raccogli i materiali e leggi il libro",
+      "Sali la scala a pioli, ignora la porta e gira a sinistra",
+      "Attraversa il ponte del piano superiore fino all'edificio seguente",
+      "Prendi i due petali: uno su un tavolo, uno sul balcone a destra"
+     ],
+     "text": "Torna e vai a nord, lato ovest del palazzo: materiali e un libro su [[Pillars of Kunlun]]. Sali la scala a pioli, ignora la porta e gira a sinistra: petalo «Criticism» di [[Patron Gao's Memory Flower]]. Attraversa la passerella e, sul balcone a destra, prendi il petalo «The Radiant Heart Experiment» di [[Yu'er's Memory Flower]]. PowerPyx mette «Criticism» sul tavolo dell'edificio oltre il ponte e «The Radiant Heart Experiment» sul balcone dove stava il [[The Herald]].",
+     "loot": [
+      "[[Patron Gao's Memory Flower]]",
+      "[[Yu'er's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Tesoro [[General's Bronze Mirror]]",
+     "sid": "30",
+     "from": "Dal piano superiore del palazzo del [[The Herald]]",
+     "route": [
+      "Scendi al piano terra del lato nord",
+      "Vai nella stanza est della sala centrale, dietro un arco",
+      "Segui il bagliore verde fino allo scrigno"
+     ],
+     "text": "Scendi al piano terra del lato nord: nella sala centrale, dietro un arco, un bagliore verde indica lo scrigno con il [[General's Bronze Mirror]] (tesoro di Zhang).",
+     "loot": [
+      "[[General's Bronze Mirror]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Scorciatoia per il teatro",
+     "sid": "31",
+     "from": "Dallo scrigno del [[General's Bronze Mirror]]",
+     "route": [
+      "Risali la scala fino al primo piano",
+      "Esci dalla porta in cima alla scala a pioli",
+      "Elimina i nemici e sali ancora",
+      "Apri la scorciatoia verso il teatro"
+     ],
+     "text": "Risali la scala al primo piano ed esci dalla porta in cima alla scala a pioli. Elimina i nemici, sali e apri la scorciatoia verso il teatro."
+    },
+    {
+     "k": "loot",
+     "title": "Dentro il teatro: [[Gold-and-Silver Sachet]]",
+     "sid": "32",
+     "from": "Dalla [[Bell]] [[Opera House]]",
+     "route": [
+      "Attraversa lo stagno con le lanterne fino alle porte rosse (circa 43 metri)",
+      "Con l'[[Opera Ticket]] interagisci: la maschera oscilla sulle catene e le porte si aprono",
+      "Entri in un cortile con un paravento di pietra scolpito",
+      "Passa la sala con le tende rosse",
+      "Subito a sinistra c'è lo studio con i paraventi dipinti",
+      "Leggi il libro e apri lo scrigno con il bagliore verde"
+     ],
+     "text": "Apri la porta del teatro con l'[[Opera Ticket]]. Appena entri guarda a sinistra: un libro e lo scrigno di Zhang con il [[Gold-and-Silver Sachet]].",
+     "loot": [
+      "[[Gold-and-Silver Sachet]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Lo spettacolo delle ombre",
+     "sid": "33",
+     "from": "Dallo studio del [[Gold-and-Silver Sachet]]",
+     "route": [
+      "Esci dalla porta posteriore, allontanandoti dall'ingresso del teatro",
+      "Percorri il lungo corridoio con maschere di demoni e braccia di marionette",
+      "In fondo (circa 140 metri dalla campana) apri le porte rosse doppie",
+      "Accendi la lanterna: parte il primo atto",
+      "Atti 1-5 a piedi: dopo ogni atto cerca la lanterna seguente",
+      "Atti 6-7 in barca: rema verso la lanterna",
+      "Dopo l'attracco, a terra accanto all'ultima lanterna, raccogli la [[Jade Mask]]"
+     ],
+     "text": "Esci dalla porta posteriore, percorri il corridoio e apri il portone. Segui l'unico percorso e interagisci con la lanterna: lo spettacolo si ripete, devi accendere una lanterna ogni volta che vuoi avanzare (8 in tutto). Dopo l'attracco della barca trovi a terra la [[Jade Mask]] (materiale di [[Soul Tempering]]).",
+     "loot": [
+      "[[Jade Mask]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Mourning Hall]]",
+     "sid": "34",
+     "from": "Dall'ultima lanterna dello spettacolo",
+     "route": [
+      "Prendi l'uscita e sali le scale (circa 110 metri a piedi)",
+      "Riconosci il cortile: scala di pietra accanto a un lungo stendardo bianco",
+      "Sopra c'è una sala con file di lanterne",
+      "Prima della campana vedi il muro di massi crepato e un libro",
+      "Suona la campana [[Mourning Hall]]"
+     ],
+     "text": "Finita l'ultima proiezione sali le scale: campana [[Mourning Hall]]. Prima della campana c'è un muro di rocce che romperai con [[Tiger Cannon]] e un libro sulla [[Mount Soulrend]]."
+    },
+    {
+     "k": "boss",
+     "title": "Boss: Qiu Feng",
+     "sid": "35",
+     "from": "Dalla [[Bell]] [[Mourning Hall]]",
+     "route": [
+      "Sali i gradini di pietra accanto alla campana (circa 30 metri)",
+      "Apri la grande porta rossa doppia con i battenti ad anello",
+      "Entri in una lunga sala drappeggiata di bianco, con banconote di carta a terra",
+      "Il boss ti tende un agguato: battilo",
+      "Poi sali i gradini dell'altare in fondo e prendi il petalo"
+     ],
+     "text": "Sali le scale accanto alla campana: [[Qiu Feng, the Crimson Boneblade]]. Ricompensa: l'accessorio [[Wraith Mask]] (attiva il [[Ghoststep]] dopo una parata o una schivata perfetta). Sull'altare c'è il petalo «Frost and Chaos» di [[Memory Flower of the Aberrant Three-faced Puppet]].",
+     "loot": [
+      "[[Wraith Mask]]",
+      "[[Memory Flower of the Aberrant Three-faced Puppet]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Covered Corridor]]",
+     "sid": "36",
+     "from": "Dalla sala di [[Qiu Feng, the Crimson Boneblade]]",
+     "route": [
+      "Esci dall'uscita sud (quella nord porta allo stesso posto)",
+      "Dopo circa 65 metri c'è un cortile pieno di corpi, con un piccolo fuoco",
+      "Lo sorvegliano due [[Shadow Assassin]] azzurri: battili",
+      "Nell'edificio senza uscita a est (a sinistra) prendi il petalo",
+      "Accanto al falò passa la porta circolare",
+      "Suona la campana accanto a un albero, in un cortile con lanterne rosse"
+     ],
+     "text": "L'edificio ha due uscite (sud e nord) che portano allo stesso posto. Esci a sud verso l'accampamento: nell'edificio a sinistra c'è il petalo «The Herald's True Form…?» di [[Thread-binding Disciple's Memory Flower]]. Accanto al falò passa la porta circolare: campana [[Covered Corridor]].",
+     "loot": [
+      "[[Thread-binding Disciple's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "La galleria coperta",
+     "sid": "37",
+     "from": "Dalla [[Bell]] [[Covered Corridor]]",
+     "route": [
+      "Vai a destra sul ponte, lungo lo stagno (lanterna di pietra accanto alla ringhiera)",
+      "Elimina i nemici con i fili viola e le marionette con lancia, cannone e scudo",
+      "Una bambola dalla testa grossa sta in un cortile fuori strada: corri oltre",
+      "A ovest della campana c'è una grande area con passerelle circolari",
+      "Al centro, sulla piccola terrazza, leggi i due libri e apri lo scrigno"
+     ],
+     "text": "Dalla campana vai prima a destra sul ponte: trovi subito i nemici con i fili viola. Ripulisci tutto. Nella zona centrale, su una piccola terrazza, ci sono due libri e uno scrigno con un [[Blackstone Fragment]].",
+     "loot": [
+      "[[Blackstone Fragment]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Strada per il quinto pilastro",
+     "sid": "38",
+     "from": "Dalla terrazza centrale della galleria",
+     "route": [
+      "Vai verso l'uscita sud-est, ma non scendere verso il salice",
+      "Gira a destra e segui la galleria",
+      "Gira a sinistra appena puoi",
+      "In un tratto rotto usa il punto di aggancio (<b>R2</b> / Ctrl sinistro)",
+      "Segui gli altri agganci fino alla campana [[Mirage Estate Lóng Pillar]]"
+     ],
+     "text": "Vai verso l'uscita sud-est ma non scendere verso il salice. Gira a destra, segui la galleria e gira a sinistra appena puoi: in un tratto rotto c'è un punto di aggancio. Usalo e segui il percorso (altri agganci) fino alla campana [[Mirage Estate Lóng Pillar]]."
+    },
+    {
+     "k": "boss",
+     "title": "Quinto [[Lóng Pillar]]: Mó Yuan",
+     "sid": "39",
+     "from": "Dalla [[Bell]] [[Mirage Estate Lóng Pillar]]",
+     "route": [
+      "Sali le scale: il pilastro è a circa 35 metri, poco più in alto",
+      "Tocca il [[Lóng Pillar]] per iniziare il duello"
+     ],
+     "text": "Sali le scale e tocca il [[Lóng Pillar]]: l'ultimo duello è con [[Mó Yuan, Leader of the Bastion of Mó]] (il vero nome del mascherato d'oro). Ricompensa: [[Bastion of Mó Mask]], che trasforma [[Sanguine]] in [[Infernal Rouge]] con il [[Soul Tempering]]. Se è la quinta prova vinta, [[Bloodline Awakening]] si completa (trofeo [[Phantom and Blade]]).",
+     "loot": [
+      "[[Bastion of Mó Mask]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Scrigno sulle sporgenze",
+     "sid": "40",
+     "from": "Dalla [[Bell]] [[Mirage Estate Lóng Pillar]]",
+     "route": [
+      "Mettiti davanti alla porta e girati",
+      "A sinistra, sulle sporgenze più basse, lasciati cadere e apri lo scrigno",
+      "In cima alla passerella prendi la teleferica per tornare alla galleria"
+     ],
+     "text": "A sinistra, sulle sporgenze più basse, c'è uno scrigno. Una teleferica in cima alla passerella ti riporta alla galleria. Un giocatore su PowerPyx dice che questo scrigno contiene un [[Blackstone Fragment]] (da verificare)."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Willow Pavilion]]",
+     "sid": "41",
+     "from": "Dalla [[Bell]] [[Covered Corridor]]",
+     "route": [
+      "Torna all'uscita sud-est della galleria",
+      "Stavolta scendi verso il grande salice",
+      "Suona la campana [[Willow Pavilion]]"
+     ],
+     "text": "Ora vai a sud-est e scendi verso il salice: campana [[Willow Pavilion]]."
+    },
+    {
+     "k": "loot",
+     "title": "[[Nuo Mask Fragment: Joy]]",
+     "sid": "42",
+     "from": "Dalla [[Bell]] [[Willow Pavilion]]",
+     "route": [
+      "Passa la porta a destra e segui il sentiero in discesa verso sud",
+      "Attraversa il ponte: prima delle scale c'è uno scrigno a destra",
+      "Ai piedi delle scale c'è un grande edificio",
+      "Prima guarda a destra (sud): il petalo è davanti a un grande muro di pietra",
+      "Entra nell'edificio e gira subito a sinistra: frammento sull'altare"
+     ],
+     "text": "Passa la porta a destra e segui il percorso (ponte, scrigno a destra prima delle scale). Ai piedi delle scale c'è un grande edificio: prima guarda a destra, c'è il petalo «The Herald's True Form!» di [[Thread-binding Disciple's Memory Flower]]. Entra e gira a sinistra: [[Nuo Mask Fragment: Joy]].",
+     "loot": [
+      "[[Nuo Mask Fragment: Joy]]",
+      "[[Thread-binding Disciple's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Il grande cortile",
+     "sid": "43",
+     "from": "Dall'altare del [[Nuo Mask Fragment: Joy]]",
+     "route": [
+      "Esci verso il grande cortile con il pilastro centrale",
+      "Entrando parte la scena con il corpo di [[Yu'er]] controllato dal [[The Herald]]",
+      "Subito arrivano marionette cannoniere, marionette con scudo e una bambola dalla testa grossa",
+      "Battuti tutti, ricevi l'[[Eye of Insight]]",
+      "Dietro la statua centrale prendi il petalo",
+      "Sul lato nord-est, opposto all'ingresso, apri lo scrigno"
+     ],
+     "text": "Esci verso il grande cortile: scena e diversi nemici. Battuti tutti ottieni l'[[Eye of Insight]] (materiale di [[Soul Tempering]]). Dietro la statua centrale c'è il petalo «The Perfect Vessel» di [[Yu'er's Memory Flower]]; in fondo uno scrigno con un [[Sha-Chi Amber Fragment]].",
+     "loot": [
+      "[[Eye of Insight]]",
+      "[[Sha-Chi Amber Fragment]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "La terrazza del bonsai",
+     "sid": "new",
+     "from": "Dalla [[Bell]] [[Willow Pavilion]]",
+     "route": [
+      "Attraversa il cortile fino alla terrazza all'estremità opposta (circa 94 metri)",
+      "La strada passa tra padiglioni con lanterne rosse: marionette con scudo e cannone di pattuglia",
+      "Alla ringhiera cerca un bonsai nodoso in un grande vaso di pietra",
+      "Accanto c'è una vasca di loto rotonda: apri lo scrigno di legno contro la ringhiera",
+      "Oltre la ringhiera, al di là del salto, c'è una mensola di roccia",
+      "Sulla mensola apri lo scrigno di pietra"
+     ],
+     "text": "Due scrigni segnalati da allthings.how. Quello di legno contiene metalli per le armi e [[Universal Solvent]]; quello di pietra sulla mensola (circa 125 metri dalla campana) contiene un [[Master Healer's Memory]], altro metallo, [[Traversal Talisman]] e [[Weapon Reforge Talisman]]. Come raggiungere la mensola: da verificare.",
+     "loot": [
+      "[[Flawless Broadplate Metal]]",
+      "[[Flawless Twinned Metal]]",
+      "[[Universal Solvent]]",
+      "[[Master Healer's Memory]]",
+      "[[Traversal Talisman]]",
+      "[[Weapon Reforge Talisman]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Leng Tu's Study]]",
+     "sid": "44",
+     "from": "Dal grande cortile del pilastro",
+     "route": [
+      "Apri la porta nord del cortile",
+      "Segui il tappeto rosso tra i muri con le lanterne",
+      "Alla base di un'ampia scala di pietra (circa 23 metri) suona la campana"
+     ],
+     "text": "Apri la porta nord del cortile: campana [[Leng Tu's Study]]."
+    },
+    {
+     "k": "rare",
+     "title": "[[Nuo Mask]]",
+     "sid": "45",
+     "from": "Da qualsiasi [[Bell]], con i tre frammenti",
+     "route": [
+      "Viaggia alla campana [[Nuo Mask Altar]]",
+      "Nella strada degli altari parla con l'[[Old Beggar]] e consegna i tre frammenti"
+     ],
+     "text": "Con i tre pezzi ([[Nuo Mask Fragment: Sorrow]], [[Nuo Mask Fragment: Wrath]], [[Nuo Mask Fragment: Joy]]) viaggia a [[Nuo Mask Altar]] e parla con l'[[Old Beggar]]: ricevi l'accessorio [[Nuo Mask]]. (Puoi farlo anche dopo il finale.)",
+     "loot": [
+      "[[Nuo Mask]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Lo studio e la porta nascosta",
+     "sid": "46",
+     "from": "Dalla [[Bell]] [[Leng Tu's Study]]",
+     "route": [
+      "Sali la scala ed entra nell'edificio",
+      "Al piano terra gira a destra due volte: il petalo è in un angolo",
+      "Al piano di sopra leggi il rapporto e guarda il lungo rotolo dipinto",
+      "Interagisci con il rotolo, poi con la scia bianca sopra il divanetto basso",
+      "Dove era il rotolo si apre una porta: corridoio con tappeto giallo e lanterne",
+      "In fondo, nella piccola stanza con altare e statua, prendi il petalo sul tavolo"
+     ],
+     "text": "Entra nell'edificio in cima alle scale: al piano terra materiali, il petalo «Possession» di [[Patron Gao's Memory Flower]] e un libro. Al piano di sopra un rapporto (libro) e uno strano foglio sul muro: è il lungo rotolo dipinto. Esaminalo, poi interagisci con la scia bianca sopra il divanetto basso dall'altra parte della stanza: si apre una porta nascosta dove era il rotolo. In fondo al corridoio c'è il petalo «Three Souls as One» di [[Memory Flower of the Aberrant Three-faced Puppet]].",
+     "loot": [
+      "[[Patron Gao's Memory Flower]]",
+      "[[Memory Flower of the Aberrant Three-faced Puppet]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Perfect Vessel Estate]]",
+     "sid": "47",
+     "from": "Dalla piccola stanza con altare e statua",
+     "route": [
+      "Cerca l'apertura in ombra nel muro accanto all'altare",
+      "Scendi la tromba di scale con le lanterne rosse e le alte finestre a grata",
+      "Entri in un'alta sala con tende bianche e rosse e un enorme pilastro al centro",
+      "Elimina o supera di corsa le tre marionette di guardia",
+      "La campana è nella navata laterale, accanto alle librerie"
+     ],
+     "see": "Corde rosse tese dalle pareti al pilastro, che sorge da un grande blocco-altare di pietra.",
+     "text": "Scendi le scale, elimina i nemici: campana [[Perfect Vessel Estate]]."
+    },
+    {
+     "k": "loot",
+     "title": "La sala del recipiente",
+     "sid": "48",
+     "from": "Dalla [[Bell]] [[Perfect Vessel Estate]]",
+     "route": [
+      "Sul tavolino basso da tè accanto alla campana prendi il frammento",
+      "A terra, alla base del pilastro, raccogli l'[[Alloyed Steel]]",
+      "A sinistra, su un tavolo pieno di parti di marionette, il [[Primordial Chaos Vessel]]",
+      "Leggi il libro e poi vai dietro il pilastro",
+      "Dietro il pilastro, all'angolo del blocco-altare, apri lo scrigno verde"
+     ],
+     "text": "Nella sala raccogli: un [[Blackstone Fragment]] accanto alla campana, [[Primordial Chaos Vessel]] e [[Alloyed Steel]] (materiali di [[Soul Tempering]]), un libro e, dietro il monolito centrale, l'ultimo scrigno di Zhang con la [[Golden Cloud-Moon Hairpin]].",
+     "loot": [
+      "[[Blackstone Fragment]]",
+      "[[Primordial Chaos Vessel]]",
+      "[[Alloyed Steel]]",
+      "[[Golden Cloud-Moon Hairpin]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Zhang: [[Thundermoon Lantern]]",
+     "sid": "49",
+     "from": "Dalla [[Bell]] [[Perfect Vessel Estate]]",
+     "route": [
+      "Viaggia alla campana [[Zhang's Hideout (Mirage Estate)]]",
+      "Entra nella grotta dietro la campana e parla con [[Quick Hand Zhang]]",
+      "Consegna i tre tesori della villa"
+     ],
+     "text": "Prima di proseguire torna a [[Zhang's Hideout (Mirage Estate)]] e consegna i tre tesori della villa: ricevi l'accessorio [[Thundermoon Lantern]] e chiudi la quinta parte di [[Quick Hand's Request]].",
+     "loot": [
+      "[[Thundermoon Lantern]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Perfect Vessel Pond]]",
+     "sid": "50",
+     "from": "Dalla [[Bell]] [[Perfect Vessel Estate]]",
+     "route": [
+      "Esci dalla porta dietro il pilastro, con tende rosse tra due lanterne di pietra",
+      "Attraversa la terrazza oltre i pali con le lanterne rosse",
+      "Sotto i salici piangenti suona la campana nel cerchio di candele rosse"
+     ],
+     "see": "Dietro la campana sale un'ampia scala con lanterne rosse.",
+     "text": "Esci dalla porta dietro il monolito: campana [[Perfect Vessel Pond]], l'ultima della zona. Sopra ti aspetta un boss."
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Lei Dang]]",
+     "sid": "51",
+     "from": "Dalla [[Bell]] [[Perfect Vessel Pond]]",
+     "route": [
+      "Riposa alla campana prima di salire",
+      "Sali l'ampia scala con le lanterne rosse dietro di essa",
+      "In cima, davanti al grande edificio-portale, parte la scena"
+     ],
+     "text": "Sali le scale: [[Lei Dang, the Tiger Cannon]], poi la seconda fase [[Lei Dang, One-Armed Tiger]]. <b>Schiva gli attacchi ad area</b>: fanno moltissimo danno alla postura. Ricompensa: la [[Phantom Edge]] [[Tiger Cannon]] (trofeo [[All Return to Dust]]).",
+     "loot": [
+      "[[Tiger Cannon]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Petali di [[Leng Tu]] dopo lo scontro",
+     "sid": "52",
+     "from": "Dall'arena di [[Lei Dang, the Tiger Cannon]]",
+     "route": [
+      "Al bordo dell'arena, sul tappeto rosso, c'è [[Yu'er]]: interagisci",
+      "Dopo la scena raccogli il petalo VI sul tappeto",
+      "Torna verso la campana per circa 40 metri",
+      "Sul piedistallo rotondo di pietra tra le bancarelle in fiamme prendi il petalo IV"
+     ],
+     "text": "Esamina il corpo di [[Yu'er]] in cima ai gradini: dopo la scena compare il petalo VI «Rift of Bones» di [[Leng Tu's Memory Flower]]. Tornando verso la campana [[Perfect Vessel Pond]] per circa 40 metri, su un piedistallo di pietra rotondo tra le bancarelle in fiamme, c'è il petalo IV. Se uno non compare, ricontrolla dopo aver raggiunto [[Mount Soulrend]]. Un giocatore su PowerPyx lo descrive così: dopo aver preso [[Tiger Cannon]], girati e guarda la parete a destra.",
+     "loot": [
+      "[[Leng Tu's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "Scorciatoia per il [[Mourning Hall]]",
+     "sid": "53",
+     "from": "Dall'arena di [[Lei Dang, the Tiger Cannon]]",
+     "route": [
+      "Finisci di salire la scalinata oltre l'arena",
+      "Alle alte porte rosse alza la sbarra di legno (interagisci)",
+      "Attraversa il ponte di pietra con le lanterne rosse",
+      "Fili rossi sciolti a terra: la strada è aperta fino al [[Mourning Hall]]"
+     ],
+     "text": "Finisci di salire la scalinata, alza la sbarra di legno delle porte rosse e apri la scorciatoia verso la campana [[Mourning Hall]]. <b>Non far saltare ancora il muro</b>."
+    },
+    {
+     "k": "secret",
+     "title": "[[Tiger Cannon]]: [[Weeping Creek Valley]]",
+     "sid": "54",
+     "from": "Dalla [[Bell]] [[Weeping Creek Lóng Pillar]] ([[Weeping Creek Valley]])",
+     "route": [
+      "Vai a sud della campana fino al muro di pietra crepato",
+      "Spara con [[Tiger Cannon]] (<b>R2</b> / Ctrl sinistro): funziona anche se non è equipaggiato",
+      "Segui il tunnel e raccogli i materiali",
+      "Nella capanna in fondo apri lo scrigno"
+     ],
+     "text": "Viaggia alla campana del [[Lóng Pillar]] della [[Weeping Creek Valley]] e distruggi il muro vicino: tunnel, materiali e una capanna con il [[Pigeon Feed]] (materiale di [[Soul Tempering]]).",
+     "loot": [
+      "[[Pigeon Feed]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "[[Tiger Cannon]]: [[Crimson Forest]]",
+     "sid": "55",
+     "from": "Dalla [[Bell]] [[Cliffside Lodge]] ([[Crimson Forest]])",
+     "route": [
+      "Scendi in cantina e lasciati cadere nel tunnel",
+      "Vai all'estremità nord del tunnel",
+      "Fai saltare il muro con [[Tiger Cannon]]",
+      "Nella piccola grotta, accanto allo scrigno di materiali, prendi l'oggetto"
+     ],
+     "text": "Campana [[Cliffside Lodge]] ([[Crimson Forest]]): scendi in cantina, lasciati cadere nel tunnel e vai all'estremità nord. Fai saltare il muro: scrigno di materiali e [[Song of Parting]].",
+     "loot": [
+      "[[Song of Parting]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "[[Tiger Cannon]]: [[Village of Lu]]",
+     "sid": "56",
+     "from": "Dalla [[Bell]] [[Hidden Passage to Pangzhen]] ([[Village of Lu]])",
+     "route": [
+      "Scendi a destra (a nord-est della campana)",
+      "Fai saltare il muro con [[Tiger Cannon]]",
+      "Nella stanza dietro apri lo scrigno"
+     ],
+     "text": "Campana [[Hidden Passage to Pangzhen]] ([[Village of Lu]], zona sud): scendi a destra e fai saltare il muro. Scrigno con i [[Border Poems]].",
+     "loot": [
+      "[[Border Poems]]"
+     ]
+    },
+    {
+     "k": "secret",
+     "title": "[[Tiger Cannon]]: [[Meigu Lake]]",
+     "sid": "57",
+     "from": "Dalla [[Bell]] [[Village of Lu Shallows Dock]] ([[Meigu Lake]])",
+     "route": [
+      "Vai a destra lungo la riva, verso sud-est",
+      "Fai saltare il muro con [[Tiger Cannon]]",
+      "Raccogli l'oggetto dietro il muro"
+     ],
+     "text": "Campana [[Village of Lu Shallows Dock]] ([[Meigu Lake]]): distruggi il muro a destra sulla riva sud-est. Trovi la [[Golden Ammunition]], il materiale per il [[Soul Tempering]] di [[Tiger Cannon]].",
+     "loot": [
+      "[[Golden Ammunition]]"
+     ]
+    },
+    {
+     "k": "build",
+     "title": "Potenzia [[Tiger Cannon]]",
+     "sid": "58",
+     "from": "Da qualsiasi [[Bell]] (dopo aver incontrato [[Myst]])",
+     "route": [
+      "Alla campana apri il potenziamento dell'equipaggiamento",
+      "Scegli [[Tiger Cannon]] e il [[Soul Tempering]] con la [[Golden Ammunition]]"
+     ],
+     "text": "Da [[Myst]] fai il [[Soul Tempering]] di [[Tiger Cannon]] con la [[Golden Ammunition]]. [[Tiger Cannon]] frantuma i nemici congelati: è ottimo dopo [[Whiteshadow]]."
+    },
+    {
+     "k": "main",
+     "title": "Il muro verso la montagna",
+     "sid": "59",
+     "from": "Dalla [[Bell]] [[Mourning Hall]]",
+     "route": [
+      "Vai nella sala illuminata di rosso cupo accanto alla campana",
+      "Mettiti davanti al muro di massi crepato finché compare il tasto",
+      "Spara con [[Tiger Cannon]] (<b>R2</b> / Ctrl sinistro)",
+      "Accanto al buco raccogli il libro e la [[Remnant Dust]]",
+      "Segui la gola innevata illuminata di blu: un solo percorso, nessun nemico"
+     ],
+     "text": "Torna a [[Mourning Hall]], mettiti davanti al muro di massi crepato e usa [[Tiger Cannon]]. Accanto al buco raccogli il [[Soulrend Mountain Gazetteer]] (libro) e [[Remnant Dust]]. Segui la gola innevata (un solo percorso, circa 110 metri).",
+     "loot": [
+      "[[Soulrend Mountain Gazetteer]]",
+      "[[Remnant Dust]]"
+     ]
+    },
+    {
+     "k": "main",
+     "title": "Fine di [[The Way Forward]]",
+     "sid": "60",
+     "from": "Dalla gola innevata oltre il muro",
+     "route": [
+      "Cammina per circa 110 metri dal buco",
+      "L'obiettivo «Travel to Soulrend Mountain» si barra da solo"
+     ],
+     "see": "Schermata nera THE WAY FORWARD · fine capitolo e trofeo [[Blood Heralds the Dawn]].",
+     "text": "Appare THE WAY FORWARD · fine capitolo e il trofeo [[Blood Heralds the Dawn]]. Una scena ti porta su [[Mount Soulrend]], al [[Mountain God Temple]]: inizia [[A Soul's Worth]]."
+    }
+   ],
+   "end": [
+    "Campane: [[Estate Rear Gate]], [[Nuo Mask Altar]], [[Below the Fire Tower]], [[Back Hill]], [[Shaded Bamboo Path]], [[Zhang's Hideout (Mirage Estate)]], [[Opera House]], [[Training Grounds]], [[Mourning Hall]], [[Covered Corridor]], [[Mirage Estate Lóng Pillar]], [[Willow Pavilion]], [[Leng Tu's Study]], [[Perfect Vessel Estate]], [[Perfect Vessel Pond]].",
+    "[[Bloodline Awakening]] completato (5 pilastri).",
+    "Tesori della villa consegnati ([[Thundermoon Lantern]]); [[The Wily Hare's Three Dens]] chiuso ([[Maintenance Oil]]).",
+    "[[Nuo Mask]] dall'[[Old Beggar]].",
+    "I 4 muri di [[Tiger Cannon]] nelle vecchie regioni aperti.",
+    "Petali: [[Yu'er's Memory Flower]] (3), [[Patron Gao's Memory Flower]] (3), [[Thread-binding Disciple's Memory Flower]] (4), [[Memory Flower of the Aberrant Three-faced Puppet]] (3), [[Leng Tu's Memory Flower]] IV e VI."
+   ],
+   "gearNow": {
+    "use": "Combinazione consigliata da più guide per i boss finali: congelare con [[Whiteshadow]], bagnare con [[You Loong's Deluge]] e far esplodere lo stato con [[Tiger Cannon]]. [[Wraith Mask]] premia parate e schivate perfette con [[Ghoststep]]. [[Feather Fan Plume]] aumenta del 20% i danni elementali. [[Crescent Blade]] è una nuova arma a due mani.",
+    "upgrade": "Fai il [[Soul Tempering]] di [[Tiger Cannon]] ([[Golden Ammunition]]) e, se usi [[Sanguine]], trasformala in [[Infernal Rouge]] con la [[Bastion of Mó Mask]]. Usa [[Primordial Chaos Vessel]], [[Alloyed Steel]], [[Eye of Insight]], [[Jade Mask]] sulle armi indicate nelle loro schede. Spendi ora i materiali di livello massimo: dopo [[The Last Chance]] non potrai più tornare indietro.",
+    "skills": "Ultimo momento comodo per spendere [[Blackstone Fragment]], [[Sha-Chi Amber Fragment]] e [[The Banyan's Heart]] in [[Train Abilities]]."
+   },
+   "beforeLeave": [
+    "Vinci il quinto [[Lóng Pillar]] e controlla che [[Bloodline Awakening]] risulti completato.",
+    "Consegna i 3 tesori della villa a Zhang ([[Thundermoon Lantern]]).",
+    "Porta i 3 pezzi della maschera all'[[Old Beggar]] ([[Nuo Mask]]).",
+    "Fai la foresta ghiacciata ([[Triple Threat]] con [[Blazing Edge]], [[A Severed Mindseal]] alla torre).",
+    "Apri i 4 muri di [[Tiger Cannon]] e prendi la [[Golden Ammunition]].",
+    "Raccogli i petali IV e VI di [[Leng Tu's Memory Flower]] vicino all'arena di [[Lei Dang]].",
+    "<b>Salva a mano alla campana [[Mourning Hall]] prima di far saltare il muro di massi</b>. Il muro non è un punto di non ritorno: anche su [[Mount Soulrend]] puoi viaggiare con le campane fino alla scelta vicino a [[The Last Chance]].",
+    "Oggetti facili da perdere: lo scrigno nella gola oltre Zhang, i due scrigni della terrazza del bonsai, la [[Jade Mask]] accanto all'ultima lanterna dello spettacolo, il petalo IV di [[Leng Tu's Memory Flower]] tra le bancarelle in fiamme.",
+    "Se vuoi fare [[Triple Threat]] dopo la villa: i 3 petali dell'[[Aberrant Three-faced Puppet]] sono a [[Training Grounds]], [[Mourning Hall]] e [[Leng Tu's Study]]."
+   ],
+   "notes": [
+    "Fonti principali: Vandal (inizio capitolo), allthings.how (ingresso nella villa campana per campana, collezionabili della Mirage Estate con distanze, studio di [[Leng Tu]], spettacolo delle ombre, [[Tiger Cannon]]), PowerPyx (collezionabili in ordine, con commenti dei giocatori), maxroll, showgamer, Game8, GameSpot.",
+    "Corretto il passo sid 46: la porta nascosta dello studio si apre interagendo con il lungo rotolo dipinto e poi con la scia bianca sopra il divanetto basso (allthings.how), non con l'altare o la scrivania. Aggiunto anche il nome del petalo «Possession» (PowerPyx).",
+    "Aggiunti al bottino oggetti citati da allthings.how e PowerPyx: [[Remnant Dust]] e [[Universal Solvent]] (magazzino d'ingresso), [[Ying Mechanical Gear]] (sala della [[Feather Fan Plume]] e passerella dell'altopiano), [[Traversal Talisman]] (stanza prima del nascondiglio di Zhang), [[Remnant Dust]] (corpo di marionetta verso [[Training Grounds]]), il petalo «Frost and Chaos» nel passo di [[Qiu Feng, the Crimson Boneblade]], [[Soulrend Mountain Gazetteer]] e [[Remnant Dust]] accanto al muro finale.",
+    "Passi nuovi: sala dietro la grata rossa scorrevole (contenuto non precisato dalla fonte), scrigno nella gola oltre Zhang, scrigni della terrazza del bonsai vicino a [[Willow Pavilion]].",
+    "Restano da verificare: la posizione esatta del petalo «Criticism» (le fonti differiscono), il contenuto dello scrigno sotto il [[Mirage Estate Lóng Pillar]], la strada esatta per la mensola di roccia oltre la terrazza del bonsai."
+   ]
+  },
+  {
+   "id": "cfrozen",
+   "num": "Deviazione del Capitolo 8",
+   "en": "Frozen [[Mirrorwood]]",
+   "region": "[[Crimson Forest]] (zona invernale) · [[Crimson Forest Sha-Chi Tower]]",
+   "summary": "Appena entri nella [[Mirage Estate]] una parte della [[Crimson Forest]] si copre di neve. Il gioco non lo dice. Qui ci sono la terza torre di [[A Severed Mindseal]], il finale di [[Triple Threat]] con [[Yucong]] e i racconti delle guardie di [[Mu Xiaokui]]. Quattro campane vanno suonate di nuovo.",
+   "warn": [
+    "<b>[[Triple Threat]] è mancabile</b>: equipaggia [[Blazing Edge]] (la [[Sanguine Reach]] temprata) come arma principale e usala nella seconda fase di [[Yucong, No. 34 Twisted Puppet]]. Altrimenti lo scontro finisce senza terza fase e perdi [[Chaos Iron Fragment II]] (ottieni solo [[Freezing Chaos]]).",
+    "Se [[Yucong]] non c'è, prima devi aver battuto l'[[Aberrant Three-faced Puppet]] nella [[Weeping Creek Valley]].",
+    "Le campane [[Parting Mists]], [[Mirrorwood Depths]], [[Threadbound Great Tree]] e [[Mirrorwood Lóng Pillar]] spariscono dalla mappa: suonale di nuovo per contarle nel completamento.",
+    "Per far comparire [[Yucong, No. 34 Twisted Puppet]] potrebbero servire anche i 3 petali dell'[[Aberrant Three-faced Puppet]] raccolti nella [[Mirage Estate]] (GameSpot, da verificare). Torre e campane si possono fare subito."
+   ],
+   "steps": [
+    {
+     "k": "shrine",
+     "title": "Campana [[Mirrorwood Entrance]]",
+     "sid": "0",
+     "from": "Da qualsiasi [[Bell]] (viaggio rapido)",
+     "route": [
+      "Viaggia alla campana [[Mirrorwood Entrance]] sulla mappa della [[Crimson Forest]]",
+      "Girati: alle tue spalle c'è uno scrigno di materiali"
+     ],
+     "see": "Tutto è coperto di neve e l'acqua dei fiumi è ghiacciata.",
+     "text": "Viaggia alla campana [[Mirrorwood Entrance]] ([[Crimson Forest]]). La zona è innevata. Alle tue spalle c'è uno scrigno di materiali."
+    },
+    {
+     "k": "loot",
+     "title": "Il campo del macellaio",
+     "sid": "1",
+     "from": "Dalla [[Bell]] [[Mirrorwood Entrance]]",
+     "route": [
+      "Scendi dietro le bare accanto alla campana (scale a pioli)",
+      "Elimina il macellaio ([[Butcher]]) dell'accampamento",
+      "Prosegui dritto fino al ponte rotto",
+      "Sul bordo del ponte rotto apri lo scrigno di materiali"
+     ],
+     "text": "Scendi dietro le bare accanto alla campana, elimina il macellaio del campo e prosegui dritto: sul bordo del ponte rotto c'è un altro scrigno di materiali."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Mirrorwood Lóng Pillar]] (di nuovo)",
+     "sid": "2",
+     "from": "Dal ponte rotto oltre l'accampamento del macellaio",
+     "route": [
+      "Entra nella grotta che porta verso il [[Lóng Pillar]]",
+      "All'uscita della grotta guarda a sinistra",
+      "Suona di nuovo la campana [[Mirrorwood Lóng Pillar]]"
+     ],
+     "text": "Segui la grotta verso il [[Lóng Pillar]]: all'uscita, a sinistra, suona di nuovo la campana [[Mirrorwood Lóng Pillar]]."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Burial Grounds]] (di nuovo)",
+     "sid": "3",
+     "from": "Dalla [[Bell]] [[Mirrorwood Lóng Pillar]]",
+     "route": [
+      "Torna nella grotta e gira a destra",
+      "Vai verso sud fino alla campana [[Burial Grounds]] e suonala",
+      "Ripulisci la zona dai nemici",
+      "Dietro il tumulo apri lo scrigno",
+      "Accanto c'è un oggetto appeso: fallo cadere e raccoglilo"
+     ],
+     "text": "Dalla grotta gira a destra e vai a sud fino alla campana [[Burial Grounds]]. Ripulisci la zona: dietro il tumulo c'è uno scrigno e accanto un oggetto appeso."
+    },
+    {
+     "k": "loot",
+     "title": "[[Worldbreaker Fist]]",
+     "sid": "4",
+     "from": "Dalla [[Bell]] [[Burial Grounds]]",
+     "route": [
+      "Cerca la grande lapide di pietra subito a sud-ovest della campana (circa 39 metri)",
+      "Interagisci: funziona solo se hai già parlato con [[Iron Fiend]] sul tetto della torre"
+     ],
+     "see": "Una grande tomba di pietra al centro del cimitero, davanti a sinistra guardando dalla campana.",
+     "text": "Dalla campana [[Burial Grounds]] interagisci con la grande tomba avanti a sinistra: [[Worldbreaker Fist]] (materiale di [[Soul Tempering]]). <b>Attenzione</b>: secondo maxroll, PowerPyx e kungfupunk la tomba si attiva solo dopo aver parlato con [[Iron Fiend]] sul tetto della torre ([[Heart of the Fist]]). Se ora non succede nulla, tornaci dopo il tetto (passo «Torna alla tomba»). Ricevi [[Fist Fragment: Shell]], che con [[Fist Fragment: Core]] forma il [[Worldbreaker Fist]].",
+     "loot": [
+      "[[Worldbreaker Fist]]",
+      "[[Fist Fragment: Shell]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "[[Frostward]]",
+     "sid": "5",
+     "from": "Dalla [[Bell]] [[Burial Grounds]]",
+     "route": [
+      "Vai verso sud-sud-ovest e sali la collina",
+      "Scendendo, dove il sentiero si divide, prendi a destra verso i tubi della torre",
+      "Entra nella grotta: il tunnel porta a un macellaio",
+      "Battilo e apri lo scrigno d'oro con l'accessorio"
+     ],
+     "see": "Lo scrigno d'oro compare solo con la neve, circa 89 metri a sud-est della campana della torre (kungfupunk).",
+     "text": "Dalla campana vai avanti, sali la collina e continua: dove ti lasci cadere (passando per una grotta con un macellaio) c'è l'accessorio [[Frostward]], che protegge dal gelo.",
+     "loot": [
+      "[[Frostward]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Crimson Forest Sha-Chi Tower Gate]]",
+     "sid": "6",
+     "from": "Dallo scrigno di [[Frostward]]",
+     "route": [
+      "Esci dal tunnel e attraversa il ponte",
+      "Cammina sull'acqua ghiacciata seguendo i grandi tubi della torre",
+      "Entra nella torre e suona la campana [[Crimson Forest Sha-Chi Tower Gate]]"
+     ],
+     "see": "La campana è circa 15 metri più in alto di [[Burial Grounds]].",
+     "text": "Attraversa il ponte e prosegui: dentro la torre c'è la campana [[Crimson Forest Sha-Chi Tower Gate]]."
+    },
+    {
+     "k": "loot",
+     "title": "Balcone e fornace",
+     "sid": "7",
+     "from": "Dalla [[Bell]] [[Crimson Forest Sha-Chi Tower Gate]]",
+     "route": [
+      "Vai a destra della campana (verso nord-ovest): c'è un solo percorso",
+      "Corri sul muro (<b>X</b> / Spazio) ed elimina i monaci",
+      "Esci sul balcone sulla scogliera dietro la torre: scrigno viola",
+      "Rientra: a sinistra di dove erano i monaci scendi la scala a pioli sul tubo",
+      "Elimina i nemici e fai cadere l'oggetto appeso",
+      "Sul ponteggio intorno alla fornace centrale elimina il kamikaze ([[Powderkeg]])",
+      "Apri lo scrigno con l'[[Honed Blacksteel]]"
+     ],
+     "text": "A destra della campana segui il muro (corsa sul muro, monaci) fino a un balcone: [[Sha-Chi Amber Fragment]]. Rientra, scendi la scala a pioli sul tubo a sinistra dei monaci: nemici e un ponteggio intorno alla fornace. Elimina il [[Powderkeg]] e prendi lo scrigno con l'[[Honed Blacksteel]] (materiale di [[Soul Tempering]]).",
+     "loot": [
+      "[[Sha-Chi Amber Fragment]]",
+      "[[Honed Blacksteel]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Su per la torre",
+     "sid": "8",
+     "from": "Dalla [[Bell]] [[Crimson Forest Sha-Chi Tower Gate]]",
+     "route": [
+      "Vai a sinistra della campana e sali le scale",
+      "Al piano seguente gira subito a destra, sopra la porta della torre",
+      "Elimina i nemici e apri lo scrigno di materiali",
+      "In fondo salta dalla rampa di legno alle spalle dei lanciatori di bombe",
+      "Sali le scale accanto al punto in cui atterri",
+      "Segui l'unico percorso fino alle scale seguenti",
+      "Girale intorno a destra: scrigno viola dietro un kamikaze di ghiaccio"
+     ],
+     "text": "Torna alla campana e vai a sinistra. Al piano seguente gira a destra sopra la porta della torre: nemici e uno scrigno di materiali. In fondo salta da una rampa per sorprendere alle spalle i nemici. Quando vedi le scale seguenti, girale intorno a destra: scrigno con un [[Blackstone Fragment]].",
+     "loot": [
+      "[[Blackstone Fragment]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Crimson Forest Sha-Chi Tower 6th Floor]]",
+     "sid": "9",
+     "from": "Dallo scrigno del [[Blackstone Fragment]] dietro le scale",
+     "route": [
+      "Continua a salire lungo l'unico percorso",
+      "Sul piccolo balcone suona la campana",
+      "Accanto c'è [[Spectral Blade]]: parlaci"
+     ],
+     "see": "Campana circa 53 metri più in alto di [[Burial Grounds]], con l'ascensore poco più avanti.",
+     "text": "Continua a salire: campana [[Crimson Forest Sha-Chi Tower 6th Floor]] su un piccolo balcone. Accanto c'è [[Spectral Blade]] ([[A Severed Mindseal]]): ti chiede la pietra di questa torre."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Crimson Forest Sha-Chi Tower Base]]",
+     "sid": "10",
+     "from": "Dalla [[Bell]] [[Crimson Forest Sha-Chi Tower 6th Floor]]",
+     "route": [
+      "Prosegui pochi passi fino all'ascensore e scendi",
+      "In fondo vai a destra ed elimina i nemici",
+      "Continua a scendere fino alla campana [[Crimson Forest Sha-Chi Tower Base]]"
+     ],
+     "text": "Prendi l'ascensore che scende, vai a destra e continua a scendere: campana [[Crimson Forest Sha-Chi Tower Base]]."
+    },
+    {
+     "k": "loot",
+     "title": "I due scrigni della base",
+     "sid": "11",
+     "from": "Dalla [[Bell]] [[Crimson Forest Sha-Chi Tower Base]]",
+     "route": [
+      "Girati e scendi la rampa di legno (percorso di destra)",
+      "Segui il ponteggio fino in fondo e apri i due scrigni"
+     ],
+     "text": "Girati e scendi la rampa di legno: in fondo ci sono due scrigni, un [[Blackstone Fragment]] e la medicina [[Miracle Remedy]].",
+     "loot": [
+      "[[Blackstone Fragment]]",
+      "[[Miracle Remedy]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "[[Primal Stone]] e chiave della torre",
+     "sid": "12",
+     "from": "Dalla [[Bell]] [[Crimson Forest Sha-Chi Tower Base]]",
+     "route": [
+      "Sali la scala a pioli accanto alla campana",
+      "Afferra la catena appesa al soffitto (<b>X</b> / Spazio) e oscilla verso la fornace",
+      "La chiave è a destra della fornace",
+      "La [[Primal Stone]] è nella porta aperta della fornace",
+      "In fondo al ponteggio apri la scorciatoia verso l'ascensore",
+      "Sali al 6° piano e consegna la pietra a [[Spectral Blade]]"
+     ],
+     "text": "Sali la scala a pioli e usa la catena: alla fornace trovi la [[Crimson Forest Sha-Chi Tower Key]] e la [[Primal Stone]]. In fondo al ponteggio c'è una scorciatoia per l'ascensore. Sali e consegna la pietra a [[Spectral Blade]]: [[A Severed Mindseal]] è pronto per il finale su [[Mount Soulrend]] (trofeo [[Spectral Blade]]).",
+     "loot": [
+      "[[Primal Stone]]",
+      "[[Crimson Forest Sha-Chi Tower Key]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Il tetto: [[Supreme Order Token]]",
+     "sid": "13",
+     "from": "Dalla [[Bell]] [[Crimson Forest Sha-Chi Tower 6th Floor]]",
+     "route": [
+      "<b>Prima</b> potenzia [[Fiend Saws]] e [[Iron Gauntlets]]: il duello sul tetto usa solo loro",
+      "Apri con la chiave la porta accanto all'ascensore",
+      "Sali combattendo fino al tetto (circa 37 metri sopra la campana)",
+      "Guarda la scena e parla con [[Mu Xiaokui]]"
+     ],
+     "text": "Apri la porta accanto all'ascensore con la chiave e sali fino al tetto: scena. Ricevi il [[Supreme Order Token]], materiale per il [[Soul Tempering]] di [[Wild Oriole Sword]].",
+     "loot": [
+      "[[Supreme Order Token]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "[[Mu Xiaokui]] e le sue guardie",
+     "sid": "14",
+     "from": "Dal tetto della torre",
+     "route": [
+      "Parla con [[Iron Fiend]] (a sinistra): parte [[Heart of the Fist]]",
+      "Parla con la [[Jade Dancer]] (a destra): ti propone l'allenamento"
+     ],
+     "text": "Se a [[Village of Lu]] hai completato [[Young Mistress]], sul tetto c'è [[Mu Xiaokui]] con le sue guardie. Parla con la [[Jade Dancer]] ([[Use It Against Them]]) e con [[Iron Fiend]] ([[Heart of the Fist]]). Le [[Fiend Saws]] le hai solo se avevi completato [[Young Mistress]] prima di battere [[Mu Xiaokui]] a [[Village of Lu]] (kungfupunk, keengamer)."
+    },
+    {
+     "k": "rare",
+     "title": "[[Heel Reinforcement Part]]",
+     "sid": "15",
+     "from": "Dal tetto della torre",
+     "route": [
+      "Togli tutte le altre armi",
+      "Equipaggia solo [[Fiend Saws]] e la [[Phantom Edge]] [[Iron Gauntlets]]",
+      "Parla con la [[Jade Dancer]] e accetta l'allenamento",
+      "Batti per prima la [[Jade Dancer]]: è la più pericolosa"
+     ],
+     "text": "Equipaggia SOLO l'arma [[Fiend Saws]] e la [[Phantom Edge]] [[Iron Gauntlets]], poi parla con la [[Jade Dancer]] e fai l'allenamento: ottieni la [[Heel Reinforcement Part]] e chiudi [[Use It Against Them]].",
+     "loot": [
+      "[[Heel Reinforcement Part]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Torna alla tomba: [[Heart of the Fist]]",
+     "sid": "new",
+     "from": "Dalla [[Bell]] [[Crimson Forest Sha-Chi Tower 6th Floor]]",
+     "route": [
+      "Viaggia alla campana [[Burial Grounds]]",
+      "Vai alla grande lapide di pietra subito a sud-ovest (circa 39 metri)",
+      "Interagisci per chiudere [[Heart of the Fist]]"
+     ],
+     "text": "Dopo aver parlato con [[Iron Fiend]], la tomba del passo «[[Worldbreaker Fist]]» funziona: ricevi lì gli oggetti indicati in quel passo. Se li avevi già presi, salta questo passo."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Parting Mists]] (di nuovo)",
+     "sid": "16",
+     "from": "Dalla [[Bell]] [[Burial Grounds]]",
+     "route": [
+      "Vai a sud e attraversa il bosco nella nebbia",
+      "Ci sono nemici dalla testa grossa e giganti con la falce",
+      "In fondo lasciati cadere dalla scogliera, come la prima volta",
+      "Suona di nuovo la campana [[Parting Mists]]"
+     ],
+     "text": "Dalla campana [[Burial Grounds]] segui il sentiero e scendi la collina nella nebbia: in fondo, dove puoi lasciarti cadere, c'è la campana [[Parting Mists]]."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Mirrorwood Depths]] (di nuovo)",
+     "sid": "17",
+     "from": "Dalla [[Bell]] [[Parting Mists]]",
+     "route": [
+      "Scendi fino alla zona del [[Human-Faced Banyan]]",
+      "Prendi il sentiero verso nord-nord-est",
+      "Attraversa a piedi il lago ghiacciato, ora solido",
+      "Vicino al cancello suona di nuovo la campana [[Mirrorwood Depths]]"
+     ],
+     "text": "Lasciati cadere e attraversa il bosco (oltre il lago ghiacciato): vicino al cancello c'è la campana [[Mirrorwood Depths]]."
+    },
+    {
+     "k": "loot",
+     "title": "Il vecchio labirinto: [[Chaos Ring]]",
+     "sid": "18",
+     "from": "Dalla [[Bell]] [[Mirrorwood Depths]]",
+     "route": [
+      "Passa il cancello: a nord c'è il vecchio labirinto degli specchi",
+      "Prima sezione: elimina i nemici",
+      "A destra, davanti al vecchio portale est, apri lo scrigno del frammento",
+      "A sinistra apri lo scrigno di materiali",
+      "Vai a nord nella seconda sezione",
+      "Ancora a destra, davanti al vecchio portale est, apri lo scrigno d'oro"
+     ],
+     "text": "Oltre il cancello, a destra, uno scrigno con un [[Sha-Chi Amber Fragment]]; a sinistra uno con materiali. Prosegui a nord nella seconda zona: tra i forzieri c'è l'accessorio [[Chaos Ring]].",
+     "loot": [
+      "[[Sha-Chi Amber Fragment]]",
+      "[[Chaos Ring]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Threadbound Great Tree]] (di nuovo)",
+     "sid": "19",
+     "from": "Dallo scrigno del [[Chaos Ring]]",
+     "route": [
+      "Prosegui verso nord e suona la campana [[Threadbound Great Tree]]",
+      "Nella radura innevata a circa 55 metri cerca i 2 petali",
+      "Tieni d'occhio la [[Frost Zither Maiden]] che pattuglia"
+     ],
+     "text": "Continua fino alla campana [[Threadbound Great Tree]]. Nella radura innevata a circa 55 metri ci sono i 2 petali di [[Bai Chilian's Memory Flower]]: attento alla [[Frost Zither Maiden]] che pattuglia e colpisce anche mentre leggi il ricordo. Un'altra fonte (phantombladezero-wiki.info) li mette sul sentiero centrale del secondo gruppo di specchi: se li hai già presi nella prima visita, qui non ci sono.",
+     "loot": [
+      "[[Bai Chilian's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "build",
+     "title": "Equipaggia [[Blazing Edge]]",
+     "sid": "20",
+     "from": "Dalla [[Bell]] [[Threadbound Great Tree]]",
+     "route": [
+      "Riposa alla campana e apri l'equipaggiamento",
+      "Metti [[Blazing Edge]] come arma principale",
+      "Fai un salvataggio manuale prima di avanzare"
+     ],
+     "text": "Prima del boss metti [[Blazing Edge]] come arma principale. Senza, la [[Triple Threat]] fallisce. Secondo maxroll basta averla in uno dei due slot arma; Vandal dice di usarla nella seconda fase: fai entrambe le cose."
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Yucong]] (tre fasi)",
+     "sid": "21",
+     "from": "Dalla [[Bell]] [[Threadbound Great Tree]]",
+     "route": [
+      "Avanza verso l'ultima zona: lo scontro parte da solo",
+      "Nella seconda fase colpiscilo con [[Blazing Edge]]",
+      "Nella terza fase dividi i danni fra le tre copie",
+      "[[Jade Dancer]] e [[Iron Fiend]] aiutano se hai fatto l'allenamento sul tetto"
+     ],
+     "text": "Avanza: [[Yucong, No. 34 Twisted Puppet]]. Nella seconda fase colpiscilo con [[Blazing Edge]]: solo così arriva la terza fase con [[Frost Yucong]], [[Steel Yucong]] e [[Chaos Yucong]]. Ricompense: l'arma [[Freezing Chaos]] e [[Chaos Iron Fragment II]], che con il frammento I forma le [[Chaos Twin Daggers]] (materiale di [[Soul Tempering]]). [[Triple Threat]] si chiude.",
+     "loot": [
+      "[[Freezing Chaos]]",
+      "[[Chaos Twin Daggers]]",
+      "[[Chaos Iron Fragment II]]"
+     ]
+    },
+    {
+     "k": "note",
+     "title": "Torna alla villa",
+     "sid": "22",
+     "from": "Dalla [[Bell]] [[Threadbound Great Tree]]",
+     "route": [
+      "Dal menu della campana viaggia alla mappa di [[Pangzhen]]",
+      "Scegli la campana [[Nuo Mask Altar]]"
+     ],
+     "text": "Hai finito nella foresta ghiacciata. Viaggia a [[Nuo Mask Altar]] e riprendi [[The Way Forward]]."
+    }
+   ],
+   "end": [
+    "Campane suonate di nuovo: [[Mirrorwood Lóng Pillar]], [[Burial Grounds]], [[Parting Mists]], [[Mirrorwood Depths]], [[Threadbound Great Tree]]; nuove: [[Crimson Forest Sha-Chi Tower Gate]], [[Crimson Forest Sha-Chi Tower 6th Floor]], [[Crimson Forest Sha-Chi Tower Base]].",
+    "[[Triple Threat]] chiuso con [[Freezing Chaos]] e [[Chaos Twin Daggers]].",
+    "[[Primal Stone]] consegnata: [[A Severed Mindseal]] pronto per [[Mount Soulrend]].",
+    "[[Frostward]], [[Chaos Ring]], [[Miracle Remedy]], [[Supreme Order Token]], [[Heel Reinforcement Part]] presi."
+   ],
+   "gearNow": {
+    "use": "Per [[Yucong]] serve [[Blazing Edge]] in mano. [[Frostward]] aiuta contro gli attacchi di gelo della zona (e della [[Frost Zither Maiden]]).",
+    "upgrade": "Usa il [[Supreme Order Token]] su [[Wild Oriole Sword]] e la [[Heel Reinforcement Part]] sull'arma indicata nella scheda solo se le usi. [[Chaos Twin Daggers]], [[Honed Blacksteel]] e [[Worldbreaker Fist]] sono materiali di [[Soul Tempering]]: leggi prima a cosa servono.",
+    "skills": "Nessuna novità specifica: spendi i frammenti trovati."
+   },
+   "beforeLeave": [
+    "Suona di nuovo le 4-5 campane della foresta innevata.",
+    "Batti [[Yucong]] con [[Blazing Edge]].",
+    "Consegna la [[Primal Stone]] a [[Spectral Blade]].",
+    "Fai l'allenamento con la [[Jade Dancer]] (solo [[Fiend Saws]] e [[Iron Gauntlets]] equipaggiate).",
+    "Raccogli i petali di [[Bai Chilian's Memory Flower]].",
+    "Dopo il tetto torna alla grande lapide di [[Burial Grounds]] per chiudere [[Heart of the Fist]] ([[Fist Fragment: Shell]]).",
+    "<b>Salva a mano alla campana [[Threadbound Great Tree]] prima di [[Yucong, No. 34 Twisted Puppet]]</b>: se lo batti senza [[Blazing Edge]] perdi la terza fase e il [[Chaos Iron Fragment II]].",
+    "Questa zona non ha un punto di non ritorno: puoi tornarci anche più tardi, fino alla scelta di [[The Last Chance]]."
+   ],
+   "notes": [
+    "Fonti del percorso: Vandal (capitolo «El camino adelante», sezione bosco congelato), maxroll (Frozen Mirrorwood), PowerPyx (pulizia Crimson Forest #3), kungfupunk (torre Sha-Chi: altezze e distanze), allthings.how.",
+    "Corretto il passo sid 4: secondo maxroll, PowerPyx, showgamer e kungfupunk la grande lapide di [[Burial Grounds]] dà il [[Fist Fragment: Shell]] solo dopo aver parlato con [[Iron Fiend]] sul tetto della torre ([[Heart of the Fist]]). Aggiunto un passo nuovo per tornare alla tomba.",
+    "[[Blazing Edge]]: maxroll e showgamer dicono che basta averla in uno dei due slot arma; Vandal dice di usarla nella seconda fase. Il testo consiglia di fare entrambe le cose.",
+    "GameSpot: l'invito a tornare a [[Mirrorwood Entrance]] per [[Triple Threat]] arriva dopo i 3 petali dell'[[Aberrant Three-faced Puppet]] nella villa. Se [[Yucong, No. 34 Twisted Puppet]] non compare, torna dopo lo studio di [[Leng Tu]] (da verificare).",
+    "I 2 petali di [[Bai Chilian's Memory Flower]]: phantombladezero-wiki.info li mette sul sentiero centrale del secondo gruppo di specchi; il testo originale nella radura vicino a [[Threadbound Great Tree]]. Lasciate entrambe le indicazioni."
+   ]
+  },
+  {
+   "id": "c9",
+   "num": "Capitolo 9 (finale)",
+   "en": "[[A Soul's Worth]]",
+   "region": "[[Mount Soulrend]]",
+   "summary": "L'ultima salita, dalla neve del [[Mountain God Temple]] fino alla vetta di [[Soulrend Cliff]]. Lungo la strada chiudi [[Cui]] e [[A Severed Mindseal]]. Alla campana [[The Last Chance]] c'è il vero punto di non ritorno: oltre, solo gli scontri finali. Il finale che vedrai dipende da quello che hai completato prima.",
+   "warn": [
+    "<b>Punto di non ritorno: [[The Last Chance]].</b> Poco oltre la campana, parlando con [[Mu Xiaokui]], la voce di [[Inanis]] ti fa scegliere. «No turning back now. Forward it is!» blocca il viaggio con le campane verso le altre regioni fino ai titoli di coda.",
+    "Prima di quel punto puoi ancora tornare in tutte le regioni con il viaggio rapido.",
+    "[[Cui]]: il finale del racconto (e la [[Baishan Headband]]) arriva dopo [[The Crusher and the Saw]] solo se hai dato il [[Rootless Dew]] a [[Lu Sanqian]] e hai parlato con il padre di Cui all'accampamento.",
+    "Fai un salvataggio manuale a [[The Last Chance]]: è il punto da cui ricaricare per vedere altri finali."
+   ],
+   "steps": [
+    {
+     "k": "shrine",
+     "title": "Campana [[Mountain God Temple]]",
+     "sid": "0",
+     "from": "Dalla gola innevata oltre il muro del [[Mourning Hall]]",
+     "route": [
+      "Dopo la scena sei su una cengia innevata tra alberi spogli",
+      "Sali il pendio innevato: non ci sono nemici",
+      "Salendo, a sinistra, passi davanti al santuario con i drappi rossi",
+      "Punta alle lanterne accese del tempio, in cima al pendio",
+      "Sulla terrazza del tempio parte da sola una scena",
+      "Entra nel tempio e suona la campana"
+     ],
+     "see": "Il tempio è circa 235 metri dall'arrivo e 50 metri più in alto.",
+     "text": "Dopo la scena sei al [[Mountain God Temple]]. Suona la campana. Obiettivo di [[A Soul's Worth]]: «Reach Soulrend Cliff»."
+    },
+    {
+     "k": "loot",
+     "title": "[[Craftsman's Tool Kit]]",
+     "sid": "1",
+     "from": "Dalla [[Bell]] [[Mountain God Temple]]",
+     "route": [
+      "Guarda a sinistra della campana, verso le file di buddha seduti",
+      "Apri lo scrigno dorato a circa 5 metri"
+     ],
+     "text": "Accanto alle statue di Buddha, a 5 metri dalla campana, uno scrigno contiene il [[Craftsman's Tool Kit]], materiale per il [[Soul Tempering]] di [[Bonesaw]] (l'arma che otterrai più avanti).",
+     "loot": [
+      "[[Craftsman's Tool Kit]]"
+     ]
+    },
+    {
+     "k": "note",
+     "title": "Ultimi ritorni possibili",
+     "sid": "2",
+     "from": "Dalla [[Bell]] [[Mountain God Temple]]",
+     "route": [
+      "Viaggia alla campana [[Survivors' Courtyard]] ([[Village of Lu]])",
+      "Esci, gira a sinistra e scendi le scale",
+      "Accanto al pozzo prendi il petalo; in fondo al pozzo apri lo scrigno",
+      "Viaggia a [[Zhang's Hideout (Village of Lu)]] e consegna i [[White Jade Twins]]",
+      "Torna con le campane a [[Mountain God Temple]]"
+     ],
+     "text": "Da qui puoi ancora viaggiare. Vandal consiglia un salto a [[Village of Lu]]: dalla campana [[Survivors' Courtyard]] esci, gira a sinistra, scendi le scale: accanto al pozzo c'è un petalo di [[Memory Flower of the Villagers of Lu]] e in fondo al pozzo uno scrigno con i [[White Jade Twins]] (tesoro di Zhang). Consegnali a [[Quick Hand Zhang]] a [[Zhang's Hideout (Village of Lu)]]: ricevi [[Fine Thread]]. Puoi anche finire [[Four Fierce Axes]] e [[Don't Forget Me]] se ti mancano.",
+     "loot": [
+      "[[White Jade Twins]]",
+      "[[Fine Thread]]",
+      "[[Memory Flower of the Villagers of Lu]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Petalo Scrawny Leg",
+     "sid": "3",
+     "from": "Dalla [[Bell]] [[Mountain God Temple]]",
+     "route": [
+      "Esci dal tempio: nell'angolo a destra leggi il decreto (libro)",
+      "Riscendi il sentiero innevato per circa 80 metri",
+      "Accanto ai gradini del santuario con i drappi rossi raccogli il fiore blu"
+     ],
+     "text": "Uscendo dal tempio, nell'angolo a destra, c'è un decreto di chiusura della montagna (libro). Scendi il sentiero innevato per circa 80 metri: accanto ai gradini del santuario con i drappi rossi c'è il petalo I «Scrawny Leg» di [[Memory Flower of the Monster]].",
+     "loot": [
+      "[[Memory Flower of the Monster]]"
+     ]
+    },
+    {
+     "k": "tip",
+     "title": "Il ponte rotto",
+     "sid": "4",
+     "from": "Dalla [[Bell]] [[Mountain God Temple]]",
+     "route": [
+      "Segui il sentiero innevato oltre il tempio fino alla gola",
+      "Davanti al ponte di legno spezzato non saltare dalla sporgenza innevata",
+      "Vai sulla punta del moncone di assi, sul lato sinistro",
+      "Quando compare il simbolo del rampino usa la [[Hunter's Chain Sickle]] (<b>R2</b> / Ctrl sinistro)",
+      "Senza simbolo lo stesso tasto fa l'affondo della [[Phantom Edge]] e puoi cadere"
+     ],
+     "text": "Al ponte di legno rotto sopra la gola <b>non saltare dalla sporgenza innevata</b>: è un salto nel vuoto. Vai sulla punta del moncone di ponte a sinistra: solo lì appare il comando del rampino verso il ponteggio di fronte. Usa la [[Hunter's Chain Sickle]] per attraversare."
+    },
+    {
+     "k": "loot",
+     "title": "Petalo [[Meng Hua]]",
+     "sid": "5",
+     "from": "Dal ponteggio oltre il ponte spezzato",
+     "route": [
+      "Segui la stretta passerella di assi lungo la parete",
+      "A metà raccogli il fiore blu sulle assi",
+      "In fondo mira all'ancora sulla roccia sopra di te e aggancia",
+      "Atterri su una piccola piattaforma di assi"
+     ],
+     "text": "Segui la stretta passerella di assi lungo la parete: a metà c'è il petalo IV «Meng Hua» di [[Xuan Li's Memory Flower]]. In fondo aggancia il punto sulla roccia e atterri su una piattaforma.",
+     "loot": [
+      "[[Xuan Li's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Path of Silver]]",
+     "sid": "6",
+     "from": "Dalla piccola piattaforma di assi",
+     "route": [
+      "Non scendere dal lato del salto: scendi sul campo di neve",
+      "Attraversa la neve fino al palo circondato da lance e corpi",
+      "Suona la campana [[Path of Silver]] (a destra, scendendo dalle assi)"
+     ],
+     "text": "Scendi sulla distesa di neve: tra lance e corpi c'è la campana [[Path of Silver]]."
+    },
+    {
+     "k": "loot",
+     "title": "Lo scrigno nella capanna",
+     "sid": "7",
+     "from": "Dalla [[Bell]] [[Path of Silver]]",
+     "route": [
+      "Prosegui: breve scena sulla strada con soldati morti e lance nella neve",
+      "Sali i gradini di pietra verso la parete con la capanna in cima",
+      "Guarda verso la cima e usa il rampino quando compare il simbolo",
+      "Nella capanna apri lo scrigno accanto alla ringhiera di legno"
+     ],
+     "text": "Superata la campana, scena sulla strada piena di soldati dell'[[The Order]] morti. Sali i gradini di pietra verso la parete con una capanna in cima e usa il rampino. Nella capanna uno scrigno contiene materiali di livello massimo ([[Flawless Twinned Metal]], [[Flawless Forged Metal]], [[Universal Solvent]] e talismani).",
+     "loot": [
+      "[[Flawless Forged Metal]]",
+      "[[Flawless Twinned Metal]]",
+      "[[Universal Solvent]]",
+      "[[Traversal Talisman]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[The Last Mandate Encampment]]",
+     "sid": "8",
+     "from": "Dalla capanna sulla parete",
+     "route": [
+      "Esci dalla capanna e segui il sentiero innevato",
+      "Esci da una breve grotta e sali le scale",
+      "Suona il palo-santuario illuminato con le candele rosse, accanto al sentiero",
+      "Salendo i gradini raccogli i materiali"
+     ],
+     "text": "Segui il sentiero fino al palo con le candele rosse: campana [[The Last Mandate Encampment]]. Salendo i gradini ci sono materiali."
+    },
+    {
+     "k": "tale",
+     "title": "[[A Severed Mindseal]]: il finale",
+     "sid": "9",
+     "from": "Dalla [[Bell]] [[The Last Mandate Encampment]]",
+     "route": [
+      "Supera i gradini vicino alla campana, verso sud",
+      "Se senti rumore di combattimento, usa il punto di aggancio sulla parete",
+      "Guarda la scena con [[Spectral Blade]]"
+     ],
+     "text": "Se hai consegnato le tre [[Primal Stone]] a [[Spectral Blade]], oltre i gradini vicino alla campana vedi qualcuno che combatte. Usa il punto di aggancio: scena e ricevi la [[Statue of the Loyal Hero]], materiale per il [[Soul Tempering]] di [[Crescent Blade]].",
+     "loot": [
+      "[[Statue of the Loyal Hero]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "La nicchia nella grotta lungo la strada",
+     "sid": "new",
+     "from": "Dalla [[Bell]] [[The Last Mandate Encampment]]",
+     "route": [
+      "Invece di salire, segui la strada oltre la campana",
+      "Entri in una stretta grotta di roccia",
+      "In una nicchia con casse, sacchi di sabbia e un braciere acceso c'è un vaso",
+      "Raccogli il luccichio dentro il vaso"
+     ],
+     "text": "Segnalato da allthings.how: dentro il vaso c'è [[Forged Otherworldly Copper]] (circa 15), materiale per potenziare.",
+     "loot": [
+      "[[Forged Otherworldly Copper]]"
+     ]
+    },
+    {
+     "k": "tale",
+     "title": "Cui: il padre",
+     "sid": "10",
+     "from": "Dalla [[Bell]] [[The Last Mandate Encampment]]",
+     "route": [
+      "Cammina un poco sulla cengia innevata fino alla parete di roccia",
+      "Guarda in alto e aggancia il bordo: sali nell'accampamento",
+      "Raccogli il luccichio bianco proprio dove atterri",
+      "A livello dello stagno, sotto una passerella con ghiaccioli, c'è un luccichio viola",
+      "Attraversa il ponte di legno: due persone siedono su sacchi accanto a un braciere",
+      "Sono i genitori di [[Cui]], vicino ai bersagli di paglia: parla con loro",
+      "Poco oltre, contro una capanna di tronchi con un cavallo, apri lo scrigno"
+     ],
+     "text": "Esplora la zona dello stagno e la casa in cima alla collina (c'è anche uno scrigno). Attraversa il ponte in fondo: incontri il padre di [[Cui]] ([[Lu Jieyuan]]). Guarda la scena: serve per il finale del racconto.",
+     "loot": [
+      "[[Tainted Crystal Shard]]",
+      "[[Flawless Broadplate Metal]]",
+      "[[Universal Solvent]]",
+      "[[Weapon Reforge Talisman]]",
+      "[[Flawless Forged Metal]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Petali sul lago ghiacciato",
+     "sid": "11",
+     "from": "Dall'accampamento dei genitori di [[Cui]]",
+     "route": [
+      "Scendi nel cortile basso ghiacciato, a ovest della campana",
+      "Sotto la struttura di legno, tra i pilastri, raccogli il petalo V",
+      "Vai alla piattaforma di assi tra due pali legati con corde",
+      "Raccogli il luccichio sulle assi ([[Forbidden Camphor Timber]])",
+      "Guarda la parete opposta: aggancia l'ancora oltre il vuoto",
+      "Sul sentiero innevato, accanto a casse e a una recinzione a catena, c'è il petalo II"
+     ],
+     "text": "Riattraversa e cerca tra le colonne nella zona di ghiaccio: petalo V «Fused with the Blight» di [[Xuan Li's Memory Flower]]. Dopo aver attraversato con la falce il secondo ponte rotto trovi il petalo II «Infighting» di [[Memory Flower of the Monster]].",
+     "loot": [
+      "[[Xuan Li's Memory Flower]]",
+      "[[Memory Flower of the Monster]]",
+      "[[Forbidden Camphor Timber]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Frostcliff Cavern]]",
+     "sid": "12",
+     "from": "Dal petalo «Infighting»",
+     "route": [
+      "Sali le scale subito sopra il petalo",
+      "Alla bocca della grotta c'è un pavimento di assi con casse",
+      "Suona la campana tra le candele rosse"
+     ],
+     "text": "Proprio sopra il petalo c'è la campana [[Frostcliff Cavern]], davanti a una grotta."
+    },
+    {
+     "k": "loot",
+     "title": "Il fagotto appeso vicino a [[Frostcliff Cavern]]",
+     "sid": "new",
+     "from": "Dalla [[Bell]] [[Frostcliff Cavern]]",
+     "route": [
+      "Guardati intorno vicino alla campana e all'ingresso della grotta",
+      "Cerca un fagotto appeso: colpiscilo per farlo cadere",
+      "Raccogli quello che cade a terra"
+     ],
+     "text": "La mappa di kungfupunk segna vicino a questa campana l'unico fagotto appeso della montagna: [[Phantom Reforge Talisman]], [[Forged Otherworldly Copper]], [[Universal Solvent]] e [[Ying Mechanical Gear]]. Punto esatto da verificare.",
+     "loot": [
+      "[[Phantom Reforge Talisman]]",
+      "[[Forged Otherworldly Copper]]",
+      "[[Universal Solvent]]",
+      "[[Ying Mechanical Gear]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[The Giant's Lair]]",
+     "sid": "13",
+     "from": "Dalla [[Bell]] [[Frostcliff Cavern]]",
+     "route": [
+      "Entra nella grotta: è un breve tunnel",
+      "Alla fine lasciati scivolare lungo la parete",
+      "In fondo, a sinistra, suona la campana tra le candele rosse e i cespugli spogli",
+      "Dalla campana vai a nord-ovest, a destra, sulla neve piana (circa 50 metri)",
+      "Lungo la strada raccogli due luccichii di metallo",
+      "Sul bordo dell'acqua ghiacciata raccogli il fiore blu"
+     ],
+     "text": "La grotta è un breve tunnel che finisce su una parete da cui scivolare. In fondo c'è la campana [[The Giant's Lair]]. Vai in fondo al fiume ghiacciato: petalo III «Mastermind» di [[Memory Flower of the Monster]].",
+     "loot": [
+      "[[Memory Flower of the Monster]]",
+      "[[Flawless Forged Metal]]",
+      "[[Flawless Twinned Metal]]"
+     ]
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[The Crusher and the Saw]]",
+     "sid": "14",
+     "from": "Dalla [[Bell]] [[The Giant's Lair]]",
+     "route": [
+      "Raggiungi il lago ghiacciato della caverna, sotto le pareti di ghiaccio (circa 40 metri)",
+      "Il gigante aspetta sul lato opposto, con la palla di ferro accanto",
+      "Metti piede sul ghiaccio: parte la scena e poi lo scontro"
+     ],
+     "see": "In alto compare la barra «The Crusher and the Saw».",
+     "text": "Arrampicati sulla parete accanto alla campana: nell'arena ghiacciata ci sono [[The Crusher and the Saw]] (la Sega in groppa al gigante). Prima fase lenta: para le mazzate e il ghiaccio lanciato, rotola via quando salta e punisci a lungo dopo l'atterraggio. Nella seconda fase ([[The Crusher, Earthshattering Form]]) sfonda il ghiaccio e diventa molto più aggressivo. Se hai seguito [[Cui]], suo padre interviene prima della seconda fase. Ricompensa: l'arma [[Bonesaw]] (trofeo [[Saw It Through]]).",
+     "loot": [
+      "[[Bonesaw]]"
+     ]
+    },
+    {
+     "k": "rare",
+     "title": "Cui: [[Baishan Headband]]",
+     "sid": "15",
+     "from": "Dall'arena ghiacciata",
+     "route": [
+      "Dopo lo scontro guarda la scena",
+      "Parla con [[Lu Jieyuan]] nell'arena"
+     ],
+     "text": "Dopo lo scontro, se hai fatto tutti i passi di [[Cui]], vedi il suo vero finale e ricevi la [[Baishan Headband]] da [[Lu Jieyuan]].",
+     "loot": [
+      "[[Baishan Headband]]"
+     ]
+    },
+    {
+     "k": "loot",
+     "title": "Petalo Control",
+     "sid": "16",
+     "from": "Dall'arena ghiacciata",
+     "route": [
+      "Vai in fondo all'arena e arrampicati sulla parete",
+      "Sali la scala a pioli a sinistra, poi una seconda scala",
+      "In cima prendi il sentiero a destra",
+      "Gira a sinistra sul ponte",
+      "Prima del salto, su una mensola innevata in una grotta buia, raccogli il petalo"
+     ],
+     "text": "Vai in fondo all'arena, arrampicati sulla parete e sali la scala a pioli a sinistra, poi una seconda scala. In cima prendi il sentiero a destra e gira a sinistra sul ponte: prima del salto c'è il petalo VI «Control» di [[Xuan Li's Memory Flower]] (facile da perdere).",
+     "loot": [
+      "[[Xuan Li's Memory Flower]]"
+     ]
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[The Last Chance]]",
+     "sid": "17",
+     "from": "Dal petalo «Control»",
+     "route": [
+      "Dal ponte fai il salto in avanti",
+      "Subito dopo suona la campana [[The Last Chance]] e riposa"
+     ],
+     "see": "Da qui in avanti la strada porta solo alla vetta.",
+     "text": "Subito dopo il salto c'è la campana [[The Last Chance]]. <b>Fermati qui.</b>"
+    },
+    {
+     "k": "build",
+     "title": "Ultimi potenziamenti",
+     "sid": "18",
+     "from": "Dalla [[Bell]] [[The Last Chance]]",
+     "route": [
+      "Alla campana potenzia armi e [[Phantom Edge]]",
+      "Equipaggia la combinazione per i boss finali",
+      "Riempi le medicine prima di proseguire"
+     ],
+     "text": "Spendi tutti i materiali su armi, [[Phantom Edge]] e accessori. Equipaggia la build per i boss finali: ad esempio [[Whiteshadow]] per congelare, [[You Loong's Deluge]] per bagnare, [[Tiger Cannon]] per far esplodere lo stato congelato, [[Thunderward]] per i pilastri di fulmine di [[Meng Hua]]. Riempi le medicine."
+    },
+    {
+     "k": "note",
+     "title": "Salvataggio manuale",
+     "sid": "19",
+     "from": "Dalla [[Bell]] [[The Last Chance]]",
+     "route": [
+      "Dal menu della campana scegli il salvataggio manuale",
+      "Apri Missioni › Storia e controlla le due missioni indicate"
+     ],
+     "text": "Fai un salvataggio manuale a [[The Last Chance]]. Apri Missioni › Storia: per [[Final Battle]] devono essere completate [[Secrets at the Heart of the Lake]] e [[Bloodline Awakening]]."
+    },
+    {
+     "k": "note",
+     "title": "Cosa ti dice Inanis",
+     "sid": "20",
+     "from": "Dalla [[Bell]] [[The Last Chance]]",
+     "route": [
+      "Prosegui poco oltre la campana, verso la vetta",
+      "Parla con [[Mu Xiaokui]]: il dialogo si apre con la voce di [[Inanis]]",
+      "Ascolta bene la frase prima di scegliere"
+     ],
+     "text": "Poco più avanti, prima della vetta, parli con [[Mu Xiaokui]] e senti la voce di [[Inanis]]. La sua frase ti dice a che punto sei: «You still have something very important to finish...» = manca [[Secrets at the Heart of the Lake]]; «...what about your own matters... are they all settled?» = manca [[Bloodline Awakening]]; «I know you're completely ready now!» = tutto fatto per [[Final Battle]]."
+    },
+    {
+     "k": "ponr",
+     "title": "La scelta finale",
+     "sid": "21",
+     "from": "Dal dialogo con [[Mu Xiaokui]]",
+     "route": [
+      "Se manca qualcosa scegli «There's still unfinished business. Return later.»",
+      "Solo se sei pronto scegli «No turning back now. Forward it is!»"
+     ],
+     "text": "Due opzioni: «There's still unfinished business. Return later.» ti lascia tornare indietro senza conseguenze. «No turning back now. Forward it is!» è il <b>punto di non ritorno</b>: il gioco salva un punto di ritorno, blocca il viaggio verso le altre regioni e mostra A SOUL'S WORTH · fine capitolo (trofeo [[Through Frost and Snow]])."
+    },
+    {
+     "k": "main",
+     "title": "La strada degli alleati",
+     "sid": "22",
+     "from": "Dalla schermata A SOUL'S WORTH · fine capitolo",
+     "route": [
+      "Sei accanto a un'apertura illuminata nella roccia: attraversala",
+      "Nell'accampamento sulla scogliera (braciere e albero) avvicinati a [[Mu Xiaokui]]",
+      "Dopo l'addio lei vola via: entra nella bufera",
+      "Sulla strada di luce blu ascolta gli alleati (per primo [[Moji]])",
+      "Alla fine della strada attraversa il ponte",
+      "Nel canyon stretto corri sul muro sinistro (<b>X</b> / Spazio)",
+      "Mira in alto all'anello della catena e aggancia (<b>R2</b> / Ctrl sinistro)"
+     ],
+     "text": "Passa dalla fessura illuminata: nel campo sulla scogliera saluti [[Mu Xiaokui]], che vola via. Nella bufera, su una strada di luce blu, ti parlano gli spiriti di chi hai incontrato. Attraversa il ponte, corri sul muro sinistro del canyon e aggancia l'anello della catena sopra il vuoto."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[Soulrend Cliff]]",
+     "sid": "23",
+     "from": "Dall'anello della catena sopra il vuoto",
+     "route": [
+      "Atterri sul campo di neve della vetta, sotto l'aurora",
+      "Cerca la mensola rialzata con la croce di legno",
+      "Girale intorno fino alla salita",
+      "Suona la campana e riposa"
+     ],
+     "text": "Sulla vetta, sotto l'aurora, su una sporgenza c'è la campana [[Soulrend Cliff]] (croce di legno con corde rosse). Girale intorno fino alla salita e suonala. Riposa."
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Leng Tu]]",
+     "sid": "24",
+     "from": "Dalla [[Bell]] [[Soulrend Cliff]]",
+     "route": [
+      "Prosegui sul sentiero innevato per circa 35 metri",
+      "Parte la scena e poi lo scontro"
+     ],
+     "text": "Prosegui sul sentiero innevato (circa 35 metri): scena e scontro con [[Leng Tu, Herald of the Veil]]. Ha poca vita ma è sfuggente: para i colpi blu, schiva i rossi e punisci solo le aperture sicure. <b>Il finale viene deciso quando inizia questo scontro.</b>"
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Meng Hua]]",
+     "sid": "25",
+     "from": "Dall'arena di [[Leng Tu, Herald of the Veil]]",
+     "route": [
+      "Resta pronto: subito dopo [[Leng Tu]] arriva [[Meng Hua]]"
+     ],
+     "text": "Subito dopo: [[Meng Hua, The Merciful Lady of the Blossom Veil]]. Consigli raccolti dalle guide: congelala con [[Whiteshadow]] e colpisci con una [[Power Surge]] di [[Blazing Edge]]; [[You Loong's Deluge]] la bagna e [[Tiger Cannon]] sfrutta il congelamento. Attento ai cerchi rossi sotto i pilastri di fulmine e al globo bianco prima dell'attacco rosso; durante la sua mossa finale raccogli i frammenti scuri; punisci forte quando [[Inanis]] la butta a terra. Gli alleati che hai aiutato possono intervenire. Ricompense: [[The Lady's Fan]], [[The Lady's Crown]], [[Herald's Lingering Threads]] (trofeo [[All Dreams Must End]]).",
+     "loot": [
+      "[[The Lady's Fan]]",
+      "[[The Lady's Crown]]",
+      "[[Herald's Lingering Threads]]"
+     ]
+    },
+    {
+     "k": "note",
+     "title": "Finale [[Annihilation]]",
+     "sid": "26",
+     "from": "Dall'arena di [[Meng Hua, The Merciful Lady of the Blossom Veil]]",
+     "route": [
+      "Se partono i titoli di coda, hai visto il finale [[Annihilation]]"
+     ],
+     "text": "Se non hai completato [[Secrets at the Heart of the Lake]], il gioco finisce qui con il finale [[Annihilation]]."
+    },
+    {
+     "k": "shrine",
+     "title": "Campana [[The Fallen Dream]]",
+     "sid": "27",
+     "from": "Dall'arena di [[Meng Hua, The Merciful Lady of the Blossom Veil]]",
+     "route": [
+      "Vai avanti: sotto una colonna di luce dorata c'è la campana",
+      "Suona la campana e riposa",
+      "Entra nella luce dorata e interagisci",
+      "Arrivi sulla riva di un lago scuro, accanto alla campana spezzata"
+     ],
+     "text": "Altrimenti continua a salire: sotto una colonna di luce dorata c'è la campana [[The Fallen Dream]]. Suonala. Più avanti entra nella luce dorata e interagisci: arrivi sulla riva di un lago scuro, accanto alla campana spezzata [[Phantom of The Old House]]."
+    },
+    {
+     "k": "boss",
+     "title": "Boss: [[Zuo Shang]]",
+     "sid": "28",
+     "from": "Dalla campana spezzata [[Phantom of The Old House]]",
+     "route": [
+      "Cammina lungo la riva del lago scuro fino al padiglione",
+      "Al padiglione parte lo scontro"
+     ],
+     "text": "Cammina fino al padiglione: [[Zuo Shang, the Order's Shadow Sovereign]]. Se [[Bloodline Awakening]] non è completo, quando cade vedi il finale [[Lóng's Roar]]."
+    },
+    {
+     "k": "boss",
+     "title": "Boss segreto: [[Zuo Shang, the True Lóng]]",
+     "sid": "29",
+     "from": "Dal padiglione sul lago scuro",
+     "route": [
+      "Continua a combattere: parte la seconda forma",
+      "Durante lo scontro di spade finale premi il tasto a schermo"
+     ],
+     "text": "Con entrambe le missioni completate lo scontro continua nella seconda forma [[Zuo Shang, the True Lóng]]: il test definitivo di parata e schivata. Alla fine, durante lo scontro di spade, premi il tasto che appare a schermo. Segue il finale [[Final Battle]] (trofeo [[With Heart and Blood]])."
+    },
+    {
+     "k": "rare",
+     "title": "Ricompense del finale",
+     "sid": "30",
+     "from": "Dalla schermata finale dopo i titoli di coda",
+     "route": [
+      "Tieni premuto il tasto indicato (Esc su PC) per qualche secondo",
+      "Scegli «Return to the Realm of Mirage»"
+     ],
+     "text": "Dopo i titoli di coda, nella schermata finale tieni premuto Esc per qualche secondo e scegli «Return to the Realm of Mirage». Ricevi [[Aureate]] (spada d'oro a una mano) e, con [[Final Battle]], anche [[Broken Lóng Body]] (per il suo [[Soul Tempering]]) e il [[Radiant Heart]]. Si sbloccano gli aspetti del finale ([[The Hunt]], [[Kindred]], [[Blizzard]] e, solo con [[Final Battle]], [[Legacy]]).",
+     "loot": [
+      "[[Aureate]]",
+      "[[Broken Lóng Body]]",
+      "[[Radiant Heart]]"
+     ]
+    },
+    {
+     "k": "note",
+     "title": "Inanis dopo il finale",
+     "sid": "31",
+     "from": "Dal [[Realm of Mirage]]",
+     "route": [
+      "Nel [[Realm of Mirage]] cerca [[Inanis]] e parlaci",
+      "Scegli l'opzione che ti serve tra quelle elencate"
+     ],
+     "text": "Nel [[Realm of Mirage]] parla con [[Inanis]]: [[New Cycle]] avvia il New Game+. Dopo [[Annihilation]] o [[Lóng's Roar]] c'è anche «Return to The Last Chance», che ricarica il punto prima della scelta per completare ciò che manca. Secondo allthings.how c'è anche «Leave» per continuare a giocare (il portale ti porta alla campana [[Puppet Cell]])."
+    },
+    {
+     "k": "loot",
+     "title": "Cose da recuperare dopo",
+     "sid": "32",
+     "from": "Dalla [[Bell]] [[Mourning Hall]] o [[Nuo Mask Altar]]",
+     "route": [
+      "Petalo IV: dalla campana [[Mourning Hall]] attraversa il ponte di fili fino all'arena di [[Lei Dang]]",
+      "Torna verso [[Perfect Vessel Pond]] per circa 40 metri: piedistallo rotondo tra le bancarelle",
+      "[[Nuo Mask]]: alla campana [[Nuo Mask Altar]] parla con l'[[Old Beggar]]"
+     ],
+     "text": "Se ti mancano: il petalo IV «Vessel of the Radiant Heart» di [[Leng Tu's Memory Flower]] (dalla campana [[Mourning Hall]] attraversa il ponte di fili fino all'arena di [[Lei Dang]]) e la [[Nuo Mask]] dall'[[Old Beggar]] a [[Nuo Mask Altar]]. Gli altri oggetti non mancabili si raccolgono anche in [[New Cycle]]."
+    }
+   ],
+   "end": [
+    "Campane: [[Mountain God Temple]], [[Path of Silver]], [[The Last Mandate Encampment]], [[Frostcliff Cavern]], [[The Giant's Lair]], [[The Last Chance]], [[Soulrend Cliff]], [[The Fallen Dream]].",
+    "Petali: [[Memory Flower of the Monster]] (3) e [[Xuan Li's Memory Flower]] IV-VI.",
+    "[[Cui]] e [[A Severed Mindseal]] chiusi prima di [[The Last Chance]].",
+    "Salvataggio manuale a [[The Last Chance]]."
+   ],
+   "gearNow": {
+    "use": "Per gli scontri finali punta su difesa e stati: [[Whiteshadow]] (gelo) + [[Tiger Cannon]] (frantuma il gelo), [[You Loong's Deluge]] (bagnato), [[Wraith Mask]] se pari bene, [[Thunderward]] contro [[Meng Hua]]. Prova [[Bonesaw]] solo se hai materiali per temprarla ([[Craftsman's Tool Kit]]).",
+    "upgrade": "Spendi TUTTO a [[The Last Chance]]: materiali di livello massimo sull'arma principale e sulle due [[Phantom Edge]] preferite, medicine al massimo. Usa la [[Statue of the Loyal Hero]] solo se combatti con [[Crescent Blade]].",
+    "skills": "Sblocca tutto il possibile in [[Train Abilities]] prima della scelta finale."
+   },
+   "beforeLeave": [
+    "Completa [[Secrets at the Heart of the Lake]] (con il dialogo di [[Inanis]]) e [[Bloodline Awakening]] per [[Final Battle]].",
+    "Chiudi [[Cui]] ([[Baishan Headband]]) e [[A Severed Mindseal]] ([[Statue of the Loyal Hero]]).",
+    "Raccogli i 6 petali della montagna (3 di [[Memory Flower of the Monster]], 3 di [[Xuan Li's Memory Flower]]).",
+    "Se vuoi, ultimi ritorni: [[White Jade Twins]] a [[Village of Lu]], racconti rimasti.",
+    "Salvataggio manuale a [[The Last Chance]] e ascolta cosa dice [[Inanis]] prima di scegliere.",
+    "<b>Il punto di non ritorno è la scelta nel dialogo con [[Mu Xiaokui]], poco oltre la campana [[The Last Chance]]</b>. Suonare la campana e riposare lì è sicuro.",
+    "Ordine sicuro: suona [[The Last Chance]] → salvataggio manuale → controlla Missioni › Storia → parla con [[Mu Xiaokui]] → ascolta [[Inanis]] → solo se dice «I know you're completely ready now!» scegli «No turning back now. Forward it is!».",
+    "L'avviso compare anche quando hai finito tutto: a dirti se sei pronto è solo la frase di [[Inanis]] (tech4gamers).",
+    "Dopo la scelta niente viaggio verso le altre regioni fino ai titoli di coda. Mancabili della montagna: [[Statue of the Loyal Hero]] (serve [[A Severed Mindseal]]) e [[Baishan Headband]] (serve [[Cui]] prima di [[The Crusher and the Saw]])."
+   ],
+   "notes": [
+    "Fonti del percorso: allthings.how (salita al tempio, ponte rotto, capanna, accampamento, [[Frostcliff Cavern]], [[The Giant's Lair]], vetta), PowerPyx (23 collezionabili in ordine), maxroll, phantombladeatlas, tech4gamers, kungfupunk (contenuto degli scrigni).",
+    "Ordine verificato: PowerPyx, phantombladeatlas e tech4gamers mettono [[The Last Chance]] prima della scelta e la campana [[Soulrend Cliff]] dopo; una pagina di allthings.how la mette prima, ma la stessa fonte nella sezione del Ciclo 1 descrive la scelta con [[Mu Xiaokui]] prima della vetta. Tenuto l'ordine originale.",
+    "Aggiunti al bottino: [[Traversal Talisman]] (capanna), [[Memory Flower of the Villagers of Lu]] (ritorno a [[Village of Lu]]), scrigno e [[Tainted Crystal Shard]] dell'accampamento, [[Forbidden Camphor Timber]], [[Flawless Forged Metal]] e [[Flawless Twinned Metal]] verso il lago ghiacciato; passi nuovi per la nicchia con [[Forged Otherworldly Copper]] e il fagotto appeso vicino a [[Frostcliff Cavern]].",
+    "Da verificare: dove si trova la [[Soulrend Storeroom Key]] (unica chiave della regione, da uno scrigno) e il punto esatto del fagotto appeso vicino a [[Frostcliff Cavern]]."
+   ]
+  }
+ ]
+}

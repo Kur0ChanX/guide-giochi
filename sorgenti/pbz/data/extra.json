@@ -1,0 +1,2055 @@
+{
+ "basics": [
+  {
+   "title": "Le due barre: vita e [[Sha-Chi]]",
+   "text": "Sotto la vita hai una barra gialla: lo [[Sha-Chi]]. Ce l'hanno anche i nemici, sotto il loro nome. Lo consumano gli attacchi [[Sha-Chi]] (i pesanti), la guardia tenuta premuta e ogni colpo che blocchi. Attacchi leggeri, corsa e schivate non lo consumano. Se la barra arriva a zero sei <b>[[Guard-Broken]]</b>: non puoi bloccare e prendi danni extra. Vale anche per i nemici: svuotare la loro barra è lo scopo di ogni scontro."
+  },
+  {
+   "title": "Parata e parata perfetta",
+   "text": "Il tasto della guardia (L1 su PS5, tasto destro del mouse su PC) fa due cose. Tenuto premuto è la [[Guard Stance]]: blocca da solo gli attacchi normali ma consuma [[Sha-Chi]]. Premuto una volta poco prima del colpo è una [[Parry]]: non costa nulla, toglie molto [[Sha-Chi]] al nemico e ti dà [[Sha-Chi Essence]]. Se lo premi proprio nell'istante dell'impatto contro un attacco blu ottieni la [[Perfect Block]] e scatta il [[Ghoststep]]. La parata riuscita si riconosce da scintille e suono secco. Puoi interrompere quasi tutti i tuoi attacchi per parare."
+  },
+  {
+   "title": "Schivata e schivata perfetta",
+   "text": "R1 (Maiusc a sinistra su PC) da solo fa un passo indietro, con una direzione fa una schivata laterale. Contro gli attacchi rossi premi schivata proprio quando il colpo arriva: è la [[Perfect Dodge]] e anche lei attiva il [[Ghoststep]]. Contro le onde d'urto ad area schiva di lato: l'area è spesso più larga dell'animazione."
+  },
+  {
+   "title": "[[Ghoststep]]: il premio della risposta giusta",
+   "text": "Con una [[Perfect Block]] su un attacco blu o una [[Perfect Dodge]] su un attacco rosso, [[Soul]] scivola dietro il nemico. Da lì contrattacchi. All'inizio usa un contrattacco corto: una combo lunga consuma molto [[Sha-Chi]] e ti lascia scoperto."
+  },
+  {
+   "title": "Rompere la guardia",
+   "text": "La combo normale (Quadrato) consuma lo [[Sha-Chi]] nemico senza toccare il tuo. Le combo [[Sha-Chi]] (da 0 a 3 attacchi leggeri, poi Triangolo; l'arma brilla di blu) rompono la guardia più in fretta ma usano il tuo [[Sha-Chi]]. Ogni arma ha un valore di [[Guard Break]]: più è alto, prima rompi. Gli scudi vanno rotti con armi pesanti come [[Dread Axe]], martelli o pugni: le spade da sole non bastano."
+  },
+  {
+   "title": "Cambiare arma ricarica lo [[Sha-Chi]]",
+   "text": "Porti due armi principali. Cambiarle (freccia sinistra su PS5, tasto 1 su PC) riempie <b>tutta</b> la barra [[Sha-Chi]]. Poi c'è una breve attesa prima del prossimo cambio. Quando la barra è quasi vuota, cambia arma invece di scappare."
+  },
+  {
+   "title": "[[Phantom Edge]]: le armi secondarie",
+   "text": "Porti due [[Phantom Edge]] (R2). Ogni uso consuma [[Remnant Spark]], che si ricarica alle campane. Servono per colpi potenti, per interrompere e per l'esplorazione: alcune aprono strade anche se non le hai equipaggiate (vedi «Cose che il gioco non spiega»)."
+  },
+  {
+   "title": "Esecuzioni e assassinii",
+   "text": "Quando la guardia del nemico è rotta compare il comando di esecuzione (Cerchio su PS5, B su Xbox, E su PC). L'animazione ti rende invulnerabile. Se un altro nemico è vicino può comparire un tasto per concatenare una [[Chain Execution]]. Alle spalle di un nemico ignaro fai un assassinio; puoi anche cadergli addosso dall'alto o correre sul muro. Con un secondo nemico vicino nasce la [[Chain Assassination]]. Accovacciato nell'erba sei nascosto, ma se un nemico ti arriva addosso ti vede."
+  },
+  {
+   "title": "Curarsi",
+   "text": "Parti con il [[Healing Gourd]]: cura il 40% della vita, 2 usi. Hai due posti per le medicine (su PC R e T; su PS5 una lista dei comandi le mette su freccia su e giù, da verificare nel menu Controlli). Gli usi si ricaricano alle campane. Compra presto l'abilità [[Healing Art]] (5.000 [[Remnant Dust]], ultimo ramo di [[Train Abilities]]): +1 uso a tutte le medicine. A [[Pangzhen]], nella [[Green Serpent House]], [[Xie Xiaorong]] sblocca il potenziamento delle medicine con le [[Healer's Memory]]."
+  },
+  {
+   "title": "Cosa perdi quando muori",
+   "text": "Quasi nulla. Non ci sono punti esperienza e i [[Remnant Dust]] restano tuoi. Perdi solo la [[Sha-Chi Essence]] accumulata, a meno che tu non abbia l'abilità che la conserva. Ricominci dall'ultima campana. Le anteprime dicono che morendo nella seconda fase di un boss riparti da quella fase (non confermato dal testo del gioco). Unica eccezione: in [[66 Days]] ogni morte costa un giorno."
+  },
+  {
+   "title": "Le campane ([[Bell]])",
+   "text": "Sono i punti di riposo. Alla prima visita mostrano un pezzo di mappa. Riposando recuperi vita, medicine e [[Remnant Spark]], e puoi: [[Traverse]] (viaggio rapido gratuito verso ogni campana già suonata, attraverso la [[Discordance]]), [[Train Abilities]], salvare e, dopo aver incontrato [[Forge]], potenziare l'equipaggiamento. I nemici uccisi non tornano: la zona resta pulita anche dopo il riposo."
+  },
+  {
+   "title": "Rampino ed esplorazione",
+   "text": "Il rampino è la [[Hunter's Chain Sickle]], che ottieni battendo [[The Hunt]] alla fine di [[Weeping Creek Valley]]. Quando vedi il comando su un punto di aggancio (Ctrl su PC) ti tira su. Dopo averla presa torna indietro: già vicino alla campana [[The Beginning]] c'è un forziere con [[Lingran's Pendant]]."
+  },
+  {
+   "title": "Difficoltà",
+   "text": "Ci sono [[Wayfarer]] (facile, per la storia), [[Pathbreaker]] (normale), [[Hellwalker]] (difficile) e [[66 Days]] (come [[Hellwalker]] ma con 66 morti al massimo; si sblocca finendo il gioco). Nessun trofeo dipende dalla difficoltà. Si cambia dal menu fuori dal combattimento. Secondo il menu di gioco, passare a [[Wayfarer]] è definitivo per quella partita e tiene chiusa [[66 Days]]. A difficoltà basse la guardia consuma meno [[Sha-Chi]]; vita dei boss e finestre di parata esatte non sono confermate ufficialmente."
+  },
+  {
+   "title": "Salvataggi",
+   "text": "Hai 20 slot manuali e 3 automatici che si sovrascrivono. Salva a mano dalla campana all'inizio e alla fine di ogni regione e prima dei boss finali: molte missioni falliscono per sempre quando vai avanti."
+  }
+ ],
+ "advanced": [
+  {
+   "title": "[[Sha-Chi Essence]], [[Power Surge]] e [[Zero State]]",
+   "text": "La [[Sha-Chi Essence]] sono le piccole fiamme vicino alle barre. La crei con parate, [[Ghoststep]] e attacchi [[Sha-Chi]] (questi la caricano più in fretta). Una [[Power Surge]] (L2) costa 1 Essence ed è diversa per ogni arma: il tutorial dice che può interrompere una tecnica potente del nemico, quindi tienila per la mossa grossa del boss. La [[Zero State]] costa 3 Essence: premi insieme le due levette (L3+R3) per entrare e uscire."
+  },
+  {
+   "title": "Il lampo dice cosa fare, l'arma dice quando",
+   "text": "Il colore compare prima del colpo. Alcuni attacchi lenti lampeggiano molto in anticipo: segui l'arma del nemico e premi quando sta per toccarti, non quando vedi il lampo."
+  },
+  {
+   "title": "Rompi con un'arma, finisci con l'altra",
+   "text": "Tecnica usata da molti: svuota lo [[Sha-Chi]] del nemico con l'arma che ha più [[Guard Break]], poi cambia arma (barra piena di nuovo) e scarica le combo [[Sha-Chi]] mentre è [[Guard-Broken]]. Diversi accessori aumentano il danno contro i nemici a guardia rotta."
+  },
+  {
+   "title": "Le combo dei nemici",
+   "text": "Contro una raffica, para il primo colpo con precisione e poi tieni la guardia per i successivi, se non riesci a leggerli. Molti attacchi rossi sono prese che fanno molto danno: con il rosso non provare mai a parare."
+  },
+  {
+   "title": "I potenziamenti si possono annullare",
+   "text": "Dalla schermata di potenziamento puoi riportare un'arma o una [[Phantom Edge]] a Lv 1 e riavere materiali e [[Remnant Dust]] (alcune fonti dicono che oltre il Lv 10 serve un [[Weapon Reforge Talisman]] o un [[Phantom Reforge Talisman]], da verificare). Anche [[Train Abilities]] si azzera con rimborso di [[Remnant Dust]] e [[The Banyan's Heart]]. Prova le build senza paura."
+  },
+  {
+   "title": "Abilità che cambiano il ritmo",
+   "text": "In [[Train Abilities]] c'è [[Blood Remedy]]: uccidendo i nemici a volte ricarichi le medicine. Un'altra abilità fa recuperare vita e [[Sha-Chi]] con assassinii ed esecuzioni. Un nodo aumenta le Essence massime e uno le conserva alla morte."
+  },
+  {
+   "title": "Accessori chiave all'inizio",
+   "text": "[[Reflex Device]] allarga la finestra di parata e di [[Perfect Dodge]] (si trova nella fornace vicino alla campana [[Valley Sha-Chi Tower Base]], serve la [[Sha-Chi Furnace Inspection Crank]]). [[Wraith Mask]]: a ogni [[Ghoststep]] crea 3 maschere che attaccano. [[Treasure Basin]]: +10% [[Remnant Dust]] (+20% lucidato); mettilo mentre esplori e toglilo per i boss. Gli accessori si lucidano da [[Jewel]] con [[Remnant Dust]]."
+  },
+  {
+   "title": "[[Soul Tempering]]",
+   "text": "Da [[Myst]] a [[Pangzhen]] (poi anche nel [[Realm of Mirage]]) ogni arma e [[Phantom Edge]] si tempra una sola volta con un materiale unico. Alcune armi cambiano del tutto: [[Sanguine]] diventa [[Infernal Rouge]], [[Sanguine Reach]] diventa [[Blazing Edge]], [[Sanguine Twin]] diventa [[Shadowless Edge]], [[Puppeteer's Bell]] diventa [[Abyssal Bell]]. Servono 10 armi e 10 [[Phantom Edge]] temprate per due trofei."
+  },
+  {
+   "title": "Potenziare due armi di classi diverse",
+   "text": "Le armi si dividono in una mano ([[Forged Metal]]), doppie ([[Twinned Metal]]) e a due mani ([[Broadplate Metal]]), tutte con il [[Solvent]]. Usa due armi di classi diverse: non si rubano i metalli. Ogni 10 livelli cambia il materiale (Polished, poi Flawless). Le [[Phantom Edge]] usano materiali per categoria: [[Exotic Copper Ingot]], [[Incense Ash]], [[Darkfire Charcoal]], [[Ancient Timber]], [[Mechanical Gear]]."
+  },
+  {
+   "title": "Stati alterati",
+   "text": "Alcune armi riempiono una barra di sanguinamento: piena, causa [[Blood Loss]]. Funziona anche contro di te. Il [[Congeal Talisman]] riduce il rischio del 50% (80% lucidato). La [[Green Serpent Brew]] toglie tutti gli stati e dà resistenza. Ci sono anche bruciatura, paralisi e congelamento."
+  },
+  {
+   "title": "Prima uccidi chi tira da lontano",
+   "text": "È il consiglio del gioco stesso: nei gruppi elimina prima arcieri e balestrieri. La [[Bastion]] blocca i dardi delle balestre."
+  },
+  {
+   "title": "[[New Game+]] in breve",
+   "text": "Dopo il finale parli con [[Inanis]] e scegli [[New Cycle]]. Tieni equipaggiamento, oggetti di progressione, [[Train Abilities]] e archivi. Ripartono missioni, mappe, oggetti chiave e i 66 giorni. Nel secondo ciclo le armi salgono fino a Lv 35 e gli accessori guadagnano un livello. Il gioco avvisa che il viaggio è più pericoloso. Non c'è storia nuova."
+  }
+ ],
+ "hidden": [
+  "I nemici uccisi non rinascono, nemmeno riposando: [[Remnant Dust]] e materiali sono limitati. Esplora tutto prima di lasciare una zona.",
+  "Cambiare arma riempie del tutto lo [[Sha-Chi]]. È il modo più rapido per uscire dal [[Guard-Broken]].",
+  "La [[Parry]] non costa [[Sha-Chi]]: anzi, lo toglie al nemico. Tenere la guardia invece lo consuma.",
+  "Le [[Phantom Edge]] aprono strade anche se non sono equipaggiate: [[Hunter's Chain Sickle]] (agganci), un arco (oggetti appesi in alto), [[Bashpole]] (pavimenti deboli), [[Illusory Pipa]] (barriere illusorie e nebbie), [[You Loong's Deluge]] (barriere di fuoco), [[Tiger Cannon]] (muri di pietra), [[Flying Guillotine]] (meccanismi di [[Huangxing]]), [[Flaming Mane]] (rovi), [[Dread Axe]] (catene grosse), [[Bastion]] (dardi delle balestre).",
+  "Morire non toglie [[Remnant Dust]]: perdi solo la [[Sha-Chi Essence]] accumulata.",
+  "4 frammenti di [[Sha-Chi Amber]] formano un'ambra intera (+10% [[Sha-Chi]] massimo); 4 frammenti di [[Blackstone]] formano una pietra (+10% attacco e [[Guard Break]]). I [[Memory Flower]] completi aumentano la vita massima.",
+  "Tieni premuto il tasto «senso della missione» per vedere in che direzione si trova la missione seguita.",
+  "Le [[Crane Bell]] alla prima visita mostrano un ricordo e tolgono uno dei 66 giorni. Conta solo in [[66 Days]]: nelle altre difficoltà il contatore può finire senza conseguenze.",
+  "Nel diario le missioni con icona viola decidono il finale vero; quelle dorate sono la storia. Le missioni fallite diventano rosse: controlla spesso.",
+  "Il [[Treasure Basin]] non è solo un bonus di prenotazione: è in un forziere dorato vicino alla campana [[White Serpent House Dock]] in [[Meigu Lake]].",
+  "Il ray tracing si cambia solo dalla schermata del titolo, non durante il gioco.",
+  "Nelle impostazioni puoi scegliere a quanta vita appare l'avviso di vita bassa.",
+  "Alcune risposte nei dialoghi decidono missioni e oggetti: con lo [[Stately Monk]] scegli «Do not believe»; con l'[[Ironmask]] scegli «This won't absolve you of your sins».",
+  "Gli «eroi» di [[The Undying Heroic Spirit]] vanno uccisi prima che si trasformino, anche se non hai ancora la missione, o perdi il loro [[Memory Flower]].",
+  "Dopo i titoli di coda non devi per forza iniziare [[New Game+]]: [[Return to the Realm of Mirage]] ti riporta prima del finale per finire tutto."
+ ],
+ "mistakes": [
+  "Tenere premuta la guardia per tutta una combo: lo [[Sha-Chi]] si svuota prima di quello del nemico e resti [[Guard-Broken]].",
+  "Provare a parare un attacco rosso o uno con aura nera: va schivato.",
+  "Premere la parata a raffica: una pressione sola e precisa funziona meglio (una guida dice che premere di continuo riduce la finestra, da verificare).",
+  "Battere [[Bai Chilian]] con missioni aperte in valle e foresta: falliscono in blocco [[A Healer's Mercy]], [[Festering Secret]], [[Purge the Sect]], [[Honor Among Thieves]] e la consegna del [[Flesh Lily]].",
+  "Raccogliere le erbe di [[Apprentice Healer]] prima di accettare la missione: poi non si completa.",
+  "Uccidere [[Red, the Mysterious Swordswoman]] al primo incontro: perdi [[Twin Fish Pendant]] e un [[Memory Flower]].",
+  "Esplorare [[Meigu Lake]] e i moli prima di parlare con [[Myst]] a [[Pangzhen]]: rischi un blocco del dialogo.",
+  "Lasciare il molo dopo [[Mu Xiaokui]] senza prendere [[Wild Oriole Sword]] e il frammento di [[Sha-Chi Amber]]: l'ascensore si rompe.",
+  "Affrontare [[Yucong]] senza [[Blazing Edge]]: niente terza fase e niente materiale di tempra.",
+  "Partire per [[Pangzhen]] senza aver riferito a [[Old Man Gen]] e [[Lan Shaodi]]: due trofei persi.",
+  "Entrare in [[Mirage Estate]] senza aver chiuso le missioni viola, o superare [[The Last Chance]] senza le 5 prove dei [[Long Pillar]].",
+  "Potenziare solo armi della stessa classe: i metalli finiscono subito.",
+  "Avviare subito [[New Game+]] dopo il finale: le missioni non passate si azzerano. Prima pulisci con [[Return to the Realm of Mirage]].",
+  "Fidarsi di un solo salvataggio automatico: i 3 automatici si sovrascrivono. Usa gli slot manuali.",
+  "Fidarsi di guide che promettono segreti strani (stanze degli sviluppatori, muri da colpire 66 volte): alcuni siti pubblicati prima dell'uscita hanno inventato contenuti."
+ ],
+ "farm": "Non c'è un vero farming: i nemici uccisi non rinascono e non ci sono punti esperienza. La valuta è il [[Remnant Dust]] (in alto a destra). Come averne di più all'inizio: 1) Esplora tutto: ogni regione nuova dà molto di più della precedente, e i mucchi di polvere a terra (vortici di fumo bianco, premi il tasto di interazione) e i libri danno somme fisse. Per esempio dietro la grande roccia vicino alla campana [[Parting Mists]] ([[Crimson Forest]]) ci sono circa 4.000 [[Remnant Dust]] senza nemici. 2) Equipaggia il [[Treasure Basin]] (+10%, +20% lucidato) mentre pulisci zone nuove. 3) Secondo i dati di gioco i nemici più ricchi sono quelli di livello alto nella parte innevata di [[Crimson Forest]] e in [[Mirage Estate]] (circa 5.000 a testa); nelle prime regioni rendono 600-800. 4) Riporta a Lv 1 le armi che non usi: riprendi polvere e materiali. 5) Non spendere tutto subito: [[Healing Art]] (5.000) è la spesa migliore all'inizio, poi l'arma principale. 6) [[Quick Hand Zhang]] vende tutti i materiali (1.040 i metalli, 832 il [[Solvent]]); il terzo livello solo al rifugio di [[Mirage Estate]]. 7) In [[New Game+]] i mucchi di polvere valgono di più (dai dati, non provato).",
+ "settings": "Prima del primo scontro: in Display metti Motion Blur su Off, Camera Shake e Film Grain Intensity a 0. In Audio, sezione SFX Customization, alza Weapon Clash Intensity (fino a 9) e sposta Weapon Clash Tone verso Heavy se vuoi colpi più pesanti; dalla patch 1.0302256 ci sono anche «Hit Sound Intensity» e «Hit Impact Sound Intensity». In Controls spegni Movement Vibration (vibra anche camminando). Regola la soglia dell'avviso di vita bassa. Su PS5 ci sono tre schemi di tasti; su PC tutto si riassegna (anche «Interact / Talk» dalla patch). PS5 base: modalità Performance; la modalità Balanced richiede l'uscita a 120 Hz. PC: preset Very High (Ultra cambia poco), DLSS su Balanced (FSR o XeSS su altre schede), High-Quality Hair su Off (costa circa il 19% dei fotogrammi), ray tracing spento se la scheda è sotto la RTX 5060 consigliata (si cambia solo dal titolo). Frame Generation richiede la pianificazione GPU con accelerazione hardware di Windows e V-Sync spento. Al primo avvio lascia finire la compilazione degli shader.",
+ "colors": "<b>Blu</b> ([[Brutal Move]] nelle presentazioni, «blue-flash attack» nei tutorial): si può bloccare, ma tenere la guardia costa moltissimo [[Sha-Chi]]. Paralo con un tocco del tasto guardia proprio all'impatto: costa zero, svuota lo [[Sha-Chi]] nemico e, se perfetta, attiva il [[Ghoststep]]. Si può anche schivare, ma rende meno. <b>Rosso</b> ([[Killer Move]], «red-flash attack»): non si può bloccare né parare. Schiva proprio all'impatto per la [[Perfect Dodge]] e il [[Ghoststep]]. Molti rossi sono prese. <b>Nero o grigio</b> (fumo scuro intorno al nemico, lo schermo diventa quasi bianco e nero; lo vedi la prima volta con [[Axemaster Peng Meng]]): non è spiegato nei tutorial. Le guide concordano: schivalo. Pararlo o bloccarlo può svuotarti lo [[Sha-Chi]] in un colpo; se succede, cambia subito arma. Alcuni boss alternano rosso e nero simili ([[Jing Ye]]) o li concatenano ([[Bai Chilian]]). <b>Nessun lampo</b>: attacco normale, puoi parare, bloccare o schivare. Attenzione: alcuni colpi pericolosi dei boss non hanno colore, e il bagliore blu sulla <b>tua</b> arma indica solo che stai usando un attacco [[Sha-Chi]].",
+ "secrets": [
+  {
+   "cat": "Area segreta",
+   "en": "[[Flesh Lily Fields]]",
+   "where": "[[Weeping Creek Valley]]: dietro la torre della campana [[Valley Sha-Chi Tower 1st Floor]]",
+   "how": "Dalla campana gira dietro la torre sul lato destro. Scendi nel buco vicino alla sfera luminosa, scivola sul ponte di legno e segui il sentiero a sinistra fino in fondo.",
+   "reward": "Boss [[Hua, the Bride]]: arma [[Scarlet Wraithblade]], [[Twin Flesh Lilies]] per [[Flesh Lily]], campana [[Flesh Lily Fields]].",
+   "miss": false
+  },
+  {
+   "cat": "Area segreta",
+   "en": "[[Crimson Manor]]",
+   "where": "[[Weeping Creek Valley]]: grotta vicino alla campana [[Long Pillar Overlook]]",
+   "how": "Nella piccola grotta a destra c'è un nemico con un esplosivo sulla schiena. Fatti vedere e portalo vicino alla grande gabbia di metallo al centro: esplode e la apre. Scendi con l'ascensore. La porta del maniero si apre solo con la [[Puppet's Tongue]], che ottieni in [[The Herald's Illusion]]. È una missione viola: serve per il finale vero.",
+   "reward": "Campana [[Crimson Manor]], accessorio [[Ancient Armor Fragment]] (a sinistra della campana), boss [[Puppet Scavenger]] e [[Acolyte Hansui]]: [[Alloyed Scythe Blade]], [[Crystal Puppet Eye]] [Yang], [[Hansui's Frost Mask]].",
+   "miss": false
+  },
+  {
+   "cat": "Area segreta",
+   "en": "[[The Herald's Illusion]]",
+   "where": "[[Village of Lu]], [[Mandate Encampment]] e [[Mountain of Imprisonment]] (tre ingressi)",
+   "how": "Entra nell'illusione da tutti e tre gli ingressi per aprire le tre porte ad arco. Alla fine interagisci con il [[Puppet No. 66]] al centro.",
+   "reward": "[[Puppet's Tongue]] e [[Crystal Puppet Eye]] [Yin]. Missione viola per il finale vero.",
+   "miss": false
+  },
+  {
+   "cat": "Area segreta",
+   "en": "[[Mountain of Imprisonment]]",
+   "where": "[[Meigu Lake]]: nebbia all'estremo nord del lago",
+   "how": "Regione opzionale. Ricostruisci l'[[Illusory Pipa]] (testa in [[Village of Lu]], dorso in [[Mandate Encampment]], corde da [[Yan Qiansui]] in [[Meigu Lake]]; poi [[Myst]] la ripara) e suonala per dissolvere la nebbia.",
+   "reward": "Boss [[Bi Feng]] e [[Huangxing]], un [[Human-Faced Banyan]], [[Seamless Death]], missioni [[Cui]], [[Hero's Lament]], [[Bai Xue]], [[Don't Forget Me]]. Serve per [[Pillars of Kunlun]] e [[Whence the Weeping]] (finale vero).",
+   "miss": false
+  },
+  {
+   "cat": "Area segreta",
+   "en": "[[Phantom Illusionist Ruins]]",
+   "where": "[[Meigu Lake]]: attraverso lo specchio della campana [[Four Guardians' Mirror]]",
+   "how": "Servono tutte e 4 le maschere degli Accoliti (vedi «Boss nascosti: Spaventapasseri»). Le campane interne non contano per la percentuale della mappa.",
+   "reward": "Quarto [[Long Pillar]], boss [[Blizzard Blademaster]], accessori [[Acolyte Whisk]] e [[Acolyte Icicle]], medicina [[Phantom Brew]], tesori [[Blight Astrolabe]] e [[Sundial of Impermanence]].",
+   "miss": false
+  },
+  {
+   "cat": "Area segreta",
+   "en": "Regno nascosto nell'arena del [[Blizzard Blademaster]]",
+   "where": "[[Meigu Lake]]: arena della campana [[Whiteshadow's Fall]]",
+   "how": "Metti nella statua i due occhi: [[Crystal Puppet Eye]] [Yin] (da [[The Herald's Illusion]]) e [Yang] (da [[Crimson Manor]]). Entri in un regno nascosto: sconfiggi tutti gli [[High Elders]].",
+   "reward": "Materiale di tempra [[Violet Blossom]] dopo le scene. Parte di [[Secrets at the Heart of the Lake]].",
+   "miss": false
+  },
+  {
+   "cat": "Area segreta",
+   "en": "[[Dusk's Refuge]] (nebbia del [[Temple of Blue Fireflies]])",
+   "where": "[[Village of Lu]]: santuario della campana [[Temple of Blue Fireflies]]",
+   "how": "La nebbia nel santuario sparisce solo dopo aver raccolto tutti e 6 i [[Firefly's Memory Flower]] del villaggio. Segui il sentiero fino al pescatore.",
+   "reward": "Combattimento con [[Dusk]] e la [[Phantom Edge]] [[Puppeteer's Bell]] (secondo Epic Games Store). Primo passo di [[Secrets at the Heart of the Lake]].",
+   "miss": false
+  },
+  {
+   "cat": "Area segreta",
+   "en": "[[Crimson Forest]] innevata",
+   "where": "[[Crimson Forest]]: lago vicino alla campana [[Burial Grounds]]",
+   "how": "Si apre da sola quando entri in [[Mirage Estate]]: la neve ghiaccia il lago. 4 campane della zona vanno suonate di nuovo (per questo spariscono dalla mappa).",
+   "reward": "Terza [[Primal Stone]], [[Crimson Forest Sha-Chi Tower]], [[Yucong]] e [[Freezing Chaos]], [[Miracle Remedy]], tempra [[Supreme Order Token]], [[Heel Reinforcement Part]], [[Worldbreaker Fist]]. Attenzione: entrando in [[Mirage Estate]] spariscono 8 [[Memory Flower]] della foresta (dati di gioco, kungfupunk).",
+   "miss": false
+  },
+  {
+   "cat": "Boss nascosto",
+   "en": "Spaventapasseri: [[Acolyte Yanru]]",
+   "where": "[[Village of Lu]]: vicino alla campana [[Terraces]]",
+   "how": "Scendi dove c'è lo spaventapasseri e interagisci per evocare l'Accolito.",
+   "reward": "[[Yanru's Blazing Mask]] (1 delle 4 maschere).",
+   "miss": false
+  },
+  {
+   "cat": "Boss nascosto",
+   "en": "Spaventapasseri: [[Acolyte Lei Ting]]",
+   "where": "[[Pangzhen]]: dalla campana [[Old Man Gen's House]] scendi lungo la collina",
+   "how": "Segui la discesa: lo spaventapasseri è davanti a te.",
+   "reward": "[[Leiting's Thunder Mask]].",
+   "miss": false
+  },
+  {
+   "cat": "Boss nascosto",
+   "en": "Spaventapasseri: [[Acolyte Guhe]]",
+   "where": "[[Meigu Lake]]: vicino alla campana [[Meigu Village East Dock]], spaventapasseri accanto all'albero",
+   "how": "Interagisci con lo spaventapasseri vicino all'albero.",
+   "reward": "[[Guhe's Venom Mask]].",
+   "miss": false
+  },
+  {
+   "cat": "Boss nascosto",
+   "en": "[[Acolyte Hansui]] e [[Puppet Scavenger]]",
+   "where": "[[Weeping Creek Valley]]: [[Crimson Manor]], campana [[Scavenger Pens]]",
+   "how": "Serve la [[Puppet's Tongue]] per entrare nel maniero.",
+   "reward": "[[Hansui's Frost Mask]] (di solito l'ultima maschera), [[Crystal Puppet Eye]] [Yang], [[Alloyed Scythe Blade]]; trofeo [[Nothing Goes to Waste]].",
+   "miss": false
+  },
+  {
+   "cat": "Boss nascosto",
+   "en": "[[The Gold-Masked One]] ([[Mó Yuan]])",
+   "where": "I 5 [[Long Pillar]]",
+   "how": "Tocca un pilastro: vieni portato in un padiglione in fiamme e lo affronti. Cinque incontri in tutto. È interpretato con volto e movimenti da Donnie Yen.",
+   "reward": "[[Bloodline Awakening]], trofeo [[Phantom and Blade]], [[Bastion of Mó Mask]] (per [[Infernal Rouge]]), accessori [[Counterstrike Bracers]] e [[Miraculous Scabbard]] dai primi pilastri.",
+   "miss": false
+  },
+  {
+   "cat": "Boss nascosto",
+   "en": "[[Zuo Shang, The Order's Shadow Sovereign]]",
+   "where": "[[Mount Soulrend]]: dopo [[Meng Hua]]",
+   "how": "Compare solo se hai completato [[Secrets at the Heart of the Lake]]. Con anche [[Bloodline Awakening]] hai il finale [[Final Battle]] (combattimento con trasformazione).",
+   "reward": "Arma [[Aureate]], materiale [[Broken Long Body]], trofeo [[With Heart and Blood]] e costumi del finale.",
+   "miss": true
+  },
+  {
+   "cat": "Boss nascosto",
+   "en": "[[Yucong, No. 34 Twisted Puppet]]",
+   "where": "[[Crimson Forest]]: [[Mirrorwood]], campana [[Threadbound Great Tree]] (zona innevata)",
+   "how": "Missione [[Triple Threat]]: parte dalla statua vicino alla campana [[The Lady's Rift]] ([[Weeping Creek Valley]]). Combatti con [[Blazing Edge]] equipaggiata ([[Sanguine Reach]] temprata) per avere la terza fase.",
+   "reward": "[[Freezing Chaos]], [[Chaos Twin Daggers]] (tempra), parte del trofeo [[The Four Freed]].",
+   "miss": true
+  },
+  {
+   "cat": "Boss nascosto",
+   "en": "[[Red, the Mysterious Swordswoman]]",
+   "where": "[[Mandate Encampment]]: vicino alla campana [[Dovecote]], sopra la scala",
+   "how": "Non sconfiggerla quando la trovi: passa con la catena e ignorala. Si unirà al [[Chief Disciple of the Seven-Stars]] nella lotta a due.",
+   "reward": "Nell'arena: [[Twin Fish Pendant]] e un [[Memory Flower]]; [[Swordsman's Summon]]. Ricompare prima della battaglia finale.",
+   "miss": true
+  },
+  {
+   "cat": "Boss nascosto",
+   "en": "[[Chen Zhu, the Ironmask Assassin]]",
+   "where": "[[Mountain of Imprisonment]]: sentiero sopra la campana [[Commander's Platform]]",
+   "how": "Quando ti chiede perdono scegli «This won't absolve you of your sins»: parte la lotta. Con «Leave him alone» il pupazzo dietro di lui sparisce.",
+   "reward": "Frammento di [[Sha-Chi Amber]], [[Bloodstained Necklace]], [[Backstreet Courtyard Key]], missione [[Bai Xue]].",
+   "miss": true
+  },
+  {
+   "cat": "Venditore segreto",
+   "en": "[[Quick Hand Zhang]]",
+   "where": "[[Crimson Forest]]: gabbia vicino alla campana [[Trail of Cages]]; poi rifugi in [[Crimson Forest]], [[Village of Lu]], [[Pangzhen]] (vicino a [[Backstreet Rest]]), [[Meigu Lake]] (vicino a [[Meigu Village West Dock]]) e [[Mirage Estate]]",
+   "how": "Nella grotta lungo la scogliera abbassa la gabbia con la manovella per liberarlo. Nel suo rifugio vicino alla campana [[Thieves' Camp]] accetta [[Quick Hand's Request]] e [[The Wily Hare's Three Dens]] (trova gli altri rifugi: più merce e più sconti).",
+   "reward": "Negozio di tutti i materiali, [[Healer's Memory]], [[The Banyan's Heart]] (100.000 l'una, una per rifugio in [[Village of Lu]], [[Pangzhen]] e [[Meigu Lake]]), [[Quick Hand's Manual]] (50.000 a [[Pangzhen]]), due accessori a 30.000; in regalo [[Quick Hand Pendant]]; trovandolo in tutti e 5 i rifugi, [[Maintenance Oil]].",
+   "miss": false
+  },
+  {
+   "cat": "Venditore segreto",
+   "en": "[[The Peddler]]",
+   "where": "[[Weeping Creek Valley]]",
+   "how": "Vende i materiali di primo livello per i potenziamenti.",
+   "reward": "Materiali di base prima di incontrare [[Quick Hand Zhang]].",
+   "miss": false
+  },
+  {
+   "cat": "NPC utile",
+   "en": "[[Xie Xiaorong]]",
+   "where": "[[Pangzhen]]: [[Green Serpent House]]",
+   "how": "Parlagli durante la storia. Dopo puoi potenziare le medicine da qualsiasi campana.",
+   "reward": "[[Green Serpent Brew]] e potenziamento delle medicine con le [[Healer's Memory]].",
+   "miss": false
+  },
+  {
+   "cat": "NPC utile",
+   "en": "[[Daoist Bi Di]]",
+   "where": "[[Pangzhen]]: vicino alla campana [[Myst's Tavern]]",
+   "how": "Tempra la [[Tianxuan Bronze Sword]] con la [[Bronze Essence]] (fornace vicino alla [[Green Serpent House]]), poi torna da lui.",
+   "reward": "Materiale di tempra [[Kuye Temple Sutra]].",
+   "miss": false
+  },
+  {
+   "cat": "NPC utile",
+   "en": "[[Jade Dancer]]",
+   "where": "[[Crimson Forest]] innevata (missione [[Heart of the Fist]])",
+   "how": "Equipaggia SOLO l'arma [[Fiend Saws]] e la [[Phantom Edge]] [[Iron Gauntlets]], poi parla con lei e accetta il duello.",
+   "reward": "Materiale di tempra [[Heel Reinforcement Part]].",
+   "miss": false
+  },
+  {
+   "cat": "Enigma / dialogo",
+   "en": "Quiz del [[Gentle Thief]]",
+   "where": "[[Crimson Forest]]: zona di [[Thieves' Camp]]",
+   "how": "Risposte: 1) «Stole a landowner's jade belt»; 2) «Butterfly»; 3) «The letter never said. his fate is unknown.» Fallo prima di battere [[Bai Chilian]].",
+   "reward": "Accessorio [[Silent Wrap]] (passi e assassinii più silenziosi); chiude [[Honor Among Thieves]].",
+   "miss": true
+  },
+  {
+   "cat": "Enigma / dialogo",
+   "en": "Lo [[Stately Monk]]",
+   "where": "[[Village of Lu]] (missione [[Leave None Alive]])",
+   "how": "Scegli «Do not believe», poi dagli le [[Prayer Beads]]. Le perline le lascia il monaco vicino al negozio dell'[[Outpost]] in [[Weeping Creek Valley]] (torna lì dopo aver raggiunto il villaggio). Con «Believe» si trasforma in pietra.",
+   "reward": "Accessorio [[Agarwood Prayer Beads]].",
+   "miss": true
+  },
+  {
+   "cat": "Enigma / dialogo",
+   "en": "Il ladro ferito ([[Wounded Thief]])",
+   "where": "[[Village of Lu]]: vicino alla porta",
+   "how": "Dagli il [[Thief's Manual]]. Lo lascia il nemico all'ingresso del rifugio di [[Quick Hand Zhang]] in [[Crimson Forest]].",
+   "reward": "Accessorio [[Arrowward]].",
+   "miss": true
+  },
+  {
+   "cat": "Enigma / dialogo",
+   "en": "La tomba vicino alle stalle",
+   "where": "[[Weeping Creek Valley]]: passerella dalla campana [[The Axemaster's Holding Cell]]",
+   "how": "Prima parla con l'uomo dietro le casse nell'edificio a destra del [[Brooding Old Archer]] (campana [[Outpost]]) finché nomina la tomba. Poi esaminala. Va fatto prima di battere [[Bai Chilian]].",
+   "reward": "Accessorio [[Boulderguard]].",
+   "miss": true
+  },
+  {
+   "cat": "Enigma",
+   "en": "[[Serpent Head Lock]]",
+   "where": "[[Pangzhen]]: porta sul retro della [[Green Serpent House]]",
+   "how": "Missione [[The Four Serpent Houses]]: prendi un pezzo dell'[[Loong Emblem]] nelle case [[White Serpent House]], [[Black Serpent House]] e [[Red Serpent House]] delle altre regioni. È il passaggio verso [[Mirage Estate]]: punto di non ritorno per le missioni viola.",
+   "reward": "Trofeo Steam [[A World Gone Hollow]]; con tutti i pezzi delle case anche il materiale [[Serpent's Memory]] (arena di [[Heartpiercer]]).",
+   "miss": false
+  },
+  {
+   "cat": "Enigma",
+   "en": "Accessori da ricomporre",
+   "where": "Varie regioni",
+   "how": "Alcuni accessori si formano raccogliendo frammenti: [[Preservation Jar]] (2 pezzi, [[Crimson Forest]]), [[Guardian Idol]] (testa, braccio, busto, gamba, [[Mandate Encampment]]), [[Manor Medicine Pot]] (4 pezzi, [[Pangzhen]]), [[Remnant Spark Cube]] (2 pezzi, missione [[The Cube]] con il pescatore della taverna di [[Myst]]), [[Nuo Mask]] (Gioia, Ira, Dolore in [[Mirage Estate]], da portare all'[[Old Beggar]] della campana [[Nuo Mask Altar]]).",
+   "reward": "Cinque accessori extra.",
+   "miss": false
+  },
+  {
+   "cat": "Enigma",
+   "en": "[[Leng Tu's Study]] e muri illusori",
+   "where": "[[Mirage Estate]]",
+   "how": "Molti passaggi sono nascosti da barriere illusorie da dissolvere con l'[[Illusory Pipa]]. Attenzione al bug: se ti allontani, il muro può tornare (vedi bug).",
+   "reward": "[[Primordial Chaos Vessel]], [[Alloyed Steel]], [[Memory Flower]].",
+   "miss": false
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Treasure Basin]]",
+   "where": "[[Meigu Lake]]: forziere dorato nell'edificio a destra dalla campana [[White Serpent House Dock]]",
+   "how": "Bonus di prenotazione, ma si trova anche nel gioco (chi l'ha già prende polvere al suo posto).",
+   "reward": "+10% [[Remnant Dust]] dai nemici, +20% lucidato (21.824 polvere).",
+   "miss": false
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Infernal Rouge]]",
+   "where": "Tempra di [[Sanguine]]",
+   "how": "Completa tutte e 5 le prove dei [[Long Pillar]]: l'ultima dà la [[Bastion of Mó Mask]]. Usala da [[Myst]] su [[Sanguine]].",
+   "reward": "Arma trasformata, serve per il trofeo Steam [[The Flame Within]].",
+   "miss": false
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Aureate]]",
+   "where": "[[Mount Soulrend]]: premio di [[Zuo Shang]]",
+   "how": "Solo nei finali in cui affronti [[Zuo Shang]] (serve [[Secrets at the Heart of the Lake]]). Si tempra con il [[Broken Long Body]] (tecnica [[The Grand Design]]).",
+   "reward": "Spada d'oro che imita la [[Golden Sword Energy]] di [[Zuo Shang]].",
+   "miss": true
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Statue of the Loyal Hero]]",
+   "where": "[[Mount Soulrend]]: subito dopo la campana [[The Last Mandate Encampment]]",
+   "how": "Appare solo se hai completato [[A Severed Mindseal]].",
+   "reward": "Materiale di tempra.",
+   "miss": true
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Baishan Headband]]",
+   "where": "[[Mount Soulrend]]: dopo [[The Saw and the Crusher]]",
+   "how": "Completa la missione [[Cui]] prima del boss, poi parla con l'uomo.",
+   "reward": "Materiale di tempra.",
+   "miss": true
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[War Wagon]] e [[Old Wooden Comb]]",
+   "where": "[[Meigu Lake]]: [[Frozen Lake Dock]]",
+   "how": "Dal [[Blackwater Crew Dock]] vai in barca a ovest e passa dalla crepa nel lago ghiacciato. Scena con [[Old Man Gen]] (missione [[The Journey Home]]).",
+   "reward": "[[Phantom Edge]] [[War Wagon]], materiale [[Old Wooden Comb]] e un [[Memory Flower]].",
+   "miss": true
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Fiend Saws]]",
+   "where": "[[Village of Lu]]: premio di [[Mu Xiaokui]]",
+   "how": "Raccogli tutti e 5 i [[Red Ribbon]] della missione [[Young Mistress]] prima del boss: compare una terza fase segreta.",
+   "reward": "Arma [[Fiend Saws]] e [[Fist Fragment: Core]].",
+   "miss": true
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Feather Bow]]",
+   "where": "[[Weeping Creek Valley]]: [[Brooding Old Archer]] sul tetto all'[[Outpost]]",
+   "how": "Missione [[Purge the Sect]]: elimina gli arcieri del [[Ruthless Archer Camp]], prendi il [[Broken-String Bow]] e portalo al vecchio che lo ripara. Prima di [[Bai Chilian]].",
+   "reward": "[[Phantom Edge]] [[Feather Bow]] (serve per abbattere oggetti appesi).",
+   "miss": true
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Ink Cut]]",
+   "where": "[[Mountain of Imprisonment]]: [[Liu Yi]] vicino alla campana [[Cavern Passage]]",
+   "how": "Missione [[Hero's Lament]]: [[Liu Yi]] deve restare vivo. Dagli la reliquia di [[Moji]] dopo aver preso [[Moji's Bloodstained Sword]].",
+   "reward": "[[Phantom Edge]] [[Ink Cut]].",
+   "miss": true
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Snow and Blood]]",
+   "where": "[[Pangzhen]]: dalla campana [[Green Serpent House]] attraversa il ponte, sali le scale e apri la porta a sinistra",
+   "how": "Serve la [[Backstreet Courtyard Key]], che hai solo se hai affrontato l'[[Ironmask]]. Esamina le rocce alla base dell'albero.",
+   "reward": "Accessorio e 2 [[Memory Flower]].",
+   "miss": true
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Blessed Jade Pendant]] / [[Medicine Case]] / [[Calming Gourd]]",
+   "where": "Missioni di [[Yu'er]]",
+   "how": "[[Medicine Case]]: fine di [[Apprentice Healer]]. [[Calming Gourd]]: fine di [[A Healer's Mercy]]. [[Blessed Jade Pendant]]: salva il vecchio a [[Pangzhen]] con il giglio.",
+   "reward": "Tre accessori (il [[Medicine Case]] aumenta del 20% le cure).",
+   "miss": true
+  },
+  {
+   "cat": "Oggetto raro",
+   "en": "[[Crude Radiant Heart]]",
+   "where": "[[Mountain of Imprisonment]]: [[Lu Sanqian]] a terra, su per le scale",
+   "how": "Missione [[Cui]]: prendi il [[Rootless Dew]] vicino all'arena di [[Bi Feng]] PRIMA della tappa 3 e daglielo.",
+   "reward": "Accessorio e lettera.",
+   "miss": true
+  },
+  {
+   "cat": "Costume",
+   "en": "[[Black Scar (Fugitive)]] e [[Sanguine]]",
+   "where": "Menu Personaggio, Aspetto",
+   "how": "Disponibili dall'inizio. Si cambiano dal menu Personaggio, sezione Aspetto (C su PC); puoi nascondere il copricapo.",
+   "reward": "Costume base.",
+   "miss": false
+  },
+  {
+   "cat": "Costume",
+   "en": "[[The Hunt]] e [[Kindred]]",
+   "where": "Fine del gioco",
+   "how": "Il testo del gioco dice «sblocca raggiungendo un qualsiasi finale». Con il finale [[Final Battle]] appaiono tre avvisi: [[The Hunt]], [[Kindred]] e [[Blizzard]].",
+   "reward": "Costumi.",
+   "miss": false
+  },
+  {
+   "cat": "Costume",
+   "en": "[[Blizzard]]",
+   "where": "Fine del gioco",
+   "how": "«Sblocca raggiungendo un finale specifico». Arriva con [[Final Battle]]; secondo alcune guide anche con [[Lóng's Roar]] (da verificare).",
+   "reward": "Costume.",
+   "miss": false
+  },
+  {
+   "cat": "Costume",
+   "en": "[[Legacy]]",
+   "where": "Fine del gioco o prenotazione",
+   "how": "«Sblocca raggiungendo un finale specifico» (le guide indicano [[Final Battle]]). Chi ha prenotato lo ha subito.",
+   "reward": "Costume senza armatura.",
+   "miss": false
+  },
+  {
+   "cat": "Costume",
+   "en": "[[Wulin Legend]] e [[Blood-Steel Form]]",
+   "where": "Digital Deluxe Edition",
+   "how": "Solo con la Deluxe Edition o il pacchetto di aggiornamento Deluxe. Non si ottengono giocando.",
+   "reward": "Costumi esclusivi, più artbook e colonna sonora digitali.",
+   "miss": false
+  },
+  {
+   "cat": "Costume",
+   "en": "Ricompense Fortnite",
+   "where": "Epic Games Store",
+   "how": "Chi compra il gioco su Epic riceve nel proprio account Fortnite il costume di [[Soul]], piccone e dorso [[Sanguine]].",
+   "reward": "Cosmetici di Fortnite, non del gioco.",
+   "miss": false
+  },
+  {
+   "cat": "Easter egg",
+   "en": "I 66 giorni",
+   "where": "Tutto il gioco",
+   "how": "[[Soul]] ha 66 giorni di vita. È un omaggio al primo gioco del direttore, Rainblood: Town of Death (fatto con RPG Maker), dove l'eroe aveva 64 giorni.",
+   "reward": "Curiosità.",
+   "miss": false
+  },
+  {
+   "cat": "Easter egg",
+   "en": "Il capitolo «Town of Death»",
+   "where": "Storia",
+   "how": "Uno dei capitoli si chiama come il vecchio Rainblood: Town of Death (il trofeo Steam [[Into the Deadly Trap]] si lega a questo capitolo secondo Fextralife, da verificare).",
+   "reward": "Curiosità.",
+   "miss": false
+  },
+  {
+   "cat": "Easter egg",
+   "en": "Donnie Yen è [[Mó Yuan]]",
+   "where": "[[Long Pillar]] e storia",
+   "how": "L'attore Donnie Yen presta volto e movimenti a [[Mó Yuan]], capo del [[Bastion of Mó]], ed è consulente creativo del gioco dal 2023.",
+   "reward": "Curiosità.",
+   "miss": false
+  },
+  {
+   "cat": "Easter egg",
+   "en": "Titoli di coda «completi»",
+   "where": "Fine del gioco",
+   "how": "Secondo i testi del gioco, dopo il finale compare «You obtained the complete creator list!» oppure «...incomplete creator list!» in base al finale (da verificare).",
+   "reward": "Curiosità.",
+   "miss": false
+  }
+ ],
+ "collectibles": [
+  {
+   "cat": "[[Long Pillar]] (prove di [[Bloodline Awakening]])",
+   "total": 5,
+   "how": "Tocca il pilastro per entrare nella prova contro [[The Gold-Masked One]]. Le prove sono dure: puoi tornare più tardi. L'ordine di difficoltà resta lo stesso qualunque pilastro fai per primo. Servono tutte e 5 per [[Phantom and Blade]] e per il finale [[Final Battle]]. Nel gioco il nome può essere scritto [[Lóng Pillar]].",
+   "list": [
+    {
+     "en": "[[Weeping Creek Valley]] – pilastro 1",
+     "where": "Accanto alla campana [[Weeping Creek Long Pillar]]: dalla campana [[Long Pillar Overlook]] usa la [[Rusted Loong Key]] sulla porta, attraversa la grotta e rompi la barricata. Premio: [[Counterstrike Bracers]]."
+    },
+    {
+     "en": "[[Crimson Forest]] – pilastro 2",
+     "where": "Accanto alla campana [[Mirrorwood Long Pillar]] (zona rossa luminosa a sinistra all'uscita della grotta del [[Mirrorwood]]). Premio: [[Miraculous Scabbard]]."
+    },
+    {
+     "en": "[[Meigu Lake]] – pilastro 3",
+     "where": "Isola in mezzo al lago: dalla campana [[Lake Banyan Dock]] vai in barca verso est lungo le scogliere fino alle lanterne arancioni, entra nella grotta e attracca. Campana [[Midlake Long Pillar]]. Con l'altro pezzo dà [[Flaming Grip]]."
+    },
+    {
+     "en": "[[Phantom Illusionist Ruins]] – pilastro 4",
+     "where": "[[Meigu Lake]], oltre lo [[Four Guardians' Mirror]]: dalla terza campana delle rovine rompi la barricata, è nell'area a sinistra. Dà [[Chaos Iron Fragment I]]. Servono le 4 maschere degli Accoliti."
+    },
+    {
+     "en": "[[Mirage Estate]] – pilastro 5",
+     "where": "Campana [[Mirage Estate Long Pillar]]: dopo il [[Willow Pavilion]] segui il sentiero, sali sulla roccia e aggancia la piattaforma di legno sotto di te; poi sali le scale. Se è l'ultimo dà la [[Bastion of Mó Mask]]. Fallo prima della campana [[The Last Chance]]."
+    }
+   ]
+  },
+  {
+   "cat": "[[Human-Faced Banyan]] (sfide di [[Heart of the Banyan]])",
+   "total": 5,
+   "how": "Interagisci con l'albero: ondate di nemici e una rivincita con un boss già battuto. Se muori riparti dall'ondata in cui sei caduto. Ogni albero dà una [[The Banyan's Heart]] per i nodi speciali di [[Train Abilities]]. Altre 3 [[The Banyan's Heart]] si comprano da [[Quick Hand Zhang]] (100.000 [[Remnant Dust]] l'una). Tutti e 5 danno [[Even Trees Know Sorrow]].",
+   "list": [
+    {
+     "en": "[[Crimson Forest]]",
+     "where": "Dalla campana [[Parting Mists]] scendi e vai al grande albero a destra. Si apre dopo [[Illusion of Inanis]]. Rivincita: [[Jing Ye, The Outlaw]]."
+    },
+    {
+     "en": "[[Pangzhen]]",
+     "where": "Dall'arena di [[You Loong]], segui il sentiero di legno: è davanti a te. Rivincita: [[Master Bi Yuan of the Tianxuan Sect]]."
+    },
+    {
+     "en": "[[Mandate Encampment]]",
+     "where": "Dalla campana [[Sunset Path]] sali le scale e aggancia la scogliera a destra: albero al centro. Rivincita: [[Iron Fiend]] e [[Stone Hand, Iron Fever]]."
+    },
+    {
+     "en": "[[Meigu Lake]]",
+     "where": "Isola della campana [[Lake Banyan Dock]] (dal molo [[Village of Lu Shallows]] in barca verso est). Rivincita: [[Cavalrybane]] e [[Soulclaimer]]."
+    },
+    {
+     "en": "[[Mountain of Imprisonment]]",
+     "where": "Dalla campana [[Shrine Outer Gate]] passa la porta chiusa e il ponte di legno. Rivincita: [[Iron Butcher]] e [[Jagged Steel, The Frenzied Brute]]."
+    }
+   ]
+  },
+  {
+   "cat": "Tesori di [[Quick Hand Zhang]] ([[Lost Treasures]])",
+   "total": 16,
+   "how": "Si consegnano a [[Quick Hand Zhang]] nel suo rifugio della stessa regione. Tutti e 5 i gruppi danno [[Lost and Found]]. Ogni consegna dà premi (per esempio [[Flying Dagger]] in [[Crimson Forest]], [[Fine Thread]] in [[Village of Lu]], [[Goldblaze]] a [[Pangzhen]], [[Sha-Chi Blood Catalyst]] in [[Meigu Lake]], [[Thundermoon Lantern]] in [[Mirage Estate]]). PowerPyx in un punto scrive 4 tesori per [[Meigu Lake]], ma la lista completa ne ha 3 (totale 16).",
+   "list": [
+    {
+     "en": "[[Sect Leader's Snuff Bottle]]",
+     "where": "[[Crimson Forest]]: dalla campana [[Outlaw Trap]] usa la [[Crimson Forest Tunnel Crank]], entra nella grotta e seguila fino al forziere (dopo il [[Preservation Jar]])."
+    },
+    {
+     "en": "[[Bloodstained Seal]]",
+     "where": "[[Crimson Forest]]: dal rifugio di [[Quick Hand Zhang]] (campana [[Thieves' Camp]]) segui la passerella sulla scogliera nella grotta; forziere poco avanti a sinistra."
+    },
+    {
+     "en": "[[Ancient Crossbow]]",
+     "where": "[[Crimson Forest]]: oltre la porta chiusa del [[Thieves' Camp]] (serve la [[Thieves' Camp Dungeon Key]] dalla cantina del [[Cliffside Lodge]]); forziere nell'angolo dietro il ladro ferito."
+    },
+    {
+     "en": "[[Wedding Candles]]",
+     "where": "[[Village of Lu]]: dalla campana [[Well of the Three Puppets]] sali le scale, entra nell'edificio in cima (nemico con [[Mother's Talisman]]), sali la scala a pioli e attraversa il primo piano fino al forziere."
+    },
+    {
+     "en": "[[Unveiled Statue]]",
+     "where": "[[Village of Lu]]: dalla campana [[The Lady Grounds]] entra nella casa alle tue spalle e sali sulla collina delle statue."
+    },
+    {
+     "en": "[[White Jade Twins]]",
+     "where": "[[Village of Lu]]: vicino alla campana [[Survivors' Courtyard]]; scendi nella grotta accanto al [[Memory Flower]] vicino all'ingresso, forziere dentro."
+    },
+    {
+     "en": "[[Tiger Paperweight]]",
+     "where": "[[Pangzhen]]: missione [[The Star Performer]]: dall'arena di [[Cavalrybane]] usa il [[Leading Actress's Rouge]] sull'incenso nel vicolo, prendi la [[Tianxiang Pavilion Key]], poi forziere nella stanza in fondo al primo piano del padiglione."
+    },
+    {
+     "en": "[[Ink Stick]]",
+     "where": "[[Pangzhen]]: dall'arena di [[Wu Xuan, The Fallen General]] passa la porticina, sali le scale: forziere nella casetta."
+    },
+    {
+     "en": "[[Carved-Edge Inkstone]]",
+     "where": "[[Pangzhen]]: dalla campana [[Narrow Alley Residence 2nd Floor]] scendi, prendi la teleferica, poi sali le scalette fino all'edificio."
+    },
+    {
+     "en": "[[Jade Brush Rest]]",
+     "where": "[[Pangzhen]]: dalla campana [[Marketplace]] spegni il fuoco davanti alla porticina (serve [[You Loong's Deluge]]), sali sui tetti a destra e seguili fino al forziere."
+    },
+    {
+     "en": "[[Blue Blossom Compass]]",
+     "where": "[[Meigu Lake]]: vicino all'arena di [[You Loong]] ([[Blackwater Crew Dock]]): dal lato sinistro della casa prendi la teleferica; forziere su un isolotto oltre le travi."
+    },
+    {
+     "en": "[[Blight Astrolabe]]",
+     "where": "[[Meigu Lake]], [[Phantom Illusionist Ruins]]: dalla seconda campana delle rovine attraversa le bare, è oltre le travi."
+    },
+    {
+     "en": "[[Sundial of Impermanence]]",
+     "where": "[[Meigu Lake]], [[Phantom Illusionist Ruins]]: verso la fine, dopo la teleferica e la [[Phantom Brew]], su per le scale (campana vicina [[Whiteshadow's Fall]])."
+    },
+    {
+     "en": "[[General's Bronze Mirror]]",
+     "where": "[[Mirage Estate]]: dopo l'arena di [[Yuding]], torna al cortile, entra nel grande edificio a sinistra, prima stanza a destra. Aprendo il forziere arrivano 2 nemici."
+    },
+    {
+     "en": "[[Gold-and-Silver Sachet]]",
+     "where": "[[Mirage Estate]]: dalla campana [[Opera House]] entra nel teatro, è subito a sinistra. Prendilo alla prima visita."
+    },
+    {
+     "en": "[[Golden Cloud-Moon Hairpin]]",
+     "where": "[[Mirage Estate]]: dalla campana [[Perfect Vessel Estate]], dietro la statua al centro della stanza."
+    }
+   ]
+  },
+  {
+   "cat": "Frammenti di [[Sha-Chi Amber]]",
+   "total": 40,
+   "how": "Si trovano in forzieri o li lasciano nemici precisi. 4 frammenti = 1 [[Sha-Chi Amber]] (+10% [[Sha-Chi]] massimo, per sempre). 10 ambre = trofeo Steam [[Complete Mastery]]. Per regione (PowerPyx): [[Weeping Creek Valley]] 4, [[Crimson Forest]] 6, [[Village of Lu]] 4, [[Pangzhen]] 8, [[Mandate Encampment]] 4, [[Meigu Lake]] 6, [[Mountain of Imprisonment]] 4, [[Mirage Estate]] 4. Qui ne sono descritti 38: PowerPyx non dà la posizione di 1 frammento a [[Pangzhen]] e 1 in [[Mandate Encampment]] (da verificare).",
+   "list": [
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Weeping Creek Valley]]: campana [[Broken Puppet Valley]], forziere vicino al nemico che toglie la barriera di fili rossi."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Weeping Creek Valley]]: dalla campana [[Rustblade Pavilion]] sali le scale; dopo la scalata del muro un nemico salta fuori dalle casse e lo lascia."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Weeping Creek Valley]]: campana [[Outpost]], rompi la barricata, entra nella casa in cima alle scale e uccidi tutti i nemici della zona (missione [[Festering Secret]])."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Weeping Creek Valley]]: vicino alla campana [[Long Pillar Overlook]], apri con la [[Rusted Loong Key]] la porta accanto al [[Congealeaf]]; lo lascia uno dei nemici dentro."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Crimson Forest]]: campana [[Outlaw Trap]], grotta della [[Crimson Forest Tunnel Crank]]: torna dall'altro lato della grotta, passa la porta, forziere."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Crimson Forest]]: campana [[Cliffside Lodge]], usa la [[Crimson Forest Cellar Crank]], scendi in cantina: forziere nella stanza velenosa a destra."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Crimson Forest]]: [[Cliffside Lodge]], sotto la piattaforma di legno nella parte bassa della cantina (dopo la [[Cave Prison Key]])."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Crimson Forest]]: [[Cliffside Lodge]], risali la scala e apri la cella con la [[Cave Prison Key]]."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Crimson Forest]] innevata: dalla campana [[Crimson Forest Sha-Chi Tower Gate]] vai a destra lungo il muro fino al balcone, poi scendi in fondo."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Crimson Forest]] innevata: dalla campana [[Mirrorwood Depths]] passa il cancello, a destra."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Village of Lu]]: vicino alla campana [[Well of the Three Puppets]]: dopo aver ucciso il nemico del [[Memory Flower]], parla con la persona che piange."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Village of Lu]]: dal ponte verso la [[Black Serpent House]], al bivio vai a destra, entra nell'edificio, scendi la scala e torna sulla scogliera (insieme a un [[Memory Flower]])."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Village of Lu]]: dalla campana [[Survivors' Courtyard]] esci e vai verso l'edificio a destra; prima di entrare, sulla piattaforma a sinistra c'è un forziere."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Village of Lu]]: molo dopo [[Mu Xiaokui]] (campana [[Puppet Testing Grounds]]), forziere vicino all'albero a sinistra. <b>Mancabile</b>: poi l'ascensore si rompe."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Pangzhen]]: dalla campana [[Abandoned Wine Cellar]] supera la porta chiusa e sali sui tetti: forziere su una piattaforma a sinistra."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Pangzhen]]: dalla campana [[Pavilion of Knowledge Crossroads]] sali le scale e i vicoli, segui il balcone dell'edificio a destra fino al forziere."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Pangzhen]]: dalla taverna di [[Myst]] esci sui tetti, segui quello a sinistra, cadi nel buco del tetto e girati: forziere."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Pangzhen]]: dalla campana [[Backstreet Rest]] sali le scale di pietra, arrampicati a sinistra negli edifici rotti: è su un altare."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Pangzhen]]: dalla campana [[Narrow Alley Residence 2nd Floor]] scendi e prendi la teleferica: forziere davanti."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Pangzhen]]: zona della [[Lion Dance Hall]] ([[Ancestral Shrine Square]]): dopo il [[Blazing Lion Head]] rientra, sali, salta dal balcone a sinistra: forziere in cima alle scale."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Pangzhen]]: campana [[Pangzhen Docks]], edificio vicino, al piano di sopra."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mandate Encampment]]: dalla zona dell'albero [[Human-Faced Banyan]] ([[Sunset Path]]) scendi al fiume, seguilo fino all'edificio in fondo e rompi il pavimento con il [[Bashpole]]."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mandate Encampment]]: dalla campana [[Dovecote]] entra, sali la scala, sulla piattaforma dopo strisciando nel buco a sinistra."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mandate Encampment]]: vicino alla campana [[Behind the Encampment Waterfall]], forziere in fondo al molo."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Meigu Lake]] (zona [[Pangzhen Sha-Chi Tower]]): dalla campana [[Pangzhen Sha-Chi Tower Upper Level 1]] entra nella torre, sali e uccidi i monaci."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Meigu Lake]]: dalla campana [[Zhang's Hideout (Meigu Lake)]] scendi nell'area a sinistra: forziere."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Meigu Lake]]: campana [[Meigu Village East Dock]], torna all'inizio dell'isola, passa sotto il ponte di legno e uccidi i nemici."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Meigu Lake]]: campana [[White Serpent House Dock]], esci dall'edificio del [[Treasure Basin]] e passa dietro l'edificio a sinistra."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Meigu Lake]], [[Phantom Illusionist Ruins]]: dalla terza campana delle rovine vai dalla parte opposta, area con una barca; uccidi tutti (anche quelli nascosti nella neve)."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Meigu Lake]], [[Phantom Illusionist Ruins]]: scendi sull'altra parte della barca e uccidi tutti i nemici."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mountain of Imprisonment]]: vicino alla campana [[Commander's Platform]], nel piccolo campo sali sulla torre."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mountain of Imprisonment]]: premio di [[Kui Yanyan, the Deranged]] (insieme alla [[Missing Lift Crank]])."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mountain of Imprisonment]]: premio dell'[[Ironmask]] se scegli «This won't absolve you of your sins»."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mountain of Imprisonment]]: dalla campana [[Cavern Passage]] segui la parete a nord, usa la [[Missing Lift Crank]] sull'ascensore e sali: a sinistra."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mirage Estate]]: dalla campana [[Back Hill]] prendi il ponte di destra fino all'edificio, poi quello di sinistra (con il frammento di maschera [[Nuo Mask]] Dolore)."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mirage Estate]]: dalla campana [[Opera House]] supera il teatro, sali le scale fino allo spiazzo, poi ancora su: nell'edificio."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mirage Estate]]: dopo l'arena di [[Yuding]] (dove trovi l'[[Opera Ticket]]) sali le scale a destra nel cortile, poi sinistra e ancora sinistra: forziere in fondo al vicolo cieco."
+    },
+    {
+     "en": "[[Sha-Chi Amber Fragment]]",
+     "where": "[[Mirage Estate]]: zona della campana [[Willow Pavilion]], forziere accanto a un [[Memory Flower]]."
+    }
+   ]
+  },
+  {
+   "cat": "Frammenti di [[Blackstone]]",
+   "total": 40,
+   "how": "Come le ambre: 4 frammenti = 1 [[Blackstone]] (+10% attacco e [[Guard Break]]). 10 pietre = trofeo Steam [[Leave No Stone Unturned]]. Non sono materiali di potenziamento. Per regione: 4, 6, 4, 8, 4, 6, 4, 4 (stesso ordine delle ambre).",
+   "list": [
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Weeping Creek Valley]]: dalla campana [[Outpost]] prendi la [[Cell Key]] dal corpo nel cortiletto in cima alle scale, poi apri la cella nella grotta in basso vicino all'ingresso dell'avamposto."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Weeping Creek Valley]]: dalla campana [[Creek Valley Plains Entrance]] sali al campo degli arcieri e uccidili tutti (insieme al [[Broken-String Bow]])."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Weeping Creek Valley]]: dalla campana [[Long Pillar Overlook]] attraversa il ponte, scendi nel villaggio, segui il fiume a nord: forziere sulla piattaforma da agganciare."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Weeping Creek Valley]]: dalla campana [[Long Pillar Overlook]] entra nella grotta sotto la torre, sali le scale e uccidi i monaci."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Crimson Forest]]: all'inizio, lungo la strada principale, alla grotta scendi invece di correre sul muro: accanto al nemico."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Crimson Forest]]: zona della campana [[Trail of Cages]], forziere nell'acqua velenosa."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Crimson Forest]]: [[Thieves' Camp]], nell'altro edificio con il forziere (dopo la [[Forest Outpost Courtyard Key]])."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Crimson Forest]]: cantina del [[Cliffside Lodge]], cadi sull'asse tra le due piattaforme: sotto una piattaforma, con la [[Crimson Forest Secret Chamber Crank]]."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Crimson Forest]] innevata: dalla campana [[Crimson Forest Sha-Chi Tower Gate]] vai a sinistra, sali le scale, scendi sul tetto, prosegui fino a nuove scale e guarda dietro a destra."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Crimson Forest]] innevata: dalla campana [[Crimson Forest Sha-Chi Tower Base]] scendi la rampa di legno fino ai 2 forzieri (con la [[Miracle Remedy]])."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Village of Lu]]: forziere nell'arena di [[Zhou Bi, The Gatekeeper]]."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Village of Lu]]: vicino al rifugio di [[Quick Hand Zhang]]: rompi la barricata a sinistra, uccidi il nemico vicino all'albero (barriera vicino alla campana [[Covered Bridge]]): è nella bara accanto all'albero."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Village of Lu]]: zona della campana [[Smuggler's Tunnel Entrance]], forziere poco più su lungo il fiume."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Village of Lu]]: dalla campana [[Puppet Testing Grounds]] entra nel tunnel dei contrabbandieri: dietro il nemico che toglie la barriera di fili."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Pangzhen]]: dalla campana [[Abandoned Wine Cellar]] segui la strada fino all'altro lato della porta chiusa: davanti a te."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Pangzhen]]: zona [[Marketplace]], nello stesso edificio di un [[Memory Flower]]: ultimo piano, cadi nel buco vicino alle scale fino al balcone."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Pangzhen]]: dall'arena di [[Cavalrybane]] entra nel cortiletto a sinistra e segui il vicolo fino al forziere."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Pangzhen]]: campana [[Backstreet Rest]], lo lasciano i nemici subito davanti."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Pangzhen]]: [[Backstreet Rest]], dopo l'altare con l'ambra esci nel vicolo e uccidi i nemici (un giocatore dice che a lui non è caduto: salva prima)."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Pangzhen]]: zona della campana [[Green Serpent House]]: attraversa la grotta fino in fondo e uccidi tutti i nemici del cortile."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Pangzhen]]: dalla campana [[Lion Dance Hall]] apri la porta con la [[Heavy Lion Hall Gate Key]] e uccidi i nemici davanti."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Pangzhen]]: dalla campana [[Mirage Estate]] girati e cadi sul tetto: forziere."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mandate Encampment]]: dalla campana [[Cliffside Walkway Overlook]] attraversa il ponte, butta giù la scala a destra e cadi sull'impalcatura all'estrema destra."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mandate Encampment]]: dalla campana [[Beneath the Watchtower]] vai alla seconda torre di guardia e uccidi i nemici."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mandate Encampment]]: zona [[Road to the Training Grounds]]: dopo il [[Nameless Thumb Ring]] attraversa il ponte, sali la collina e la scogliera a sinistra fino al tetto; uccidi i nemici."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mandate Encampment]]: premio di [[Wu Lengshuang, The Soft Sword]] (campana [[The Confinement]])."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Meigu Lake]] (zona [[Pangzhen Sha-Chi Tower]]): dalla campana [[Pangzhen Sha-Chi Tower Lower Passage]] entra nella stanza e uccidi i nemici."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Meigu Lake]]: dalla campana [[Meigu Songhouse Dock]] dissolvi la barriera a sinistra: forziere."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Meigu Lake]]: [[Meigu Village East Dock]], dal piano terra sali la scala di fronte, apri la porta con la [[Red-Cloth Door Key]]: forziere sul balcone."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Meigu Lake]]: arena di [[You Loong]] ([[Blackwater Crew Dock]]): nell'altra parte dell'edificio, stanzetta dietro le casse da rompere."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Meigu Lake]], [[Phantom Illusionist Ruins]]: dissolvi la barriera vicina e vai a sinistra: a terra dove compaiono i nemici."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Meigu Lake]], [[Phantom Illusionist Ruins]]: dalla quinta campana delle rovine scendi la scala e uccidi i nemici nella grotta."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mountain of Imprisonment]]: campana [[Iron Butcher's Camp]], subito davanti."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mountain of Imprisonment]]: dalla campana [[Hanging Cage Cavern]] uccidi tutti i nemici nella grande area."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mountain of Imprisonment]]: vicino alla campana [[Shrine Outer Gate]], sul bordo del sentiero (dopo un [[Memory Flower]])."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mountain of Imprisonment]]: oltre l'albero [[Human-Faced Banyan]] della [[Shrine Outer Gate]], uccidi i nemici lungo il sentiero."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mirage Estate]]: dalla campana [[Nuo Mask Altar]] scendi le scale, vai a destra fino alla torre e arrampicati sulle rocce fino in cima."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mirage Estate]]: zona [[Opera House]], nella casetta a sinistra (con il frammento di [[Nuo Mask]] Ira)."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mirage Estate]]: dalla campana [[Covered Corridor]] scendi le scale a sinistra: oltre il ponte a destra."
+    },
+    {
+     "en": "[[Blackstone Fragment]]",
+     "where": "[[Mirage Estate]]: proprio accanto alla campana [[Perfect Vessel Estate]]."
+    }
+   ]
+  },
+  {
+   "cat": "Materiali di tempra ([[Soul Tempering]])",
+   "total": 46,
+   "how": "Ogni materiale serve a temprare una sola arma o [[Phantom Edge]] da [[Myst]] (a [[Pangzhen]]). Ne bastano 10 per le armi ([[A Tempered Ten]]) e 10 per le [[Phantom Edge]] ([[Phantom Arsenal]]). Molti richiedono di tornare con [[Tiger Cannon]], [[Bashpole]], [[Flaming Mane]] o [[Flying Guillotine]]. Quale arma usa ogni materiale è indicato nella descrizione dell'oggetto.",
+   "list": [
+    {
+     "en": "[[Alloyed Scythe Blade]]",
+     "where": "[[Weeping Creek Valley]]: premio di [[Puppet Scavenger]] e [[Acolyte Hansui]] ([[Crimson Manor]], campana [[Scavenger Pens]])."
+    },
+    {
+     "en": "[[Pigeon Feed]]",
+     "where": "[[Weeping Creek Valley]]: dalla campana [[Weeping Creek Long Pillar]] distruggi il muro con il [[Tiger Cannon]]; nella casa sulla collina."
+    },
+    {
+     "en": "[[Supreme Order Token]]",
+     "where": "[[Crimson Forest]] innevata: dalla campana [[Crimson Forest Sha-Chi Tower 6th Floor]] apri la porta e sali sul tetto; dopo la scena."
+    },
+    {
+     "en": "[[Heel Reinforcement Part]]",
+     "where": "[[Crimson Forest]] innevata: duello con la [[Jade Dancer]] con solo [[Fiend Saws]] e [[Iron Gauntlets]] equipaggiati."
+    },
+    {
+     "en": "[[Worldbreaker Fist]]",
+     "where": "[[Crimson Forest]]: dalla campana [[Burial Grounds]] esamina la grande tomba a sinistra (missione [[Heart of the Fist]])."
+    },
+    {
+     "en": "[[Chaos Twin Daggers]]",
+     "where": "[[Crimson Forest]] innevata: batti [[Yucong]] con [[Blazing Edge]] equipaggiata (campana [[Threadbound Great Tree]]). <b>Mancabile</b> se usi un'altra arma."
+    },
+    {
+     "en": "[[Song of Parting]]",
+     "where": "[[Crimson Forest]]: dalla campana [[Cliffside Lodge]] scendi in cantina e nel tunnel, vai a nord e fai saltare il muro con il [[Tiger Cannon]]."
+    },
+    {
+     "en": "[[Reinforced Bowstring]]",
+     "where": "[[Village of Lu]]: zona della campana [[Hidden Passage to Pangzhen]], nella stanza del [[Serpent Venom Sac: Black]] (serve [[Flaming Mane]])."
+    },
+    {
+     "en": "[[Border Banner]]",
+     "where": "[[Village of Lu]]: dalla campana [[Young Master Lan's Hideout]] vai a destra e rompi la crepa nel terreno con il [[Bashpole]]: forziere."
+    },
+    {
+     "en": "[[Border Poems]]",
+     "where": "[[Village of Lu]]: dalla campana [[Hidden Passage to Pangzhen]] cadi a destra e fai saltare il muro con il [[Tiger Cannon]]."
+    },
+    {
+     "en": "[[Blood Oath Dagger]]",
+     "where": "[[Pangzhen]]: vicino alla campana [[Pavilion of Knowledge Crossroads]], con la [[Pavilion of Knowledge Rooftop Key]]: parla con il [[Child of Insight]] dopo aver raccolto tutti i libri di [[Four Fierce Axes]]."
+    },
+    {
+     "en": "[[Dancer's Ribbon]]",
+     "where": "[[Pangzhen]]: [[Tianxiang Pavilion]], terzo piano, stanzetta a sinistra."
+    },
+    {
+     "en": "[[Quick Hand's Manual]]",
+     "where": "[[Pangzhen]]: si compra da [[Quick Hand Zhang]] nel rifugio di [[Pangzhen]] per 50.000."
+    },
+    {
+     "en": "[[Bronze Essence]]",
+     "where": "[[Pangzhen]]: zona della [[Green Serpent House]], interagisci con la fornace dopo la grotta."
+    },
+    {
+     "en": "[[Kuye Temple Sutra]]",
+     "where": "[[Pangzhen]]: tempra la [[Tianxuan Bronze Sword]] con la [[Bronze Essence]] e torna da [[Daoist Bi Di]] (campana [[Myst's Tavern]])."
+    },
+    {
+     "en": "[[Blazing Lion Head]]",
+     "where": "[[Pangzhen]]: zona [[Ancestral Shrine Square]], attraversa l'edificio a destra, togli il fuoco: in una nicchia."
+    },
+    {
+     "en": "[[Illusory Pipa]]",
+     "where": "[[Pangzhen]]: [[Myst]] ripara l'[[Illusory Pipa]] con i 3 pezzi; conta come tempra della [[Heartrend Pipa]]."
+    },
+    {
+     "en": "[[Thunder Core]]",
+     "where": "[[Pangzhen]]: dopo la missione [[Don't Forget Me]], cadi dal buco nel pavimento di una stanza laterale: forziere."
+    },
+    {
+     "en": "[[Plain Sword Tassel]]",
+     "where": "[[Mandate Encampment]]: zona della campana [[Mass Grave]], oltre la cresta, vicino alla lapide."
+    },
+    {
+     "en": "[[Hero's Courage]]",
+     "where": "[[Mandate Encampment]]: dietro il grande edificio oltre la campana [[Behind the Encampment Waterfall]]: batti l'eroe che si trasforma, con i 4 [[Memory Flower]] di [[The Undying Heroic Spirit]]. Bug noto: salva prima."
+    },
+    {
+     "en": "[[Enhanced Chainsaw]]",
+     "where": "[[Mandate Encampment]]: dalla campana [[Behind the Encampment Waterfall]] scendi la collina, primo edificio a sinistra, stanza nascosta nell'ala destra (serve [[Flying Guillotine]])."
+    },
+    {
+     "en": "[[Everlasting Flame]]",
+     "where": "[[Meigu Lake]]: dal molo [[Pangzhen Docks]] in barca lungo la riva sinistra fino a una gola nella scogliera; su un altare."
+    },
+    {
+     "en": "[[Fanatic's Obsession]]",
+     "where": "[[Meigu Lake]]: premio di [[Yan Qiansui]] se hai entrambi i frammenti (campana [[Meigu Songhouse Dock]])."
+    },
+    {
+     "en": "[[Six Paths Warrant]]",
+     "where": "[[Meigu Lake]]: [[Meigu Songhouse Dock]], dissolvi la barriera dell'edificio principale: sul corpo a sinistra."
+    },
+    {
+     "en": "[[Embroidered Shoes]]",
+     "where": "[[Meigu Lake]]: dal [[Meigu Songhouse Dock]] in barca verso est, attracca e batti [[Grief-Stricken Jin]]."
+    },
+    {
+     "en": "[[Rules of the Blackwater Crew]]",
+     "where": "[[Meigu Lake]]: zona [[Meigu Village East Dock]], dissolvi la barriera in fondo al sentiero."
+    },
+    {
+     "en": "[[High-Power Pump]]",
+     "where": "[[Meigu Lake]]: premio di [[You Loong, The Frenzied Blackwater Crew Leader]] (con la [[Loong Trident]])."
+    },
+    {
+     "en": "[[Flaming Grip]]",
+     "where": "[[Meigu Lake]]: [[Long Pillar]] di [[Midlake Long Pillar]], se hai già l'altro pezzo."
+    },
+    {
+     "en": "[[Serpent's Memory]]",
+     "where": "[[Meigu Lake]]: dopo [[Heartpiercer]] alla [[White Serpent House]], nell'edificio a destra, se hai tutti i pezzi delle case dei serpenti."
+    },
+    {
+     "en": "[[Old Wooden Comb]]",
+     "where": "[[Meigu Lake]]: ai piedi di [[Old Man Gen]] al [[Frozen Lake Dock]]. <b>Mancabile</b> (missione [[The Journey Home]])."
+    },
+    {
+     "en": "[[Violet Blossom]]",
+     "where": "[[Meigu Lake]]: regno nascosto nell'arena del [[Blizzard Blademaster]] (occhi Yin e Yang, [[High Elders]])."
+    },
+    {
+     "en": "[[Golden Ammunition]]",
+     "where": "[[Meigu Lake]]: dalla campana [[Village of Lu Shallows]] distruggi il muro a destra con il [[Tiger Cannon]]."
+    },
+    {
+     "en": "[[Iron Butcher Mask]]",
+     "where": "[[Mountain of Imprisonment]]: premio di [[Iron Butcher, The Frenzied Brute]] vicino alla campana [[The Lady's Path]]."
+    },
+    {
+     "en": "[[Restored Ritual Cauldron]]",
+     "where": "[[Mountain of Imprisonment]]: dalla campana [[The Lady's Path]] prendi il sentiero a sinistra, apri il passaggio nascosto con la [[Flying Guillotine]] e raccogli l'ultimo pezzo del calderone."
+    },
+    {
+     "en": "[[Maintenance Oil]]",
+     "where": "[[Mirage Estate]]: parla con [[Quick Hand Zhang]] al suo rifugio dopo averlo trovato in tutti e 5 i rifugi."
+    },
+    {
+     "en": "[[Jade Mask]]",
+     "where": "[[Mirage Estate]]: dentro la [[Opera House]], a terra dopo aver attraccato la barca durante gli eventi del teatro."
+    },
+    {
+     "en": "[[Bastion of Mó Mask]]",
+     "where": "[[Mirage Estate]]: premio dell'ultimo [[Long Pillar]] completato."
+    },
+    {
+     "en": "[[Eye of Insight]]",
+     "where": "[[Mirage Estate]]: zona del [[Willow Pavilion]], uccidi i nemici del cortile (dopo il frammento Gioia della [[Nuo Mask]])."
+    },
+    {
+     "en": "[[Primordial Chaos Vessel]]",
+     "where": "[[Mirage Estate]]: zona della campana [[Leng Tu's Study]], sali le scale fino al grande salone, a sinistra."
+    },
+    {
+     "en": "[[Alloyed Steel]]",
+     "where": "[[Mirage Estate]]: [[Leng Tu's Study]], al centro del grande salone."
+    },
+    {
+     "en": "[[Craftsman's Tool Kit]]",
+     "where": "[[Mount Soulrend]]: accanto alla campana [[Mountain God Temple]]."
+    },
+    {
+     "en": "[[Statue of the Loyal Hero]]",
+     "where": "[[Mount Soulrend]]: dopo la campana [[The Last Mandate Encampment]], solo con [[A Severed Mindseal]] completata. <b>Mancabile</b>."
+    },
+    {
+     "en": "[[Baishan Headband]]",
+     "where": "[[Mount Soulrend]]: dopo [[The Saw and the Crusher]], solo con la missione [[Cui]] completata. <b>Mancabile</b>."
+    },
+    {
+     "en": "[[Herald's Lingering Threads]]",
+     "where": "[[Mount Soulrend]]: premio di [[Meng Hua]] (storia)."
+    },
+    {
+     "en": "[[The Lady's Crown]]",
+     "where": "[[Mount Soulrend]]: premio di [[Meng Hua]] (storia)."
+    },
+    {
+     "en": "[[Broken Long Body]]",
+     "where": "[[Mount Soulrend]]: premio di [[Zuo Shang]] (solo percorso del finale vero). <b>Mancabile</b>."
+    }
+   ]
+  },
+  {
+   "cat": "[[Memory Flower]]",
+   "total": 37,
+   "how": "Fiori azzurri divisi in petali (da 2 a 6; PowerPyx conta 129 petali in tutto). Quando hai tutti i petali di un fiore ottieni il fiore completo: aumenta la vita massima (dal 5% al 10% secondo quanti petali ha). Ne servono 10 completi per [[Listen to Every Flower]]. Elenco dei 37 fiori con nome, dai testi del gioco (kungfupunk); la regione è quella del gruppo, alcuni petali stanno in zone vicine. Attenzione: entrando in [[Mirage Estate]] spariscono 8 fiori in [[Crimson Forest]] (secondo i dati di gioco); alcuni sono mancabili.",
+   "list": [
+    {
+     "en": "[[Inanis' Memory Flower]] (6 petali)",
+     "where": "[[Crimson Forest]]"
+    },
+    {
+     "en": "[[Memory Flower: On Perfect Transcension]] (4)",
+     "where": "[[Crimson Forest]]"
+    },
+    {
+     "en": "[[Memory Flower: Fellow Disciples]] (3)",
+     "where": "[[Crimson Forest]]"
+    },
+    {
+     "en": "[[Bai Chilian's Memory Flower]] (2)",
+     "where": "[[Crimson Forest]]"
+    },
+    {
+     "en": "[[Stone Hand Iron Fever's Memory Flower]] (2)",
+     "where": "[[Crimson Forest]]"
+    },
+    {
+     "en": "[[Memory Flower Left by Inanis]] (1)",
+     "where": "[[Crimson Forest]]"
+    },
+    {
+     "en": "[[Firefly's Memory Flower]] (6)",
+     "where": "[[Village of Lu]]: tutti e 6 aprono la nebbia del [[Temple of Blue Fireflies]] e avviano [[Secrets at the Heart of the Lake]]"
+    },
+    {
+     "en": "[[Memory Flower of the Villagers of Lu]] (4)",
+     "where": "[[Village of Lu]]"
+    },
+    {
+     "en": "[[Mandate Masters' Memory Flower]] (3)",
+     "where": "[[Village of Lu]]"
+    },
+    {
+     "en": "[[Wulin Fighters' Memory Flower]] (2)",
+     "where": "[[Village of Lu]]"
+    },
+    {
+     "en": "[[Memory Flower of the Lion Dance Grandmaster]] (6)",
+     "where": "[[Pangzhen]] (raccolta della missione [[Lion Dance Grandmaster]])"
+    },
+    {
+     "en": "[[Memory Flower: Estate Experiments]] (3)",
+     "where": "[[Pangzhen]]"
+    },
+    {
+     "en": "[[Memory Flower: A Mother's Heart]] (2)",
+     "where": "[[Pangzhen]]"
+    },
+    {
+     "en": "[[Memory Flower: Bai Xue'er]] (2)",
+     "where": "[[Pangzhen]]"
+    },
+    {
+     "en": "[[Memory Flower: The Search]] (2)",
+     "where": "[[Pangzhen]]"
+    },
+    {
+     "en": "[[Memory Flower: Bitter Kin]] (2)",
+     "where": "[[Pangzhen]]"
+    },
+    {
+     "en": "[[Memory Flower: Reunion with Brother]] (2)",
+     "where": "[[Pangzhen]]"
+    },
+    {
+     "en": "[[Memory Flower of the Seven Stars]] (6)",
+     "where": "[[Mandate Encampment]] (missione [[The Seven-Stars Formation]]; uno lo lascia [[Red]] solo se è viva)"
+    },
+    {
+     "en": "[[Memory Flower of Mandate Leaders]] (6)",
+     "where": "[[Mandate Encampment]] e 2 nelle vie a sud-ovest di [[Pangzhen]] (missione [[The Undying Heroic Spirit]]; uccidi gli eroi prima che si trasformino)"
+    },
+    {
+     "en": "[[Qianqian's Memory Flower]] (3)",
+     "where": "[[Mandate Encampment]]"
+    },
+    {
+     "en": "[[Experiment Victim's Memory Flower]] (3)",
+     "where": "[[Mandate Encampment]]"
+    },
+    {
+     "en": "[[The Twin Heroes' Memory Flower]] (2)",
+     "where": "[[Mandate Encampment]]"
+    },
+    {
+     "en": "[[Memory Flower of Transcension Defyers]] (2)",
+     "where": "[[Mandate Encampment]]"
+    },
+    {
+     "en": "[[Memory Flower on Huangxing]] (6)",
+     "where": "[[Mountain of Imprisonment]] (missione [[Justice Tarnished]])"
+    },
+    {
+     "en": "[[Yan'er's Memory Flower]] (6)",
+     "where": "[[Meigu Lake]]: fiori alla deriva sul lago che tolgono la nebbia ([[Allure of Vanity]])"
+    },
+    {
+     "en": "[[Blizzard Blademaster's Memory Flower]] (6)",
+     "where": "[[Meigu Lake]] (missione [[Whiteshadow]])"
+    },
+    {
+     "en": "[[Blackwater Crew's Memory Flower]] (4)",
+     "where": "[[Meigu Lake]]"
+    },
+    {
+     "en": "[[Memory Flower of the Forbidden Blight Scripture]] (3)",
+     "where": "[[Meigu Lake]]"
+    },
+    {
+     "en": "[[Memory Flower of the Intruder]] (2)",
+     "where": "[[Meigu Lake]]"
+    },
+    {
+     "en": "[[Old Man Gen's Memory Flower]] (1)",
+     "where": "[[Meigu Lake]]: [[Frozen Lake Dock]] (mancabile con [[The Journey Home]])"
+    },
+    {
+     "en": "[[Leng Tu's Memory Flower]] (6)",
+     "where": "[[Mirage Estate]]"
+    },
+    {
+     "en": "[[Thread-Binding Disciple's Memory Flower]] (4)",
+     "where": "[[Mirage Estate]]"
+    },
+    {
+     "en": "[[Patron Gao's Memory Flower]] (3)",
+     "where": "[[Mirage Estate]]"
+    },
+    {
+     "en": "[[Yu'er's Memory Flower]] (3)",
+     "where": "[[Mirage Estate]]"
+    },
+    {
+     "en": "[[Memory Flower of the Aberrant Three-Faced Puppet]] (3)",
+     "where": "[[Mirage Estate]]"
+    },
+    {
+     "en": "[[Xuan Li's Memory Flower]] (6)",
+     "where": "[[Mount Soulrend]]"
+    },
+    {
+     "en": "[[Memory Flower of the Monster]] (3)",
+     "where": "[[Mount Soulrend]]"
+    }
+   ]
+  },
+  {
+   "cat": "Accessori",
+   "total": 66,
+   "how": "66 accessori in tutto, ne bastano 30 per [[Collector's Notes]]. Parti con 2 slot. Si lucidano con [[Remnant Dust]] per aumentare l'effetto. Qui trovi quelli mancabili o speciali; gli altri si trovano esplorando.",
+   "list": [
+    {
+     "en": "[[Boulderguard]]",
+     "where": "[[Weeping Creek Valley]]: tomba vicino alla campana [[The Axemaster's Holding Cell]], dopo aver parlato con l'uomo dietro le casse all'[[Outpost]]. Mancabile (prima di [[Bai Chilian]])."
+    },
+    {
+     "en": "[[Medicine Case]]",
+     "where": "[[Weeping Creek Valley]]: premio di [[Apprentice Healer]]. Mancabile (prima di [[Jing Ye]])."
+    },
+    {
+     "en": "[[Reflex Device]]",
+     "where": "[[Weeping Creek Valley]]: fornace accanto alla campana [[Valley Sha-Chi Tower Base]], con la [[Sha-Chi Furnace Inspection Crank]]."
+    },
+    {
+     "en": "[[Lingran's Pendant]]",
+     "where": "[[Weeping Creek Valley]]: forziere vicino alla campana [[The Beginning]], si raggiunge con la [[Hunter's Chain Sickle]]."
+    },
+    {
+     "en": "[[Silent Wrap]]",
+     "where": "[[Crimson Forest]]: quiz del [[Gentle Thief]]. Mancabile (prima di [[Bai Chilian]])."
+    },
+    {
+     "en": "[[Calming Gourd]]",
+     "where": "[[Crimson Forest]]: premio di [[A Healer's Mercy]]. Mancabile."
+    },
+    {
+     "en": "[[Quick Hand Pendant]]",
+     "where": "[[Crimson Forest]]: regalo di [[Quick Hand Zhang]] nel rifugio vicino a [[Thieves' Camp]] (gli altri due accessori di [[Quick Hand Zhang]] costano 30.000 e non contano per la percentuale della zona)."
+    },
+    {
+     "en": "[[Preservation Jar]]",
+     "where": "[[Crimson Forest]]: 2 frammenti; il secondo oltre il ponte nella grotta della [[Crimson Forest Tunnel Crank]] ([[Outlaw Trap]])."
+    },
+    {
+     "en": "[[Arrowward]]",
+     "where": "[[Village of Lu]]: dai il [[Thief's Manual]] al [[Wounded Thief]]. Mancabile."
+    },
+    {
+     "en": "[[Agarwood Prayer Beads]]",
+     "where": "[[Village of Lu]]: [[Stately Monk]], risposta «Do not believe» e [[Prayer Beads]]. Mancabile."
+    },
+    {
+     "en": "[[Blessed Jade Pendant]]",
+     "where": "[[Pangzhen]]: salva il vecchio nella casa di [[Yu'er]] con il [[Flesh Lily]] dopo [[Chang Hong]]. Mancabile."
+    },
+    {
+     "en": "[[Snow and Blood]]",
+     "where": "[[Pangzhen]]: oltre il ponte della [[Green Serpent House]], con la [[Backstreet Courtyard Key]]. Mancabile (scelta con l'[[Ironmask]])."
+    },
+    {
+     "en": "[[Manor Medicine Pot]]",
+     "where": "[[Pangzhen]]: 4 frammenti (coperchio, catena, manico, corpo); l'ultimo pezzo, il coperchio, è su un corpo sulle scale della camera vicino a [[Myst's Tavern]]."
+    },
+    {
+     "en": "[[Remnant Spark Cube]]",
+     "where": "[[Pangzhen]]: missione [[The Cube]] (pescatore nella taverna di [[Myst]]), poi parla con [[Myst]]."
+    },
+    {
+     "en": "[[Twin Fish Pendant]]",
+     "where": "[[Mandate Encampment]]: arena del [[Chief Disciple of the Seven-Stars]], solo se [[Red]] è viva. Mancabile."
+    },
+    {
+     "en": "[[Guardian Idol]]",
+     "where": "[[Mandate Encampment]]: 4 frammenti (testa vicino a [[Sunset Path]], braccio vicino a [[Cliffside Walkway Overlook]], busto vicino a [[Road to the Training Grounds]], gamba nell'arena di [[Wu Lengshuang]])."
+    },
+    {
+     "en": "[[Treasure Basin]]",
+     "where": "[[Meigu Lake]]: forziere vicino alla campana [[White Serpent House Dock]]."
+    },
+    {
+     "en": "[[Acolyte Whisk]] e [[Acolyte Icicle]]",
+     "where": "[[Meigu Lake]]: [[Phantom Illusionist Ruins]]."
+    },
+    {
+     "en": "[[Crude Radiant Heart]]",
+     "where": "[[Mountain of Imprisonment]]: [[Lu Sanqian]] (missione [[Cui]]). Mancabile."
+    },
+    {
+     "en": "[[Nuo Mask]]",
+     "where": "[[Mirage Estate]]: 3 frammenti (Gioia, Ira, Dolore) da portare all'[[Old Beggar]] della campana [[Nuo Mask Altar]]."
+    },
+    {
+     "en": "[[Thundermoon Lantern]]",
+     "where": "[[Mirage Estate]]: da [[Quick Hand Zhang]] dopo la consegna dei tesori della zona."
+    }
+   ]
+  },
+  {
+   "cat": "[[Bell]] (campane)",
+   "total": 161,
+   "how": "Contano per la percentuale della mappa. Per regione (PowerPyx): [[Weeping Creek Valley]] 23, [[Crimson Forest]] 19 (4 da risuonare con la neve), [[Village of Lu]] 22, [[Pangzhen]] e [[Mirage Estate]] 42, [[Mandate Encampment]] 17, [[Meigu Lake]] 22 (quelle dentro le [[Phantom Illusionist Ruins]] non contano), [[Mountain of Imprisonment]] 8, [[Mount Soulrend]] 8. Le [[Crane Bell]] tolgono un giorno alla prima visita.",
+   "list": []
+  },
+  {
+   "cat": "Libri dell'archivio ([[Archives]])",
+   "total": 0,
+   "how": "Pagine di lore divise in raccolte numerate: se manca un numero, la pagina è ancora da trovare. Alcune arrivano da missioni o boss. Le prime pagine di [[The Order]] e [[Reflections]] si sbloccano da sole alla fine del prologo. Conteggi indicati da thegameswiki (incompleti, da verificare). Non servono per trofei; passano in [[New Game+]].",
+   "list": [
+    {
+     "en": "[[The Order]]",
+     "where": "9 pagine"
+    },
+    {
+     "en": "[[Reflections]]",
+     "where": "18 pagine (es. [[What's Sealed Within the Long Pillar?]] nella casa della campana [[Long Pillar Overlook]], [[The Discordance]] nella grotta della cascata dopo [[The Hunt]])"
+    },
+    {
+     "en": "[[Mystery of Transcension]]",
+     "where": "8 pagine"
+    },
+    {
+     "en": "[[Investigating the Villagers' Belongings]]",
+     "where": "11 pagine, tra valle, foresta e [[Village of Lu]]"
+    },
+    {
+     "en": "[[Wulin Tales]]",
+     "where": "17 pagine"
+    },
+    {
+     "en": "[[Fragments of the Mandate]]",
+     "where": "18 pagine"
+    },
+    {
+     "en": "[[Pillars of Kunlun]]",
+     "where": "9 pagine"
+    },
+    {
+     "en": "[[Hua the Bride]]",
+     "where": "7 pagine"
+    },
+    {
+     "en": "[[The \"Four Axes\" Case Files]]",
+     "where": "8 pagine: servono per la missione [[Four Fierce Axes]] ([[Weeping Creek Valley]])"
+    },
+    {
+     "en": "[[Zuo Shang's Game]], [[Huangxing's Betrayal]], [[Quick Hand Zhang's Relic List]]",
+     "where": "numero di pagine non indicato"
+    }
+   ]
+  },
+  {
+   "cat": "Armi, [[Phantom Edge]], medicine e costumi",
+   "total": 0,
+   "how": "Totali del gioco al lancio: 30 armi principali e 26 [[Phantom Edge]] (PowerPyx conta 47 posizioni da raccogliere), 17 medicine, 8 costumi (2 solo Deluxe). Quasi tutte le armi arrivano dai boss. Dettagli nelle sezioni armi e boss della guida.",
+   "list": []
+  }
+ ],
+ "trophies": [
+  {
+   "en": "[[Defy Destiny]]",
+   "desc": "Ottieni tutti gli altri trofei.",
+   "type": "platino",
+   "how": "Arriva da solo quando hai gli altri 35 trofei su PS5 (65 obiettivi su Steam). Basta una sola partita, a qualsiasi difficoltà. Tutto deve stare nello stesso salvataggio: se perdi un trofeo mancabile devi ricaricare un salvataggio o rifarlo in [[New Game+]].",
+   "miss": false
+  },
+  {
+   "en": "[[The Heart's Journey]]",
+   "desc": "Sfuggi agli inseguitori sulla [[Main Road]].",
+   "type": "bronzo",
+   "how": "Storia, non mancabile. Si sblocca alla fine del prologo, dopo la fuga sul carro (missione [[Reckless Pursuit]]).",
+   "miss": false
+  },
+  {
+   "en": "[[With Heart and Blood]]",
+   "desc": "[[All Comes to Light]] (tutto viene alla luce).",
+   "type": "oro",
+   "how": "<b>Mancabile.</b> È il finale vero ([[Final Battle]]). Servono tutte le missioni con l'icona viola nel diario, tra cui [[Secrets at the Heart of the Lake]], e [[Bloodline Awakening]] (le 5 prove dei [[Long Pillar]]). Dopo [[Meng Hua]] affronti [[Zuo Shang]]: battilo per il trofeo. Vedi la roadmap.",
+   "miss": true
+  },
+  {
+   "en": "[[All Dreams Must End]]",
+   "desc": "[[All Schemes Come to Nothing]] (tutti gli intrighi finiscono nel nulla).",
+   "type": "oro",
+   "how": "Storia, non mancabile. Sconfiggi [[Meng Hua, The Merciful Lady of the Blossom Veil]], boss finale su [[Mount Soulrend]]. Arriva con qualsiasi finale.",
+   "miss": false
+  },
+  {
+   "en": "[[The Axe's Grudge]]",
+   "desc": "Sconfiggi [[Axemaster Peng Meng]].",
+   "type": "bronzo",
+   "how": "Storia, non mancabile. Boss obbligatorio a metà di [[Weeping Creek Valley]]. Qui vedi per la prima volta gli attacchi con aura nera.",
+   "miss": false
+  },
+  {
+   "en": "[[Scarlet Wraithblade]]",
+   "desc": "Sconfiggi [[Hua, the Bride]].",
+   "type": "bronzo",
+   "how": "Boss opzionale in [[Weeping Creek Valley]]. Dalla campana [[Valley Sha-Chi Tower 1st Floor]] gira dietro la torre a destra, scendi nel buco e scivola sul ponte di legno, poi segui il sentiero a sinistra fino ai [[Flesh Lily Fields]]. Raccogli le [[Twin Flesh Lilies]] vicino all'altare: servono per [[The Healer's Legacy]]. Dalla patch 1.0302256 fa meno prese a [[Wayfarer]] e [[Pathbreaker]]. Un giocatore lo segnala come mancabile (da verificare): fallo subito.",
+   "miss": false
+  },
+  {
+   "en": "[[The Hunt]]",
+   "desc": "Sconfiggi [[The Hunt, Hunter of the Order]].",
+   "type": "argento",
+   "how": "Storia, non mancabile. Boss obbligatorio alla fine di [[Weeping Creek Valley]]. Dà [[Hunter's Chain Sickle]], il rampino.",
+   "miss": false
+  },
+  {
+   "en": "[[A Thousand Cups Drained]]",
+   "desc": "Sconfiggi [[Hua Qianxiao, the Sword Fanatic]].",
+   "type": "bronzo",
+   "how": "Storia, non mancabile. Boss obbligatorio all'inizio di [[Crimson Forest]].",
+   "miss": false
+  },
+  {
+   "en": "[[The Shattered Mirror]]",
+   "desc": "Sconfiggi [[Bai Chilian, Lady of the Twin Serpents]].",
+   "type": "argento",
+   "how": "Storia, non mancabile. Boss finale di [[Crimson Forest]]. <b>Attenzione:</b> batterla chiude molte missioni (vedi roadmap). Prima finisci tutto in valle e nella foresta.",
+   "miss": false
+  },
+  {
+   "en": "[[Will We Meet Again?]]",
+   "desc": "Sconfiggi [[Mu Xiaokui, the Young Mistress of the Order]].",
+   "type": "argento",
+   "how": "Storia, non mancabile. Boss finale di [[Village of Lu]]. Con tutti e 5 i [[Red Ribbon]] della missione [[Young Mistress]] ha una terza fase e dà [[Fiend Saws]]. Dopo la lotta raccogli subito [[Wild Oriole Sword]] e il frammento di [[Sha-Chi Amber]] sul molo: poi l'ascensore si rompe.",
+   "miss": false
+  },
+  {
+   "en": "[[The Lion's Spirit Lives On]]",
+   "desc": "Sconfiggi [[Flame, the Lion Dance Grandmaster]].",
+   "type": "argento",
+   "how": "Storia, non mancabile. Boss obbligatorio a [[Pangzhen]] (zona della [[Lion Dance Hall]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Sword Against the Seven-Stars]]",
+   "desc": "Sconfiggi il [[Chief Disciple of the Seven-Stars]].",
+   "type": "argento",
+   "how": "Boss opzionale a metà di [[Mandate Encampment]]. Non uccidere prima [[Red, the Mysterious Swordswoman]]: deve unirsi alla lotta per lasciare i suoi oggetti.",
+   "miss": false
+  },
+  {
+   "en": "[[Crossroads of Blood]]",
+   "desc": "Sconfiggi [[Huangxing, the Kunlun Renegade]].",
+   "type": "argento",
+   "how": "Boss opzionale alla fine di [[Mountain of Imprisonment]] (regione opzionale: si entra dissolvendo la nebbia a nord di [[Meigu Lake]] con l'[[Illusory Pipa]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Nothing Goes to Waste]]",
+   "desc": "Sconfiggi il [[Puppet Scavenger]].",
+   "type": "argento",
+   "how": "Boss opzionale nella zona segreta [[Crimson Manor]] di [[Weeping Creek Valley]]. Per aprire la porta serve [[Puppet's Tongue]] (da [[The Herald's Illusion]]). Insieme a lui c'è [[Acolyte Hansui]].",
+   "miss": false
+  },
+  {
+   "en": "[[All Return to Dust]]",
+   "desc": "Sconfiggi [[Lei Dang]], inviato dell'[[Order]].",
+   "type": "argento",
+   "how": "Storia, non mancabile. Boss obbligatorio alla fine di [[Mirage Estate]]. Dà il [[Tiger Cannon]].",
+   "miss": false
+  },
+  {
+   "en": "[[The White Shadow]]",
+   "desc": "Sconfiggi il [[Blizzard Blademaster]].",
+   "type": "argento",
+   "how": "Boss opzionale alla fine delle [[Phantom Illusionist Ruins]] ([[Meigu Lake]]). Per entrare servono le 4 maschere degli Accoliti.",
+   "miss": false
+  },
+  {
+   "en": "[[Saw It Through]]",
+   "desc": "Sconfiggi [[The Saw and the Crusher]].",
+   "type": "argento",
+   "how": "Storia, non mancabile. Boss obbligatorio a metà di [[Mount Soulrend]]. Prima finisci la missione [[Cui]] (parla ai genitori all'ultimo accampamento del Mandato) o perdi un materiale di tempra.",
+   "miss": false
+  },
+  {
+   "en": "[[Master of the Misty Waters]]",
+   "desc": "Sconfiggi [[You Loong]] capo dei [[Blackwater Crew]], [[Yan Qiansui]] la suonatrice di cetra e l'[[One-Eyed Archer]].",
+   "type": "bronzo",
+   "how": "Tre boss opzionali in [[Meigu Lake]]. [[You Loong]] si incontra anche a [[Pangzhen]], ma per il trofeo conta quello di [[Meigu Lake]] (molo [[Blackwater Crew Dock]]). [[Yan Qiansui]] è sull'isola centrale ([[Allure of Vanity]]).",
+   "miss": false
+  },
+  {
+   "en": "[[The Four Freed]]",
+   "desc": "Sconfiggi i quattro grandi pupazzi: [[Yuzan]], [[Yubi]], [[Yuding]] e [[Yucong]].",
+   "type": "oro",
+   "how": "[[Yuzan]]: fine di [[Village of Lu]] (storia). [[Yubi]]: fine di [[Mandate Encampment]]. [[Yuding]]: metà di [[Mirage Estate]] (storia). [[Yucong]]: oltre il lago ghiacciato di [[Crimson Forest]] ([[Mirrorwood]]), missione [[Triple Threat]]; si attiva alla statua vicino alla campana [[The Lady's Rift]] ma si chiude solo dopo l'ingresso in [[Mirage Estate]], quando nella foresta cade la neve. Usa [[Blazing Edge]] contro [[Yucong]] per la terza fase e il materiale [[Chaos Twin Daggers]].",
+   "miss": false
+  },
+  {
+   "en": "[[The Two Blade Masters]]",
+   "desc": "Sconfiggi [[Zhu Yuan]] e il comandante [[Bi Feng]].",
+   "type": "bronzo",
+   "how": "Due boss opzionali. [[Zhu Yuan]]: [[Sha-Chi Tower]] di [[Meigu Lake]]. [[Bi Feng]]: metà di [[Mountain of Imprisonment]]. Vicino a [[Bi Feng]] raccogli il [[Rootless Dew]] per la missione [[Cui]].",
+   "miss": false
+  },
+  {
+   "en": "[[Three Wardens Fall]]",
+   "desc": "Sconfiggi i tre [[Shadow Warden]]: [[Cavalrybane]], [[Soulclaimer]] e [[Heartpiercer]].",
+   "type": "bronzo",
+   "how": "Storia, non mancabile. [[Cavalrybane]]: metà di [[Pangzhen]]. [[Soulclaimer]]: ingresso di [[Meigu Lake]] da [[Pangzhen]]. [[Heartpiercer]]: [[White Serpent House]] in [[Meigu Lake]].",
+   "miss": false
+  },
+  {
+   "en": "[[Forbidden Arts Beneath the Lake]]",
+   "desc": "Completa [[Secrets at the Heart of the Lake]].",
+   "type": "argento",
+   "how": "<b>Mancabile.</b> Missione viola (storia). Parte raccogliendo un [[Firefly's Memory Flower]] in [[Village of Lu]]. Tappe: i 6 fiori di [[Firefly]], [[Dusk's Refuge]], il [[Heart of the Lake]], le 4 maschere degli Accoliti, le [[Forbidden Ruins]], il [[Crystal Puppet Eye]] [Yang] in [[Crimson Manor]] da mettere nel [[Puppet No. 99]], poi trovare [[Dusk]]. Finiscila prima di entrare in [[Mirage Estate]] (il gioco ti avvisa). Senza di lei il finale è [[Annihilation]].",
+   "miss": true
+  },
+  {
+   "en": "[[Phantom and Blade]]",
+   "desc": "Completa [[Bloodline Awakening]].",
+   "type": "argento",
+   "how": "Missione viola. Parte toccando il primo [[Long Pillar]]. Vinci tutte e 5 le prove contro [[The Gold-Masked One]] ([[Mó Yuan]]): [[Weeping Creek Valley]], [[Crimson Forest]] ([[Mirrorwood]]), [[Meigu Lake]] (isola in mezzo al lago), [[Phantom Illusionist Ruins]] e [[Mirage Estate]]. Le prove sono sempre nello stesso ordine di difficoltà, qualunque pilastro fai per primo. Fai l'ultima prima della campana [[The Last Chance]] su [[Mount Soulrend]].",
+   "miss": false
+  },
+  {
+   "en": "[[The Last of Baishan]]",
+   "desc": "Completa [[Secrets of the Baishan Sect]].",
+   "type": "bronzo",
+   "how": "<b>Mancabile.</b> Accettala da [[Lanlan]] sul grande ponte vicino alla campana [[Thieves' Camp]] ([[Crimson Forest]]) <b>prima</b> di battere [[Bai Chilian]]. Poi: [[Crimson Forest Cellar Crank]] alla campana [[Cliffside Lodge]], scendi in cantina, prendi la [[Crimson Forest Secret Chamber Crank]] e parla con la ragazza ([[Junior Sister Meng]]). In [[Mandate Encampment]]: alla campana [[The Confinement]] batti [[Wu Lengshuang]], poi vai SUBITO (senza fermarti alla campana) al corpo di [[Bi Taotao]] tra i fiori ed esaminalo, prima di aprire il cancello dei [[Training Grounds]]. Infine batti [[Yubi]]: scena e trofeo.",
+   "miss": true
+  },
+  {
+   "en": "[[Together Till the End]]",
+   "desc": "Completa [[The Journey Home]].",
+   "type": "bronzo",
+   "how": "<b>Mancabile.</b> Parla con [[Old Man Gen]] vicino alla campana [[Old Man Gen's Hideout]] ([[Village of Lu]]). Dopo aver aperto il passaggio per [[Pangzhen]], torna da lui e riferisci <b>prima</b> di partire. A [[Pangzhen]], dalla campana [[Pond of Fading Song]], brucia i rami e trova la [[Old Man Gen's House]]; esamina il corpo e torna da lui. In [[Meigu Lake]] lo ritrovi al [[Frozen Lake Dock]] ([[War Wagon]], [[Old Wooden Comb]]).",
+   "miss": true
+  },
+  {
+   "en": "[[A Wanderer's Honor]]",
+   "desc": "Completa [[Young Master Lan]].",
+   "type": "bronzo",
+   "how": "<b>Mancabile.</b> Parla con [[Lan Shaodi]] alla campana [[Young Master Lan's Hideout]] ([[Village of Lu]]). Dopo aver liberato il passaggio, torna a dirglielo <b>prima</b> di andare a [[Pangzhen]]. A [[Pangzhen]] segui la strada dal [[Pavilion of Knowledge Crossroads]]: ricevi la [[Lan Manor Key]]. Riposa a una campana, torna, sconfiggi i nemici, riparlagli ed entra nel maniero.",
+   "miss": true
+  },
+  {
+   "en": "[[Spectral Blade]]",
+   "desc": "Completa [[A Severed Mindseal]].",
+   "type": "bronzo",
+   "how": "<b>Mancabile.</b> Lo [[Shadow Warden]] amico vuole una [[Primal Stone]] in tre regioni. 1) [[Weeping Creek Valley]]: missione dalla campana [[Valley Sha-Chi Tower Summit]]; prendi la [[Sha-Chi Furnace Inspection Crank]] dal nemico giù dalla scala, apri la fornace al primo piano e porta la pietra. Fallo prima di lasciare la valle. 2) [[Sha-Chi Tower]] di [[Pangzhen]] (dal molo, vai a est invece di prendere la barca). 3) [[Sha-Chi Tower]] di [[Crimson Forest]], raggiungibile solo quando la neve ghiaccia l'acqua (dopo [[Mirage Estate]]).",
+   "miss": true
+  },
+  {
+   "en": "[[The Healer's Legacy]]",
+   "desc": "Completa [[Flesh Lily]], [[Apprentice Healer]] e [[A Healer's Mercy]].",
+   "type": "bronzo",
+   "how": "<b>Mancabile.</b> Tre missioni di [[Yu'er]]. [[Apprentice Healer]]: chiedile delle erbe alla campana [[Outpost]] PRIMA di raccoglierle (bug), poi trova [[Blood-Stopper Vine]], [[Congealeaf]] e [[Blemish Goldweed]]; finisci prima di battere [[Jing Ye]]. [[A Healer's Mercy]]: cura i 4 ladri feriti in [[Crimson Forest]] prima di [[Bai Chilian]]. [[Flesh Lily]]: dai il giglio dell'arena di [[Hua]] a [[Yu'er]] all'[[Outpost]] prima di [[Bai Chilian]]; a [[Pangzhen]], dopo [[Chang Hong]], entra nella casa di [[Yu'er]] e usa il giglio sul vecchio.",
+   "miss": true
+  },
+  {
+   "en": "[[Lost and Found]]",
+   "desc": "Completa tutte le [[Quick Hand's Requests]].",
+   "type": "bronzo",
+   "how": "Libera [[Quick Hand Zhang]] dalla gabbia (campana [[Trail of Cages]], [[Crimson Forest]]) e parlagli nel suo rifugio. Trova i 16 tesori: 3 in [[Crimson Forest]], 3 in [[Village of Lu]], 4 a [[Pangzhen]], 3 in [[Meigu Lake]], 3 in [[Mirage Estate]], e consegnali al suo rifugio di ogni regione. Non è segnato come mancabile, ma prendi il [[Gold-and-Silver Sachet]] dentro la [[Opera House]] alla prima visita (segnalazioni di accesso bloccato più tardi).",
+   "miss": false
+  },
+  {
+   "en": "[[Even Trees Know Sorrow]]",
+   "desc": "Completa [[Heart of the Banyan]].",
+   "type": "argento",
+   "how": "Si attiva dopo il secondo incontro con [[Inanis]] ([[Illusion of Inanis]]). Completa le sfide dei 5 [[Human-Faced Banyan]]: [[Crimson Forest]], [[Pangzhen]], [[Mandate Encampment]], [[Meigu Lake]], [[Mountain of Imprisonment]]. Ondate di nemici e una rivincita con un boss. Se muori riparti dall'ondata in cui sei caduto.",
+   "miss": false
+  },
+  {
+   "en": "[[A Tempered Ten]]",
+   "desc": "Esegui la [[Soul Tempering]] su 10 armi.",
+   "type": "bronzo",
+   "how": "Si sblocca dopo aver incontrato [[Myst]] a [[Pangzhen]]. Ogni arma si tempra una volta sola e vuole un materiale unico (vedi collezionabili: materiali di tempra).",
+   "miss": false
+  },
+  {
+   "en": "[[Overwhelming Force]]",
+   "desc": "Potenzia un'arma al livello 30.",
+   "type": "bronzo",
+   "how": "Dopo aver incontrato [[Forge]] all'[[Outpost]] di [[Weeping Creek Valley]] potenzi a ogni campana. I materiali del terzo livello (Lv 21-30) si comprano solo al rifugio di [[Quick Hand Zhang]] in [[Mirage Estate]]. Puoi riportare a Lv 1 le armi che non usi e riprendere i materiali.",
+   "miss": false
+  },
+  {
+   "en": "[[Listen to Every Flower]]",
+   "desc": "Raccogli 10 [[Memory Flower]].",
+   "type": "bronzo",
+   "how": "Conta il fiore completo (tutti i petali, da 2 a 6), non il singolo petalo. Ogni fiore completo aumenta la vita massima.",
+   "miss": false
+  },
+  {
+   "en": "[[Collector's Notes]]",
+   "desc": "Raccogli 30 accessori.",
+   "type": "argento",
+   "how": "Ci sono 66 accessori. Ne bastano 30: si ottiene giocando normalmente.",
+   "miss": false
+  },
+  {
+   "en": "[[Phantom Arsenal]]",
+   "desc": "Esegui la [[Soul Tempering]] su 10 [[Phantom Edge]].",
+   "type": "bronzo",
+   "how": "Come per le armi: da [[Myst]] a [[Pangzhen]], una volta per [[Phantom Edge]], con materiale unico. La riparazione dell'[[Illusory Pipa]] conta come tempra di [[Heartrend Pipa]].",
+   "miss": false
+  },
+  {
+   "en": "[[Skill Over Strength]]",
+   "desc": "Potenzia una [[Phantom Edge]] al livello 30.",
+   "type": "bronzo",
+   "how": "Come per le armi, ma con i materiali della sua categoria (Marziale, Evocazione, Distruzione, A distanza, Meccanismo).",
+   "miss": false
+  },
+  {
+   "en": "[[An Unwavering Heart]]",
+   "desc": "Attraversa l'[[Outpost]].",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[Blotting Out the Sky]]",
+   "desc": "Esci dalla grotta dietro la cascata.",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[Nowhere to Stand]]",
+   "desc": "Dissolvi l'illusione nel [[Mirrorwood]].",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[Blossom of False Salvation]]",
+   "desc": "Lascia [[Village of Lu]] per [[Pangzhen]].",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile. È anche il momento in cui falliscono [[The Journey Home]] e [[Young Master Lan]] se non hai riferito.",
+   "miss": false
+  },
+  {
+   "en": "[[Into the Deadly Trap]]",
+   "desc": "Visita la taverna dell'[[Order]].",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[A World Gone Hollow]]",
+   "desc": "Risolvi la [[Serpent Head Lock]] nella [[Green Serpent House]].",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[Who Can Judge?]]",
+   "desc": "Indaga nei [[Training Grounds]].",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[Where Have Old Friends Gone?]]",
+   "desc": "Raggiungi il [[Realm of Mirage]].",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[Muddy Waters Run Deep]]",
+   "desc": "Fendi il [[Heart of the Lake]].",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[Blood Heralds the Dawn]]",
+   "desc": "Attraversa [[Mirage Estate]].",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[Through Frost and Snow]]",
+   "desc": "Entra nella neve, dirigiti verso la scogliera.",
+   "type": "steam",
+   "how": "Solo Steam. Storia, non mancabile.",
+   "miss": false
+  },
+  {
+   "en": "[[Turning the Tide]]",
+   "desc": "Sconfiggi due volte [[You Loong]], capo dei [[Blackwater Crew]].",
+   "type": "steam",
+   "how": "Solo Steam. Prima volta a [[Pangzhen]], seconda in [[Meigu Lake]] ([[Blackwater Crew Dock]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Complete Mastery]]",
+   "desc": "Raccogli 10 [[Sha-Chi Amber]].",
+   "type": "steam",
+   "how": "Solo Steam. 4 frammenti fanno 1 [[Sha-Chi Amber]] (+10% [[Sha-Chi]] massimo). Servono tutti i 40 frammenti (vedi collezionabili).",
+   "miss": false
+  },
+  {
+   "en": "[[Leave No Stone Unturned]]",
+   "desc": "Raccogli 10 [[Blackstone]].",
+   "type": "steam",
+   "how": "Solo Steam. 4 frammenti fanno 1 [[Blackstone]] (+10% attacco e rottura guardia). Servono tutti i 40 frammenti.",
+   "miss": false
+  },
+  {
+   "en": "[[Way of the Phantom]]",
+   "desc": "Esegui un [[Chain Assassination]].",
+   "type": "steam",
+   "how": "Solo Steam. Assassina un nemico ignaro quando un altro è vicino: premi il tasto che compare durante l'animazione per concatenare il secondo.",
+   "miss": false
+  },
+  {
+   "en": "[[Way of the Blade]]",
+   "desc": "Esegui una [[Chain Execution]].",
+   "type": "steam",
+   "how": "Solo Steam. Come sopra, ma con un'esecuzione su un nemico a guardia rotta con un altro nemico vicino.",
+   "miss": false
+  },
+  {
+   "en": "[[The Rusted Blade]]",
+   "desc": "Infliggi [[Blood Loss]] con [[Jagged Steel]].",
+   "type": "steam",
+   "how": "Solo Steam. [[Jagged Steel]] arriva battendo [[Jagged Steel, The Frenzied Brute]] (campana [[Rustblade Pavilion]], [[Weeping Creek Valley]]). Colpisci finché la barra del sanguinamento è piena.",
+   "miss": false
+  },
+  {
+   "en": "[[A Drunken Dream]]",
+   "desc": "Usa [[Fanatic's Broken Blade]] per entrare nello stato [Drunk].",
+   "type": "steam",
+   "how": "Solo Steam. Arma di [[Crimson Forest]] (campana vicina: [[Pangzhen Bridge Overlook]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Bloodless Victory]]",
+   "desc": "Devia un attacco con [Serpentine Reversal] della [[Soft Snake Sword]].",
+   "type": "steam",
+   "how": "Solo Steam. La [[Soft Snake Sword]] la lascia [[Wu Lengshuang]] in [[Mandate Encampment]] (campana [[The Confinement]]).",
+   "miss": false
+  },
+  {
+   "en": "[[The Flame Within]]",
+   "desc": "Scatena [Phantom Blade] con [[Infernal Rouge]].",
+   "type": "steam",
+   "how": "Solo Steam. [[Infernal Rouge]] si ottiene temprando [[Sanguine]] con la [[Bastion of Mó Mask]], premio dell'ultimo [[Long Pillar]].",
+   "miss": false
+  },
+  {
+   "en": "[[The Blade's Thirst]]",
+   "desc": "Scatena [Bloodthirst Frenzy] con [[Outlaw's Warblade]].",
+   "type": "steam",
+   "how": "Solo Steam. Arma di [[Crimson Forest]] (campana [[Outlaw Trap]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Snow and Frost]]",
+   "desc": "Congela un nemico con [[Whiteshadow]].",
+   "type": "steam",
+   "how": "Solo Steam. [[Whiteshadow]] si ottiene in [[Meigu Lake]] (campana [[Whiteshadow's Fall]], boss [[Blizzard Blademaster]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Cleave in Two]]",
+   "desc": "Uccidi all'istante un nemico con [Qinglong Cleave] della [[Crescent Blade]].",
+   "type": "steam",
+   "how": "Solo Steam. [[Crescent Blade]] in [[Mirage Estate]] (zona dei [[Training Grounds]]). Alcuni siti lo chiamano «Sundering Stroke»: il nome ufficiale su Steam è [[Cleave in Two]].",
+   "miss": false
+  },
+  {
+   "en": "[[Delayed Blast]]",
+   "desc": "Attiva [Fiend-Aura Erosion] con [[Fiend Saws]].",
+   "type": "steam",
+   "how": "Solo Steam. [[Fiend Saws]]: premio di [[Mu Xiaokui]] con la missione [[Young Mistress]] completa ([[Village of Lu]], [[Puppet Testing Grounds]]). Mancabile insieme alla missione.",
+   "miss": false
+  },
+  {
+   "en": "[[Perfectly Linked]]",
+   "desc": "Colpisci più volte di fila un nemico agganciato con gli anelli di [[Seamless Death]].",
+   "type": "steam",
+   "how": "Solo Steam. [[Seamless Death]] in [[Mountain of Imprisonment]] (campana [[The Lady's Shrine]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Baishan Tempest]]",
+   "desc": "Scatena [Lightning Storm] con [[Baishan Stormsword]].",
+   "type": "steam",
+   "how": "Solo Steam. Arma di [[Mandate Encampment]] (oltre il cancello dei [[Training Grounds]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Heavenfall Strike]]",
+   "desc": "Colpisci un nemico con uno schianto in aria usando il [[Bashpole]].",
+   "type": "steam",
+   "how": "Solo Steam. [[Bashpole]] lo lascia [[Wan Jun, the Coppermaul]] in [[Mandate Encampment]] ([[Main Encampment Gate]]). Alcuni siti lo chiamano «Skyfall Bash».",
+   "miss": false
+  },
+  {
+   "en": "[[Fists of Fury]]",
+   "desc": "Esegui [Masterstroke Fist] con gli [[Iron Gauntlets]].",
+   "type": "steam",
+   "how": "Solo Steam. [[Iron Gauntlets]] in [[Crimson Forest]] (campana [[Mirrorwood Entrance]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Lightning Fast]]",
+   "desc": "Paralizza un nemico con la [[Thunder Spear]].",
+   "type": "steam",
+   "how": "Solo Steam. [[Thunder Spear]] a [[Pangzhen]] (campana [[Ancestral Shrine Square]]).",
+   "miss": false
+  },
+  {
+   "en": "[[A Friend from Thin Air]]",
+   "desc": "Evoca un alleato con una [[Phantom Edge]] di tipo Evocazione.",
+   "type": "steam",
+   "how": "Solo Steam. Vanno bene [[Kuye Temple Prayer Beads]] ([[Village of Lu]], [[Smuggler's Tunnel Entrance]]), [[Puppeteer's Bell]] ([[Village of Lu]], [[Broken Puppet Pit Bottom]]) o [[Swordsman's Summon]] ([[Mandate Encampment]], [[Tower Rear Exit]]).",
+   "miss": false
+  }
+ ],
+ "roadmap": [
+  "Scegli una difficoltà qualsiasi: nessun trofeo la richiede e [[66 Days]] non serve. Consiglio: [[Pathbreaker]]. Se scendi a [[Wayfarer]], secondo il menu di gioco non puoi più risalire in quella partita e [[66 Days]] resta bloccata (non tocca i trofei).",
+  "Usa i 20 slot di salvataggio manuale (più 3 automatici a rotazione). Salva a mano all'inizio e alla fine di ogni regione e prima di ogni boss finale di regione. Ogni tanto apri il diario: le missioni fallite sono scritte in rosso.",
+  "[[Weeping Creek Valley]]: parla con tutti. Prendi [[A Severed Mindseal]] alla campana [[Valley Sha-Chi Tower Summit]] e consegna subito la prima [[Primal Stone]]. Batti [[Hua, the Bride]] e raccogli il giglio. Chiedi a [[Yu'er]] delle erbe PRIMA di raccoglierle ([[Apprentice Healer]]). Fai anche [[Purge the Sect]], [[Festering Secret]] e parla con l'uomo dietro le casse per la tomba ([[Boulderguard]]).",
+  "[[Crimson Forest]], prima di [[Jing Ye]]: consegna le 3 erbe di [[Apprentice Healer]]. Prima di [[Bai Chilian]]: [[A Healer's Mercy]] (4 ladri), giglio a [[Yu'er]] all'[[Outpost]], accetta [[Secrets of the Baishan Sect]] da [[Lanlan]], libera [[Quick Hand Zhang]] e accetta [[Quick Hand's Request]]. Chiudi anche [[Honor Among Thieves]] e il quiz del [[Gentle Thief]].",
+  "[[Village of Lu]]: dopo [[Mu Xiaokui]] raccogli subito tutto sul molo. Prima di partire per [[Pangzhen]] torna da [[Old Man Gen]] e da [[Lan Shaodi]] a dire che il passaggio è libero.",
+  "[[Pangzhen]]: dopo [[Chang Hong]] usa il giglio sul padre di [[Yu'er]] (trofeo [[The Healer's Legacy]] se le altre due sono chiuse). Vai da [[Myst]] PRIMA di esplorare il lago e i moli (bug che blocca il dialogo). Porta avanti [[The Journey Home]] e [[Young Master Lan]] appena puoi.",
+  "[[Mandate Encampment]]: non uccidere [[Red, the Mysterious Swordswoman]] quando la incontri. Dopo [[Wu Lengshuang]] vai subito al corpo di [[Bi Taotao]] (senza toccare la campana) prima del cancello dei [[Training Grounds]] e prima di battere [[Yubi]]. Uccidi gli «eroi» di [[The Undying Heroic Spirit]] prima che si trasformino.",
+  "[[Meigu Lake]] e [[Mountain of Imprisonment]]: seconda [[Primal Stone]] nella [[Sha-Chi Tower]] di [[Pangzhen]]; boss opzionali per i trofei ([[You Loong]], [[Yan Qiansui]], [[One-Eyed Archer]], [[Zhu Yuan]], [[Bi Feng]], [[Huangxing]]); 4 maschere degli Accoliti per le [[Phantom Illusionist Ruins]] e il [[Blizzard Blademaster]]. Sulla montagna scegli «This won't absolve you of your sins» con l'[[Ironmask]] e prendi il [[Rootless Dew]] prima della tappa 3 di [[Cui]].",
+  "<b>Punto di non ritorno 1</b>: la porta sul retro della [[Green Serpent House]] ([[Pangzhen]]) porta a [[Mirage Estate]]. Prima chiudi le 10 missioni viola: [[Deep in the Valley]], [[Illusion of Inanis]], [[Sha-Chi Powered Boat]], [[Allure of Vanity]], [[Illusory Pipa]], [[Pillars of Kunlun]], [[Whence the Weeping]], [[The Herald's Illusion]], [[Crimson Manor]], [[Secrets at the Heart of the Lake]]. Se manca qualcosa, il gioco ti avvisa. Fai un salvataggio manuale qui.",
+  "[[Mirage Estate]]: fai l'ultimo [[Long Pillar]] ([[Bloodline Awakening]], trofeo [[Phantom and Blade]]). Raccogli i 3 tesori di [[Quick Hand Zhang]] (il [[Gold-and-Silver Sachet]] è nella [[Opera House]]: prendilo subito). Batti [[Yuding]] e [[Lei Dang]].",
+  "Dopo l'ingresso in [[Mirage Estate]] metà di [[Crimson Forest]] si copre di neve: torna lì per la terza [[Primal Stone]] ([[Spectral Blade]]), per [[Yucong]] con [[Blazing Edge]] ([[The Four Freed]], [[Triple Threat]]) e per le 4 campane da suonare di nuovo.",
+  "[[Mount Soulrend]]: completa [[Cui]] prima di [[The Saw and the Crusher]]. <b>Punto di non ritorno 2</b>: la campana [[The Last Chance]]. L'avviso appare sempre, anche se hai fatto tutto. Salva a mano prima di proseguire.",
+  "Finale: batti [[Meng Hua]] ([[All Dreams Must End]]). Se hai fatto tutto, segue [[Zuo Shang]]: battilo per [[With Heart and Blood]], l'arma [[Aureate]] e i costumi del finale.",
+  "Dopo i titoli scegli [[Return to the Realm of Mirage]]: torni prima del finale e puoi girare ovunque. Pulisci: 5 [[Human-Faced Banyan]], tesori di [[Quick Hand Zhang]], tempra di 10 armi e 10 [[Phantom Edge]], un'arma e una [[Phantom Edge]] a Lv 30, 10 [[Memory Flower]], 30 accessori. Su Steam anche 10 [[Sha-Chi Amber]], 10 [[Blackstone]] e le mosse delle armi.",
+  "Hai perso un trofeo mancabile? Ricarica un salvataggio manuale. Se non ce l'hai, avvia [[New Game+]] parlando con [[Inanis]] (campana [[Puppet Cell]], [[Mountain of Imprisonment]]) e scegli [[New Cycle]]: equipaggiamento e abilità restano, le missioni ripartono. I trofei vanno presi tutti sullo stesso salvataggio."
+ ],
+ "patch": [
+  {
+   "ver": "Launch (patch del giorno 1, «Reason and Madness»)",
+   "date": "2026-10-28",
+   "changes": "Uscita su PS5, Steam ed Epic il 29 ottobre (28 ottobre alle 19:00 ora del Pacifico). Patch del giorno 1 di circa 5 GB: prestazioni migliori di ray tracing e path tracing e vari bug corretti. S-GAME consigliava su PC il driver NVIDIA 617.42 invece del 621.01, con installazione pulita. Gioco di circa 145 GB, serve un SSD. Build PS5 di lancio riportata come 1.301.524 (fonte non ufficiale, da verificare)."
+  },
+  {
+   "ver": "1.0302256 (PC) / 1.302.289 (PS5, numero riportato dalla stampa)",
+   "date": "2026-11-03",
+   "changes": "Note ufficiali del 3 novembre, pubblicate su Steam il 4 novembre. Nuove opzioni audio «Hit Sound Intensity» e «Hit Impact Sound Intensity». Su PC si può riassegnare «Interact / Talk». [[Hua, Deadly Betrothed]] fa meno prese a [[Wayfarer]] e [[Pathbreaker]] (invariata a [[Hellwalker]] e [[66 Days]]). Comportamento di alcuni boss, nemici e meccanismi dell'ambiente cambiato. Corretti problemi che potevano bloccare l'avanzamento, punti in cui il personaggio restava incastrato, scene e bug di combattimento. PC: avvio più rapido (gli shader del ray tracing non vengono più compilati all'avvio), meno scatti con controller Bluetooth, NVIDIA Reflex su «Auto» funziona con V-Sync, capelli corretti su alcune schede AMD. Se dopo l'aggiornamento il gioco crasha o scatta: cancella la cache shader in PBZ\\ProjectPBZ\\Saved\\Cache e togli le mod."
+  },
+  {
+   "ver": "Nessuna patch successiva",
+   "date": "2026-11-24",
+   "changes": "Al 24 novembre 2026 non risultano altri aggiornamenti negli annunci ufficiali su Steam e sul sito pbz.s-game.com. La 1.0302256 resta l'ultima versione. S-GAME dice di continuare a raccogliere segnalazioni sulla pagina di supporto ufficiale."
+  }
+ ],
+ "bugs": [
+  {
+   "bug": "[[Apprentice Healer]] non si completa (e [[The Healer's Legacy]] non scatta) se raccogli le erbe prima di accettare la missione.",
+   "avoid": "Chiedi a [[Yu'er]] delle erbe alla campana [[Outpost]] PRIMA di raccogliere [[Blood-Stopper Vine]], [[Congealeaf]] e [[Blemish Goldweed]]. Controlla nel diario che risulti completata. Se è già successo, ricarica un salvataggio precedente."
+  },
+  {
+   "bug": "[[The Healer's Legacy]] non si sblocca anche con le tre missioni fatte.",
+   "avoid": "Verifica che [[Flesh Lily]], [[Apprentice Healer]] e [[A Healer's Mercy]] risultino tutte completate nel diario. La seconda parte di [[Flesh Lily]] si chiude a [[Pangzhen]], nella casa di [[Yu'er]] dopo [[Chang Hong]]. Se è tutto fatto e il trofeo non arriva, segnala al supporto ufficiale: non c'è una correzione nota."
+  },
+  {
+   "bug": "Blocco con [[Myst]] a [[Pangzhen]]: dopo la [[Soul Tempering]] il personaggio non si muove e manca il dialogo sul [[Boatmaster]] e su [[Meigu Lake]].",
+   "avoid": "Succede se raggiungi il lago o i moli prima di parlare con [[Myst]]. Vai da lei appena arrivi alla taverna, senza esplorare. Un giocatore dice che lasciando il gioco acceso per un po' la scena va avanti. Altrimenti ricarica un salvataggio precedente. Non è chiaro se la patch 1.0302256 l'abbia risolto (da verificare)."
+  },
+  {
+   "bug": "Muri illusori che ricompaiono: nello [[Leng Tu's Study]] (e nell'ingresso segreto della taverna) il muro dissolto torna dopo che ti allontani e il meccanismo non funziona più.",
+   "avoid": "Dopo aver tolto l'illusione, prendi subito tutto ciò che c'è oltre. Non teletrasportarti e non tornare a una campana prima. Tieni un salvataggio manuale prima di dissolvere il muro."
+  },
+  {
+   "bug": "[[The Undying Heroic Spirit]]: alcuni eroi non lasciano il [[Memory Flower]] e la missione si chiude a 4 fiori su 6.",
+   "avoid": "Uccidi ogni eroe prima che si trasformi. Quattro sono in [[Mandate Encampment]], due nelle vie secondarie a sud-ovest di [[Pangzhen]]. Salva prima di ogni scontro (PowerPyx segnala il nemico dietro la campana [[Behind the Encampment Waterfall]] come problematico). Non serve per trofei né finale vero."
+  },
+  {
+   "bug": "[[Secrets of the Baishan Sect]] si blocca in [[Mandate Encampment]] e [[The Last of Baishan]] non arriva.",
+   "avoid": "Dopo [[Wu Lengshuang]] non toccare la campana: vai dritto al corpo di [[Bi Taotao]] ed esaminalo, prima di aprire il cancello dei [[Training Grounds]]. Porta avanti la missione prima di uccidere [[Yubi]]."
+  },
+  {
+   "bug": "[[Lost and Found]]: un giocatore segnala che 4 forzieri a [[Pangzhen]] gli hanno dato solo 2 tesori.",
+   "avoid": "Dopo ogni forziere controlla l'inventario dei tesori. Se ne manca uno, ricarica subito. Prendi il [[Gold-and-Silver Sachet]] alla prima visita nella [[Opera House]]."
+  },
+  {
+   "bug": "La neve non cade su [[Crimson Forest]] anche con tutte le missioni viola fatte.",
+   "avoid": "Un giocatore ha risolto ripassando nella [[Green Serpent House]]: è partita una scena mai vista e poi la neve è arrivata. Controlla di aver visto tutte le scene del passaggio verso [[Mirage Estate]]."
+  },
+  {
+   "bug": "I due [[Memory Flower]] dopo [[Lei Dang]] a volte non compaiono.",
+   "avoid": "Se non li vedi accanto all'arena, torna dopo aver visitato [[Mount Soulrend]]: alcuni giocatori li hanno trovati solo allora."
+  },
+  {
+   "bug": "La missione [[Pinwheel]] non si può completare: le girandole non sono raggiungibili nel capitolo 2 e battere [[Bai Chilian]] la chiude.",
+   "avoid": "Ignorala. Il forziere dorato vicino alle girandole si apre anche dopo, quindi [[Shenji's Ring]] non si perde."
+  },
+  {
+   "bug": "Il trofeo [[Forbidden Arts Beneath the Lake]] a volte non scatta anche a missione completata (segnalazioni isolate).",
+   "avoid": "Nessuna soluzione nota. Controlla nel diario che la missione risulti completata fino in fondo: alcune guide dicono che dopo l'ultima tappa bisogna parlare con [[Inanis]] nel [[Realm of Mirage]] (da verificare). Tieni un salvataggio prima della fine della missione."
+  },
+  {
+   "bug": "PC: crash, scatti o mod rotte dopo l'aggiornamento.",
+   "avoid": "Togli le mod. Cancella i file in PBZ\\ProjectPBZ\\Saved\\Cache (tasto destro sul gioco in Steam, Gestisci, Sfoglia file locali). Usa il driver NVIDIA consigliato (617.42 al lancio). Lascia finire la compilazione degli shader al primo avvio."
+  }
+ ],
+ "notes": "DATA DI USCITA: il gioco è uscito il 29 ottobre 2026 (28 ottobre ore 19:00 PDT), non a settembre: la data del 9 settembre 2026 è stata rinviata (lettera del direttore su Steam, 3 giugno 2026). Versione attuale al 24/11/2026: 1.0302256 (PC) / 1.302.289 (PS5, numero solo da stampa). Nessuna patch dopo il 4 novembre negli annunci Steam (verificato via API Steam News).\nCAMPO type DEI TROFEI: «steam» = obiettivo solo Steam, senza trofeo PS5 (30 su 66). I 36 trofei PS5 hanno il grado ufficiale (1 platino, 3 oro, 14 argento, 18 bronzo). Secondo i dati di gioco anche i 66 obiettivi hanno un grado interno (40 bronzo, 22 argento, 3 oro, 1 platino), ma su Steam non si vede.\nNOMI ITALIANI UFFICIALI DEI TROFEI (PSN, da exophase.com/game/phantom-blade-zero-psn/trophies/it/): Defy Destiny = Sfida il destino; The Heart's Journey = Il viaggio del cuore; With Heart and Blood = Con cuore e sangue; All Dreams Must End = Ogni sogno deve finire; The Axe's Grudge = Il rancore dell'ascia; Scarlet Wraithblade = Lama Spettrale Scarlatta; The Hunt = Il Cacciatore; A Thousand Cups Drained = Mille tazze vuote; The Shattered Mirror = Lo specchio in frantumi; Will We Meet Again? = Ci rivedremo?; The Lion's Spirit Lives On = Lo spirito del leone sopravvive; Sword Against the Seven-Stars = Spada contro le Sette Stelle; Crossroads of Blood = Incrocio di sangue; Nothing Goes to Waste = Non si butta via niente; All Return to Dust = Tutto torna alla polvere; The White Shadow = Ombra bianca; Saw It Through = Da parte a parte; Master of the Misty Waters = Maestria delle acque nebbiose; The Four Freed = I quattro liberi; The Two Blade Masters = I due maestri di spada; Three Wardens Fall = La caduta dei tre guardiani; Forbidden Arts Beneath the Lake = Arti proibite in fondo al lago; Phantom and Blade = Ombra e Lama; The Last of Baishan = L'ultima di Baishan; Together Till the End = Assieme fino in fondo; A Wanderer's Honor = L'onore di un vagabondo; Spectral Blade = Lama Spettrale; The Healer's Legacy = L'eredità del guaritore; Lost and Found = Oggetti smarriti; Even Trees Know Sorrow = Anche gli alberi conoscono la tristezza; A Tempered Ten = La decina temprata; Overwhelming Force = Forza inarrestabile; Listen to Every Flower = Ascolta ogni fiore; Collector's Notes = Appunti del collezionista; Phantom Arsenal = Arsenale illusorio; Skill Over Strength = Abilità contro forza. Solo Steam (metabot.gg, italiano): Complete Mastery = Maestria totale; Leave No Stone Unturned = Incetta di pietre; Way of the Phantom = La via dell'illusione; Way of the Blade = La via della spada; The Rusted Blade = La Lama arrugginita; A Drunken Dream = Un sogno ubriaco; Bloodless Victory = Vittoria pulita; The Flame Within = La fiamma nell'anima; The Blade's Thirst = La sete della lama; Snow and Frost = Ghiaccio e neve; Cleave in Two = Colpo Frantumante; Delayed Blast = Esplosione ritardata; Perfectly Linked = Collegamento perfetto; Baishan Tempest = Tempesta Baishan; Heavenfall Strike = Schianto in Picchiata; Fists of Fury = Pugni furenti; Lightning Fast = Veloce come un fulmine; A Friend from Thin Air = Un amico dal nulla (i nomi italiani delle 11 tappe di storia e di Turning the Tide non trovati).\nALTRI NOMI ITALIANI VISTI NELLE DESCRIZIONI PSN/GUIDE: Phantom Edge = Eterea/Eteree; Soul Tempering = Tempra dell'Anima; Memory Flower = Fiore della Memoria; Quick Hand = Mano Lesta ([La richiesta di Mano Lesta]); Secrets at the Heart of the Lake = I segreti nel Cuore del Lago; Bloodline Awakening = Il richiamo della stirpe; Secrets of the Baishan Sect = I segreti della Setta di Baishan; The Journey Home = In viaggio verso casa; Young Master Lan = Giovane Maestro Lan; A Severed Mindseal = Il Sigillo Mentale Spezzato; Flesh Lily = Giglio del Sangue; Apprentice Healer = Apprendista Guaritrice; A Healer's Mercy = La Pietà della Guaritrice; Heart of the Banyan = Il cuore del Banyan; Main Road = Strada Principale; Axemaster = Maestro d'Ascia; Flame = Fiamma; Chief Disciple of the Seven-Stars = Primo Discepolo delle Sette Stelle; Puppet Scavenger = Razziatore di Marionette; Blizzard Blademaster = Maestro di Spada della Tormenta; The Saw and the Crusher = la Sega e il Frantumatore; Blackwater Crew = Banda dell'Acqua Nera; Shadow Wardens Cavalrybane/Soulclaimer/Heartpiercer = Guardiani delle Ombre Ammazzacavalli/Predatore di Anime/Spezzacuori; Yucong = Yuzong nella versione italiana. Da guide italiane (non ufficiali): Mirage Estate = Tenuta dei Miraggi; Mount Soulrend = Monte Sfrangianime; bell The Last Chance = L'ultima occasione; Four Guardians' Mirror = Specchio dei Quattro Guardiani; Crimson Forest = Foresta Cremisi o Selva Cremisi (fonti diverse); Weeping Creek Valley = Valle del Torrente di Lacrime; Blackstone = Pietranera. Le due pagine italiane di playnews.gg indicate rispondono 403 (accesso negato): non lette.\nDISCREPANZE:\n1) Finali: PowerPyx e KeenGamer parlano di 2 finali (Normale e Vero). Kungfupunk (testi di gioco), allthings.how e Tom's Hardware ne contano 4: Final Battle (vero), Lóng's Roar (lago sì, pilastri no), Annihilation (senza Secrets at the Heart of the Lake, finisce con Meng Hua), Undying Grudge (solo 66 Days). Il direttore prima dell'uscita parlava di 8 varianti. Il trofeo With Heart and Blood è legato a Final Battle.\n2) Difficoltà: PowerPyx (autore) dice che si può alzare o abbassare in qualsiasi momento; kungfupunk riporta l'avviso del menu: passare a Wayfarer è definitivo per quella partita e blocca 66 Days. Nessun trofeo dipende dalla difficoltà in ogni caso.\n3) Punto di non ritorno: PowerPyx e Gamersky mettono le 10 missioni viola prima di Mirage Estate (il gioco avvisa se manca Secrets at the Heart of the Lake); kungfupunk dice che i dati controllano la missione del lago solo su Mount Soulrend. Consiglio prudente: finire tutto prima di Mirage Estate.\n4) Lei Dang: descrizione PSN «the Order's Envoy» (Inviato dell'Ordine); kungfupunk e allthings riportano «the Tiger Cannon».\n5) Nomi Steam: ufficiali (Exophase/allthings) «Cleave in Two» e «Heavenfall Strike»; kungfupunk li chiama «Sundering Stroke» e «Skyfall Bash». Usati quelli ufficiali.\n6) Tesori di Quick Hand: la pagina trofei di PowerPyx (e Tom's Hardware che la copia) dice 4 in Meigu Lake; la lista completa ne ha 3 (totale 16).\n7) Banyan di Pangzhen: PowerPyx lo mette oltre l'arena di You Loong; kungfupunk vicino alla Lion Dance Hall. Usato PowerPyx.\n8) Rinascita nemici: PowerPyx (gioco finale) dice che non rinascono mai; un'anteprima IGN diceva che tornano lasciando la zona. Usato PowerPyx.\n9) Colori: blu e rosso sono confermati dai tutorial. Il nero/grigio non è nei tutorial: Sportskeeda e Maxroll dicono di schivarlo, Output Lag che si può parare ma svuota lo Sha-Chi. Scritto «schivalo».\n10) Costumi: condizioni diverse tra le fonti (The Hunt e Kindred «qualsiasi finale» secondo il testo di gioco; Blizzard e Legacy «finale specifico»). Allthings.how ha visto con Final Battle gli avvisi per The Hunt, Kindred e Blizzard.\n11) Ambre: PowerPyx dice 40 frammenti ma ne descrive 38 (manca 1 a Pangzhen e 1 in Mandate Encampment).\n12) Memory Flower: kungfupunk elenca 37 fiori con nome (circa 130 petali), PowerPyx conta 129 petali; la divisione per regione cambia tra le fonti.\n13) Annullare i potenziamenti: kungfupunk dice rimborso completo tenendo premuto il tasto; altre guide dicono gratis fino al Lv 10 e poi con un Reforge Talisman.\n14) Nomi in gioco: «Long Pillar» (PowerPyx, guide) o «Lóng Pillar» (kungfupunk, testi di gioco); trofeo «Hua, the Bride» ma boss «Hua, Deadly Betrothed»; PowerPyx scrive anche «Pidgeon Feed» (refuso) per Pigeon Feed.\nNON VERIFICATO: comandi PS5 di cure e rampino; finestre di parata per difficoltà (numeri da phantom-blade-zero.games, non usati); se la patch 1.0302256 abbia corretto i bug di Myst, dei muri illusori e di Apprentice Healer; easter egg dei titoli di coda.\nFONTE DA EVITARE: pbzerowiki.com «Hidden Secrets» (pubblicata prima dell'uscita, con contenuti inventati: Blood Sigil, stanza degli sviluppatori, porta da colpire 66 volte).\nFONTI PRINCIPALI: powerpyx.com (trophy guide, true ending, 9 guide collezionabili), kungfupunk.com (trofei, combattimento, finali, NG+, impostazioni, collezionabili, mancabili), keengamer.com, exophase.com (PSN italiano e Steam), allthings.how (obiettivi, costumi, cure, Remnant Dust), store.steampowered.com e pbz.s-game.com (note patch ufficiali), metabot.gg, game8.co, maxroll.gg, ign.com, apollotrail.com, gametruth.com, sportskeeda.com, reddit r/PhantomBladeZero, steamcommunity.com (bug), tomshw.it, etalongame.com, thegameswiki.com, mapmaster.io."
+}

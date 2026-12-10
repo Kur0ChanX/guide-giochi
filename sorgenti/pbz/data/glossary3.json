@@ -1,0 +1,1354 @@
+{
+ "terms": [
+  {
+   "en": "Crane Bell",
+   "it": "Campana della gru",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/guides/beginner-tips",
+   "conf": "bassa",
+   "note": "citazione tradotta da metabot; in un'altra pagina lasciano «Crane Bell»"
+  },
+  {
+   "en": "Forge",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales",
+   "conf": "bassa",
+   "note": "nome del PNG fabbro non trovato; nei testi di missione c'è solo «bottega del fabbro»"
+  },
+  {
+   "en": "Jewel",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/accessories",
+   "conf": "bassa",
+   "note": "non trovato; esiste solo l'accessorio Jewel's Knot = Intreccio di diamante"
+  },
+  {
+   "en": "Train Abilities",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/talents",
+   "conf": "bassa",
+   "note": "voce del menu Campana non trovata; il sistema si chiama Addestramento abilità"
+  },
+  {
+   "en": "Wounded Thief",
+   "it": "ladro ferito",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/missables",
+   "conf": "bassa",
+   "note": "solo nella prosa di metabot"
+  },
+  {
+   "en": "Shopkeeper Niu",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Old Beggar",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Petrified Mandate Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Stately Monk",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Mind's Eye",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Maskwalker Powderkeg",
+   "it": "Bombardiere",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/enemies",
+   "conf": "bassa",
+   "note": "nemico Powderkeg = Bombardiere; Maskwalker = Maschera"
+  },
+  {
+   "en": "Watchful Shadow Warden",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Is That My Son?",
+   "it": "Quello è mio figlio?",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria degli abitanti di Lu, petalo II; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Reckless Pursuit",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato in italiano"
+  },
+  {
+   "en": "New Life",
+   "it": "Una nuova vita",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di Inanis, petalo VI; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "A Solitary Release",
+   "it": "Liberazione solitaria",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria degli abitanti di Lu, petalo III; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "A Wulin Fighter's Pledge",
+   "it": "Giuramento di un guerriero del Wulin",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/a-wulin-fighters-pledge",
+   "conf": "alta"
+  },
+  {
+   "en": "Instructions for the Sha-Chi Furnace",
+   "it": "Istruzioni per la fornace dello Sha-Chi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/instructions-for-the-sha-chi-furnace",
+   "conf": "alta"
+  },
+  {
+   "en": "The Lóng Clan Scholar's Testament",
+   "it": "Testamento dell'erudito del Clan long",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-long-clan-scholars-testament",
+   "conf": "alta"
+  },
+  {
+   "en": "Bonds of Fellowship",
+   "it": "La fratellanza della setta",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria: compagni di setta, petalo I; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Orders Reiterated",
+   "it": "Ordini reiterati",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria: compagni di setta, petalo II; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "No Leniency",
+   "it": "Nessuna pietà",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria: compagni di setta, petalo III; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Corruption or Cowardice",
+   "it": "Corruzione o codardia?",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria: la trascendenza perfetta, petalo II; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "The Performance",
+   "it": "L'esibizione",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di Inanis, petalo I; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "An Uninvited Guest",
+   "it": "Ospite senza invito",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di Inanis, petalo IV; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Newfound Power",
+   "it": "Un potere appena scoperto",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria: la trascendenza perfetta, petalo III; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Lover's Reunion",
+   "it": "Il ricongiungimento degli amanti",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria degli abitanti di Lu, petalo I; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "The Source of Calamity",
+   "it": "La fonte della calamità",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di lucciola, petalo IV; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Unsent Letter",
+   "it": "Lettera mai spedita",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/unsent-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Three-Eyed Puppet",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Flesh Sculptor",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Tainted Heart",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Farmer's Loan Receipt",
+   "it": "Ricevuta di prestito dell'agricoltore",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/farmers-loan-receipt",
+   "conf": "alta"
+  },
+  {
+   "en": "Dying Mandate Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Handwritten Order",
+   "it": "L'ordinanza scritta a mano",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria: la trascendenza perfetta, petalo I; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Means to Resist",
+   "it": "Uno strumento di resistenza",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria: la trascendenza perfetta, petalo IV; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Different Paths",
+   "it": "Strade diverse",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria: febbre di ferro, la mano di pietra, petalo II (anche Fiore della memoria: Huangxing, petalo III); nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Gravely Ill",
+   "it": "Grave malattia",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di Inanis, petalo II; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Parting Ways",
+   "it": "Separazione delle strade",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/mandate-encampment",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria dei ribelli alla trascendenza, petalo II; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Missing Child",
+   "it": "Bambino scomparso",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/missing-child",
+   "conf": "alta"
+  },
+  {
+   "en": "Village Advisory Notice",
+   "it": "Avviso del villaggio",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/village-advisory-notice",
+   "conf": "alta"
+  },
+  {
+   "en": "Injury Records of Mandate Disciples",
+   "it": "Rapporto medico: discepoli del mandato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/injury-records-of-mandate-disciples",
+   "conf": "alta"
+  },
+  {
+   "en": "Phantom Art Illusionist's Settlement",
+   "it": "L'insediamento degli illusionisti",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di lucciola, petalo II; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "No Word",
+   "it": "Nessuna notizia",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di lucciola, petalo V; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Where Lies Hope?",
+   "it": "Dov'è la speranza?",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria dei guerrieri del Wulin, petalo I; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "A Wish",
+   "it": "Un desiderio",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria dei maestri del Mandato, petalo II; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "That Is Not My Father!",
+   "it": "Quello non è mio padre!",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria degli abitanti di Lu, petalo IV; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Ironmask Assassin",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Rift",
+   "it": "Fenditura",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "bassa",
+   "note": "da «Fenditura della Signora» (The Lady's Rift)"
+  },
+  {
+   "en": "Disoriented Swordswoman",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Serpent Door",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Return to the Realm of Mirage",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato; Realm of Mirage = Regno dei Miraggi"
+  },
+  {
+   "en": "Collapsing Mandate Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Blue-Robed Swordsman",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Voice Within the Flower",
+   "it": null,
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "bassa",
+   "note": "non trovato tra i petali elencati da wikily"
+  },
+  {
+   "en": "The Soul Displacement Scroll",
+   "it": "Pergamena della trasmigrazione dell'anima",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di Inanis, petalo V; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "The Only Salvation",
+   "it": "L'unica salvezza",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di Bai Chilian, petalo I; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "The Lady's Prophecy",
+   "it": "La profezia della Signora",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria di Bai Chilian, petalo II; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "The Righteous and Evil",
+   "it": "I giusti e gli empi",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria dei maestri del Mandato, petalo I; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "The Conspiracy",
+   "it": "Il complotto",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria dei maestri del Mandato, petalo III; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Live and Die Together",
+   "it": "Vivere e morire insieme",
+   "src": "https://wikily.gg/it/phantom-blade-zero/memory-flowers/village-of-lu",
+   "conf": "media",
+   "note": "titolo del petalo: Fiore della memoria dei guerrieri del Wulin, petalo II; nel gioco il titolo appare in maiuscolo (es. «II. QUELLO È MIO FIGLIO?»)"
+  },
+  {
+   "en": "Faceless",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Shadow Wardens and the Mindseal",
+   "it": "Guardiani delle ombre e sigillo mentale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/shadow-wardens-and-the-mindseal",
+   "conf": "alta"
+  },
+  {
+   "en": "Tavern's Ledger",
+   "it": "Registro della locanda",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/taverns-ledger",
+   "conf": "alta"
+  },
+  {
+   "en": "(The Lady's Sacred Scroll) I: Pang Sheng Meets the Lady",
+   "it": "[Sacra pergamena della signora] i: Pang Sheng incontra la signora",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-ladys-sacred-scroll-i-pang-sheng-meets-the-lady",
+   "conf": "alta"
+  },
+  {
+   "en": "(The Lady's Sacred Scroll) II: The Wooden Man's Heart",
+   "it": "[Sacra pergamena della signora] Ii: il cuore dell'uomo di legno",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-ladys-sacred-scroll-ii-the-wooden-mans-heart",
+   "conf": "alta"
+  },
+  {
+   "en": "(Fragment of a Play) Female Lead's Verse",
+   "it": "[Frammento di un'opera teatrale] versi della protagonista",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/fragment-of-a-play-female-leads-verse",
+   "conf": "alta"
+  },
+  {
+   "en": "The Secret Tavern",
+   "it": "La locanda segreta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-secret-tavern",
+   "conf": "alta"
+  },
+  {
+   "en": "The Fall of the Lóng and Mó",
+   "it": "La caduta dei long e dei Mó",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-fall-of-the-long-and-mo",
+   "conf": "alta"
+  },
+  {
+   "en": "For Xiu",
+   "it": "Riservato agli occhi di Xiu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/for-xiu",
+   "conf": "alta"
+  },
+  {
+   "en": "Lost Treasures of Pangzhen",
+   "it": "Registro delle reliquie perdute di Pangzhen",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/lost-treasures-of-pangzhen",
+   "conf": "alta"
+  },
+  {
+   "en": "(Fragment of a Play) Fighter's Verse",
+   "it": "[Versi di un'opera teatrale] versi del guerriero",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/fragment-of-a-play-fighters-verse",
+   "conf": "alta"
+  },
+  {
+   "en": "Notes on the Heart Meridian",
+   "it": "Note sul meridiano del cuore",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/notes-on-the-heart-meridian",
+   "conf": "alta"
+  },
+  {
+   "en": "Signed Contract",
+   "it": "Contratto firmato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/signed-contract",
+   "conf": "alta"
+  },
+  {
+   "en": "Memories of Xie Yuan I",
+   "it": "[Ricordi di Xie Yuan] parte prima",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/memories-of-xie-yuan-i",
+   "conf": "alta"
+  },
+  {
+   "en": "Memories of Xie Yuan II",
+   "it": "[Ricordi di Xie Yuan] parte seconda",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/memories-of-xie-yuan-ii",
+   "conf": "alta"
+  },
+  {
+   "en": "Notes on a \\\"Flower\\\"",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "bassa",
+   "note": "non trovato tra i 215 titoli di lore"
+  },
+  {
+   "en": "Patient Record",
+   "it": "Cartella medica di un paziente",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/patient-record",
+   "conf": "alta"
+  },
+  {
+   "en": "Apology Letter",
+   "it": "Scuse a un fratello minore",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/apology-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "An Unsigned Poem",
+   "it": "Una poesia non firmata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/an-unsigned-poem",
+   "conf": "alta"
+  },
+  {
+   "en": "An Ignored Plea",
+   "it": "Appello ignorato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/an-ignored-plea",
+   "conf": "alta"
+  },
+  {
+   "en": "Signed Deed",
+   "it": "Atto di vendita",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/signed-deed",
+   "conf": "alta"
+  },
+  {
+   "en": "To Dad, Chang Qing",
+   "it": "A papà, changqing",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/to-dad-chang-qing",
+   "conf": "alta"
+  },
+  {
+   "en": "Page from a Diary",
+   "it": "Pagina di un diario",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/page-from-a-diary",
+   "conf": "alta"
+  },
+  {
+   "en": "An Old Friend's Final Letter",
+   "it": "L'ultima lettera di un vecchio amico",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/an-old-friends-final-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Zhao Di's Resistance Declaration",
+   "it": "La ribellione Di Zhao Di",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/zhao-dis-resistance-declaration",
+   "conf": "alta"
+  },
+  {
+   "en": "A Father's Letter",
+   "it": "Lettera di un padre al figlio discepolo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/a-fathers-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Who Are the Pillars of Kunlun?",
+   "it": "Chi sono i pilastri di Kunlun?",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/who-are-the-pillars-of-kunlun",
+   "conf": "alta"
+  },
+  {
+   "en": "Secret Letter for Qianqian",
+   "it": "Lettera segreta per Qianqian",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/secret-letter-for-qianqian",
+   "conf": "alta"
+  },
+  {
+   "en": "Orders for Mandatory Perfect Transcension",
+   "it": "Obbligo di trascendenza perfetta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/orders-for-mandatory-perfect-transcension",
+   "conf": "alta"
+  },
+  {
+   "en": "A Page from a Healer's Journal",
+   "it": "Estratti dal diario di un medico",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/a-page-from-a-healers-journal",
+   "conf": "alta"
+  },
+  {
+   "en": "Map of the Mandate's Encampment Defenses",
+   "it": "Mappa delle difese dell'accampamento del mandato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/map-of-the-mandates-encampment-defenses",
+   "conf": "alta"
+  },
+  {
+   "en": "Zhao Di's Letter",
+   "it": "Lettera Di Zhao Di al fratello meng",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/zhao-dis-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Torn Page: Perfect Transcension",
+   "it": "Estratto sulla trascendenza perfetta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/torn-page-perfect-transcension",
+   "conf": "alta"
+  },
+  {
+   "en": "Letter from Master Bai",
+   "it": "Lettera del maestro Bai",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/letter-from-master-bai",
+   "conf": "alta"
+  },
+  {
+   "en": "A Disciple's Letter",
+   "it": "Lettera dei discepoli al maestro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/a-disciples-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Notes on a Music Score",
+   "it": "Note su una composizione musicale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/notes-on-a-music-score",
+   "conf": "alta"
+  },
+  {
+   "en": "Letter to the Six Sects",
+   "it": "Lettera alle sei sette",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/letter-to-the-six-sects",
+   "conf": "alta"
+  },
+  {
+   "en": "Mandate Decree",
+   "it": "Dichiarazione di comando del mandato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/mandate-decree",
+   "conf": "alta"
+  },
+  {
+   "en": "Incomplete Musings on the Sword",
+   "it": "Riflessioni incompiute sulla spada",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/incomplete-musings-on-the-sword",
+   "conf": "alta"
+  },
+  {
+   "en": "Soul Displacement Powder Formula",
+   "it": "Formula della polvere della trasmigrazione dell'anima",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/soul-displacement-powder-formula",
+   "conf": "alta"
+  },
+  {
+   "en": "Batch 79: Discarded Items",
+   "it": "Lotto 79: scarti",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/batch-79-discarded-items",
+   "conf": "alta"
+  },
+  {
+   "en": "The Thread-Binding Sect's Soul Displacement Art",
+   "it": "L'arte della trasmigrazione dell'anima della setta del fato vincolato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-thread-binding-sects-soul-displacement-art",
+   "conf": "alta"
+  },
+  {
+   "en": "Martial Arts Inquiry",
+   "it": "Richiesta di istruzioni di un discepolo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/martial-arts-inquiry",
+   "conf": "alta"
+  },
+  {
+   "en": "Invitation to Baby's First Celebration",
+   "it": "Invito di un discepolo al maestro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/invitation-to-babys-first-celebration",
+   "conf": "alta"
+  },
+  {
+   "en": "Letter of Poetic Exchange",
+   "it": "Poesie in dono",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/letter-of-poetic-exchange",
+   "conf": "alta"
+  },
+  {
+   "en": "Moji's Notes",
+   "it": "Appunti di Moji",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta",
+   "note": "nel gioco numerati: Appunti di Moji i…v, più «Appunti di Moji · mappa rozzamente contrassegnata»"
+  },
+  {
+   "en": "Completion of the Perfect Yin Vessel",
+   "it": "[Appunti sugli esperimenti dell'araldo] completamento del ricettacolo Yin perfetto",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/completion-of-the-perfect-yin-vessel",
+   "conf": "alta"
+  },
+  {
+   "en": "Rules of the Radiant Heart Workshop",
+   "it": "Regole del laboratorio del cuore splendente",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/rules-of-the-radiant-heart-workshop",
+   "conf": "alta"
+  },
+  {
+   "en": "Vessel Zero",
+   "it": "Vessel Zero",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/vessel-zero",
+   "conf": "media",
+   "note": "titolo rimasto in inglese anche nei testi italiani del gioco"
+  },
+  {
+   "en": "Proclamation Against Enemies",
+   "it": "Proclama contro i nemici",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/proclamation-against-enemies",
+   "conf": "alta"
+  },
+  {
+   "en": "Heavily Annotated Map",
+   "it": "Mappa fittamente annotata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/heavily-annotated-map",
+   "conf": "alta"
+  },
+  {
+   "en": "Letter to Master Ming",
+   "it": "Lettera al maestro Ming",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/letter-to-master-ming",
+   "conf": "alta"
+  },
+  {
+   "en": "Gravely Wounded Heroine",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Damaged \\\"Mountain Path Map\\\"",
+   "it": "Mappa del sentiero montano danneggiata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/damaged-mountain-path-map",
+   "conf": "alta"
+  },
+  {
+   "en": "Li Yaomei's Prayer",
+   "it": "Preghiera di Li Yaomei",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/li-yaomeis-prayer",
+   "conf": "alta"
+  },
+  {
+   "en": "Zhou Chuan's Prayer",
+   "it": "Preghiera di Zhou Chuan",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/zhou-chuans-prayer",
+   "conf": "alta"
+  },
+  {
+   "en": "The Unworthy Lu Sanqian's Prayer",
+   "it": "Preghiera dell'indegno Lu Sanqian",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-unworthy-lu-sanqians-prayer",
+   "conf": "alta"
+  },
+  {
+   "en": "Diary with Delicate Handwriting",
+   "it": "Diario con calligrafia delicata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/diary-with-delicate-handwriting",
+   "conf": "alta"
+  },
+  {
+   "en": "Scrawled Diary",
+   "it": "Diario scarabocchiato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/scrawled-diary",
+   "conf": "alta"
+  },
+  {
+   "en": "Wang Yiren's Prayer",
+   "it": "Preghiera di Wang Yiren",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/wang-yirens-prayer",
+   "conf": "alta"
+  },
+  {
+   "en": "Statement of Faith",
+   "it": "Dichiarazione di fede delle guardie",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/statement-of-faith",
+   "conf": "alta"
+  },
+  {
+   "en": "Urgent Dispatch",
+   "it": "Messaggio urgente",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/urgent-dispatch",
+   "conf": "alta"
+  },
+  {
+   "en": "The Lift Lever Has Been Stolen",
+   "it": "Sottratta la manovella del montacarichi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-lift-lever-has-been-stolen",
+   "conf": "alta"
+  },
+  {
+   "en": "Prayer Defaced by the Wudang Sect",
+   "it": "Preghiera manomessa dalla setta Wudang",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/prayer-defaced-by-the-wudang-sect",
+   "conf": "alta"
+  },
+  {
+   "en": "Call to Arms",
+   "it": "Chiamata alle armi contro il nemico",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/call-to-arms",
+   "conf": "alta"
+  },
+  {
+   "en": "Sect of the Scarlet Knife's Prayer",
+   "it": "Preghiera della setta del pugnale scarlatto",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/sect-of-the-scarlet-knifes-prayer",
+   "conf": "alta"
+  },
+  {
+   "en": "Anonymous Note",
+   "it": "Appunto anonimo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/anonymous-note",
+   "conf": "alta"
+  },
+  {
+   "en": "Bloodstained Diary",
+   "it": "Diario insanguinato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/bloodstained-diary",
+   "conf": "alta"
+  },
+  {
+   "en": "Prayer of Chen Hutou, Sky-Thunder Sect",
+   "it": "Preghiera di Chen Hutou della setta del boato celeste",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/prayer-of-chen-hutou-sky-thunder-sect",
+   "conf": "alta"
+  },
+  {
+   "en": "Letter from the Twisted Master",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "bassa",
+   "note": "non trovato tra i 215 titoli di lore"
+  },
+  {
+   "en": "Pet",
+   "it": "Animale da compagnia",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/pet",
+   "conf": "alta"
+  },
+  {
+   "en": "Installing the Radiant Heart",
+   "it": "[Appunti sugli esperimenti dell'araldo] installazione del cuore splendente",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/installing-the-radiant-heart",
+   "conf": "alta"
+  },
+  {
+   "en": "Preparing for the Rift",
+   "it": "Preparing for the Rift",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/preparing-for-the-rift",
+   "conf": "media",
+   "note": "titolo rimasto in inglese anche nei testi italiani del gioco"
+  },
+  {
+   "en": "The High Elder's Decree",
+   "it": "Decreto del sommo anziano",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-high-elders-decree",
+   "conf": "alta"
+  },
+  {
+   "en": "Ironchain Gate Guards",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sleeping Flower-Masked Weaver",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sleeping Flower-Masked Hunter",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Black Hill Pavilion",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Tiger-Head Switch",
+   "it": "interruttore a testa di tigre",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/missables",
+   "conf": "bassa",
+   "note": "solo nella prosa di metabot"
+  },
+  {
+   "en": "Boat Master",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Diverging Paths",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato in italiano"
+  },
+  {
+   "en": "Complete Memory Flower",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Zero State",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Hollow Heart",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Ethereal Swordsman",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Panicked Mandate Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Flying Rat",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Slippery Eel",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Night Raven",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Illustrated Flora of the Foreign Lands",
+   "it": "Flora illustrata delle terre oltre il passo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/illustrated-flora-of-the-foreign-lands",
+   "conf": "alta"
+  },
+  {
+   "en": "A Survey of the Foreign Sects",
+   "it": "Studio completo delle sette oltre il passo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/a-survey-of-the-foreign-sects",
+   "conf": "alta"
+  },
+  {
+   "en": "Notes on Phantom Arts",
+   "it": "Appunti sulle arti illusorie",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/notes-on-phantom-arts",
+   "conf": "alta"
+  },
+  {
+   "en": "The Silence Poison and Still Poison Record",
+   "it": "Appunti sul veleno del silenzio e sul veleno dell'immobilità",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-silence-poison-and-still-poison-record",
+   "conf": "alta"
+  },
+  {
+   "en": "Record of the Sevenfold Antidote",
+   "it": "Nota sull'antidoto dai sette volti",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/record-of-the-sevenfold-antidote",
+   "conf": "alta"
+  },
+  {
+   "en": "A Nosy Disciple's Last Words",
+   "it": "Ultime parole di un discepolo curioso",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/a-nosy-disciples-last-words",
+   "conf": "alta"
+  },
+  {
+   "en": "One-Eyed Archer's Final Letter",
+   "it": "Ultima lettera dell'arciere con un occhio solo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/one-eyed-archers-final-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Fragment of an Illusionist's Notes",
+   "it": "Pagina strappata dal diario di un illusionista",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/fragment-of-an-illusionists-notes",
+   "conf": "alta"
+  },
+  {
+   "en": "Fragment of a Travel Journal",
+   "it": "Diario di viaggio farneticante",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/fragment-of-a-travel-journal",
+   "conf": "alta"
+  },
+  {
+   "en": "Stranded Paper Boat",
+   "it": "Barchetta di carta arenata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/stranded-paper-boat",
+   "conf": "alta"
+  },
+  {
+   "en": "Lost Treasures of Meigu Lake",
+   "it": "Registro delle reliquie perdute del lago Meigu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/lost-treasures-of-meigu-lake",
+   "conf": "alta"
+  },
+  {
+   "en": "Blackwater Crew Martial Invitation",
+   "it": "Invito al torneo della banda dell'acqua nera",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/blackwater-crew-martial-invitation",
+   "conf": "alta"
+  },
+  {
+   "en": "Blackwater Crew Ledger",
+   "it": "Registro della banda dell'acqua nera",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/blackwater-crew-ledger",
+   "conf": "alta"
+  },
+  {
+   "en": "Notes on the Discordant Shard",
+   "it": "Annotazione sul frammento della divergenza",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/notes-on-the-discordant-shard",
+   "conf": "alta"
+  },
+  {
+   "en": "List of Merchant Guild Members",
+   "it": "Membri della gilda dei mercanti",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/list-of-merchant-guild-members",
+   "conf": "alta"
+  },
+  {
+   "en": "White Ghost",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Six Sights of Meigu",
+   "it": "Sei scene di Meigu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/six-sights-of-meigu",
+   "conf": "alta"
+  },
+  {
+   "en": "Illustrated Guide to Mirage Estate",
+   "it": "Guida illustrata alla:tenuta dei miraggi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/illustrated-guide-to-mirage-estate",
+   "conf": "alta"
+  },
+  {
+   "en": "Design for the Radiant Heart",
+   "it": "Diagramma del cuore splendente",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/design-for-the-radiant-heart",
+   "conf": "alta"
+  },
+  {
+   "en": "An Unsigned Letter",
+   "it": "Lettera non firmata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/an-unsigned-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Green Serpent House Secret Passage Map",
+   "it": "Mappa del passaggio segreto della casa del serpente verde",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/green-serpent-house-secret-passage-map",
+   "conf": "alta"
+  },
+  {
+   "en": "An Elegant Invitation",
+   "it": "Invito elegante",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/an-elegant-invitation",
+   "conf": "alta"
+  },
+  {
+   "en": "Scrawled Note",
+   "it": "Appunto sconnesso",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/scrawled-note",
+   "conf": "alta"
+  },
+  {
+   "en": "Soulrend Storeroom Key",
+   "it": "Chiave del magazzino del Monte sfrangianime",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Severely Wounded Baishan Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Agonized Twinblade Swordsman",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Defiant Baishan Guardian",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Vessel Vagrant",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Blue Rider",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Gravely Wounded Illusionist",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Man in Black",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sha-Chi Rift",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Gold Men",
+   "it": "Uomini d'Oro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/enemies",
+   "conf": "bassa",
+   "note": "singolare nel gioco: «Uomo d'Oro»"
+  },
+  {
+   "en": "Spinning Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "HuaShan Red Troop",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Crystal Puppet No. 99",
+   "it": "Marionetta n. 99",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/secrets-at-the-heart-of-the-lake",
+   "conf": "bassa"
+  },
+  {
+   "en": "Wooden Blade Flurry",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Chi-Infused Blade",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Phantom Execution",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Shadow Form",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Quickhand Step",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sonic Mindseal",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Illusion Barriers",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Full-Speed Rush",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Ironclad Rampage",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Crushing Charge",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Earthshaking Slam",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Weaver Puppet",
+   "it": "marionetta che contiene l'anima della tessitrice",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/a-dream-of-motherhood",
+   "conf": "bassa",
+   "note": "solo descrizione nell'obiettivo; «tessitrice» = weaver"
+  },
+  {
+   "en": "Trapped Thief",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Hounds",
+   "it": "segugi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/enemies",
+   "conf": "bassa",
+   "note": "nemico Frenzied Hound = Segugio furioso"
+  },
+  {
+   "en": "Brutal Move",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Killer Move",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Puppet No. 66",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Chen Zhu, the Ironmask Assassin",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato; Chen Zhu resta invariato"
+  },
+  {
+   "en": "Golden Sword Energy",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "bassa",
+   "note": "solo in un testo di lore, traduzione non isolabile"
+  },
+  {
+   "en": "Lost Treasures",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "bassa",
+   "note": "esistono solo i titoli completi, es. «Tesori perduti nella selva cremisi»"
+  },
+  {
+   "en": "Boatmaster",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  }
+ ]
+}

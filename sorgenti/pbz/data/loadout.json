@@ -1,0 +1,842 @@
+{
+ "chapters": {
+  "p0": {
+   "dmg": {
+    "main": "[[Sanguine]] — è l'unica arma: 200 di danno base. Nel ricordo del bosco di bambù usi [[Wooden Sanguine]] (circa 161), solo per allenarti.",
+    "second": "Nessuna: la seconda arma arriva nel Cap. 1 ([[Sanguine Twin]], poi [[Jagged Steel]]).",
+    "edges": [
+     "Nessuna [[Phantom Edge]]: la prima è la [[Dread Axe]] a fine Cap. 1."
+    ],
+    "gear": [
+     "Nessun accessorio: i primi si trovano nella [[Weeping Creek Valley]]."
+    ],
+    "skills": [
+     "Nessuna: il menu [[Train Abilities]] si apre alla prima [[Bell]] della valle."
+    ]
+   },
+   "upgrade": [],
+   "howto": [
+    "Il danno vero lo fai dopo una difesa riuscita: para i colpi con lampo blu (L1 un attimo prima del colpo), schiva quelli con lampo rosso (R1).",
+    "Combo base: 2-3 colpi di Quadrato, poi Triangolo Triangolo. I colpi Triangolo consumano il tuo [[Sha-Chi]] ma svuotano molto quello del nemico.",
+    "Le parate riempiono la [[Sha-Chi Essence]]: spendila con L2 per il [[Power Surge]] [[Sweeping Blade]], che non si può parare. Usalo quando il nemico finisce una serie di colpi.",
+    "Quando la barra gialla del nemico è vuota (guardia rotta) premi Cerchio per l'esecuzione, oppure fai la combo più lunga che hai."
+   ],
+   "boss": "[[Zuo Shang, the Order's Shadow Sovereign]]: è un tutorial, non serve ottimizzare. Para le spade, poi Quadrato ×3 + Triangolo ×2 e il [[Power Surge]] dopo 2-3 parate riuscite.",
+   "skip": "Niente da potenziare né da comprare: il fabbro [[Forge]] arriva nel Cap. 1."
+  },
+  "p1": {
+   "dmg": {
+    "main": "[[Sanguine]] — unica arma disponibile (200 di danno base).",
+    "second": "Nessuna.",
+    "edges": [
+     "Nessuna [[Phantom Edge]] ancora."
+    ],
+    "gear": [
+     "Nessun accessorio ancora."
+    ],
+    "skills": [
+     "Nessuna abilità ancora disponibile."
+    ]
+   },
+   "upgrade": [],
+   "howto": [
+    "Sul carro c'è poco spazio: tieni la guardia e para. Ogni parata svuota lo [[Sha-Chi]] di [[The Hunt]] e ti dà [[Sha-Chi Essence]] senza consumare il tuo Sha-Chi.",
+    "Attacca solo quando è nel cassone con te: Quadrato ×3, poi Triangolo ×2. Smetti appena torna sui cavalli e colpisce da lontano.",
+    "Tieni il [[Power Surge]] (L2) per quando ricompare dopo essere «sparito»: interrompe il suo attacco a sorpresa.",
+    "Non serve vincere: basta portarlo a circa metà vita."
+   ],
+   "boss": "[[The Hunt, Hunter of the Order]] (1° scontro): i danni si fanno quasi solo dopo le parate blu. Il [[Power Surge]] [[Sweeping Blade]] non si può parare: usalo quando la sua barra gialla è bassa.",
+   "skip": "Niente da potenziare."
+  },
+  "c1": {
+   "dmg": {
+    "main": "[[Jagged Steel]] — 240 di danno base, la più alta del capitolo. Ogni colpo riempie il sanguinamento ([[Bleed]]): quando la barra è piena scatta [[Blood Loss]], un grosso danno. Funziona su tutti i nemici umani della valle e su [[Peng Meng]].",
+    "second": "[[Sanguine Twin]] — lame doppie velocissime (200 di danno). Usa [[Twinned Metal]], quindi non toglie materiali a [[Jagged Steel]]. Prima di avere [[Jagged Steel]] usala come arma principale.",
+    "edges": [
+     "[[Dread Axe]] (dopo [[Peng Meng]]) — 309 di danno, la più forte che trovi qui. Tieni premuto R2 e rilascia al 2° livello di carica: fa barcollare e spesso butta a terra. Usala contro scudi e corazze e per aprire la guardia di un boss."
+    ],
+    "gear": [
+     "[[Battle Wraps]] — +5% danni sempre (+10% lucidato più avanti). È il bonus più semplice e costante.",
+     "[[Hunter's Insight]] — +7% danni e consumo di Sha-Chi sui nemici che stanno attaccando: rende molto se colpisci subito dopo le parate.",
+     "Hai solo 2 slot: tienili entrambi offensivi."
+    ],
+    "skills": [
+     "[[Fluid Form]] Lv. 1 — gratis. Il tutorial ti obbliga a toglierla: riprendila subito. Dopo una parata blu o una schivata perfetta ti lancia sul nemico.",
+     "[[Healing Art]] (5.000 Dust) — +1 uso delle medicine: resti più a lungo vicino al boss.",
+     "[[Steady Composure]] (5.000 Dust) — dopo parata o schivata il colpo leggero interrompe meglio il nemico: più finestre per attaccare."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Jagged Steel]]",
+     "to": "+5 (Lv. 5)",
+     "mat": "in tutto 16 [[Forged Metal]] + 8 [[Solvent]] + 7.560 [[Remnant Dust]] (Lv. 1→2: 2 metallo, 1 solvente, 1.080 Dust; poi 4, 4 e 6 metallo)",
+     "why": "Il Lv. 5 sblocca [[Blood Blade]]: su un nemico con guardia rotta premi Triangolo per un fendente che riempie il sanguinamento e ti dà più danni per 5 secondi (fino a 3 volte). È il salto di danno più grande del capitolo."
+    },
+    {
+     "item": "[[Sanguine Twin]]",
+     "to": "+3 / +4",
+     "mat": "6-10 [[Twinned Metal]] + 3-5 [[Solvent]] + 2.475-4.455 Dust",
+     "why": "Solo se ti avanza Dust: la seconda arma serve soprattutto a ricaricare lo Sha-Chi quando cambi."
+    },
+    {
+     "item": "[[Dread Axe]]",
+     "to": "+3 (facoltativo)",
+     "mat": "3 [[Darkfire Charcoal]] (li vende il [[Peddler]] a 1.040 l'uno) + 1.600 Dust",
+     "why": "Solo dopo [[Jagged Steel]] +5 e [[Healing Art]]. Il carbone gratis arriva nella missione successiva."
+    }
+   ],
+   "howto": [
+    "Rotazione base: con [[Jagged Steel]] fai Quadrato ×3 + Triangolo ×2 per riempire il sanguinamento. Quando il tuo Sha-Chi è basso cambia arma (freccia sinistra): lo Sha-Chi torna pieno.",
+    "Con [[Sanguine Twin]] continua con combo veloci di Quadrato e un paio di Triangolo. Appena finisce la ricarica del cambio torna su [[Jagged Steel]]: il sanguinamento accumulato sul nemico resta.",
+    "Guardia rotta: torna su [[Jagged Steel]], premi Triangolo per [[Blood Blade]] (dal Lv. 5), poi la combo più lunga. Se hai la [[Sha-Chi Essence]] chiudi con il [[Power Surge]] [[Jagged Steel Rampage]] (L2).",
+    "[[Dread Axe]]: caricala solo quando il nemico non sta attaccando, altrimenti ti colpisce durante la carica.",
+    "Da evitare: tenere la guardia a lungo (consuma il tuo Sha-Chi) e attaccare un nemico che sta parando (sprechi lo Sha-Chi)."
+   ],
+   "boss": "[[Peng Meng, the Axemaster]]: è umano e sanguina bene. Resta vicino e alle sue spalle. Schiva più che parare: i suoi colpi svuotano il tuo Sha-Chi. Dopo il pestone para il colpo blu e rispondi con 2-3 colpi di [[Jagged Steel]]. Se ti rompe la guardia cambia arma: lo Sha-Chi torna pieno. Il mini-boss [[Jagged Steel, the Frenzied Brute]] va preso da dietro: colpito alle spalle barcolla.",
+   "skip": "Non potenziare [[Sanguine Reach]] (200 di danno, metallo [[Broadplate Metal]]): ti servirà solo molto più avanti, come [[Blazing Edge]]. Non comprare metalli dal [[Peddler]] prima di aver preso [[Healing Art]]: il Dust è limitato e i nemici non ricompaiono."
+  },
+  "c2": {
+   "dmg": {
+    "main": "[[Jagged Steel]] — resta la migliore (240 base, sanguinamento). [[The Hunt]] e gli [[Shadow Warden]] sono umani: il sanguinamento li colpisce in pieno.",
+    "second": "[[Scarlet Wraithblade]] (dopo [[Hua]]) — due mani, 240 di danno come [[Jagged Steel]] e più rottura della guardia. Le combo pesanti lasciano a terra i [[Red Spider Lilies]]: il nemico rallenta, perde Sha-Chi e dopo 3 secondi i fiori esplodono. Usa [[Broadplate Metal]]: non toglie metallo a [[Jagged Steel]]. Fino a [[Hua]] tieni [[Sanguine Twin]].",
+    "edges": [
+     "[[Dread Axe]] — rompi-scudi e apri-guardia: carica al massimo contro arcieri con scudo, uomini di bronzo e [[Shadow Warden]].",
+     "[[Hunter's Chain Sickle]] (dopo [[The Hunt]]) — 247 di danno, combo di 3 colpi a media distanza per 1 [[Remnant Spark]]. Al Lv. 5 tira il nemico verso di te (o te verso un nemico grande). Seconda Edge per i gruppi."
+    ],
+    "gear": [
+     "[[Battle Wraps]] — +5% sempre.",
+     "[[Hunter's Insight]] — +7% sui nemici che attaccano.",
+     "[[Token of Pursuit]] — +7% sui nemici con guardia rotta: proprio quando usi [[Blood Blade]].",
+     "[[Counterstrike Bracers]] (premio del primo [[Lóng Pillar]], facoltativo e duro) — +20% danni per 2 secondi dopo una parata. Se lo prendi, mettilo al posto di [[Hunter's Insight]].",
+     "Se sbagli troppe parate metti [[Reflex Device]] al posto di [[Hunter's Insight]]: più parate riuscite vuol dire più danni."
+    ],
+    "skills": [
+     "[[Boundless Capacity · Lv. 1]] (10.000 Dust) — 3° slot accessorio: prendilo subito per il terzo bonus ai danni.",
+     "[[Masterful Flow · Lv. 1]] (30.000 Dust + 1 [[Blackstone]]) — il cambio arma si ricarica 2 secondi prima: più cambi, più Sha-Chi, più combo. Prendila quando hai la prima [[Blackstone]] e il Dust.",
+     "Ogni [[Blackstone]] completa (4 frammenti) dà +10% di attacco per sempre: raccogli tutti i frammenti della valle."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Jagged Steel]]",
+     "to": "+7 / +8",
+     "mat": "in tutto 28-36 [[Forged Metal]] + 14-18 [[Solvent]] + 14.580-18.900 Dust (da +5: altri 12-20 metallo)",
+     "why": "Ogni livello aggiunge il 10% del danno base. +8 prima di [[The Hunt]] basta per lo scontro."
+    },
+    {
+     "item": "[[Scarlet Wraithblade]]",
+     "to": "+5",
+     "mat": "16 [[Broadplate Metal]] + 8 [[Solvent]] + 7.560 Dust",
+     "why": "Il Lv. 5 aumenta i gigli attivi, li fa durare 15 secondi e ti lascia farli esplodere tutti insieme con Cerchio (tasto esecuzione)."
+    },
+    {
+     "item": "[[Dread Axe]]",
+     "to": "+5 / +6",
+     "mat": "8-11 [[Darkfire Charcoal]] + 4.480-6.400 Dust",
+     "why": "Il carbone del pozzo, della fornace e del forziere basta. Sarà la tua apertura di guardia per tutto il gioco."
+    },
+    {
+     "item": "[[Hunter's Chain Sickle]]",
+     "to": "+3 (facoltativo)",
+     "mat": "3 [[Exotic Copper Ingot]] + 1.600 Dust",
+     "why": "Poco: il rame marziale servirà a [[Thunder Spear]] e [[Fire Meteor]]. Fino al +10 il Revert è gratis, quindi non perdi nulla."
+    }
+   ],
+   "howto": [
+    "Apertura sul boss: [[Dread Axe]] carica al massimo mentre lui si riposiziona. Se barcolla, entra con [[Jagged Steel]].",
+    "Rotazione: [[Jagged Steel]] (Quadrato ×3 + Triangolo ×2) finché lo Sha-Chi cala → cambio su [[Scarlet Wraithblade]] → Triangolo ×3 per piantare i gigli sotto il boss → torna su [[Jagged Steel]] appena il cambio è pronto.",
+    "Tieni il boss sopra i gigli: ogni esplosione gli toglie vita e Sha-Chi. Dal Lv. 5 premi Cerchio per farli esplodere tutti quando è fermo.",
+    "Guardia rotta: [[Jagged Steel]] + Triangolo ([[Blood Blade]]), con [[Token of Pursuit]] che dà +7%, poi [[Power Surge]].",
+    "[[Hunter's Chain Sickle]]: usala per tirare a te un arciere o per raggiungere il boss quando si allontana, non come danno principale."
+   ],
+   "boss": "[[The Hunt, Hunter of the Order]] / [[The Hunt, Sixfold Scythe]]: resta vicino (da lontano lancia le falci). Pianta i gigli di [[Scarlet Wraithblade]] e fallo combattere sopra; il sanguinamento di [[Jagged Steel]] funziona. In fase 2 attacca solo dopo i lampi blu e rossi. [[Hua, Deadly Betrothed]] è una marionetta: secondo una guida non sanguina, quindi contro di lei usa [[Sanguine Twin]] (se è a +5: [[Chi-Infused Blade]], L1+Triangolo, molti più danni per 20 secondi) e la [[Dread Axe]] carica, che la butta a terra.",
+   "skip": "Non potenziare il [[Feather Bow]] (180 di danno): serve solo ad abbattere i sacchi appesi. Non comprare ancora [[Quick Hand Might]] o [[Quick Hand Pair]] (30.000 Dust l'uno, nel Cap. 2)."
+  },
+  "c3": {
+   "dmg": {
+    "main": "[[Jagged Steel]] — portala a +10: oltre al danno sblocca [[Phantom Execution]] per tutte le armi a una mano. Quasi tutti i nemici qui sono umani (banditi, [[Hua Qianxiao]], [[Jing Ye]], [[Stone Hand Iron Fever]]): il sanguinamento rende al massimo.",
+    "second": "[[Scarlet Wraithblade]] oppure [[Outlaw Warblade]] (dopo [[Jing Ye]]): stesso danno base (240) e stesso metallo. Per il danno puro tieni [[Scarlet Wraithblade]] (esplosioni dei gigli). Contro [[Bai Chilian]] passa a [[Outlaw Warblade]]: il suo [[Power Surge]] [[Bloodthirst Frenzy]] è invulnerabile all'avvio, la interrompe e ti cura. Spostare il metallo col Revert è gratis finché l'arma è sotto il +10.",
+    "edges": [
+     "[[Dread Axe]] — indispensabile: interrompe la bevuta di [[Hua Qianxiao]] e rompe lo scudo di [[Jing Ye]].",
+     "[[Iron Gauntlets]] (dopo [[Stone Hand Iron Fever]]) — 261 di danno, più della [[Hunter's Chain Sickle]] (247). Ogni pugno carica [[Fist Focus]]: quando è piena, l'arma principale fa più danni per circa 8 secondi. Stesso rame della falce: fai Revert della falce (gratis) e sposta il rame sui guanti."
+    ],
+    "gear": [
+     "[[Quick Hand Pendant]] (nascondiglio di [[Quick Hand Zhang]]) — +10% danni con le armi a una mano: vale per [[Jagged Steel]].",
+     "[[Token of Pursuit]] — +7% sui nemici con guardia rotta.",
+     "[[Battle Wraps]] o [[Hunter's Insight]] — il terzo offensivo (puoi equipaggiare al massimo 3 accessori offensivi insieme).",
+     "Cambiali alla campana prima dei boss giusti: [[Cavalrybane]] (+25% ai nemici a cavallo, fase 1 di [[Jing Ye]]) e [[Shieldbreaker Talisman]] (+50% danni agli scudi, fase 2 di [[Jing Ye]]).",
+     "Con il 4° slot: [[Reflex Device]] (supporto) per parare di più, o [[Seal of Dugu]] (+8% Sha-Chi tolto dalle combo pesanti)."
+    ],
+    "skills": [
+     "[[Flow Like Water]] (12.500 Dust + 1 [[The Banyan's Heart]], dall'albero col volto) — parare e schivare non interrompono più la combo: il miglior nodo per i danni.",
+     "[[Boundless Capacity · Lv. 2]] (40.000 Dust + 2 [[Sha-Chi Amber]]) — 4° slot, se hai raccolto i frammenti di ambra della foresta.",
+     "[[Masterful Flow · Lv. 1]] se non l'hai già presa."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Jagged Steel]]",
+     "to": "+10",
+     "mat": "in tutto 52 [[Forged Metal]] + 26 [[Solvent]] + 29.160 Dust (da +8: altri 16 metallo, 8 solvente, 10.260 Dust)",
+     "why": "Lv. 10: [[Phantom Execution]] (L1+Cerchio con Sha-Chi sopra il 90%: scatto e fendente che uccide o ferisce gravemente) e più accumulo di sanguinamento. La foresta ha circa 60 [[Forged Metal]]."
+    },
+    {
+     "item": "[[Scarlet Wraithblade]] o [[Outlaw Warblade]]",
+     "to": "+7 / +8",
+     "mat": "in tutto 28-36 [[Broadplate Metal]] + 14-18 [[Solvent]] + 14.580-18.900 Dust",
+     "why": "Una sola delle due: usano lo stesso metallo. [[Outlaw Warblade]] al Lv. 5 sblocca [[Reckless Cleave]] (L1+Triangolo tenuti: incassi i colpi e ti ricuri colpendo)."
+    },
+    {
+     "item": "[[Iron Gauntlets]]",
+     "to": "+5 / +6",
+     "mat": "8-11 [[Exotic Copper Ingot]] + 5.152-7.360 Dust",
+     "why": "Lv. 5: carica il pugno e rilascialo quando i guanti brillano per il [[Masterstroke Fist]], che dà più danni e più [[Fist Focus]]."
+    },
+    {
+     "item": "[[Dread Axe]]",
+     "to": "+8",
+     "mat": "in tutto 18 [[Darkfire Charcoal]] + 11.200 Dust",
+     "why": "La foresta ha molto carbone (circa 38). Più forte è la carica, prima rompi scudi e guardie."
+    }
+   ],
+   "howto": [
+    "Apri con [[Iron Gauntlets]]: una combo completa (R2 ×3) riempie [[Fist Focus]]. Subito dopo, negli 8 secondi di bonus, scarica [[Jagged Steel]].",
+    "Rotazione: [[Jagged Steel]] Quadrato ×3 + Triangolo ×2 → cambio su [[Scarlet Wraithblade]] (gigli) → cambio di nuovo appena possibile. Con [[Flow Like Water]] puoi parare a metà combo senza perderla.",
+    "Quando lo Sha-Chi del boss è quasi vuoto e il tuo è sopra il 90%, usa [[Phantom Execution]] (L1+Cerchio). Dopo non puoi cambiare arma per 15 secondi: usala con [[Jagged Steel]] in mano.",
+    "Guardia rotta: [[Blood Blade]] (Triangolo) fino a 3 volte, poi [[Power Surge]].",
+    "[[Dread Axe]] solo per scudi e per interrompere: tieni sempre 1 [[Remnant Spark]] per lei."
+   ],
+   "boss": "[[Bai Chilian, Lady of the Twin Serpents]]: in fase 1 colpiscila appena riappare, 1-2 colpi e basta. In fase 2, se hai raccolto i suoi [[Memory Flower]], arriva [[The Chord]] e le svuota lo Sha-Chi: è il momento di [[Blood Blade]] e [[Power Surge]]. [[Jing Ye, the Outlaw]]: [[Cavalrybane]] nella fase a cavallo, poi [[Shieldbreaker Talisman]] + [[Dread Axe]] carica sullo scudo. [[Hua Qianxiao, the Sword Fanatic]]: interrompi la bevuta con la [[Dread Axe]].",
+   "skip": "Non comprare ora [[Quick Hand Might]] o [[Quick Hand Pair]] (30.000 Dust l'uno): [[Quick Hand Pair]] conviene più avanti, con armi doppie forti. Non potenziare [[The Fanatic's Broken Blade]] (228 di danno, stesso metallo di [[Jagged Steel]]) né [[Flying Dagger]]."
+  },
+  "c4": {
+   "dmg": {
+    "main": "[[White Serpent & Crimson Viper]] (premio di [[Bai Chilian]]) — 260 di danno, la più alta che hai, e non dipende dal sanguinamento: perfetta contro le marionette di questa regione. Alternando le combo ([[Twin Serpent Dance]]) il danno sale a ogni giro. Usa [[Twinned Metal]]: il villaggio ne ha tantissimo (circa 90).",
+    "second": "[[Jagged Steel]] (+10): con [[Livingwood Talisman]] contro le marionette (sanguinamento al 50%), senza talismano contro gli umani ([[Master Bi Yuan of the Tianxuan Sect]], [[Mu Xiaokui]]). A fine capitolo prendi [[Fiend Saws]] (302 di danno) e la [[Wild Oriole Sword]] sul pontile (295).",
+    "edges": [
+     "[[Dread Axe]] — contro lo scudo enorme di [[Zhuo Bi, the Gatekeeper]] e la barriera d'oro di [[Master Bi Hai of Kuye Temple]].",
+     "[[Iron Gauntlets]] — [[Fist Focus]] potenzia [[White Serpent & Crimson Viper]] e funziona anche sulle marionette.",
+     "[[Heartrend Pipa]] (dopo [[Yuzan, No. 3 Musician Puppet]]) — 276 di danno; la lama rossa ignora ogni riduzione dei danni. Alternativa ai guanti, ma usa [[Mechanical Gear]] e costa molto (357.504 Dust fino al +30): mettila solo a qualche livello."
+    ],
+    "gear": [
+     "[[Battle Wraps]], [[Token of Pursuit]], [[Hunter's Insight]] — i tre offensivi che valgono con ogni arma. [[Quick Hand Pendant]] solo quando combatti con [[Jagged Steel]].",
+     "[[Livingwood Talisman]] (difensivo, non occupa un posto offensivo) — sanguinamento e furto di vita al 50% su Marionette, Corpi d'Oro e Corpi Fantasma.",
+     "Da [[Jewel]] lucida subito l'offensivo che usi sempre: [[Battle Wraps]] passa da +5% a +10% con un cristallo ([[Tainted Crystal Shard]]) e un po' di Dust.",
+     "[[Remnant Spark Cage]] (cantina dello zio [[Lu]], supporto) — 33% di probabilità di riavere 1 [[Remnant Spark]] dai seguiti delle Edge: più Edge per scontro.",
+     "Medicina: [[Forbidden Concoction]] — +10% danni delle Edge per 15 secondi."
+    ],
+    "skills": [
+     "[[Endless Renewal · Lv. 1]] (20.000 Dust + 1 [[Blackstone]]) — esecuzioni e uccisioni furtive ridanno vita e Sha-Chi: qui elimini molte marionette e torni subito all'attacco.",
+     "[[Boundless Capacity · Lv. 2]] se non l'hai ancora (4° slot).",
+     "Spendi i [[Blackstone Fragment]] appena hai un set da 4: +10% attacco per ogni [[Blackstone]]."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[White Serpent & Crimson Viper]]",
+     "to": "+10",
+     "mat": "78 [[Twinned Metal]] + 26 [[Solvent]] + 31.590 Dust (stessa tabella di [[Fiend Saws]])",
+     "why": "Il Lv. 10 sblocca [[Shadow Execution]] per tutte le armi doppie (anche per [[Fiend Saws]]) e fa crescere più in fretta la [[Twin Serpent Dance]]."
+    },
+    {
+     "item": "[[Jagged Steel]]",
+     "to": "+12 / +13",
+     "mat": "oltre il +10: 4-8 [[Polished Forged Metal]] + 2-4 [[Concentrated Solvent]] + 12.420-19.440 Dust",
+     "why": "I primi metalli lucidati sono nelle case del villaggio (circa 12): bastano per 2-3 livelli. Ricorda: oltre il +10 il Revert costa 1 [[Weapon Reforge Talisman]]."
+    },
+    {
+     "item": "[[Fiend Saws]] (a fine capitolo)",
+     "to": "+10 subito",
+     "mat": "Revert di [[White Serpent & Crimson Viper]] (gratis fino al +10): i 78 [[Twinned Metal]], i 26 [[Solvent]] e il Dust passano a [[Fiend Saws]]",
+     "why": "302 di danno contro 260, stesso metallo e stesso costo: lo spostamento non costa nulla."
+    },
+    {
+     "item": "[[Iron Gauntlets]]",
+     "to": "+8 / +10",
+     "mat": "in tutto 18-26 [[Exotic Copper Ingot]] + 12.880-19.872 Dust",
+     "why": "Il villaggio ha circa 23 lingotti. Lv. 10: [[Fist Focus]] più forte e più lunga. Il Revert è gratis: il rame tornerà utile per [[Thunder Spear]]."
+    }
+   ],
+   "howto": [
+    "Contro le marionette tieni in mano [[White Serpent & Crimson Viper]]. Alterna Triangolo+Quadrato e Triangolo+L1 ([[Twin Serpent Dance]]): il danno sale a ogni giro, quindi non fermare la combo se non devi difenderti.",
+    "Quando lo Sha-Chi finisce cambia su [[Jagged Steel]] (con [[Livingwood Talisman]]) per 2-3 colpi e un Triangolo, poi torna sulle doppie appena il cambio è pronto.",
+    "[[White Serpent & Crimson Viper]] ha un'esecuzione a distanza sui nemici quasi morti ([[Ranged Execution]]): usala per finire le marionette deboli senza avvicinarti.",
+    "Contro gli umani togli [[Livingwood Talisman]] e torna alla rotazione con il sanguinamento.",
+    "Bevi la [[Forbidden Concoction]] appena prima di una serie di Edge sul boss rotto."
+   ],
+   "boss": "[[Mu Xiaokui, Young Mistress of the Order]]: è umana, togli [[Livingwood Talisman]]. Fase 1: para e rispondi con 2-3 colpi; tieni le combo lunghe per quando ha lo Sha-Chi vuoto, poi [[Blood Blade]] e [[Power Surge]]. Fase 2: schiva la presa rossa. Fase 3 (con i 5 nastri): prima [[Jade Dancer]], poi [[Iron Fiend]]; le parate blu svuotano molto il loro Sha-Chi. [[Dusk, the Puppeteer]] è duro: le guide consigliano armi a +11/+15, oppure di tornare dopo con [[Fiend Saws]].",
+   "skip": "Non potenziare [[Tianxuan Bronze Sword]] (240, niente parata perfetta) né [[Bastion]] (226): sono strumenti. [[Kuye Temple Prayer Beads]] e [[Puppeteer's Bell]] servono solo a build di evocazione. Non lasciare il villaggio senza la [[Wild Oriole Sword]] del pontile: è mancabile."
+  },
+  "c6": {
+   "dmg": {
+    "main": "[[Fiend Saws]] — 302 di danno, la doppia più forte fino al Cap. 5. Ogni colpo riempie [[Fiend-Aura Erosion]] sul nemico: quando la barra è piena esplode e toglie vita. Il [[Power Surge]] [[Fiend Form]] dà 10 secondi di colpi imparabili con più danni sui nemici con guardia rotta.",
+    "second": "[[Jagged Steel]] — [[Pangzhen]] è piena di umani ([[Shadow Warden]], discepoli, capitani): il sanguinamento torna fortissimo. Doppia + una mano: metalli diversi, niente sprechi. In alternativa [[Wild Oriole Sword]] (295) se preferisci il danno puro.",
+    "edges": [
+     "[[Fire Meteor]] (dopo [[Blaze, Shadow Warden Captain]]) — 380 di danno, 3 colpi rotanti a media distanza. La [[Phosphor Flame]] brucia e abbassa l'attacco del nemico. Prende il posto di [[Iron Gauntlets]] come Edge di danno.",
+     "[[Dread Axe]] — resta per scudi e guardie. Usa [[Darkfire Charcoal]], non rame: conviene tenerla alta."
+    ],
+    "gear": [
+     "[[Crimson Resolve]] (premio di [[Young Master Lan]]) — +15% danni per 2 secondi se colpisci più di 2 volte in 1 secondo: con [[Fiend Saws]] è quasi sempre attivo.",
+     "[[Quick Hand Pair]] (da [[Quick Hand Zhang]], 30.000 Dust) — +10% danni con le armi doppie (+18% lucidato). Ora vale la spesa.",
+     "[[Token of Pursuit]] — +7% sui nemici con guardia rotta, dove fai i danni più grossi.",
+     "[[Flameward]] (difensivo) contro [[Blaze]]: ti permette di restare vicino e attaccare invece di scappare."
+    ],
+    "skills": [
+     "[[Boundless Capacity · Lv. 3]] (65.000 Dust + 1 [[The Banyan's Heart]]) — 5° slot.",
+     "[[Ascendance · Lv. 1]] (30.000 Dust + 1 [[Complete Memory Flower]]) — +1 [[Sha-Chi Essence]]: un [[Fiend Form]] in più per scontro.",
+     "[[Masterful Flow · Lv. 2]] (60.000 Dust + 4 [[Blackstone]]) quando hai 4 pietre: cambio arma ancora più rapido."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Fiend Saws]]",
+     "to": "+15",
+     "mat": "oltre il +10: 27 [[Polished Twinned Metal]] + 9 [[Concentrated Solvent]] + 38.025 Dust",
+     "why": "Lv. 15: tieni Triangolo durante la combo per [[Charged Frenzy]], che trasforma l'erosione in [[Crimson Erosion]] (più danni quando esplode). Dal Lv. 5 hai già [[Charged Onslaught]] (tieni Quadrato: [[Azure Erosion]], più Sha-Chi tolto). [[Pangzhen]] ha più di 100 metalli doppi lucidati."
+    },
+    {
+     "item": "[[Jagged Steel]]",
+     "to": "+15",
+     "mat": "dal +10: in tutto 18 [[Polished Forged Metal]] + 9 [[Concentrated Solvent]] + 35.100 Dust",
+     "why": "Lv. 15: tieni Triangolo per caricare e accumulare fino a 3 [[Blood Blade]], poi rilascia per un fendente fortissimo. Ottimo quando il boss è fermo."
+    },
+    {
+     "item": "[[Fire Meteor]]",
+     "to": "+5 / +8",
+     "mat": "16-36 [[Exotic Copper Ingot]] + 8.512-21.280 Dust (costa il doppio di una Edge normale)",
+     "why": "Lv. 5: combo a 4 colpi e, tenendo R2 sull'ultimo, rotazione con schianto finale. Sposta qui il rame di [[Iron Gauntlets]] col Revert (gratis fino al +10). Non salire oltre: tra poco arriva [[Thunder Spear]], che usa lo stesso rame."
+    },
+    {
+     "item": "[[Dread Axe]]",
+     "to": "+10",
+     "mat": "in tutto 26 [[Darkfire Charcoal]] + 17.280 Dust",
+     "why": "Lv. 10: [[Armored Resilience]] (meno danni mentre carichi): puoi caricare anche sotto pressione."
+    }
+   ],
+   "howto": [
+    "Rotazione: [[Fiend Saws]] con combo rapide finché la barra di [[Fiend-Aura Erosion]] esplode. Dentro la combo tieni Triangolo ([[Charged Frenzy]], Lv. 15) per l'erosione rossa, che fa più danni.",
+    "Sha-Chi basso → cambio su [[Jagged Steel]]: 2-3 colpi + Triangolo per il sanguinamento → torna su [[Fiend Saws]] appena puoi. L'erosione resta sul nemico per 20 secondi.",
+    "Guardia rotta: L2 [[Fiend Form]] (10 secondi imparabili e più danni sui nemici rotti), raffica, poi ripremi L2 per il colpo finale gratuito che chiude la forma.",
+    "[[Fire Meteor]] tra una combo e l'altra: i suoi colpi arrivano da media distanza, così attacchi mentre il boss si riprende. Il nemico in [[Phosphor Flame]] fa anche meno danni.",
+    "[[Crimson Resolve]] si attiva con più di 2 colpi in 1 secondo: usa le raffiche veloci delle doppie, non i colpi caricati."
+   ],
+   "boss": "[[Blaze, Shadow Warden Captain]] / [[Blaze, Phosphor Consciousness]]: metti [[Flameward]] e restagli sui fianchi (da lontano è più pericoloso). Quando evoca i due guerrieri colpiscine uno solo: con il tasto dell'uccisione speciale li elimini entrambi. È umano: [[Jagged Steel]] sanguina bene. [[Cavalrybane, Elite Shadow Warden]]: attacca senza paura, i tuoi colpi lo buttano a terra.",
+   "skip": "[[Armybreaker]] (288) è buona ma usa [[Broadplate Metal]] e non supera [[Fiend Saws]]: provala, ma non oltre il +5. Il [[Soul Tempering]] da [[Myst]] non ha ancora un materiale utile ai danni: tieni il Dust per i livelli."
+  },
+  "c4b": {
+   "dmg": {
+    "main": "[[Fiend Saws]] — continua a salire: è ancora la tua arma più forte.",
+    "second": "[[Jagged Steel]] — contro [[Wu Xuan]], [[Chang Hong]], [[Xie Qiudong]] e i discepoli umani.",
+    "edges": [
+     "[[Thunder Spear]] (dopo [[Chang Hong, the Thunder Lancer]]) — 450 di danno, la Edge più forte del gioco. Una combo completa (R2 ×3, 1 [[Remnant Spark]]) spesso paralizza il boss. Da qui in poi è sempre equipaggiata.",
+     "[[Dread Axe]] — seconda Edge: usa carbone, non rame, quindi non rallenta [[Thunder Spear]]. Contro [[Flame]] sostituiscila con [[You Loong's Deluge]]."
+    ],
+    "gear": [
+     "[[Crimson Resolve]], [[Quick Hand Pair]], [[Token of Pursuit]] — i tre offensivi.",
+     "[[Thunderward]] contro [[Chang Hong]] e [[Acolyte Lei Ting]]; [[Flameward]] contro [[Flame]].",
+     "[[Battleforged]] (sul molo, difensivo) — dopo 10 secondi senza danni annulli il colpo successivo: puoi restare attaccato al boss più a lungo."
+    ],
+    "skills": [
+     "[[Still Depths · Lv. 1]] (30.000 Dust + 1 [[Sha-Chi Amber]]) — +1 [[Remnant Spark]]: una combo di [[Thunder Spear]] in più per ogni campana.",
+     "[[Still Mind]] (25.000 Dust + 1 [[The Banyan's Heart]]) — breve invulnerabilità durante il [[Power Surge]]: puoi usare [[Fiend Form]] anche in mezzo a una combo del boss."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Thunder Spear]]",
+     "to": "+10 subito, poi +15",
+     "mat": "+10: 52 [[Exotic Copper Ingot]] + 32.832 Dust. Da +10 a +15: 18 [[Otherworldly Copper]] + 39.520 Dust",
+     "why": "Fai Revert di [[Fire Meteor]] e [[Iron Gauntlets]] (gratis fino al +10) per avere il rame. Lv. 10: [[Wrath of Thunder]] (più danno da fulmine e paralisi). Lv. 15: [[Reverse Thrust]] (L1+R2). [[Pangzhen]] ha circa 34 [[Otherworldly Copper]]; altri da [[Quick Hand Zhang]] a 1.240."
+    },
+    {
+     "item": "[[Fiend Saws]]",
+     "to": "+18 / +20",
+     "mat": "dal +15: 30-54 [[Polished Twinned Metal]] + 10-18 [[Concentrated Solvent]] + 29.835-52.650 Dust",
+     "why": "Ogni livello vale +10% del danno base; a +20 cresce anche l'esplosione dell'erosione."
+    },
+    {
+     "item": "[[Dread Axe]]",
+     "to": "+12 / +15",
+     "mat": "oltre il +10: 2-9 [[Blazing Darkfire Charcoal]] + 7.360-20.800 Dust",
+     "why": "Lv. 15: [[Rushing Axe]] (carichi anche correndo o dopo una schivata). Se hai la [[Blood Oath Dagger]] (tutti i libri dei [[Four Fierce Axes]], [[Child of Insight]] al [[Pavilion of Knowledge Crossroads]]), temprala: [[Rapid Charge]], carica il 30% più veloce."
+    },
+    {
+     "item": "Primi metalli Flawless",
+     "to": "non usarli ancora",
+     "mat": "[[Flawless Twinned Metal]], [[Flawless Forged Metal]], [[Flawless Broadplate Metal]] (pochi pezzi vicino a [[Soulclaimer]] e sul molo)",
+     "why": "Servono solo oltre il +20. Tienili per l'arma doppia che porterai al massimo ([[Baishan Stormswords]], Cap. 5)."
+    }
+   ],
+   "howto": [
+    "Ciclo con [[Thunder Spear]]: abbassa la guardia con le doppie, poi R2 ×3 (combo completa): il boss resta paralizzato qualche secondo. Cambia subito su [[Fiend Saws]] e scarica la combo più lunga mentre non può muoversi.",
+    "Contro [[Flame]] e i nemici di fuoco: prima [[You Loong's Deluge]] (tieni R2) per bagnarli ([[Wet]]). Si spengono e prendono più danni da fulmine: poi [[Thunder Spear]].",
+    "Tieni sempre 1 [[Remnant Spark]] per la [[Dread Axe]] quando un boss alza scudo o guardia.",
+    "[[Power Surge]] solo a guardia rotta: con [[Fiend Form]] i danni sui nemici rotti salgono ancora."
+   ],
+   "boss": "[[Chang Hong, the Thunder Spear]] / [[Chang Hong, the Thunder Lancer]]: metti [[Thunderward]] e interrompi lo [[Spinning Slash]] (carica lenta) con colpi rapidi. Secondo i dati di gioco è debole al gelo (+16%), ma non hai ancora armi di gelo: punta su sanguinamento ed erosione. [[Flame, the Mask-Bound Lion Dance Grandmaster]]: [[Flameward]] potenziato + [[You Loong's Deluge]] per spegnerlo, poi [[Thunder Spear]] sul nemico bagnato. [[You Loong, Leader of the Blackwater Crew]]: debole al gelo (+30%).",
+   "skip": "Non potenziare [[Wolfjaw]] (261), [[Goldblaze]], [[Flaming Mane]] e [[You Loong's Deluge]]: sono attrezzi (rovi, fuochi) e fanno pochi danni. [[Parting Hooks]] (288) è sotto [[Fiend Saws]] e usa lo stesso metallo."
+  },
+  "c5": {
+   "dmg": {
+    "main": "[[Baishan Stormswords]] (dopo [[Yubi, No. 21 Swordfighter Puppet]]) — 312 di danno, la doppia più forte prima del finale. Le combo normali caricano la [[Wind Sword]], quelle pesanti la [[Thunder Sword]]; con entrambe entri in [[Baishan's Blessing]] (attacco aumentato per 20 secondi) e puoi scatenare [[Lightning Storm]]. Il fulmine va bene anche contro le marionette. Fino a [[Yubi]] usa [[Fiend Saws]].",
+    "second": "[[Fiend Saws]] — tienila: con due armi doppie [[Quick Hand Pair]] dà +10% a entrambe e [[Shadow Execution]] vale per tutte e due. Contro gli umani del campo puoi rimettere [[Jagged Steel]].",
+    "edges": [
+     "[[Thunder Spear]] — sempre equipaggiata.",
+     "[[Dread Axe]] con [[Guardian Idol]] (4 pezzi nel campo) — le Edge Distruttive costano 1 [[Remnant Spark]] in più ma fanno +75% danni (+120% lucidato). Con il [[Guardian Idol]] la carica piena della [[Dread Axe]] diventa il colpo singolo più forte che hai."
+    ],
+    "gear": [
+     "[[Quick Hand Pair]] — +10% (+18% lucidato) a entrambe le doppie.",
+     "[[Crimson Resolve]] — +15% con le raffiche veloci.",
+     "[[Guardian Idol]] se usi spesso la [[Dread Axe]]; altrimenti [[Token of Pursuit]]. Ricorda: al massimo 3 offensivi.",
+     "Supporto: [[Nameless Thumb Ring]] (la [[Sha-Chi Essence]] si carica più in fretta: più [[Power Surge]]) e [[Reflex Device]].",
+     "Medicina: [[Lament Draught]] (+10% danni per 30 secondi) — bevila all'inizio di ogni boss."
+    ],
+    "skills": [
+     "[[Boundless Capacity · Lv. 3]] se non l'hai: usa il [[The Banyan's Heart]] del Banyan del campo.",
+     "[[Redirect Force]] (40.000 Dust + 2 [[Blackstone]]) — schivate e parate ridanno Sha-Chi: più combo pesanti.",
+     "[[Still Depths · Lv. 1]] se usi il [[Guardian Idol]]: ogni uso della [[Dread Axe]] costa 2 Spark."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Baishan Stormswords]]",
+     "to": "+15 subito, poi +20",
+     "mat": "+10: 78 [[Twinned Metal]] + 26 [[Solvent]] + 34.020 Dust. +15: altri 27 [[Polished Twinned Metal]] + 9 [[Concentrated Solvent]] + 40.950 Dust. +20: fascia 11-20 in tutto 81 lucidati + 27 concentrati + 97.650 Dust",
+     "why": "Lv. 5 [[Centered Breath]]: tieni Triangolo per trasformare lo Sha-Chi in barra del tuono (caricala prima dello scontro). Lv. 15 [[Wind Infusion]]: anche le parate caricano il vento. Il campo ha tanto metallo base e oltre 130 [[Solvent]]."
+    },
+    {
+     "item": "[[Thunder Spear]]",
+     "to": "+20",
+     "mat": "da +15: altri 36 [[Otherworldly Copper]] + 54.720 Dust (fascia 11-20 in tutto: 54 rame e 94.240 Dust)",
+     "why": "Il campo ha circa 28 [[Otherworldly Copper]]; il resto da [[Quick Hand Zhang]] (1.240 l'uno). È la spesa che rende di più."
+    },
+    {
+     "item": "[[Dread Axe]]",
+     "to": "+20",
+     "mat": "fascia 11-20 in tutto: 27 [[Blazing Darkfire Charcoal]] + 49.600 Dust",
+     "why": "Con il [[Guardian Idol]] ogni livello della [[Dread Axe]] vale quasi il doppio. Il campo ha circa 28 carboni ardenti."
+    },
+    {
+     "item": "[[Fiend Saws]]",
+     "to": "resta al livello che ha",
+     "mat": "—",
+     "why": "Se ti mancano metalli doppi lucidati per [[Baishan Stormswords]], fai Revert di [[Fiend Saws]] (1 [[Weapon Reforge Talisman]] tra +11 e +20) e spostali."
+    }
+   ],
+   "howto": [
+    "Prima del boss, a riposo: tieni Triangolo con [[Baishan Stormswords]] ([[Centered Breath]], Lv. 5) per riempire la barra del tuono. In battaglia ti basta caricare il vento con Quadrato.",
+    "Con [[Baishan's Blessing]] attivo scarica tutto. Poco prima della fine dei 20 secondi usa [[Lightning Storm]] (L1+Triangolo): chiude le spade ma fa un grosso danno, così non sprechi il bonus.",
+    "Durante [[Baishan's Blessing]] usa [[Thunder Spear]]: il boss paralizzato non scappa dalla raffica.",
+    "Sha-Chi finito → cambio su [[Fiend Saws]] per l'erosione → ritorno su [[Baishan Stormswords]] appena il cambio è pronto.",
+    "[[Dread Axe]] con [[Guardian Idol]]: carica piena solo quando il boss è fermo o barcolla. Costa 2 [[Remnant Spark]]: alternala a [[Thunder Spear]], non sprecarla a vuoto."
+   ],
+   "boss": "[[Yubi, No. 21 Swordfighter Puppet]]: è una marionetta, niente sanguinamento. Metti [[Thunderward]]. Pazienza e parate perfette svuotano la sua guardia; punisci con le combo veloci di [[Fiend Saws]] e con [[Thunder Spear]]. [[Wan Jun, the Coppermaul]]: secondo i dati di gioco è debole al veleno (+30%); colpiscilo quando si siede con la pelle grigia e crepata.",
+   "skip": "[[Bashpole]] (221) usa lo stesso carbone della [[Dread Axe]] e fa meno danni: lasciala a Lv. 1, serve solo per i pavimenti. [[Soft Snake Sword]] (288) è per esperti di parata. [[Swordsman's Summon]] solo per build di evocazione."
+  },
+  "c7a": {
+   "dmg": {
+    "main": "[[Baishan Stormswords]] — portala a +25: [[Baishan's Divine Favor]] allunga [[Baishan's Blessing]] a 30 secondi.",
+    "second": "[[Fiend Saws]] finché è più alta di livello; poi [[Blazing Edge]]. Devi comunque temprare [[Sanguine Reach]] in [[Blazing Edge]] da [[Myst]] (serve per [[Triple Threat]]). È a due mani (312 di danno base, circa 1.217 al +30) e usa [[Broadplate Metal]], che finora hai usato poco: la alzi senza togliere nulla alle doppie.",
+    "edges": [
+     "[[Thunder Spear]] — al +25 sblocca [[Thunder Descends]]: R2 a fine combo, salto e schianto con onda d'urto.",
+     "[[Dread Axe]] + [[Guardian Idol]], oppure [[Fire Meteor]] temprata con [[Everlasting Flame]] (gola sulla riva sinistra del lago, in barca dal [[Pangzhen Docks]]): [[Bone-Eating Ghostfire]] fa molti più danni ai nemici in [[Phosphor Flame]]. Ma [[Fire Meteor]] usa lo stesso rame di [[Thunder Spear]]: alzala solo se avanzano lingotti."
+    ],
+    "gear": [
+     "[[Remnant Spark Cube]] (Tale [[The Cube]]: pescatore alla [[Myst's Tavern]], un pezzo nel forziere del [[Meigu Village East Dock]], l'altro dai pesci dei [[Blackwater]]) — +12% danni a tutte le Edge (+18%, poi +25% lucidato). Con [[Thunder Spear]] è il miglior accessorio.",
+     "[[Quick Hand Pair]] e [[Crimson Resolve]] — gli altri due offensivi.",
+     "[[Rouge Box]] (supporto, vicino a [[Grief-Stricken Jin]]) — lo Sha-Chi ricomincia a salire il 50% prima: più combo pesanti con [[Baishan Stormswords]].",
+     "[[Deathlock]] (offensivo) — forte contro i gruppi normali, meno sui boss: cambialo prima dei boss.",
+     "[[Flameward]] per [[Zhu Yuan]], [[Preservation Jar]] per [[Acolyte Guhe]]."
+    ],
+    "skills": [
+     "[[Boundless Capacity · Lv. 4]] (80.000 Dust + 6 [[Complete Memory Flower]]) se hai i fiori: 6° slot.",
+     "[[Ascendance · Lv. 2]] (60.000 Dust + 4 [[Complete Memory Flower]]) — un'altra [[Sha-Chi Essence]]."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Baishan Stormswords]]",
+     "to": "+25",
+     "mat": "oltre il +20: 27 [[Flawless Twinned Metal]] + 9 [[Universal Solvent]] + 81.900 Dust",
+     "why": "Lv. 25: [[Baishan's Blessing]] dura 30 secondi invece di 20. I metalli doppi Flawless sono pochi: 15 sulla spiaggia della grotta di [[Whiteshadow's Fall]], 4 nel forziere della casa su [[One-Eyed Isle]], circa 8 nel [[Mandate Encampment]]."
+    },
+    {
+     "item": "[[Thunder Spear]]",
+     "to": "+25",
+     "mat": "oltre il +20: circa 18 [[Forged Otherworldly Copper]] + circa 79.000 Dust (stima)",
+     "why": "Lv. 25: [[Thunder Descends]]. Il lago ha circa 32 [[Forged Otherworldly Copper]]."
+    },
+    {
+     "item": "[[Blazing Edge]]",
+     "to": "+15 / +20",
+     "mat": "+10: circa 78 [[Broadplate Metal]] + 26 [[Solvent]]; poi [[Polished Broadplate Metal]] + [[Concentrated Solvent]] (stima: la sua tabella non è pubblicata)",
+     "why": "Ti servirà in mano contro [[Yucong]]. Prima fai Revert di [[Scarlet Wraithblade]] o [[Outlaw Warblade]] per recuperare il metallo a due mani."
+    },
+    {
+     "item": "[[Remnant Spark Cube]]",
+     "to": "+1 (poi +2)",
+     "mat": "1 cristallo da [[Jewel]] + 21.824 Dust; il secondo lucidato 32.736 Dust",
+     "why": "Da +12% a +18% (poi +25%) su tutte le Edge: con [[Thunder Spear]] è il lucidato che rende di più."
+    }
+   ],
+   "howto": [
+    "Ordine sul boss: carica la [[Thunder Sword]] prima (Triangolo tenuto) → combo normali fino a [[Baishan's Blessing]] → R2 ×3 di [[Thunder Spear]] (paralisi) → raffica di [[Baishan Stormswords]] → [[Lightning Storm]] a fine bonus → cambio arma.",
+    "Il fulmine fa più danni ai nemici bagnati ([[Wet]]): contro [[Zhu Yuan]] usa [[You Loong's Deluge]] per spegnergli la lama e bagnarlo, poi fulmine.",
+    "[[Blazing Edge]]: le combo Sha-Chi (Triangolo) accendono la lama e fanno danno da fuoco; sui nemici congelati fa molti più danni.",
+    "Bevi [[Lament Draught]] (+10% danni) e, se usi molte Edge, [[Forbidden Concoction]] (+10% danni Edge per 15 secondi)."
+   ],
+   "boss": "[[Zhu Yuan, the Searing Blade]]: immune al fuoco, debole a gelo e acqua (+16%). [[Flameward]] + [[You Loong's Deluge]], poi [[Thunder Spear]] e [[Baishan Stormswords]]. [[One-Eyed Archer]]: avvicinati di lato e punisci quando scatta per i fendenti. [[You Loong, the Frenzied Blackwater Crew Leader]]: resta in difesa all'inizio; il fulmine colpisce di più quando è bagnato.",
+   "skip": "[[Sundering Dual Axes]] (312) è forte quanto [[Baishan Stormswords]] ma usa lo stesso metallo doppio: non dividere i Flawless. [[Loong Trident]], [[One-Eyed Bow]] e [[War Wagon]] (272.384 Dust fino al +30) non sono armi da boss. Usa i materiali di tempra ([[Six Paths Warrant]], [[Embroidered Shoes]], [[Serpent's Memory]]) solo sulle armi che porti davvero."
+  },
+  "c10": {
+   "dmg": {
+    "main": "[[Baishan Stormswords]] (+25 o più). Molti nemici qui sono umani ([[Gold Mask]], [[Iron Mask]]): se usi ancora [[Jagged Steel]], la [[Iron Butcher Mask]] la tempra con [[Open Wounds]] (sanguina anche quando il nemico para).",
+    "second": "[[Blazing Edge]] o [[Fiend Saws]], come nel Cap. 7. Contro [[Bi Feng, Giant Saber Commander]] una guida consiglia [[Wild Oriole Sword]] o [[Soft Snake Sword]].",
+    "edges": [
+     "[[Thunder Spear]] — temprala con il [[Thunder Core]] (forziere sotto il pavimento di una stanza laterale a [[Pangzhen]], dopo la Tale [[Don't Forget Me]]): [[Cascading Thunder]], il fulmine salta su altri 2 nemici.",
+     "[[Ink Cut]] (Tale [[Hero's Lament]], da [[Liu Yi]]) — 400 di danno e la rottura guardia più alta tra le Edge (324). Costa la metà di [[Thunder Spear]] in rame. Con [[Thunder Spear]] forma la coppia di Edge con più danni.",
+     "[[Flying Guillotine]] (dopo [[Huangxing, the Kunlun Renegade]]) — 380, usa [[Mechanical Gear]]: alternativa a [[Ink Cut]] contro gli umani (sanguinamento dal Lv. 5)."
+    ],
+    "gear": [
+     "[[Remnant Spark Cube]], [[Crimson Resolve]], [[Quick Hand Pair]] — offensivi.",
+     "[[Crude Radiant Heart]] (supporto, [[The Lady's Shrine]]) — gli attacchi Sha-Chi a segno creano [[Remnant Spark]] temporanee, usate per prime dalle Edge Marziali: [[Thunder Spear]] e [[Ink Cut]] lo sono entrambe.",
+     "[[Ultimate Talisman]] (Tale [[Don't Forget Me]]) — +20% al [[Power Surge]] sui nemici con guardia rotta: mettilo al posto di [[Crimson Resolve]] se chiudi ogni rottura con il [[Power Surge]].",
+     "[[Baishan Writ]] (offensivo) — +5% Sha-Chi tolto ai nemici: alternativa se rompi le guardie troppo piano."
+    ],
+    "skills": [
+     "[[Shadowless Form]] (80.000 Dust + 6 [[Sha-Chi Amber]]) — 15% di probabilità che una Edge non consumi [[Remnant Spark]].",
+     "[[Still Depths · Lv. 2]] (60.000 Dust + 4 [[Sha-Chi Amber]]) — un'altra [[Remnant Spark]].",
+     "Con il [[The Banyan's Heart]] della montagna: [[Opening Strike]] (35.000 Dust) — il cambio arma fa una mossa speciale al posto di quella normale."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Ink Cut]]",
+     "to": "+10 subito, poi +15 / +20",
+     "mat": "+10: 26 [[Exotic Copper Ingot]] + circa 22.500 Dust. +20: altri 27 [[Otherworldly Copper]] + circa 64.500 Dust (stima: tabella delle Edge normali × 1,3)",
+     "why": "Usa il rame liberato da [[Fire Meteor]] e [[Iron Gauntlets]] o comprato da [[Quick Hand Zhang]]. Lv. 5: con la ruota attiva premi R2 per il 3° colpo e farla esplodere. Lv. 15: più danni fa la ruota, più forte il 3° colpo."
+    },
+    {
+     "item": "[[Thunder Spear]]",
+     "to": "tempra + livelli fino a +27",
+     "mat": "tempra: [[Thunder Core]] + 5.000 Dust; livelli con [[Forged Otherworldly Copper]] (la montagna ne ha circa 21)",
+     "why": "La tempra è permanente, ma qui conviene sempre: [[Thunder Spear]] resta fino alla fine."
+    },
+    {
+     "item": "[[Baishan Stormswords]]",
+     "to": "+27",
+     "mat": "oltre il +25: 18 [[Flawless Twinned Metal]] + 6 [[Universal Solvent]] + circa 41.600 Dust",
+     "why": "Solo se hai metallo doppio Flawless; altrimenti aspetta la [[Mirage Estate]]."
+    },
+    {
+     "item": "[[Jagged Steel]]",
+     "to": "tempra con [[Open Wounds]] (facoltativo)",
+     "mat": "[[Iron Butcher Mask]] + 5.000 Dust",
+     "why": "Solo se combatti ancora con [[Jagged Steel]] contro gli umani. Altrimenti tieni la maschera."
+    }
+   ],
+   "howto": [
+    "[[Ink Cut]]: R2 R2 e poi fermati. Resta la [[Radiant Wheel]], che taglia il boss per 5 secondi ed esplode. Mentre gira, attacca con le doppie.",
+    "Ordine delle Edge sul boss rotto: prima [[Thunder Spear]] (paralisi), poi [[Ink Cut]] fermandoti dopo il 2° colpo, poi [[Power Surge]] con [[Ultimate Talisman]].",
+    "Con [[Crude Radiant Heart]] ogni combo pesante a segno ricarica Spark temporanee: non risparmiare le Edge Marziali.",
+    "[[Ink Cut]] rende meno sui boss che si muovono molto (Maxroll): contro di loro usa più [[Thunder Spear]]."
+   ],
+   "boss": "[[Huangxing, the Kunlun Renegade]] / [[Huangxing, the Whirling Executioner]]: secondo i dati di gioco la fase 1 è debole al gelo (+16%), la fase 2 al fulmine (+30%). Nella fase 2 scarica [[Thunder Spear]] e [[Baishan Stormswords]] con la [[Thunder Sword]] attiva. Usa le colonne per girargli alle spalle. [[Iron Butcher, the Frenzied Brute]]: debole al fulmine (+16%), schiva sempre i vasi.",
+   "skip": "[[Juggernaut]] e [[Seamless Death]] (288) sono sotto le tue armi: non potenziarle. [[Inanis' Radiant Fan]] non fa danni: alzala solo se ti serve per sopravvivere."
+  },
+  "cmanor": {
+   "dmg": {
+    "main": "[[Baishan Stormswords]] — il fulmine sul nemico bagnato ([[Wet]]) funziona bene su tutti e due i boss di questa zona.",
+    "second": "La seconda arma che usi già ([[Fiend Saws]] o [[Blazing Edge]]). La marionetta non sanguina: niente [[Jagged Steel]].",
+    "edges": [
+     "[[Thunder Spear]] — sul nemico bagnato il fulmine fa più danni.",
+     "[[You Loong's Deluge]] al posto della seconda Edge, solo per questo scontro: bagna [[Acolyte Hansui]] e la marionetta prima delle raffiche di fulmine (consiglio di una guida)."
+    ],
+    "gear": [
+     "Stessi offensivi: [[Remnant Spark Cube]], [[Quick Hand Pair]], [[Crimson Resolve]].",
+     "[[Ancient Armor Fragment]] (cortile davanti alla [[Crimson Manor]], difensivo) — fino a -20% danni a vita piena: ti permette di attaccare più a lungo.",
+     "Porta la [[Green Serpent Brew]]: è l'unica cura del congelamento."
+    ],
+    "skills": [
+     "Nessuna novità: spendi i frammenti di [[Blackstone]] e [[Sha-Chi Amber]] che hai."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "Seconda arma a due mani ([[Blazing Edge]], poi [[Whiteshadow]])",
+     "to": "+21 / +23",
+     "mat": "il forziere nascosto delle [[Scavenger Pens]] (passa nella fessura dietro la roccia) dà 6 [[Flawless Broadplate Metal]] + 6 [[Flawless Forged Metal]] + 8 [[Universal Solvent]]; 1 [[Flawless Forged Metal]] è sul tavolino della sala interna",
+     "why": "È la prima vera scorta di Flawless. Usa quelli a due mani adesso; tieni i 7 [[Flawless Forged Metal]] per [[Infernal Rouge]] (Cap. 8)."
+    },
+    {
+     "item": "[[Hunter's Chain Sickle]]",
+     "to": "tempra solo se la usi",
+     "mat": "[[Alloyed Scythe Blade]] + 5.000 Dust",
+     "why": "[[Gleaming Hook]]: la catena fa pieno danno e causa sanguinamento. Per una build di danno puro non serve."
+    }
+   ],
+   "howto": [
+    "Quando entra [[Acolyte Hansui]] concentrati su di lei: il suo gelo prima ti rallenta e poi ti congela. Bagnala con [[You Loong's Deluge]] e colpisci con [[Thunder Spear]] e [[Baishan Stormswords]].",
+    "Non sprecare la [[Green Serpent Brew]] sul solo rallentamento: tienila per il congelamento.",
+    "Battuta [[Acolyte Hansui]], finisci [[The Puppet Scavenger]] con [[Baishan's Blessing]] e [[Lightning Storm]]."
+   ],
+   "boss": "[[The Puppet Scavenger]] e [[Acolyte Hansui]]: dopo metà vita della marionetta arriva [[Acolyte Hansui]]. Lei prima, poi la marionetta. Nella fase 3 resta di lato (consiglio delle guide).",
+   "skip": "Nessuna arma nuova: non comprare nulla. L'[[Alloyed Scythe Blade]] serve solo a [[Hunter's Chain Sickle]]."
+  },
+  "c7b": {
+   "dmg": {
+    "main": "[[Baishan Stormswords]] (+25/+27).",
+    "second": "[[Whiteshadow]] (dopo il [[Blizzard Blademaster]]) — due mani, 308 di danno. Ogni colpo riempie la barra del gelo: il nemico congelato subisce molti più danni da tutte le tue armi. È la seconda arma consigliata da più guide per i boss finali.",
+    "edges": [
+     "[[Thunder Spear]] — gelo e fulmine fanno più danni sul nemico bagnato.",
+     "[[Ink Cut]] — seconda Edge di danno."
+    ],
+    "gear": [
+     "Offensivi: [[Remnant Spark Cube]], [[Quick Hand Pair]] (vale solo per [[Baishan Stormswords]]) e [[Crimson Resolve]]. Con [[Whiteshadow]], lenta, puoi mettere [[Quick Hand Might]] (+10% due mani, 30.000 Dust) al posto di [[Crimson Resolve]].",
+     "[[Acolyte Whisk]] (supporto, regno dietro il [[Four Guardians' Mirror]]) — fuoco, gelo, fulmine e veleno caricano energia: a carica piena riavi 1 [[Remnant Spark]]. Con [[Whiteshadow]] e [[Baishan Stormswords]] si ricarica spesso.",
+     "[[Acolyte Icicle]] (supporto) — gelo più forte e più lungo.",
+     "Medicina: [[Sha-Chi Blood Catalyst]] (da [[Quick Hand Zhang]] al villaggio di Meigu) — +15% danni delle combo Sha-Chi per 20 secondi, ma ti dà fuoco: usala con [[Flameward]]."
+    ],
+    "skills": [
+     "Spendi tutto prima della [[Mirage Estate]]: [[Masterful Flow · Lv. 2]], [[Ascendance · Lv. 2]], [[Shadowless Form]] se hai le pietre."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Whiteshadow]]",
+     "to": "+20 (poi +25)",
+     "mat": "+10: 78 [[Broadplate Metal]] + 52 [[Solvent]] + 36.450 Dust. +20: altri 81 [[Polished Broadplate Metal]] + 54 [[Concentrated Solvent]] + 104.625 Dust. +25: altri 27 [[Flawless Broadplate Metal]] + 18 [[Universal Solvent]] + 87.750 Dust",
+     "why": "Lv. 5: [[Frost Strike]] (L1+Triangolo: colpo col dorso, il colpo dopo congela molto). Lv. 15: [[Frost Strike]] ridà Sha-Chi. Lv. 25: Triangolo per scattare sul nemico congelato. Il lago ha circa 66 [[Flawless Broadplate Metal]]."
+    },
+    {
+     "item": "[[Blazing Edge]]",
+     "to": "lasciala al livello che ha",
+     "mat": "—",
+     "why": "Ti serve solo in mano contro [[Yucong]] nella foresta innevata. Non fare Revert: oltre il +20 costa 2 [[Weapon Reforge Talisman]]."
+    },
+    {
+     "item": "[[Inanis' Radiant Fan]]",
+     "to": "tempra con [[Violet Blossom]] (facoltativo)",
+     "mat": "[[Violet Blossom]] + 5.000 Dust",
+     "why": "[[Nirvana]]: rinasci una volta dentro il campo. Non aumenta i danni, ma ti lascia attaccare più a lungo."
+    }
+   ],
+   "howto": [
+    "Rotazione gelo: [[Whiteshadow]] → L1+Triangolo ([[Frost Strike]]) → 2-3 colpi pesanti: il boss si congela. Cambia subito su [[Baishan Stormswords]] e scarica tutto finché è congelato.",
+    "Bagnalo prima con [[You Loong's Deluge]]: il gelo fa più danni ai nemici bagnati.",
+    "Alcuni boss sono immuni al freddo: se la barra del gelo non sale, torna alla rotazione col fulmine.",
+    "Tieni [[Thunder Spear]] per quando il boss esce dal congelamento: la paralisi allunga la finestra di danno."
+   ],
+   "boss": "[[Blizzard Blademaster]]: scontro lungo. Secondo i dati di gioco è debole al fuoco (+16%): qui usa [[Blazing Edge]] o [[Fire Meteor]] invece del gelo. Se il tuo congelamento sale troppo, arretra e difenditi. [[The Gold-Masked One]] (4° pilastro): punta ai danni alla vita dopo i [[Ghoststep]], non alla rottura della guardia.",
+   "skip": "Non spendere Flawless su [[Sundering Dual Axes]] o [[Juggernaut]]. Non fare Revert di [[Blazing Edge]]: oltre il +20 costa 2 talismani e ti servirà contro [[Yucong]]."
+  },
+  "c4c": {
+   "dmg": {
+    "main": "[[Baishan Stormswords]] al livello più alto che puoi (+25/+27).",
+    "second": "[[Whiteshadow]] (+20/+25) per congelare; [[Blazing Edge]] resta nella borsa per [[Yucong]].",
+    "edges": [
+     "[[Thunder Spear]] e [[Ink Cut]]."
+    ],
+    "gear": [
+     "Offensivi: [[Remnant Spark Cube]], [[Quick Hand Pair]], [[Crimson Resolve]] o [[Ultimate Talisman]].",
+     "Supporto: [[Crude Radiant Heart]], [[Acolyte Whisk]], [[Reflex Device]].",
+     "Difensivo: [[Thunderward]] per le marionette elettriche della [[Mirage Estate]] (consiglio generale)."
+    ],
+    "skills": [
+     "Ultimo controllo: prendi [[Boundless Capacity · Lv. 4]] e tutto ciò che puoi pagare."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "Armi principali e Edge",
+     "to": "il massimo possibile",
+     "mat": "tutto il Dust e i materiali raccolti",
+     "why": "Nella [[Mirage Estate]] i nemici sono di livello 22-24. Le [[Bell]] restano usabili, ma conviene arrivare forti."
+    },
+    {
+     "item": "Accessori offensivi",
+     "to": "+1 / +2",
+     "mat": "[[Tainted Crystal Shard]] e [[Refined Indigo Crystal]] + Dust da [[Jewel]]",
+     "why": "Prima [[Remnant Spark Cube]] e [[Quick Hand Pair]]: sono i bonus che usi in ogni scontro."
+    }
+   ],
+   "howto": [
+    "Stessa rotazione del Cap. 7: gelo con [[Whiteshadow]], raffica con [[Baishan Stormswords]], [[Thunder Spear]] per la paralisi, [[Ink Cut]] tra una combo e l'altra.",
+    "Prima di passare il ponte riempi [[Remnant Spark]] e medicine a una [[Bell]]."
+   ],
+   "boss": "Nessun boss: è il punto di non ritorno prima della [[Mirage Estate]].",
+   "skip": "Non tenere Dust da parte «per dopo»: la [[Mirage Estate]] ti ridà subito molto Dust (circa 390.000 solo dai nemici) e tanti Flawless. Spendi ora sui livelli delle tue 2 armi e 2 Edge."
+  },
+  "c8": {
+   "dmg": {
+    "main": "[[Infernal Rouge]] (tempra di [[Sanguine]] con la [[Bastion of Mó Mask]], premio del 5° [[Lóng Pillar]]) — 324 di danno, la migliore arma completa. [[Bloodline Rebirth]]: un colpo mortale ti rialza con tutta la vita e più attacco. Il suo [[Power Surge]] [[Bloodline Awakening]] ti trasforma per 10 secondi (attacco e difesa molto più alti, onde di lama) e sblocca [[Phantom Blade]]. Fino al pilastro tieni [[Baishan Stormswords]] come principale.",
+    "second": "[[Baishan Stormswords]] (+27/+30): una mano + doppia, nessun metallo in comune. Contro i boss che si congelano metti [[Whiteshadow]] al suo posto.",
+    "edges": [
+     "[[Thunder Spear]] — sempre.",
+     "[[Tiger Cannon]] (dopo [[Lei Dang, the Tiger Cannon]]) — 310 di danno, carica a 3 livelli; frantuma i nemici congelati (non gli élite) e con il [[Guardian Idol]] prende +75%. Prima di averlo: [[Ink Cut]]."
+    ],
+    "gear": [
+     "[[Feather Fan Plume]] (base della grande pagoda) — +20% danni di gelo, fuoco e fulmine: vale per [[Thunder Spear]], [[Baishan Stormswords]] e [[Whiteshadow]].",
+     "[[Remnant Spark Cube]] e [[Quick Hand Pendant]] (ora la principale è a una mano) — gli altri due offensivi.",
+     "[[Wraith Mask]] (premio di [[Qiu Feng, the Crimson Boneblade]], supporto) — dopo una parata o schivata perfetta ([[Ghoststep]]) 3 maschere attaccano i nemici vicini: danni gratis se pari bene.",
+     "Medicina: [[Ritual Wine]] — +50% accumulo di bruciatura, paralisi, gelo e sanguinamento per 15 secondi: con [[Whiteshadow]] e [[Thunder Spear]] congeli e paralizzi molto prima."
+    ],
+    "skills": [
+     "Ultimo momento comodo per spendere [[Blackstone Fragment]], [[Sha-Chi Amber Fragment]] e [[The Banyan's Heart]] in [[Train Abilities]]."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Infernal Rouge]]",
+     "to": "+25 subito (poi +30)",
+     "mat": "Fai Revert di [[Jagged Steel]] (1 [[Weapon Reforge Talisman]] se è tra +11 e +20) per recuperare il metallo a una mano. Costi di [[Infernal Rouge]]: +10 = 78 [[Forged Metal]] + 52 [[Solvent]] + 36.450 Dust; +20 = altri 81 [[Polished Forged Metal]] + 54 [[Concentrated Solvent]] + 104.625 Dust; +25 = altri 27 [[Flawless Forged Metal]] + 18 [[Universal Solvent]] + 87.750 Dust",
+     "why": "Non è chiaro se il livello di [[Sanguine]] resta dopo la tempra (da verificare): tempra e poi potenzia. La [[Mirage Estate]] ha circa 60 [[Flawless Forged Metal]] e [[Quick Hand Zhang]] li vende a 2.880. Lv. 5: L1+Triangolo, lama infusa con molti più danni per 40 secondi."
+    },
+    {
+     "item": "[[Thunder Spear]]",
+     "to": "+30",
+     "mat": "fascia 21-30 in tutto 54 [[Forged Otherworldly Copper]]; dal +25 circa 117.000 Dust (stima)",
+     "why": "La Edge con più danni: ogni livello vale 45 punti di danno base."
+    },
+    {
+     "item": "[[Tiger Cannon]]",
+     "to": "+10 / +15",
+     "mat": "+10: 52 [[Darkfire Charcoal]] + circa 27.650 Dust; +15: altri 18 [[Blazing Darkfire Charcoal]] + circa 33.300 Dust (stima)",
+     "why": "Se il carbone non basta, fai Revert della [[Dread Axe]] (2 [[Phantom Reforge Talisman]] oltre il +20). Tempra con la [[Golden Ammunition]] (muro da far saltare col cannone vicino alla campana [[Village of Lu Shallows]], [[Meigu Lake]]): [[Full Blast]]."
+    },
+    {
+     "item": "[[Baishan Stormswords]]",
+     "to": "+30",
+     "mat": "oltre il +25: 54 [[Flawless Twinned Metal]] + 18 [[Universal Solvent]] + circa 121.000 Dust",
+     "why": "La [[Mirage Estate]] ha circa 36 Flawless doppi; il resto è sul [[Mount Soulrend]]."
+    }
+   ],
+   "howto": [
+    "Apri con [[Infernal Rouge]]: L1+Triangolo per infondere la lama (40 secondi di danni più alti), poi combo.",
+    "Guardia rotta: L2 [[Bloodline Awakening]] (1 [[Sha-Chi Essence]]): per 10 secondi ogni colpo lancia onde di lama. Durante il risveglio usa [[Phantom Blade]], una tempesta di onde che non si può parare.",
+    "Se il boss ti uccide, [[Bloodline Rebirth]] ti rialza con vita piena e più attacco: continua ad attaccare subito, perché poi la vita scende da sola fino a metà.",
+    "Contro i boss deboli al gelo: [[Whiteshadow]] per congelare, poi [[Tiger Cannon]] carico al 3° livello per frantumare il ghiaccio (non sugli élite).",
+    "Con [[Feather Fan Plume]] il fulmine di [[Thunder Spear]] prende +20%: usa la combo completa appena il boss esce dalla rottura."
+   ],
+   "boss": "[[Lei Dang, the Tiger Cannon]] / [[Lei Dang, One-Armed Tiger]]: per molte guide lo scontro più duro. Debole al gelo (+16%): qui metti [[Whiteshadow]] come seconda arma. Schiva sempre gli attacchi ad area e tienilo davanti. [[Yuding, No.12, Crescent Blade Puppet]]: debole al fulmine (+16%), schiva il fendente di giada. [[Mó Yuan, Leader of the Bastion of Mó]]: dopo una parata o una schivata riuscita fai 2 colpi, non 4.",
+   "skip": "[[Crescent Blade]] (312) e [[Freezing Chaos]] (prossimo capitolo, 324) non superano [[Infernal Rouge]]: non dividere i Flawless a una mano tra due armi. [[Nuo Mask]] e [[Thundermoon Lantern]] servono solo a build di evocazione o di fulmine a catena."
+  },
+  "cfrozen": {
+   "dmg": {
+    "main": "[[Infernal Rouge]].",
+    "second": "[[Blazing Edge]] — obbligatoria in mano contro [[Yucong]]: solo colpendolo con lei in fase 2 arriva la fase 3 (e il premio). Il boss è anche debole al fuoco (+30%). Fuori da quello scontro torna a [[Baishan Stormswords]] o [[Whiteshadow]].",
+    "edges": [
+     "[[Thunder Spear]] — [[Yucong]] è debole anche al fulmine (+16%).",
+     "[[Tiger Cannon]] o [[Ink Cut]]."
+    ],
+    "gear": [
+     "[[Feather Fan Plume]] (+20% fuoco e fulmine), [[Remnant Spark Cube]], [[Quick Hand Pendant]] (o [[Quick Hand Might]] quando hai in mano [[Blazing Edge]]).",
+     "[[Frostward]] (difensivo) contro il gelo della zona.",
+     "[[Chaos Ring]] (supporto, vecchio labirinto) — solo se usi [[Freezing Chaos]]: lo Sha-Chi che il nemico perde con la fiamma del caos torna a te."
+    ],
+    "skills": [
+     "Nessuna novità: spendi i frammenti trovati."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Blazing Edge]]",
+     "to": "+20 se è più bassa",
+     "mat": "[[Polished Broadplate Metal]] + [[Concentrated Solvent]] che ti avanzano",
+     "why": "[[Yucong]] ha molta vita e le parate gli tolgono il 40% di Sha-Chi in meno: conta il danno puro."
+    },
+    {
+     "item": "[[Infernal Rouge]]",
+     "to": "+27 / +30",
+     "mat": "dal +25: 9-12 [[Flawless Forged Metal]] e 21.600-31.050 Dust a livello; la foresta innevata ha circa 48 [[Flawless Forged Metal]] e molti [[Universal Solvent]]",
+     "why": "Ogni livello aggiunge il 10% del danno base (32 punti)."
+    },
+    {
+     "item": "[[Sanguine Twin]] → [[Shadowless Edge]] (facoltativo)",
+     "to": "tempra + livelli spostati",
+     "mat": "[[Chaos Twin Daggers]] + 5.000 Dust; poi Revert di [[Baishan Stormswords]] (2 [[Weapon Reforge Talisman]]) per spostare i metalli doppi",
+     "why": "324 di danno contro 312, e la [[Shadow Form]] evoca un [[Phantom Double]] che copia i tuoi attacchi. È la doppia più forte prima di [[The Lady's Fan]], ma le guide non misurano il guadagno reale: da provare."
+    },
+    {
+     "item": "[[Fiend Saws]] / [[Wild Oriole Sword]] / [[Iron Gauntlets]]",
+     "to": "tempra solo se le usi",
+     "mat": "[[Heel Reinforcement Part]] (duello con [[Jade Dancer]] usando solo [[Fiend Saws]] e [[Iron Gauntlets]]), [[Supreme Order Token]], [[Worldbreaker Fist]]",
+     "why": "Sono tempre utili solo a chi ha tenuto alte queste armi."
+    }
+   ],
+   "howto": [
+    "Contro [[Yucong]]: [[Blazing Edge]] in mano, combo Sha-Chi (Triangolo) per accendere la lama, [[Thunder Spear]] per la paralisi. Il boss non ha lampi colorati: leggi le animazioni e punisci dopo.",
+    "Fase 3 ([[Frost Yucong]], [[Steel Yucong]], [[Chaos Yucong]]): uno alla volta; il fuoco resta la scelta migliore.",
+    "Se ti piace l'elementale, [[Freezing Chaos]] cambia forma con Triangolo+L1: Gelo per congelare, Caos per bruciare vita e Sha-Chi, Acciaio per più danni. Ha lo stesso costo e lo stesso metallo di [[Infernal Rouge]]: tienine alta una sola."
+   ],
+   "boss": "[[Yucong, No. 34 Twisted Puppet]]: debole al fuoco (+30%) e al fulmine (+16%); immune a veleno e sanguinamento; resiste a gelo e acqua. Niente [[Whiteshadow]] qui: [[Blazing Edge]] + [[Thunder Spear]] + [[Feather Fan Plume]].",
+   "skip": "Non spostare i Flawless a una mano su [[Freezing Chaos]] se hai già [[Infernal Rouge]] alta: stesso danno base (324). [[Chaos Ring]] serve solo con [[Freezing Chaos]]."
+  },
+  "c9": {
+   "dmg": {
+    "main": "[[Infernal Rouge]] a +30.",
+    "second": "[[Baishan Stormswords]] (o [[Shadowless Edge]]) a +30. Per [[The Crusher and the Saw]] e [[Meng Hua]] puoi usare [[Whiteshadow]] (gelo). [[The Lady's Fan]] (340) e [[Aureate]] (324) arrivano dopo gli ultimi boss: sono armi da NG+.",
+    "edges": [
+     "[[Thunder Spear]] a +30 — sempre.",
+     "[[Tiger Cannon]] con [[Guardian Idol]] per frantumare il gelo, oppure [[Ink Cut]]."
+    ],
+    "gear": [
+     "Offensivi: [[Feather Fan Plume]], [[Remnant Spark Cube]], [[Quick Hand Pendant]] (o [[Ultimate Talisman]]).",
+     "Supporto: [[Crude Radiant Heart]], [[Wraith Mask]], [[Reflex Device]] o [[Nameless Thumb Ring]].",
+     "Difensivo: [[Thunderward]] contro i pilastri di fulmine di [[Meng Hua]], [[Battleforged]].",
+     "Medicine: [[Lament Draught]] (+10% danni), [[Ritual Wine]] (stati più rapidi), [[Vessel Restorative]]."
+    ],
+    "skills": [
+     "Sblocca tutto ciò che puoi pagare prima di [[The Last Chance]]: dopo non si torna indietro."
+    ]
+   },
+   "upgrade": [
+    {
+     "item": "[[Infernal Rouge]], [[Baishan Stormswords]], [[Thunder Spear]]",
+     "to": "+30",
+     "mat": "Forziere della capanna oltre [[Path of Silver]]: 15 [[Flawless Forged Metal]], 4 [[Flawless Twinned Metal]], 16 [[Universal Solvent]]. Forziere del campo [[The Last Mandate Encampment]]: 11 [[Flawless Forged Metal]], 8 [[Flawless Broadplate Metal]], 16 [[Universal Solvent]], 6 [[Weapon Reforge Talisman]]. In zona anche circa 28 [[Forged Otherworldly Copper]]",
+     "why": "Sono le scorte finali. [[Infernal Rouge]] da +25 a +30 costa 54 Flawless + 36 Universal + 129.600 Dust; [[Baishan Stormswords]] 54 + 18 + circa 121.000 Dust."
+    },
+    {
+     "item": "Accessori offensivi",
+     "to": "+2",
+     "mat": "tutti i cristalli rimasti + Dust da [[Jewel]]",
+     "why": "[[Remnant Spark Cube]] a +25% e [[Feather Fan Plume]] a +30% sono gli ultimi bonus grossi."
+    },
+    {
+     "item": "[[Bonesaw]]",
+     "to": "non potenziarla",
+     "mat": "—",
+     "why": "Arriva troppo tardi (312, come [[Baishan Stormswords]]): tienila con il [[Craftsman's Tool Kit]] per l'NG+."
+    }
+   ],
+   "howto": [
+    "Rotazione finale: [[Infernal Rouge]] con lama infusa (L1+Triangolo) → combo → cambio su [[Baishan Stormswords]] per [[Baishan's Blessing]] → [[Thunder Spear]] completa (paralisi) → raffica.",
+    "Guardia rotta: [[Bloodline Awakening]] + [[Phantom Blade]]; con [[Ultimate Talisman]] il [[Power Surge]] fa +20% sui nemici rotti.",
+    "Variante gelo per [[Meng Hua]] (consigliata da più guide): congelala con [[Whiteshadow]], poi [[Power Surge]] di [[Blazing Edge]]; [[You Loong's Deluge]] la bagna e il [[Tiger Cannon]] consuma il congelamento per un grande danno.",
+    "Riempi le [[Remnant Spark]] a ogni [[Bell]]: negli scontri finali le Edge fanno la differenza."
+   ],
+   "boss": "[[Meng Hua, The Merciful Lady of the Blossom Veil]]: nessuna debolezza elementale, contano danno puro e rottura guardia; [[Thunderward]] contro i pilastri di fulmine. [[The Crusher and the Saw]]: il gelo di [[Whiteshadow]] funziona durante le sue lunghe cariche; in fase 2 è debole al veleno (+30%). [[Zuo Shang, the True Lóng]] è di tipo marionetta: niente sanguinamento.",
+   "skip": "Non iniziare [[Bonesaw]], [[The Lady's Fan]] o [[Aureate]]: in questa partita non hai più materiali per portarle in alto. In NG+ il limite sale a +35 e il negozio della prima campana vende materiali senza limiti."
+  }
+ },
+ "rules": [
+  "Livelli: armi principali e [[Phantom Edge]] salgono fino a +30 nella prima partita (in NG+ il limite sale di 5 per ogni Ciclo, fino a +60). Ogni livello aggiunge il 10% del danno base: a +10 il danno è ×1,9, a +20 ×2,9, a +30 ×3,9 (dati di gioco letti da metabot.gg). Esempio: [[Thunder Spear]] passa da 450 a 1.755.",
+  "Materiali delle armi principali: metallo della classe ([[Forged Metal]] per una mano, [[Twinned Metal]] per le doppie, [[Broadplate Metal]] per due mani) + un solvente + [[Remnant Dust]]. Tre fasce: da +1 a +10 metallo base e [[Solvent]]; da +10 a +20 [[Polished Forged Metal]] / [[Polished Twinned Metal]] / [[Polished Broadplate Metal]] e [[Concentrated Solvent]]; da +20 a +30 [[Flawless Forged Metal]] / [[Flawless Twinned Metal]] / [[Flawless Broadplate Metal]] e [[Universal Solvent]].",
+  "Materiali delle [[Phantom Edge]]: un solo materiale del loro tipo, senza solvente. Marziali: [[Exotic Copper Ingot]] → [[Otherworldly Copper]] → [[Forged Otherworldly Copper]]. Distruttive: [[Darkfire Charcoal]] → [[Blazing Darkfire Charcoal]] → [[Searing Darkfire Charcoal]]. Artificio: [[Mechanical Gear]] → [[Precision Mechanical Gear]] → [[Ying Mechanical Gear]]. A distanza: [[Ancient Timber]] → [[Camphor Timber]] → [[Forbidden Camphor Timber]].",
+  "Costi reali (dati di gioco): [[Jagged Steel]] da +1 a +10 = 52 [[Forged Metal]] + 26 [[Solvent]] + 29.160 Dust; da +10 a +20 = 54 lucidati + 27 [[Concentrated Solvent]] + 83.700 Dust; fino a +30 in tutto 286.740 Dust. Le armi più forti costano di più: [[Infernal Rouge]], [[Freezing Chaos]] e [[Whiteshadow]] 358.425 Dust con 78/81/81 metalli e 52/54/54 solventi; [[Fiend Saws]] 310.635 e [[Baishan Stormswords]] 334.530 Dust con 78/81/81 metalli doppi.",
+  "Costi delle Edge: [[Dread Axe]] e [[Hunter's Chain Sickle]] fino a +30 = 170.240 Dust con 26/27/27 materiali; [[Ink Cut]] 221.312 Dust con 26/27/27; [[Thunder Spear]] e [[Fire Meteor]] 323.456 Dust con il doppio dei materiali (52/54/54); [[Tiger Cannon]] e [[Flying Guillotine]] 272.384 Dust con 52/54/54. Il primo livello costa 640-1.350 Dust.",
+  "Traguardi: ai livelli 5, 15 e 25 l'arma impara di solito una mossa nuova; ai livelli 10, 20 e 30 si rafforza un passivo. Il +10 di un'arma sblocca l'esecuzione della sua classe ([[Phantom Execution]], [[Shadow Execution]] o [[Fatal Execution]]) per tutte le armi di quella classe. Consumano tutto lo Sha-Chi e bloccano il cambio arma per 15 secondi.",
+  "Revert: riporta l'arma a +1 e ridà il 100% di materiali e Dust. È gratis fino al +10; da +11 a +20 costa 1 [[Weapon Reforge Talisman]] (per le Edge 1 [[Phantom Reforge Talisman]]), da +21 ne costa 2. [[Quick Hand Zhang]] li vende a 2.000 Dust. Serve a spostare i metalli tra due armi della stessa classe (es. [[White Serpent & Crimson Viper]] → [[Fiend Saws]], [[Jagged Steel]] → [[Infernal Rouge]]).",
+  "[[Soul Tempering]]: si sblocca da [[Myst]] a [[Pangzhen]] (Cap. 4), poi si fa da ogni [[Bell]]. Costa 5.000 Dust + il materiale unico dell'arma. È permanente: non si annulla e il materiale non torna.",
+  "Il Dust è limitato: i nemici non ricompaiono. Pulendo tutta una regione, i nemici danno circa 59.550 Dust nella [[Weeping Creek Valley]], 42.392 al [[Village of Lu]], 329.588 a [[Pangzhen]], 340.380 al [[Mandate Encampment]], 393.760 al [[Meigu Lake]], 195.720 al [[Mountain of Imprisonment]] e 389.980 alla [[Mirage Estate]] (metabot.gg), più 696 depositi sulla mappa. Potenzia poco: 2 armi principali e 2 Edge.",
+  "Scegli due armi principali di classi diverse (una mano + doppia, o doppia + due mani): così non si rubano il metallo. Solo i solventi sono in comune.",
+  "Accessori: 2 slot all'inizio, +1 per ogni livello di [[Boundless Capacity · Lv. 1]] (10.000 Dust), [[Boundless Capacity · Lv. 2]] (40.000 + 2 [[Sha-Chi Amber]]), [[Boundless Capacity · Lv. 3]] (65.000 + 1 [[The Banyan's Heart]]) e [[Boundless Capacity · Lv. 4]] (80.000 + 6 [[Complete Memory Flower]]): massimo 6. Al massimo 3 della stessa categoria (offensivi, difensivi, supporto). [[Jewel]] al [[Village of Lu]] li lucida a +1/+2 con cristalli e Dust (da 3.168 a 122.400 Dust per passo); la lucidatura è permanente.",
+  "Ogni [[Blackstone]] completa (4 [[Blackstone Fragment]]) dà +10% di attacco e rottura guardia per sempre: raccogliere i frammenti è il potenziamento di danno più economico.",
+  "Il danno vero si fa a guardia rotta: svuota lo Sha-Chi del nemico con parate (non costano Sha-Chi e caricano la [[Sha-Chi Essence]]) e combo pesanti, poi esecuzione, [[Power Surge]] o combo lunga. Il cambio arma riempie tutto il tuo Sha-Chi: alterna le due armi appena il cambio è pronto e non finire mai uno scontro con la seconda arma «piena».",
+  "Sanguinamento e furto di vita non funzionano su Marionette, Corpi d'Oro e Corpi Fantasma; con [[Livingwood Talisman]] funzionano al 50%. Contro di loro usa danno puro, fulmine o gelo.",
+  "Non è documentato se i bonus percentuali degli accessori si sommano o si moltiplicano tra loro: da verificare. Le patch fino al 24 novembre 2026 non hanno cambiato i numeri di armi, Edge e accessori."
+ ],
+ "notes": "Fonti principali: metabot.gg (tabelle di potenziamento lette dai file di gioco: costi per livello, moltiplicatori, perk, Dust per regione, quantità di materiali), wikily.gg (costi totali e quantità di materiali per regione), phantombladezerodb.com e allthings.how (costi dei primi livelli verificati a schermo, accessori, slot, build), fextralife (fasce, Revert, perk di Shadowless Edge e Blazing Edge), maxroll.gg (Phantom Edge, accessori, build principiante, massimo 3 accessori per categoria), GameSpot, game8, IGN, Push Square, KeenGamer, TheGamer, phantom-blade-zero.games (Dust per livello), r/PhantomBladeZero. Debolezze dei boss: dati di gioco riportati in bosses.json. STIME: i costi per livello intermedi (es. +7, +12, +25) sono calcolati dai totali e dai passi confermati, seguono lo schema 2-4-4-6-6-6-8-8-8 del metallo; i costi di Blazing Edge non sono pubblicati; le quantità «circa N» per regione vengono da wikily/metabot e includono anche zone tornate accessibili più tardi. DA VERIFICARE: se il livello di Sanguine resta dopo la tempra in Infernal Rouge; durata di Baishan's Divine Favor (30 s per metabot/maxroll, 50 s per fextralife/gmtreks); se i bonus degli accessori si sommano; quale cristallo serve per il primo e il secondo lucidato di ogni accessorio; quanto rende davvero il Phantom Double di Shadowless Edge. Correzione a gear.json: i costi 320.805 Dust e 52/26/54/27/81/54 indicati per Infernal Rouge sono quelli di Sanguine; Infernal Rouge costa 358.425 Dust con 78/52/81/54/81/54."
+}

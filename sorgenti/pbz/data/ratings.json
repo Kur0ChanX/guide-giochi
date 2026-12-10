@@ -1,0 +1,2585 @@
+{
+ "items": {
+  "Wooden Sanguine": {
+   "kind": "arma",
+   "early": 2,
+   "mid": 1,
+   "late": 1,
+   "end": 1,
+   "scale": "scarso",
+   "review": "La spada di legno del tutorial: serve solo a imparare parate e combo nel ricordo del prologo. Ha il danno più basso del gioco e nessun potere speciale. Appena hai [[Sanguine]] non ha più senso usarla. Non spenderci materiali.",
+   "pro": [
+    "Combo semplici per imparare i comandi"
+   ],
+   "contro": [
+    "Danni bassissimi",
+    "Nessun effetto speciale",
+    "Superata subito"
+   ],
+   "best": "solo tutorial"
+  },
+  "Sanguine": {
+   "kind": "arma",
+   "early": 4,
+   "mid": 3,
+   "late": 2,
+   "end": 3,
+   "scale": "medio",
+   "review": "La spada iniziale di [[Soul]]: semplice, con il [[Power Surge]] [[Sweeping Blade]] che non si può parare. Da sola resta debole per tutto il gioco, perché il danno base è basso e ogni livello aggiunge solo il 10% di quel valore. Il suo vero valore è diventare [[Infernal Rouge]], la migliore arma completa, dopo le cinque prove delle [[Lóng Pillar]]. Portala a +10 se vuoi sbloccare presto [[Phantom Execution]] per tutte le armi a una mano.",
+   "pro": [
+    "Disponibile subito",
+    "Base di [[Infernal Rouge]]",
+    "Il +10 sblocca [[Phantom Execution]] per la classe"
+   ],
+   "contro": [
+    "Danno base basso",
+    "Nessun potere speciale",
+    "Non è chiaro se i livelli restano dopo la tempra"
+   ],
+   "best": "inizio gioco e tempra in [[Infernal Rouge]]"
+  },
+  "Sanguine Twin": {
+   "kind": "arma",
+   "early": 4,
+   "mid": 3,
+   "late": 2,
+   "end": 3,
+   "scale": "scarso",
+   "review": "Due lame corte velocissime, utili nel Cap. 1 per ricaricare lo Sha-Chi quando cambi arma. Senza poteri speciali e con poco danno, perde valore appena trovi [[Fiend Saws]] o [[White Serpent & Crimson Viper]]. Il motivo per tenerla è la tempra in [[Shadowless Edge]], una delle migliori armi doppie del finale. Non investire materiali finché non puoi temprarla.",
+   "pro": [
+    "Velocissima",
+    "Usa [[Twinned Metal]], non toglie metallo a [[Jagged Steel]]",
+    "Base di [[Shadowless Edge]]"
+   ],
+   "contro": [
+    "Pochi danni",
+    "Nessun potere",
+    "Costa tanto Dust per quello che rende"
+   ],
+   "best": "seconda arma nel Cap. 1, poi tempra"
+  },
+  "Jagged Steel": {
+   "kind": "arma",
+   "early": 8,
+   "mid": 7,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "La migliore arma dei primi capitoli: ogni colpo carica il sanguinamento e quasi tutti i boss umani lo subiscono in pieno. Al livello 5 sblocca [[Blood Blade]], al 15 la versione caricata e al 25 un colpo ancora più forte: per questo cresce meglio di quanto dica il danno base. Contro Marionette, Corpi d'Oro e Corpi Fantasma serve [[Livingwood Talisman]], altrimenti perde molto. A fine gioco resta valida nelle build sanguinamento con [[Open Wounds]], [[Bonesaw]] e [[Snow and Blood]].",
+   "pro": [
+    "Sanguinamento fortissimo sugli umani",
+    "Perk ottimi ai livelli 5, 15 e 25",
+    "La più economica da portare a +30"
+   ],
+   "contro": [
+    "Debole sulle Marionette senza [[Livingwood Talisman]]",
+    "Danno base basso per il finale"
+   ],
+   "best": "boss umani e build sanguinamento"
+  },
+  "Sanguine Reach": {
+   "kind": "arma",
+   "early": 4,
+   "mid": 3,
+   "late": 2,
+   "end": 3,
+   "scale": "scarso",
+   "review": "Lama lunga a due mani che colpisce più nemici, ma con poco danno e nessun potere. Nei primi capitoli è solo un'alternativa per i gruppi. Va tenuta perché diventa [[Blazing Edge]], necessaria anche per la terza fase di [[Yucong]]. Non spenderci materiali prima della tempra.",
+   "pro": [
+    "Fendenti larghi contro i gruppi",
+    "Base di [[Blazing Edge]]"
+   ],
+   "contro": [
+    "Pochi danni",
+    "Nessun potere speciale"
+   ],
+   "best": "tempra in [[Blazing Edge]]"
+  },
+  "Scarlet Wraithblade": {
+   "kind": "arma",
+   "early": 6,
+   "mid": 5,
+   "late": 4,
+   "end": 4,
+   "scale": "medio",
+   "review": "Due mani pesante con buona rottura guardia: le combo pesanti lasciano [[Red Spider Lilies]] che rallentano, tolgono Sha-Chi ed esplodono. Al livello 5 i gigli durano di più e puoi farli esplodere a comando. Ottima seconda arma accanto a [[Jagged Steel]] nei primi capitoli. Più avanti il danno base basso la fa restare indietro rispetto alle due mani da 300 e più.",
+   "pro": [
+    "Ottima rottura guardia",
+    "Controllo dell'area con i gigli",
+    "Non toglie metallo alle armi a una mano"
+   ],
+   "contro": [
+    "Lenta",
+    "Danno base basso dal Cap. 4 in poi"
+   ],
+   "best": "rottura guardia a inizio gioco"
+  },
+  "The Fanatic's Broken Blade": {
+   "kind": "arma",
+   "early": 4,
+   "mid": 4,
+   "late": 3,
+   "end": 3,
+   "scale": "scarso",
+   "review": "Spada spezzata con cui bevi per diventare 'brillo' e attaccare con spade volanti a distanza. È divertente e alcuni giocatori la usano per bloccare i boss, ma il danno base è basso e cala con la distanza. Diventa più comoda solo dopo la tempra in [[The Fanatic's Drunken Sword]]. Va bene come scelta di stile, non per i danni.",
+   "pro": [
+    "Attacchi a distanza",
+    "Recupero di Sha-Chi bevendo",
+    "Stile unico"
+   ],
+   "contro": [
+    "Danno base basso",
+    "Il danno cala con la distanza",
+    "Meccanica complicata"
+   ],
+   "best": "build a distanza per divertimento"
+  },
+  "Outlaw Warblade": {
+   "kind": "arma",
+   "early": 7,
+   "mid": 6,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Due mani che ti cura a ogni colpo: con lei sbagli molto meno contro i boss umani dei Cap. 2-3. Il [[Power Surge]] [[Bloodthirst Frenzy]] interrompe e ti ridà vita, e i perk ai livelli 15 e 25 aggiungono uno scudo d'emergenza e frecce di sangue. Il furto di vita non funziona sulle Marionette senza [[Livingwood Talisman]]. A fine gioco il danno base basso pesa, ma resta un'arma 'di sicurezza'.",
+   "pro": [
+    "Cura costante",
+    "Molto facile da usare",
+    "Buona rottura scudi"
+   ],
+   "contro": [
+    "Danno base basso",
+    "Furto di vita nullo sulle Marionette"
+   ],
+   "best": "sopravvivenza contro boss umani"
+  },
+  "White Serpent & Crimson Viper": {
+   "kind": "arma",
+   "early": 7,
+   "mid": 6,
+   "late": 5,
+   "end": 6,
+   "scale": "medio",
+   "review": "Armi doppie fluide: alternando le combo ([[Twin Serpent Dance]]) il danno sale a ogni giro, e la lama lanciata aiuta contro i gruppi. È la migliore scelta del [[Village of Lu]], dove molte Marionette non sanguinano. Consuma tanto Sha-Chi e il danno base è il più basso tra le doppie forti. Con la tempra e i livelli alti il [[Twin Serpent Frenzy]] diventa quasi continuo, ma [[Fiend Saws]] e [[Baishan Stormswords]] fanno di più.",
+   "pro": [
+    "Ottima contro i gruppi",
+    "Funziona su tutti i nemici",
+    "Il danno cresce durante la combo"
+   ],
+   "contro": [
+    "Consuma molto Sha-Chi",
+    "Danno base basso tra le doppie"
+   ],
+   "best": "gruppi e Marionette nel Cap. 3"
+  },
+  "Freezing Chaos": {
+   "kind": "arma",
+   "early": null,
+   "mid": null,
+   "late": 9,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Una spada con tre forme: Acciaio per danni e rottura guardia, Caos per bruciare vita e Sha-Chi, Gelo per congelare. Ha uno dei danni base più alti e la tempra [[Threefold Resonance]] premia ogni cambio di forma. È anche l'arma più difficile da usare bene, e si ottiene solo dopo l'ingresso nella [[Mirage Estate]]. Con [[Chaos Ring]] e [[Feather Fan Plume]] diventa una delle migliori del finale.",
+   "pro": [
+    "Danno base tra i più alti",
+    "Fuoco, gelo e fisico in un'arma",
+    "Ottima in NG+"
+   ],
+   "contro": [
+    "Difficile da padroneggiare",
+    "Arriva tardi e richiede una lunga Tale"
+   ],
+   "best": "boss di fine gioco e NG+"
+  },
+  "Tianxuan Bronze Sword": {
+   "kind": "arma",
+   "early": 5,
+   "mid": 4,
+   "late": 4,
+   "end": 4,
+   "scale": "scarso",
+   "review": "Spada semplice con forte rottura scudi e il potere [[Natural Order]]: parare costa molto meno Sha-Chi, ma niente parata perfetta. È perfetta per chi fatica con i tempi, soprattutto con [[Brass Chest Guard]] o [[Shenji's Ring]]. Il danno base è basso e chi sa parare perde i danni migliori del gioco. La tempra [[Effortless Action]] la rende ancora più difensiva.",
+   "pro": [
+    "Guardia quasi infrangibile",
+    "Ottima per principianti",
+    "Buona rottura scudi"
+   ],
+   "contro": [
+    "Niente parate perfette",
+    "Danni bassi"
+   ],
+   "best": "principianti che non riescono a parare"
+  },
+  "Fiend Saws": {
+   "kind": "arma",
+   "early": 8,
+   "mid": 8,
+   "late": 7,
+   "end": 8,
+   "scale": "buono",
+   "review": "Seghe doppie veloci: ogni colpo riempie [[Fiend-Aura Erosion]], che esplode e toglie vita, e il [[Power Surge]] [[Fiend Form]] dà 10 secondi di colpi imparabili. Funziona su tutti i tipi di nemico ed è la doppia migliore della metà gioco. I perk dei livelli 5 e 15 ([[Charged Onslaught]], [[Charged Frenzy]]) e la tempra [[Endless Fiend Form]] la tengono valida fino alla fine. Si trova solo completando la Tale [[Young Mistress]] prima del boss.",
+   "pro": [
+    "Funziona su ogni nemico",
+    "Colpi imparabili",
+    "Ottima con [[Crimson Resolve]] e [[Quick Hand Pair]]"
+   ],
+   "contro": [
+    "Mancabile",
+    "Superata dalle doppie da 312 e più nel finale"
+   ],
+   "best": "boss della metà gioco"
+  },
+  "Wild Oriole Sword": {
+   "kind": "arma",
+   "early": 7,
+   "mid": 7,
+   "late": 6,
+   "end": 7,
+   "scale": "buono",
+   "review": "Spada leggera velocissima che lascia [[Oriole Mark]] e, con [[Oriole Song]], lancia onde di lama a distanza. I perk rafforzano il marchio fino a durare 10 secondi al livello 25, e la tempra in [[Tianmiao · Wild Oriole]] aggiunge una seconda spada. Ha un buon danno base per quando arriva. È mancabile: va presa sul pontile subito dopo [[Mu Xiaokui]].",
+   "pro": [
+    "Velocissima",
+    "Attacchi a distanza",
+    "Buona crescita del marchio"
+   ],
+   "contro": [
+    "Mancabile",
+    "Serve tempismo per sfruttare il marchio"
+   ],
+   "best": "pressione continua sui boss"
+  },
+  "Armybreaker": {
+   "kind": "arma",
+   "early": null,
+   "mid": 7,
+   "late": 6,
+   "end": 7,
+   "scale": "buono",
+   "review": "Alabarda a due mani che rompe scudi e formazioni: quando la impugni o pari un 'lampo blu' scatti in avanti. Molti giocatori la trovano fortissima perché la carica interrompe spesso i boss. Il danno base è medio, ma i livelli aumentano danno e rottura scudi della carica. Ottima in coppia con un'arma doppia veloce.",
+   "pro": [
+    "Interrompe spesso i boss",
+    "Grande rottura guardia",
+    "Semplice da usare"
+   ],
+   "contro": [
+    "Danno base medio",
+    "Lenta se manchi la carica"
+   ],
+   "best": "rottura guardia e interruzioni"
+  },
+  "Parting Hooks": {
+   "kind": "arma",
+   "early": null,
+   "mid": 7,
+   "late": 6,
+   "end": 7,
+   "scale": "medio",
+   "review": "Uncini doppi con la [[Guard Stance]]: blocchi e contrattacchi da solo tutti i colpi tranne i 'lampo nero'. È la scelta più sicura contro i boss aggressivi e, temprata con [[Foretelling Strike]], contrattacca anche altri attacchi speciali. Il danno base è medio e lo stile è più difensivo che offensivo. Ottima con [[Reflex Device]] e [[Counterstrike Bracers]].",
+   "pro": [
+    "Difesa automatica",
+    "Molto sicura contro i boss aggressivi",
+    "Buona anche a fine gioco temprata"
+   ],
+   "contro": [
+    "Danno medio",
+    "Stile lento e passivo"
+   ],
+   "best": "boss aggressivi"
+  },
+  "Baishan Stormswords": {
+   "kind": "arma",
+   "early": null,
+   "mid": 9,
+   "late": 9,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Doppie del vento e del tuono: le combo riempiono due barre, poi [[Baishan's Blessing]] aumenta l'attacco e sblocca [[Lightning Storm]]. Il fulmine funziona anche sulle Marionette, che dominano la seconda metà del gioco. Il danno base è alto e al livello 25 la benedizione dura più a lungo, per questo resta tra le migliori fino all'ultimo boss. Va potenziata subito dopo [[Yubi]], con [[Feather Fan Plume]] e [[Quick Hand Pair]].",
+   "pro": [
+    "Danni alti e fulmine",
+    "Ottima contro le Marionette",
+    "Perk forti ai livelli alti"
+   ],
+   "contro": [
+    "Serve qualche secondo per caricare le barre",
+    "Consuma metallo doppio raro"
+   ],
+   "best": "tutta la seconda metà del gioco"
+  },
+  "Soft Snake Sword": {
+   "kind": "arma",
+   "early": null,
+   "mid": 6,
+   "late": 5,
+   "end": 6,
+   "scale": "medio",
+   "review": "Spada flessibile per esperti: con il tempo giusto devii il colpo nemico e rimandi il danno ([[Serpentine Reversal]]). La guardia non consuma Sha-Chi e le schivate diventano passi laterali. Se sbagli i tempi rende poco, e il danno base è solo medio. La tempra [[Final Gambit]] aggiunge una raffica che consuma tutto lo Sha-Chi.",
+   "pro": [
+    "Ricompensa molto il tempismo",
+    "Guardia senza costo di Sha-Chi"
+   ],
+   "contro": [
+    "Difficile",
+    "Danno medio",
+    "Debole se sbagli i tempi"
+   ],
+   "best": "giocatori esperti di parata"
+  },
+  "Sundering Dual Axes": {
+   "kind": "arma",
+   "early": null,
+   "mid": 7,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "Asce doppie con danno base alto: le combo riempiono [[Baleful Aura]], che per 20 secondi aumenta danni e consumo di Sha-Chi del nemico. Le combo pesanti lanciano asce che restano attaccate e continuano a tagliare. Al livello 15 puoi scaricare tutta l'aura in una raffica, e le schivate perfette la caricano in fretta. Serve qualche secondo di preparazione, quindi rende meglio negli scontri lunghi.",
+   "pro": [
+    "Danno base alto",
+    "Danno continuo",
+    "Le schivate perfette caricano l'aura"
+   ],
+   "contro": [
+    "Lenta da caricare",
+    "Arriva solo nel Cap. 7"
+   ],
+   "best": "boss lunghi"
+  },
+  "Whiteshadow": {
+   "kind": "arma",
+   "early": null,
+   "mid": 8,
+   "late": 9,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Lama lunga di ghiaccio: ogni colpo carica il gelo e il nemico congelato subisce molti più danni da tutte le tue armi. Il [[Power Surge]] [[White Shadow's Frosthowl]] congela quasi sempre, ed è semplice da usare. I perk dei livelli 5, 15 e 25 la rendono più forte, e la tempra fa salire il gelo anche quando il nemico para. Alcuni boss sono immuni al freddo: tieni un'arma di riserva.",
+   "pro": [
+    "Congelamento quasi garantito",
+    "Semplice",
+    "Ottima con [[Feather Fan Plume]] e [[Acolyte Icicle]]"
+   ],
+   "contro": [
+    "Lenta",
+    "Alcuni boss sono immuni al freddo",
+    "Si ottiene con una lunga parte opzionale"
+   ],
+   "best": "boss di fine gioco che si congelano"
+  },
+  "Juggernaut": {
+   "kind": "arma",
+   "early": null,
+   "mid": 6,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Sciabolone a due mani che premia chi para: ogni parata dà una carica di [[Red Edge]] e a carica piena un pesante scatena [[Crimson Wheel Slash]]. Il [[Power Surge]] marchia i nemici, che subiscono più danni. È lenta e il danno base è medio. Quando arriva ci sono già due mani migliori, come [[Whiteshadow]] o [[Armybreaker]].",
+   "pro": [
+    "Colpo caricato potente",
+    "Premia le parate"
+   ],
+   "contro": [
+    "Lenta",
+    "Danno medio",
+    "Superata da altre due mani"
+   ],
+   "best": "giocatori che parano molto"
+  },
+  "Seamless Death": {
+   "kind": "arma",
+   "early": null,
+   "mid": 6,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Anelli-lama doppi che si possono lanciare: combo fluide e un po' di attacco a distanza. Non ha una meccanica speciale e il danno base è medio. La tempra [[Ringstorm]] aggiunge più anelli. Va bene come arma di riserva, ma [[Baishan Stormswords]] e [[Fiend Saws]] fanno di più.",
+   "pro": [
+    "Combo fluide",
+    "Un po' di portata"
+   ],
+   "contro": [
+    "Nessun potere speciale",
+    "Danno medio"
+   ],
+   "best": "arma di riserva"
+  },
+  "Crescent Blade": {
+   "kind": "arma",
+   "early": null,
+   "mid": null,
+   "late": 6,
+   "end": 7,
+   "scale": "buono",
+   "review": "Guandao a mezzaluna: facendo girare la lama entri in [[Qinglong Form]], dove [[Qinglong Cleave]] uccide subito i nemici deboli. Ha un danno base alto ed è fortissima contro i gruppi; la tempra [[Sundering Stroke]] dà la forma subito. Arriva nella [[Mirage Estate]], quando i materiali sono già impegnati. Rende al meglio in NG+.",
+   "pro": [
+    "Danno base alto",
+    "Ottima contro i gruppi",
+    "Tempra molto comoda"
+   ],
+   "contro": [
+    "Arriva tardi",
+    "Lenta da caricare"
+   ],
+   "best": "gruppi e NG+"
+  },
+  "Bonesaw": {
+   "kind": "arma",
+   "early": null,
+   "mid": null,
+   "late": 6,
+   "end": 7,
+   "scale": "buono",
+   "review": "Sega a due mani con sanguinamento: dopo una parata perfetta il colpo successivo toglie molto Sha-Chi, e la barra [[Bloodsaw]] fa sanguinare. Con [[Snow and Blood]] e [[Jagged Steel]] scioglie i boss umani. Non funziona bene su Marionette, Corpi d'Oro e Corpi Fantasma. Arriva nell'ultimo capitolo, quindi brilla soprattutto in NG+.",
+   "pro": [
+    "Danno base alto",
+    "Sanguinamento fortissimo sui boss umani",
+    "Premia le parate perfette"
+   ],
+   "contro": [
+    "Lenta",
+    "Debole sulle Marionette",
+    "Arriva all'ultimo capitolo"
+   ],
+   "best": "boss umani in NG+"
+  },
+  "The Lady's Fan": {
+   "kind": "arma",
+   "early": null,
+   "mid": null,
+   "late": 7,
+   "end": 10,
+   "scale": "ottimo",
+   "review": "I ventagli d'osso hanno il danno base più alto del gioco. Conservano due sigilli (fuoco, ghiaccio, fulmine, caos) e li consumano con effetti diversi in base alla coppia. Sono complessi da usare e arrivano dopo [[Meng Hua]], quasi alla fine: nella prima partita servono solo per l'ultimo tratto. In NG+ e ai livelli più alti sono la migliore arma doppia.",
+   "pro": [
+    "Danno base più alto",
+    "Quattro elementi",
+    "Massima crescita in NG+"
+   ],
+   "contro": [
+    "Complessa",
+    "Arriva alla fine del gioco"
+   ],
+   "best": "NG+ e boss"
+  },
+  "Aureate": {
+   "kind": "arma",
+   "early": null,
+   "mid": null,
+   "late": null,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "La spada d'oro di [[Zuo Shang]]: evoca spade che attaccano da sole e, con cinque spade conficcate, scatena [[Sword Energy Burst]]. Molte guide la mettono tra le migliori armi del gioco. Si ottiene solo dopo il finale migliore, quindi è un'arma da NG+. Con i livelli oltre il 30 nei Cicli diventa ancora più forte.",
+   "pro": [
+    "Danno base alto",
+    "Spade evocate che colpiscono da sole",
+    "Ottima in NG+"
+   ],
+   "contro": [
+    "Solo dopo il finale",
+    "Richiede i requisiti del finale migliore"
+   ],
+   "best": "NG+"
+  },
+  "Infernal Rouge": {
+   "kind": "arma",
+   "early": null,
+   "mid": null,
+   "late": 9,
+   "end": 10,
+   "scale": "ottimo",
+   "review": "L'arma 'per tutti': danno base alto, combo semplici e [[Bloodline Rebirth]], una seconda vita gratis che si ricarica alla campana. Il [[Power Surge]] [[Bloodline Awakening]] ti trasforma per 10 secondi in [[Phantom Soul]], con attacco e difesa molto più alti. Ai livelli 10, 20 e 30 [[Phantom Execution]] si attiva con meno Sha-Chi. Arriva tardi (cinque prove delle [[Lóng Pillar]]), ma vale lo sforzo e resta la migliore anche in NG+.",
+   "pro": [
+    "Seconda vita gratis",
+    "Danno base alto e semplice",
+    "Ottima crescita ai livelli alti"
+   ],
+   "contro": [
+    "Arriva tardi",
+    "Richiede tutte e cinque le [[Lóng Pillar]]"
+   ],
+   "best": "uso generale e boss"
+  },
+  "Blazing Edge": {
+   "kind": "arma",
+   "early": null,
+   "mid": 7,
+   "late": 8,
+   "end": 8,
+   "scale": "buono",
+   "review": "La forma temprata di [[Sanguine Reach]]: lama lunga di fuoco che rompe gli scudi e brucia i nemici, fortissima contro quelli congelati. È semplice e potente, e serve in mano per la terza fase di [[Yucong]]. Arriva verso la fine della metà gioco, quindi ha poco tempo per salire di livello. In coppia con [[Whiteshadow]] e [[Feather Fan Plume]] è una delle combinazioni più forti del finale.",
+   "pro": [
+    "Semplice e potente",
+    "Fuoco e rottura scudi",
+    "Necessaria per [[Yucong]]"
+   ],
+   "contro": [
+    "Arriva tardi",
+    "Lenta"
+   ],
+   "best": "nemici congelati e boss deboli al fuoco"
+  },
+  "Shadowless Edge": {
+   "kind": "arma",
+   "early": null,
+   "mid": null,
+   "late": 8,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "La forma temprata di [[Sanguine Twin]]: lame rapidissime e la [[Shadow Form]] che evoca un [[Phantom Double]], un secondo Soul che copia i tuoi attacchi. Il clone raddoppia la pressione su boss e gruppi. Il danno base è tra i più alti delle doppie. Arriva molto tardi ed è mancabile, perché serve il frammento della terza fase di [[Yucong]].",
+   "pro": [
+    "Clone che raddoppia i danni",
+    "Velocissima",
+    "Danno base alto"
+   ],
+   "contro": [
+    "Mancabile",
+    "Arriva molto tardi",
+    "Combo un po' complesse"
+   ],
+   "best": "boss e gruppi nel finale e in NG+"
+  },
+  "The Fanatic's Drunken Sword": {
+   "kind": "arma",
+   "early": null,
+   "mid": 5,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "La forma temprata di [[The Fanatic's Broken Blade]]: le spade volanti non perdono più danno con la distanza. Resta un'arma particolare, con stati brillo e ubriaco che ti impediscono di parare. Alcuni giocatori la usano per tenere i boss sotto pressione senza aspettare le aperture. Il danno resta inferiore alle armi a una mano migliori.",
+   "pro": [
+    "Danni a distanza costanti",
+    "Pressione continua"
+   ],
+   "contro": [
+    "Niente parata da ubriaco",
+    "Danno inferiore alle migliori"
+   ],
+   "best": "build a distanza"
+  },
+  "Tianmiao · Wild Oriole": {
+   "kind": "arma",
+   "early": null,
+   "mid": null,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "La forma temprata di [[Wild Oriole Sword]]: nelle combo pesanti combatti con due spade e le onde di [[Oriole Song]] diventano più forti. Più pressione in mischia, ma alcuni giocatori trovano che perda lo scatto verso il nemico. Una fonte segnala un danno mostrato più basso dopo la tempra (da verificare). Vale la pena solo se usi già la [[Wild Oriole Sword]].",
+   "pro": [
+    "Più pressione in mischia",
+    "Onde più forti"
+   ],
+   "contro": [
+    "Stile meno agile",
+    "Danno mostrato forse più basso"
+   ],
+   "best": "chi usa già la [[Wild Oriole Sword]]"
+  },
+  "Dread Axe": {
+   "kind": "eterea",
+   "early": 9,
+   "mid": 8,
+   "late": 7,
+   "end": 8,
+   "scale": "buono",
+   "review": "La prima Phantom Edge e una delle migliori per tutto il gioco: la carica piena fa barcollare, rompe l'armatura e spesso atterra il nemico. Usa [[Darkfire Charcoal]], quindi non ruba materiali alle Edge Marziali, ed è tra le più economiche da portare a +30. Con [[Guardian Idol]] lucidato diventa il colpo singolo più forte che puoi avere a metà gioco. Il limite è la lentezza della carica contro i boss molto veloci.",
+   "pro": [
+    "Rompe scudi e guardie",
+    "Economica da potenziare",
+    "Fortissima con [[Guardian Idol]]"
+   ],
+   "contro": [
+    "Carica lenta",
+    "Un solo colpo per Spark"
+   ],
+   "best": "rottura guardia e scudi"
+  },
+  "Feather Bow": {
+   "kind": "eterea",
+   "early": 4,
+   "mid": 3,
+   "late": 2,
+   "end": 2,
+   "scale": "scarso",
+   "review": "Arco semplice che tira una freccia caricata, con più danni sui nemici a vita piena. In battaglia fa pochissimo danno, ma fuori dal combattimento abbatte i sacchi appesi con i materiali anche se non è equipaggiato. Va preso prima di battere [[Bai Chilian]], altrimenti è perso. Non spenderci materiali.",
+   "pro": [
+    "Utile per esplorare",
+    "Attacco a distanza sicuro"
+   ],
+   "contro": [
+    "Danno minimo",
+    "Mancabile"
+   ],
+   "best": "esplorazione"
+  },
+  "Hunter's Chain Sickle": {
+   "kind": "eterea",
+   "early": 8,
+   "mid": 6,
+   "late": 5,
+   "end": 6,
+   "scale": "medio",
+   "review": "Falce a catena con tre colpi da media distanza per una sola Spark: ottima contro i gruppi e per avvicinarti al boss o tirarlo verso di te. Fuori dal combattimento è il rampino. Il danno base è basso, quindi a metà gioco [[Fire Meteor]] e [[Thunder Spear]] fanno molto di più. La tempra [[Gleaming Hook]] la rende utile nelle build sanguinamento e con [[Remnant Spark Cube]] resta piacevole fino alla fine.",
+   "pro": [
+    "Tre colpi per una Spark",
+    "Avvicina e tira i nemici",
+    "Ottima contro i gruppi"
+   ],
+   "contro": [
+    "Danno base basso",
+    "La catena da sola fa poco danno"
+   ],
+   "best": "gruppi e inizio gioco"
+  },
+  "Iron Gauntlets": {
+   "kind": "eterea",
+   "early": 7,
+   "mid": 6,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Tre pugni veloci per una Spark con buona rottura scudi. Ogni colpo carica [[Fist Focus]], che aumenta i danni dell'arma principale per qualche secondo: per questo piace molto nelle build aggressive. Al livello 25, con [[Fist Focus]] pieno, la combo successiva non costa Spark. Il danno diretto è medio e usa lo stesso rame di [[Thunder Spear]].",
+   "pro": [
+    "Potenzia l'arma principale",
+    "Veloci",
+    "Buona rottura guardia"
+   ],
+   "contro": [
+    "Danno diretto medio",
+    "Rubano rame alle Edge più forti"
+   ],
+   "best": "supporto ai danni dell'arma"
+  },
+  "Flying Dagger": {
+   "kind": "eterea",
+   "early": 5,
+   "mid": 5,
+   "late": 5,
+   "end": 6,
+   "scale": "medio",
+   "review": "Tre raffiche di pugnali avvelenati da lontano. Il danno diretto è basso e non atterra i nemici, ma il veleno funziona su quasi tutti i boss e la tempra [[Quickhand Mastery]] lo rende forte. Alcuni giocatori amano il perk del livello 25 e la schivata di [[Quickhand Step]]. È mancabile: se non liberi [[Quick Hand Zhang]] perdi tutta la catena.",
+   "pro": [
+    "Veleno costante",
+    "Attacco da lontano",
+    "Buona con [[Venom Pouch]] e [[Acolyte Whisk]]"
+   ],
+   "contro": [
+    "Poco danno diretto",
+    "Mancabile"
+   ],
+   "best": "build veleno"
+  },
+  "Bastion": {
+   "kind": "eterea",
+   "early": 5,
+   "mid": 4,
+   "late": 3,
+   "end": 3,
+   "scale": "scarso",
+   "review": "Uno scudo che blocca tutto mentre lo tieni alzato, con un'onda d'urto quando lo sbatti a terra. È molto sicuro per chi fatica a parare, ma fa pochi danni. Serve anche per fermare le frecce delle balestre e aprire passaggi. In battaglia è più un attrezzo che un'arma.",
+   "pro": [
+    "Blocca tutti gli attacchi",
+    "Utile per esplorare"
+   ],
+   "contro": [
+    "Pochi danni",
+    "Consuma Sha-Chi mentre lo tieni"
+   ],
+   "best": "principianti e balestre"
+  },
+  "Kuye Temple Prayer Beads": {
+   "kind": "eterea",
+   "early": 4,
+   "mid": 3,
+   "late": 3,
+   "end": 4,
+   "scale": "scarso",
+   "review": "Evoca tre [[Fist Bronze Men]] che combattono per qualche secondo e distraggono il boss. Sono le evocazioni più fragili e costano due Spark. Con la tempra [[Golden Formation]], [[Nuo Mask]] e [[Fine Thread]] diventano utili in una build evocazione. Fuori da quella build rendono poco.",
+   "pro": [
+    "Distraggono il boss",
+    "Tre evocazioni insieme"
+   ],
+   "contro": [
+    "Fragili",
+    "Costano due Spark",
+    "Pochi danni"
+   ],
+   "best": "build evocazione"
+  },
+  "Heartrend Pipa": {
+   "kind": "eterea",
+   "early": 7,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "medio",
+   "review": "Pipa con tre lame soniche imparabili: le blu tolgono Sha-Chi, la rossa ignora ogni riduzione del danno. Ottimo contro i nemici corazzati e le guardie di bronzo. Nel Cap. 7 si trasforma in [[Illusory Pipa]] con la missione di riparazione. È caro da potenziare, quindi non portarlo troppo in alto.",
+   "pro": [
+    "Colpi imparabili",
+    "Ignora le difese",
+    "Diventa [[Illusory Pipa]]"
+   ],
+   "contro": [
+    "Caro da potenziare",
+    "Danno medio"
+   ],
+   "best": "nemici corazzati"
+  },
+  "Puppeteer's Bell": {
+   "kind": "eterea",
+   "early": 6,
+   "mid": 5,
+   "late": 4,
+   "end": 5,
+   "scale": "medio",
+   "review": "Evoca due Marionette con scudo, le più robuste tra le evocazioni. Servono soprattutto a distrarre i boss e a darti tempo per curarti o caricare. Fanno pochi danni e costano due Spark. Si tempra in [[Abyssal Bell]] solo alla fine, quindi rende di più in NG+.",
+   "pro": [
+    "Evocazioni robuste",
+    "Distraggono a lungo"
+   ],
+   "contro": [
+    "Pochi danni",
+    "Costa due Spark"
+   ],
+   "best": "distrarre i boss"
+  },
+  "Wolfjaw": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 6,
+   "late": 5,
+   "end": 6,
+   "scale": "medio",
+   "review": "Mazza chiodata con colpi a spazzata e un colpo finale che ti ridà vita. Ha la rottura guardia più alta tra le Distruttive. Il furto di vita non funziona su Marionette, Corpi d'Oro e Corpi Fantasma. La tempra [[Ghostfire Wreath]] aggiunge la fiamma del caos e la rende più interessante a fine gioco.",
+   "pro": [
+    "Cura",
+    "Grande rottura guardia",
+    "Colpisce in area"
+   ],
+   "contro": [
+    "Danno medio",
+    "Cura nulla sulle Marionette"
+   ],
+   "best": "build sopravvivenza"
+  },
+  "Fire Meteor": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 8,
+   "late": 7,
+   "end": 8,
+   "scale": "ottimo",
+   "review": "Martelli a meteora con tre colpi rotanti a lunga portata e molto danno base. La [[Phosphor Flame]] incendia e abbassa l'attacco del nemico, e molti giocatori notano che fa scattare spesso i colpi extra delle Edge. La tempra [[Bone-Eating Ghostfire]] fa molti più danni ai nemici in fiamme. Usa lo stesso rame di [[Thunder Spear]], quindi spesso si sceglie una delle due.",
+   "pro": [
+    "Danno base alto",
+    "Lunga portata",
+    "Indebolisce il nemico"
+   ],
+   "contro": [
+    "Usa lo stesso rame di [[Thunder Spear]]",
+    "Caro da potenziare"
+   ],
+   "best": "boss a metà gioco"
+  },
+  "You Loong's Deluge": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 4,
+   "late": 4,
+   "end": 4,
+   "scale": "scarso",
+   "review": "Getto d'acqua che rende i nemici bagnati ([[Wet]]): poi subiscono più danni da fulmine e ghiaccio. Fa pochissimi danni diretti e consuma Spark di continuo. È utile contro i boss di fuoco e in coppia con [[Thunder Spear]], [[Baishan Stormswords]] o [[Whiteshadow]]. Fuori dal combattimento spegne i fuochi che bloccano i passaggi.",
+   "pro": [
+    "Prepara fulmine e ghiaccio",
+    "Utile contro il fuoco",
+    "Serve per esplorare"
+   ],
+   "contro": [
+    "Pochi danni",
+    "Consuma Spark di continuo"
+   ],
+   "best": "combo con fulmine e gelo"
+  },
+  "Thunder Spear": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 9,
+   "late": 9,
+   "end": 10,
+   "scale": "ottimo",
+   "review": "La Phantom Edge con più danni del gioco: tre colpi che paralizzano e scatenano fulmini, con il miglior accumulo di stato. Una combo completa spesso blocca il boss, quindi rompigli prima la guardia per non farti interrompere. Ai livelli 10 e 25 guadagna più fulmine e [[Thunder Descends]], e la tempra [[Cascading Thunder]] colpisce anche i nemici vicini. Da quando la prendi a [[Pangzhen]] resta equipaggiata fino alla fine.",
+   "pro": [
+    "Danno più alto tra le Edge",
+    "Paralisi",
+    "Ottima con [[Remnant Spark Cube]] e [[Feather Fan Plume]]"
+   ],
+   "contro": [
+    "Costa molto rame",
+    "Il boss può interrompere la combo"
+   ],
+   "best": "boss"
+  },
+  "Goldblaze": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "medio",
+   "review": "Archibugio d'oro: la Phantom Edge a distanza con più danni, più forte sui nemici a vita piena. È comodo per aprire gli scontri da lontano. La tempra [[Dodge Counter]] aggiunge una schivata con contrattacco potente. I materiali per le armi a distanza sono pochi, quindi spesso resta di livello basso.",
+   "pro": [
+    "Miglior danno a distanza",
+    "Apre bene gli scontri"
+   ],
+   "contro": [
+    "Materiali scarsi",
+    "Meno utile in mischia"
+   ],
+   "best": "apertura da lontano"
+  },
+  "Flaming Mane": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 5,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Testa di leone che spruzza fiamme e incendia i nemici. Serve soprattutto per bruciare i rovi che bloccano i passaggi. Il danno è medio e consuma Spark di continuo. In una build elementale con [[Auspicious Lion Fireball]], [[Acolyte Whisk]] e la tempra [[Chaotic Flame]] diventa più utile.",
+   "pro": [
+    "Incendia i nemici",
+    "Indispensabile per esplorare"
+   ],
+   "contro": [
+    "Danno medio",
+    "Consuma Spark di continuo"
+   ],
+   "best": "build fuoco ed esplorazione"
+  },
+  "Illusory Pipa": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 7,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "Il pipa restaurato: stesse lame soniche imparabili di [[Heartrend Pipa]] più [[Sonic Mindseal]], che fa combattere per te un nemico con la guardia rotta. Fortissimo contro i gruppi di nemici normali, meno contro i boss. Serve anche per dissolvere le barriere di illusione e per molte Tale. Usa [[Mechanical Gear]].",
+   "pro": [
+    "Controllo dei nemici",
+    "Colpi imparabili",
+    "Indispensabile per esplorare"
+   ],
+   "contro": [
+    "Il controllo non funziona sui nemici forti",
+    "Caro da potenziare"
+   ],
+   "best": "gruppi"
+  },
+  "Bashpole": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 5,
+   "late": 4,
+   "end": 4,
+   "scale": "scarso",
+   "review": "Martello che ruota in ampi colpi a spazzata e finisce con uno schianto. Colpisce in area e rompe bene la guardia, per questo alcune liste lo amano. Il danno base però è basso e usa gli stessi materiali di [[Dread Axe]], che fa di più. Serve anche per sfondare le assi del pavimento.",
+   "pro": [
+    "Area ampia",
+    "Buona rottura guardia",
+    "Facile"
+   ],
+   "contro": [
+    "Danno basso",
+    "[[Dread Axe]] usa lo stesso carbone e rende di più"
+   ],
+   "best": "gruppi"
+  },
+  "Swordsman's Summon": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 5,
+   "late": 4,
+   "end": 5,
+   "scale": "medio",
+   "review": "Evoca un capitano e due discepoli spadaccini che combattono per qualche secondo. Sono evocazioni di livello medio, più aggressive di quelle della campana ma più fragili. Costa due Spark. La tempra [[Master Swordsmen]] le rende più forti, ma solo in una build evocazione.",
+   "pro": [
+    "Tre evocazioni",
+    "Più aggressive"
+   ],
+   "contro": [
+    "Costa due Spark",
+    "Danno basso"
+   ],
+   "best": "build evocazione"
+  },
+  "Loong Trident": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 3,
+   "late": 3,
+   "end": 3,
+   "scale": "scarso",
+   "review": "Tridente da lanciare molto lontano, più forte sui nemici a vita piena. Colpisce i nemici nascosti nell'acqua o nella neve e li bagna. Fuori da quei casi fa pochi danni. Non spenderci materiali.",
+   "pro": [
+    "Trova i nemici nascosti",
+    "Bagna i nemici"
+   ],
+   "contro": [
+    "Pochi danni",
+    "Molto situazionale"
+   ],
+   "best": "nemici nascosti"
+  },
+  "War Wagon": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 7,
+   "late": 6,
+   "end": 7,
+   "scale": "buono",
+   "review": "Evochi un carro da guerra e lo lanci travolgendo i nemici, sterzando. Ha un buon danno base e quasi ogni cinque livelli guadagna qualcosa (scatto, minor consumo, carica, schianto). La tempra [[Free Rein]] premia le corse lunghe. È ottimo contro i gruppi ma consuma Spark di continuo, e si perde se fallisci [[The Journey Home]].",
+   "pro": [
+    "Ottimo contro i gruppi",
+    "Perk a ogni fascia",
+    "Divertente"
+   ],
+   "contro": [
+    "Consuma Spark di continuo",
+    "Mancabile",
+    "Caro da portare a +30"
+   ],
+   "best": "gruppi"
+  },
+  "One-Eyed Bow": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 5,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Arco posseduto che si carica anche camminando e lancia un [[Death Ray]] se resti fermo a canalizzare. Il raggio fa molto male, ma è difficile da usare contro boss aggressivi. Il danno base è basso. La tempra [[Rapid Shot]] aggiunge frecce a ogni livello di carica.",
+   "pro": [
+    "Raggio molto forte",
+    "Lunga portata"
+   ],
+   "contro": [
+    "Devi stare fermo",
+    "Danno base basso"
+   ],
+   "best": "boss lenti"
+  },
+  "Inanis' Radiant Fan": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 7,
+   "late": 8,
+   "end": 8,
+   "scale": "ottimo",
+   "review": "Crea un campo dove recuperi vita e Sha-Chi: è l'unica Phantom Edge che cura. Non fa danni, ma con i livelli dura di più, si allarga e aggiunge bonus. La tempra [[Nirvana]] ti fa rinascere una volta se muori dentro il campo. È la base di ogni build difensiva, ma se il boss ti spinge fuori dal campo perdi il beneficio.",
+   "pro": [
+    "Cura vita e Sha-Chi",
+    "Seconda vita con la tempra",
+    "Ottima per principianti"
+   ],
+   "contro": [
+    "Nessun danno",
+    "Costa due Spark",
+    "Devi restare nel campo"
+   ],
+   "best": "sopravvivenza"
+  },
+  "Ink Cut": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 8,
+   "late": 8,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Spada di Moji con tre fendenti e il secondo danno base più alto tra le Edge, oltre alla rottura guardia più alta. Fermando la combo al 2° colpo lasci una [[Radiant Wheel]] che taglia ed esplode. I perk ai livelli 5, 15 e 25 rendono l'esplosione più forte, e la tempra aggiunge una seconda ruota. Costa metà del rame di [[Thunder Spear]], ma la ruota non segue bene i boss molto mobili.",
+   "pro": [
+    "Danno altissimo",
+    "Rottura guardia più alta",
+    "Costa meno rame di [[Thunder Spear]]"
+   ],
+   "contro": [
+    "La ruota non segue i boss veloci"
+   ],
+   "best": "boss lenti e grandi"
+  },
+  "Flying Guillotine": {
+   "kind": "eterea",
+   "early": null,
+   "mid": 8,
+   "late": 8,
+   "end": 8,
+   "scale": "ottimo",
+   "review": "Ghigliottina volante con tre esecuzioni a media distanza, alto danno e alta rottura guardia. Può giustiziare da lontano i nemici pronti all'esecuzione e dal livello 5 fa sanguinare. Al livello 25 esegue i nemici deboli sotto metà vita. Usa [[Mechanical Gear]], quindi non ruba rame a [[Thunder Spear]].",
+   "pro": [
+    "Danno e rottura guardia alti",
+    "Esecuzioni a distanza",
+    "Non ruba rame"
+   ],
+   "contro": [
+    "Sanguinamento inutile sulle Marionette",
+    "Caro da potenziare"
+   ],
+   "best": "nemici umani e gruppi"
+  },
+  "Tiger Cannon": {
+   "kind": "eterea",
+   "early": null,
+   "mid": null,
+   "late": 8,
+   "end": 8,
+   "scale": "buono",
+   "review": "Cannone con colpo rapido o carica a tre livelli che distrugge l'armatura. Frantuma i nemici congelati (non gli élite) e il suo contrattacco può interrompere i 'lampo rosso' e 'lampo blu'. Con [[Guardian Idol]] e [[Whiteshadow]] è una combinazione fortissima. Arriva solo nel Cap. 8, quindi rende di più in NG+.",
+   "pro": [
+    "Distrugge l'armatura",
+    "Interrompe gli attacchi speciali",
+    "Ottimo con [[Guardian Idol]]"
+   ],
+   "contro": [
+    "Arriva tardi",
+    "La carica piena è lenta"
+   ],
+   "best": "armature e nemici congelati"
+  },
+  "Abyssal Bell": {
+   "kind": "eterea",
+   "early": null,
+   "mid": null,
+   "late": 5,
+   "end": 6,
+   "scale": "buono",
+   "review": "La forma temprata di [[Puppeteer's Bell]]: evoca anche una terza Marionetta potente. Le evocazioni sono forti e robuste. Il materiale arriva solo battendo [[Meng Hua]] alla fine, quindi nella prima partita la usi solo per l'ultimo tratto. Con [[Nuo Mask]], [[Fine Thread]] e [[A Puppet's Wooden Heart]] è la migliore evocazione per l'NG+.",
+   "pro": [
+    "Tre Marionette",
+    "Evocazioni robuste"
+   ],
+   "contro": [
+    "Arriva alla fine",
+    "Utile solo in build evocazione"
+   ],
+   "best": "build evocazione in NG+"
+  },
+  "Hunter's Insight": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 6,
+   "late": 5,
+   "end": 5,
+   "scale": "buono",
+   "review": "Aumenta danni e Sha-Chi tolto ai nemici mentre stanno attaccando: rende molto se colpisci subito dopo una parata. Nei primi capitoli è uno dei tre offensivi migliori; la lucidatura raddoppia il bonus. Più avanti [[Crimson Resolve]] e [[Quick Hand Pair]] danno di più.",
+   "pro": [
+    "Si attiva spesso contro i boss",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Condizionale",
+    "Superato a metà gioco"
+   ],
+   "best": "contrattacchi dopo la parata"
+  },
+  "Battle Wraps": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 6,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Un piccolo bonus fisso ai danni, sempre attivo e senza condizioni. È perfetto nei primi capitoli, quando hai solo due slot. Il bonus resta piccolo anche lucidato, quindi più avanti lascia il posto ad accessori più forti.",
+   "pro": [
+    "Sempre attivo",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Bonus piccolo"
+   ],
+   "best": "inizio gioco"
+  },
+  "Medicine Case": {
+   "kind": "accessorio",
+   "early": 6,
+   "mid": 5,
+   "late": 4,
+   "end": 4,
+   "scale": "buono",
+   "review": "Le medicine curano di più, e lucidato ti dà Super Armatura mentre bevi: non vieni interrotto. Ottimo per principianti nei primi capitoli insieme a [[Reflex Device]]. È mancabile: completa [[Apprentice Healer]] prima di battere [[Jing Ye, the Outlaw]].",
+   "pro": [
+    "Cure più forti",
+    "Super Armatura mentre bevi (lucidato)"
+   ],
+   "contro": [
+    "Mancabile",
+    "Occupa uno slot difensivo"
+   ],
+   "best": "principianti e sopravvivenza"
+  },
+  "Token of Pursuit": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 7,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Più danni ai nemici con la guardia rotta, cioè proprio quando fai i colpi più grossi. Ha la lucidatura più economica del gioco e il bonus quasi raddoppia. Resta utile a lungo con [[Blood Blade]] ed esecuzioni.",
+   "pro": [
+    "Bonus nel momento giusto",
+    "Lucidatura economicissima"
+   ],
+   "contro": [
+    "Serve rompere la guardia"
+   ],
+   "best": "danni a guardia rotta"
+  },
+  "Reflex Device": {
+   "kind": "accessorio",
+   "early": 9,
+   "mid": 9,
+   "late": 9,
+   "end": 9,
+   "scale": "buono",
+   "review": "Allarga la finestra di parata e schivata perfetta: più parate riuscite vogliono dire più danni e meno colpi presi. Molte guide lo considerano il miglior accessorio del gioco. Prendilo nella [[Weeping Creek Valley]] e non toglierlo mai.",
+   "pro": [
+    "Utile in ogni scontro",
+    "Lucidatura economica",
+    "Rende più facile tutto il gioco"
+   ],
+   "contro": [
+    "Nessuno importante"
+   ],
+   "best": "parate e schivate"
+  },
+  "Ancient Armor Fragment": {
+   "kind": "accessorio",
+   "early": 8,
+   "mid": 8,
+   "late": 8,
+   "end": 8,
+   "scale": "ottimo",
+   "review": "Più vita hai, meno danni subisci: a vita piena la riduzione è grande e lucidato raddoppia. Si trova presto, davanti alla [[Crimson Manor]]. Funziona meglio con cure costanti come [[Outlaw Warblade]] o [[Mother's Talisman]].",
+   "pro": [
+    "Grande riduzione dei danni",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Perde effetto quando sei ferito"
+   ],
+   "best": "sopravvivenza"
+  },
+  "Counterstrike Bracers": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 8,
+   "late": 8,
+   "end": 8,
+   "scale": "buono",
+   "review": "Dopo ogni parata fai molti più danni per un paio di secondi: è il miglior offensivo per chi para bene. Arriva dalla prima prova delle [[Lóng Pillar]], difficile a inizio gioco. Usalo con [[Reflex Device]] e [[Wraith Mask]].",
+   "pro": [
+    "Bonus alto",
+    "Perfetto per chi para"
+   ],
+   "contro": [
+    "Dura pochissimo",
+    "Prova difficile da vincere presto"
+   ],
+   "best": "build parata"
+  },
+  "Lingran's Pendant": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Le combo Sha-Chi pesanti consumano meno Sha-Chi: puoi farne di più senza farti rompere la guardia. È più utile a inizio gioco, quando lo Sha-Chi massimo è basso. La lucidatura raddoppia il bonus e costa pochissimo.",
+   "pro": [
+    "Più combo pesanti",
+    "Lucidatura economicissima"
+   ],
+   "contro": [
+    "Meno utile quando hai tanto Sha-Chi"
+   ],
+   "best": "build combo pesanti"
+  },
+  "Shenji's Ring": {
+   "kind": "accessorio",
+   "early": 5,
+   "mid": 4,
+   "late": 4,
+   "end": 4,
+   "scale": "scarso",
+   "review": "Tenendo premuta la guardia consumi meno Sha-Chi. Serve a chi para poco e blocca molto, per esempio con [[Tianxuan Bronze Sword]]. La lucidatura migliora poco e chi para bene non ne ha bisogno.",
+   "pro": [
+    "Guardia più resistente"
+   ],
+   "contro": [
+    "Inutile se pari bene",
+    "Lucidatura debole"
+   ],
+   "best": "chi blocca invece di parare"
+  },
+  "Boulderguard": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "scarso",
+   "review": "Riduce i danni subiti finché la tua guardia non è rotta: un bonus difensivo quasi sempre attivo. Lo perdi proprio quando sei più vulnerabile, cioè a guardia rotta. La lucidatura aggiunge poco; è mancabile con [[Festering Secret]].",
+   "pro": [
+    "Quasi sempre attivo",
+    "Disponibile presto"
+   ],
+   "contro": [
+    "Si spegne a guardia rotta",
+    "Mancabile"
+   ],
+   "best": "sopravvivenza a inizio gioco"
+  },
+  "Shieldbreaker Talisman": {
+   "kind": "accessorio",
+   "early": 5,
+   "mid": 5,
+   "late": 4,
+   "end": 4,
+   "scale": "buono",
+   "review": "Molti più danni agli scudi e meno danni dagli scudi chiodati. È da mettere prima dei nemici e dei boss con scudo o armatura, come la seconda fase di [[Jing Ye, the Outlaw]]. Fuori da quei casi non serve.",
+   "pro": [
+    "Fortissimo contro gli scudi",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Molto situazionale"
+   ],
+   "best": "nemici con scudo"
+  },
+  "Cavalrybane": {
+   "kind": "accessorio",
+   "early": 4,
+   "mid": 3,
+   "late": 2,
+   "end": 2,
+   "scale": "medio",
+   "review": "Più danni ai nemici a cavallo. Serve solo per pochi scontri, come la prima fase di [[Jing Ye, the Outlaw]] o i cavalieri di [[Pangzhen]]. Mettilo alla campana prima di quegli scontri e poi toglilo.",
+   "pro": [
+    "Bonus alto contro i cavalieri"
+   ],
+   "contro": [
+    "Utile in pochissimi scontri"
+   ],
+   "best": "nemici a cavallo"
+  },
+  "Preservation Jar": {
+   "kind": "accessorio",
+   "early": 4,
+   "mid": 4,
+   "late": 4,
+   "end": 4,
+   "scale": "buono",
+   "review": "Riduce molto i danni da veleno. Serve contro i boss e le zone velenose e per purificare la statua che dà [[Deathlock]]. Lucidato rende quasi innocuo il veleno, ma fuori da quei casi non serve.",
+   "pro": [
+    "Quasi annulla il veleno",
+    "Serve per [[Deathlock]]"
+   ],
+   "contro": [
+    "Situazionale"
+   ],
+   "best": "boss velenosi"
+  },
+  "Seal of Dugu": {
+   "kind": "accessorio",
+   "early": 5,
+   "mid": 5,
+   "late": 4,
+   "end": 4,
+   "scale": "medio",
+   "review": "Le combo Sha-Chi pesanti tolgono un po' più Sha-Chi al nemico: rompi la guardia prima. Il bonus è piccolo anche lucidato. [[Baishan Writ]] fa lo stesso lavoro su tutti gli attacchi.",
+   "pro": [
+    "Guardia rotta più in fretta"
+   ],
+   "contro": [
+    "Bonus piccolo",
+    "Solo combo pesanti"
+   ],
+   "best": "rottura guardia"
+  },
+  "Calming Gourd": {
+   "kind": "accessorio",
+   "early": 5,
+   "mid": 5,
+   "late": 4,
+   "end": 4,
+   "scale": "scarso",
+   "review": "Bevendo una medicina esci dalla guardia rotta e per qualche secondo non consumi Sha-Chi. È un salvavita per chi viene spesso rotto. La lucidatura aggiunge solo un secondo ed è mancabile con [[A Healer's Mercy]].",
+   "pro": [
+    "Ti salva dalla guardia rotta"
+   ],
+   "contro": [
+    "Consuma medicine",
+    "Mancabile",
+    "Lucidatura debole"
+   ],
+   "best": "emergenze"
+  },
+  "Silent Wrap": {
+   "kind": "accessorio",
+   "early": 2,
+   "mid": 2,
+   "late": 2,
+   "end": 2,
+   "scale": "medio",
+   "review": "Riduce il rumore di passi e uccisioni furtive. Utile solo se ami avvicinarti di nascosto ai gruppi. In battaglia non fa nulla.",
+   "pro": [
+    "Furtività migliore"
+   ],
+   "contro": [
+    "Nessun effetto in battaglia",
+    "Mancabile"
+   ],
+   "best": "furtività"
+  },
+  "Quick Hand Pendant": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 6,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "Più danni con le armi a una mano: vale per [[Jagged Steel]] all'inizio e per [[Infernal Rouge]] o [[Freezing Chaos]] alla fine. È gratis da [[Quick Hand Zhang]] e la lucidatura quasi raddoppia il bonus. Tienilo solo se la tua arma principale è a una mano.",
+   "pro": [
+    "Bonus fisso e alto",
+    "Gratis",
+    "Ottimo con [[Infernal Rouge]]"
+   ],
+   "contro": [
+    "Solo armi a una mano"
+   ],
+   "best": "armi a una mano"
+  },
+  "Quick Hand Might": {
+   "kind": "accessorio",
+   "early": 4,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Più danni con le armi a due mani, come [[Whiteshadow]], [[Blazing Edge]] o [[Armybreaker]]. Costa 30.000 [[Remnant Dust]], tanto a inizio gioco. Conviene solo quando usi davvero una due mani come arma principale.",
+   "pro": [
+    "Bonus fisso e alto",
+    "Buona lucidatura"
+   ],
+   "contro": [
+    "Caro",
+    "Solo armi a due mani"
+   ],
+   "best": "armi a due mani"
+  },
+  "Quick Hand Pair": {
+   "kind": "accessorio",
+   "early": 5,
+   "mid": 8,
+   "late": 8,
+   "end": 8,
+   "scale": "buono",
+   "review": "Più danni con le armi doppie: con due doppie, per esempio [[Baishan Stormswords]] e [[Fiend Saws]], vale per tutte e due. Costa 30.000 [[Remnant Dust]], quindi conviene da metà gioco. È uno degli offensivi più usati nella seconda metà.",
+   "pro": [
+    "Bonus fisso e alto",
+    "Vale per due armi doppie"
+   ],
+   "contro": [
+    "Caro",
+    "Solo armi doppie"
+   ],
+   "best": "armi doppie"
+  },
+  "Brass Chest Guard": {
+   "kind": "accessorio",
+   "early": 4,
+   "mid": 4,
+   "late": 4,
+   "end": 5,
+   "scale": "ottimo",
+   "review": "Riduce molto il consumo di Sha-Chi mentre tieni la guardia, e lucidato quasi lo annulla. Con [[Tianxuan Bronze Sword]] o [[Parting Hooks]] ti rende quasi impossibile da rompere. Per chi para con il tempismo è inutile.",
+   "pro": [
+    "Guardia quasi infinita da lucidato",
+    "Ottimo per principianti"
+   ],
+   "contro": [
+    "Inutile se pari bene"
+   ],
+   "best": "build difensiva"
+  },
+  "Miraculous Scabbard": {
+   "kind": "accessorio",
+   "early": 6,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Cambiando arma principale ottieni Super Armatura e meno danni per un paio di secondi. Si sposa bene con il cambio arma frequente, che ti ricarica lo Sha-Chi. Arriva dalla seconda prova delle [[Lóng Pillar]].",
+   "pro": [
+    "Protegge durante il cambio arma",
+    "Buona lucidatura"
+   ],
+   "contro": [
+    "Dura pochi secondi"
+   ],
+   "best": "build a cambio arma"
+  },
+  "Resonance Talisman": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 7,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "Aumenta lo Sha-Chi massimo: più combo pesanti e più parate prima della guardia rotta. Arriva dopo [[Bai Chilian]] ed è utile per tutto il gioco. Si combina bene con [[Rouge Box]] e [[Sha-Chi Headscarf]].",
+   "pro": [
+    "Sempre utile",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Nessun danno diretto"
+   ],
+   "best": "build Sha-Chi"
+  },
+  "Chaos Ring": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": null,
+   "late": 6,
+   "end": 7,
+   "scale": "ottimo",
+   "review": "La Fiamma del Caos brucia lo Sha-Chi del nemico e te ne ridà una parte, tutto da lucidato. Serve solo se usi la fiamma del caos, per esempio con [[Freezing Chaos]] o [[Flaming Mane]] temprata. In quella build è fortissimo, altrimenti è inutile.",
+   "pro": [
+    "Sha-Chi infinito con la fiamma del caos",
+    "Ottima lucidatura"
+   ],
+   "contro": [
+    "Utile solo con il caos",
+    "Arriva a fine gioco",
+    "Lucidatura costosa"
+   ],
+   "best": "build caos con [[Freezing Chaos]]"
+  },
+  "Frostward": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": null,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Riduce molto il freddo e la durata del congelamento. Serve nelle zone innevate di fine gioco e contro i boss di ghiaccio. Fuori da quegli scontri non serve.",
+   "pro": [
+    "Quasi annulla il gelo da lucidato"
+   ],
+   "contro": [
+    "Situazionale",
+    "Lucidatura costosa"
+   ],
+   "best": "zone e boss di ghiaccio"
+  },
+  "Jewel's Knot": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 7,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "Più vita massima, sempre attiva. Funziona molto bene con [[Ancient Armor Fragment]], che premia la vita alta. Semplice e utile dall'inizio alla fine.",
+   "pro": [
+    "Sempre utile",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Nessun danno"
+   ],
+   "best": "sopravvivenza"
+  },
+  "Mother's Talisman": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 7,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Recuperi vita quando la guardia si rompe, cioè nel momento in cui di solito prendi danni. È ottimo per principianti e con [[Ancient Armor Fragment]]. La lucidatura raddoppia la cura.",
+   "pro": [
+    "Cura nel momento peggiore",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Inutile se non ti rompono mai"
+   ],
+   "best": "sopravvivenza"
+  },
+  "Fine Thread": {
+   "kind": "accessorio",
+   "early": 4,
+   "mid": 4,
+   "late": 4,
+   "end": 5,
+   "scale": "ottimo",
+   "review": "Raddoppia i danni delle evocazioni da lucidato. Serve solo nelle build evocazione con [[Puppeteer's Bell]], [[Kuye Temple Prayer Beads]] o [[Abyssal Bell]]. Senza evocazioni non fa nulla.",
+   "pro": [
+    "Bonus enorme alle evocazioni",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Utile solo con le evocazioni"
+   ],
+   "best": "build evocazione"
+  },
+  "Livingwood Talisman": {
+   "kind": "accessorio",
+   "early": 7,
+   "mid": 6,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Fa funzionare a metà sanguinamento e furto di vita su Marionette, Corpi d'Oro e Corpi Fantasma. È obbligatorio se usi [[Jagged Steel]] o [[Outlaw Warblade]] al [[Village of Lu]]. Più avanti conviene cambiare arma invece di occupare uno slot.",
+   "pro": [
+    "Salva le build sanguinamento contro le Marionette"
+   ],
+   "contro": [
+    "Utile solo con sanguinamento o furto di vita",
+    "Effetto solo parziale"
+   ],
+   "best": "sanguinamento contro le Marionette"
+  },
+  "Arrowward": {
+   "kind": "accessorio",
+   "early": 4,
+   "mid": 4,
+   "late": 3,
+   "end": 3,
+   "scale": "medio",
+   "review": "Riduce i danni e lo Sha-Chi tolto dagli attacchi a distanza. Utile contro gli arcieri e i boss che sparano molto. È mancabile con la Tale [[Leave None Alive]].",
+   "pro": [
+    "Utile contro gli arcieri"
+   ],
+   "contro": [
+    "Situazionale",
+    "Mancabile"
+   ],
+   "best": "nemici a distanza"
+  },
+  "Remnant Spark Cage": {
+   "kind": "accessorio",
+   "early": 6,
+   "mid": 6,
+   "late": 7,
+   "end": 7,
+   "scale": "ottimo",
+   "review": "Quando parte il colpo extra di una Phantom Edge puoi riavere una [[Remnant Spark]], sempre da lucidato al massimo. Più Edge per scontro vuol dire più danni, soprattutto con [[Thunder Spear]]. Ottimo con [[Remnant Spark Cube]].",
+   "pro": [
+    "Più Edge per scontro",
+    "Lucidatura fortissima"
+   ],
+   "contro": [
+    "Serve far partire i colpi extra"
+   ],
+   "best": "build Phantom Edge"
+  },
+  "A Puppet's Wooden Heart": {
+   "kind": "accessorio",
+   "early": 3,
+   "mid": 3,
+   "late": 3,
+   "end": 4,
+   "scale": "buono",
+   "review": "Le evocazioni durano di più. Serve solo nelle build evocazione, insieme a [[Fine Thread]] e [[Nuo Mask]]. Senza evocazioni non fa nulla.",
+   "pro": [
+    "Evocazioni più lunghe"
+   ],
+   "contro": [
+    "Utile solo con le evocazioni"
+   ],
+   "best": "build evocazione"
+  },
+  "Agarwood Prayer Beads": {
+   "kind": "accessorio",
+   "early": 5,
+   "mid": 5,
+   "late": 4,
+   "end": 4,
+   "scale": "medio",
+   "review": "Esci prima dalla guardia rotta. Utile a chi viene rotto spesso, ma non aiuta a evitarlo. È mancabile con la Tale [[Leave None Alive]].",
+   "pro": [
+    "Meno tempo a guardia rotta"
+   ],
+   "contro": [
+    "Effetto piccolo",
+    "Mancabile"
+   ],
+   "best": "principianti"
+  },
+  "Flameward": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Riduce molto i danni e l'accumulo di bruciatura. Indispensabile contro [[Blaze, Shadow Warden Captain]], [[Zhu Yuan]] e quando bevi [[Sha-Chi Blood Catalyst]]. Fuori da quei casi non serve.",
+   "pro": [
+    "Quasi annulla il fuoco da lucidato"
+   ],
+   "contro": [
+    "Situazionale"
+   ],
+   "best": "boss di fuoco"
+  },
+  "Ultimate Talisman": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 7,
+   "end": 7,
+   "scale": "medio",
+   "review": "Il [[Power Surge]] fa più danni ai nemici con la guardia rotta. Rende molto se chiudi ogni rottura con il [[Power Surge]], meglio ancora con [[Nameless Thumb Ring]]. È mancabile con la Tale [[Don't Forget Me]].",
+   "pro": [
+    "Grosso bonus sul colpo più forte"
+   ],
+   "contro": [
+    "Solo sul [[Power Surge]]",
+    "Mancabile"
+   ],
+   "best": "finire i boss con il [[Power Surge]]"
+  },
+  "Manor Medicine Pot": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 4,
+   "late": 4,
+   "end": 4,
+   "scale": "medio",
+   "review": "Una piccola probabilità che una medicina non consumi un uso. Il bonus è troppo raro per contare in uno scontro. Meglio un accessorio difensivo vero.",
+   "pro": [
+    "Medicine extra ogni tanto"
+   ],
+   "contro": [
+    "Effetto casuale e raro"
+   ],
+   "best": "esplorazione lunga"
+  },
+  "Crimson Resolve": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 8,
+   "late": 8,
+   "end": 8,
+   "scale": "ottimo",
+   "review": "Se colpisci più di due volte in un secondo fai molti più danni per un paio di secondi. Con armi veloci come [[Fiend Saws]] o [[Baishan Stormswords]] è quasi sempre attivo. La lucidatura più che raddoppia il bonus; è mancabile con [[Young Master Lan]].",
+   "pro": [
+    "Bonus alto con armi veloci",
+    "Ottima lucidatura"
+   ],
+   "contro": [
+    "Poco utile con armi lente",
+    "Mancabile"
+   ],
+   "best": "armi doppie veloci"
+  },
+  "Dance Fan": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 7,
+   "scale": "buono",
+   "review": "Più strada fai durante l'attacco, più danni fai. Rende molto con armi e mosse che scattano, come [[Armybreaker]] o [[War Wagon]]. Con armi ferme rende poco.",
+   "pro": [
+    "Bonus altissimo sugli scatti"
+   ],
+   "contro": [
+    "Dipende dalle mosse"
+   ],
+   "best": "armi con scatti e cariche"
+  },
+  "Congeal Talisman": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 4,
+   "late": 4,
+   "end": 4,
+   "scale": "buono",
+   "review": "Riduce il sanguinamento su di te. Serve contro i nemici e i boss che fanno sanguinare. Fuori da quei casi non serve.",
+   "pro": [
+    "Quasi annulla il sanguinamento da lucidato"
+   ],
+   "contro": [
+    "Situazionale"
+   ],
+   "best": "boss che fanno sanguinare"
+  },
+  "Formless Divine Mirror": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 4,
+   "late": 4,
+   "end": 5,
+   "scale": "medio",
+   "review": "Le combo Sha-Chi a segno creano [[Remnant Spark]] temporanee usate dalle Phantom Edge a distanza. Rende solo se usi molto [[Goldblaze]] o [[Flying Dagger]]. [[Crude Radiant Heart]] fa lo stesso per le Marziali, che sono più forti.",
+   "pro": [
+    "Edge a distanza quasi gratis"
+   ],
+   "contro": [
+    "Solo Edge a distanza"
+   ],
+   "best": "build a distanza"
+  },
+  "Snow and Blood": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 7,
+   "scale": "buono",
+   "review": "Se un nemico vicino sanguina fai più danni a tutti, e il sanguinamento fa più male mentre il nemico attacca. È il cuore delle build sanguinamento con [[Jagged Steel]] e [[Bonesaw]]. Contro le Marionette non serve; è mancabile.",
+   "pro": [
+    "Ottimo nelle build sanguinamento"
+   ],
+   "contro": [
+    "Inutile sulle Marionette",
+    "Mancabile e lungo da ottenere"
+   ],
+   "best": "build sanguinamento"
+  },
+  "Thunderward": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 5,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Riduce molto i danni da fulmine e la paralisi. Serve contro [[Chang Hong]], le Marionette elettriche della [[Mirage Estate]] e i pilastri di [[Meng Hua]]. Fuori da quei casi non serve.",
+   "pro": [
+    "Quasi annulla il fulmine da lucidato"
+   ],
+   "contro": [
+    "Situazionale"
+   ],
+   "best": "boss di fulmine"
+  },
+  "Blessed Jade Pendant": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 3,
+   "late": 3,
+   "end": 3,
+   "scale": "medio",
+   "review": "Dopo una medicina ottieni un effetto casuale: a volte ottimo, a volte ti fa danno. È troppo casuale per gli scontri importanti. Mancabile con la Tale [[Flesh Lily]].",
+   "pro": [
+    "A volte cura tutto"
+   ],
+   "contro": [
+    "Effetti casuali",
+    "Può farti danno"
+   ],
+   "best": "divertimento"
+  },
+  "Auspicious Lion Fireball": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 5,
+   "late": 6,
+   "end": 6,
+   "scale": "medio",
+   "review": "Più danni da fuoco e l'incendio si propaga ai nemici vicini. Va bene con [[Blazing Edge]], [[Fire Meteor]] e [[Flaming Mane]]. [[Feather Fan Plume]] copre fuoco, ghiaccio e fulmine insieme.",
+   "pro": [
+    "Incendio che si propaga"
+   ],
+   "contro": [
+    "Solo fuoco",
+    "Superato da [[Feather Fan Plume]]"
+   ],
+   "best": "build fuoco"
+  },
+  "Feather Fan Plume": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": null,
+   "late": 9,
+   "end": 9,
+   "scale": "medio",
+   "review": "Più danni da ghiaccio, fuoco e fulmine insieme. Vale per [[Thunder Spear]], [[Baishan Stormswords]], [[Whiteshadow]] e [[Blazing Edge]]: per molte build è il miglior offensivo del finale. La lucidatura aggiunge poco ed è costosa.",
+   "pro": [
+    "Tre elementi insieme",
+    "Ottimo con le armi migliori del finale"
+   ],
+   "contro": [
+    "Arriva tardi",
+    "Lucidatura cara"
+   ],
+   "best": "build elementali di fine gioco"
+  },
+  "Thundermoon Lantern": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": null,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "Quando colpisci con un fulmine, altri fulmini cadono sui nemici vicini, e lucidata ignorano la resistenza. Ottima con [[Baishan Stormswords]] e [[Thunder Spear]] contro i gruppi. È mancabile: consegna i tesori a [[Quick Hand Zhang]] prima dell'[[Opera House]].",
+   "pro": [
+    "Fulmini a catena",
+    "Buona lucidatura"
+   ],
+   "contro": [
+    "Solo con fulmine",
+    "Mancabile"
+   ],
+   "best": "gruppi con armi di fulmine"
+  },
+  "Executioner's Headscarf": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": null,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Ogni esecuzione accorcia la ricarica del cambio arma. Più cambi arma vogliono dire più Sha-Chi ricaricato. Il bonus è piccolo e arriva tardi.",
+   "pro": [
+    "Cambio arma più frequente"
+   ],
+   "contro": [
+    "Bonus piccolo",
+    "Arriva tardi"
+   ],
+   "best": "gruppi di nemici normali"
+  },
+  "Wraith Mask": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": null,
+   "late": 7,
+   "end": 8,
+   "scale": "ottimo",
+   "review": "Quando una parata o schivata perfetta attiva [[Ghost Step]], tre maschere attaccano i nemici vicini. Danni gratis per chi para bene, raddoppiati da lucidato. Usala con [[Reflex Device]] e [[Counterstrike Bracers]].",
+   "pro": [
+    "Danni gratis sulle parate",
+    "Ottima lucidatura"
+   ],
+   "contro": [
+    "Serve parare bene",
+    "Lucidatura costosa"
+   ],
+   "best": "build parata"
+  },
+  "Nuo Mask": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": null,
+   "late": 5,
+   "end": 6,
+   "scale": "buono",
+   "review": "Le Phantom Edge di evocazione costano una [[Remnant Spark]] in meno e le evocazioni diventano più aggressive. È il pezzo chiave di ogni build evocazione. Senza evocazioni non serve.",
+   "pro": [
+    "Evocazioni più economiche e forti"
+   ],
+   "contro": [
+    "Utile solo con le evocazioni"
+   ],
+   "best": "build evocazione"
+  },
+  "Guardian Idol": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 8,
+   "late": 8,
+   "end": 8,
+   "scale": "ottimo",
+   "review": "Le Phantom Edge Distruttive costano una [[Remnant Spark]] in più ma fanno molti più danni. Con [[Dread Axe]] o [[Tiger Cannon]] crea il colpo singolo più forte del gioco. Va usato con [[Remnant Spark Cage]] per non restare senza Spark.",
+   "pro": [
+    "Bonus enorme",
+    "Ottima lucidatura"
+   ],
+   "contro": [
+    "Costa una Spark in più",
+    "Solo Edge Distruttive"
+   ],
+   "best": "build Edge Distruttive"
+  },
+  "Twin Fish Pendant": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 5,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Meno Sha-Chi hai, più danni fai. Premia chi spende tutto lo Sha-Chi nelle combo, ma ti lascia vicino alla guardia rotta. È mancabile: non uccidere [[Red, the Mysterious Swordswoman]] al primo incontro.",
+   "pro": [
+    "Bonus alto con poco Sha-Chi"
+   ],
+   "contro": [
+    "Rischioso",
+    "Mancabile"
+   ],
+   "best": "build aggressiva"
+  },
+  "Nameless Thumb Ring": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 7,
+   "scale": "buono",
+   "review": "La [[Sha-Chi Essence]] si carica più in fretta, quindi usi più spesso il [[Power Surge]]. È ottimo con [[Ultimate Talisman]] e con armi che hanno un [[Power Surge]] forte come [[Infernal Rouge]]. La lucidatura triplica il bonus ma è la più costosa del gioco.",
+   "pro": [
+    "Più [[Power Surge]]",
+    "Utile con ogni arma"
+   ],
+   "contro": [
+    "Lucidatura costosissima"
+   ],
+   "best": "build [[Power Surge]]"
+  },
+  "Sha-Chi Headscarf": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 7,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "Lo Sha-Chi si ricarica più in fretta: più combo pesanti e più parate. Va benissimo con [[Rouge Box]] e [[Resonance Talisman]]. Si ottiene con la Tale [[Xue, Admirer of Heroes]].",
+   "pro": [
+    "Sempre utile",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Nessun danno diretto"
+   ],
+   "best": "build Sha-Chi"
+  },
+  "Broken Vessel": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 7,
+   "late": 7,
+   "end": 8,
+   "scale": "buono",
+   "review": "Le combo Sha-Chi pesanti che consumano Sha-Chi fanno più danni. Con [[Baishan Stormswords]] e le armi pesanti diventa uno dei migliori offensivi. È mancabile: la Tale [[Secrets of the Baishan Sect]] va accettata prima di battere [[Bai Chilian]].",
+   "pro": [
+    "Bonus alto sulle combo pesanti"
+   ],
+   "contro": [
+    "Mancabile",
+    "Solo combo pesanti"
+   ],
+   "best": "build combo pesanti"
+  },
+  "Battleforged": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 9,
+   "late": 9,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Dopo un po' di secondi senza danni sei immune al colpo successivo. Lucidato si ricarica così in fretta che in molti scontri non subisci quasi mai danni, se pari e schivi bene. Per molte guide è un accessorio da tenere sempre.",
+   "pro": [
+    "Annulla un colpo di continuo",
+    "Lucidatura economica"
+   ],
+   "contro": [
+    "Si azzera se vieni colpito"
+   ],
+   "best": "boss"
+  },
+  "Rouge Box": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 8,
+   "late": 8,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Dopo aver consumato Sha-Chi, il recupero riparte molto prima. Con armi che usano tante combo pesanti, come [[Baishan Stormswords]], cambia il ritmo degli scontri. Lucidato quasi annulla l'attesa.",
+   "pro": [
+    "Sha-Chi quasi sempre disponibile",
+    "Ottima lucidatura"
+   ],
+   "contro": [
+    "Nessun danno diretto"
+   ],
+   "best": "build Sha-Chi"
+  },
+  "Venom Pouch": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Gli attacchi dell'arma principale possono avvelenare. Con [[Acolyte Whisk]] il veleno ti ridà [[Remnant Spark]]. Toglilo contro Marionette, Corpi d'Oro e Corpi Fantasma.",
+   "pro": [
+    "Danni passivi",
+    "Ricarica le Edge con [[Acolyte Whisk]]"
+   ],
+   "contro": [
+    "Inutile su certi nemici",
+    "Effetto casuale"
+   ],
+   "best": "nemici umani"
+  },
+  "Sharpshooter's Eye": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 4,
+   "late": 4,
+   "end": 4,
+   "scale": "medio",
+   "review": "Più danni ai nemici lontani. Serve solo nelle build a distanza con [[Goldblaze]], [[One-Eyed Bow]] o [[The Fanatic's Drunken Sword]]. In mischia non fa nulla.",
+   "pro": [
+    "Bonus a distanza"
+   ],
+   "contro": [
+    "Inutile in mischia"
+   ],
+   "best": "build a distanza"
+  },
+  "Treasure Basin": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 5,
+   "late": 4,
+   "end": 2,
+   "scale": "medio",
+   "review": "Più [[Remnant Dust]] dai nemici. Il Dust è limitato perché i nemici non ricompaiono, quindi conviene metterlo mentre ripulisci una zona e toglierlo prima dei boss. A fine gioco non serve più.",
+   "pro": [
+    "Più Dust per i potenziamenti"
+   ],
+   "contro": [
+    "Nessun effetto in battaglia",
+    "Inutile quando hai ripulito tutto"
+   ],
+   "best": "esplorazione"
+  },
+  "Deathlock": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Esegui prima i nemici con la guardia rotta e ogni esecuzione ti dà un bonus ai danni. Fortissimo contro i gruppi di nemici normali, poco utile sui boss. Cambialo alla campana prima degli scontri importanti.",
+   "pro": [
+    "Ripulisce in fretta i gruppi",
+    "Buona lucidatura"
+   ],
+   "contro": [
+    "Poco utile sui boss"
+   ],
+   "best": "gruppi"
+  },
+  "Remnant Spark Cube": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 8,
+   "late": 9,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Aumenta i danni di tutte le Phantom Edge, e la lucidatura raddoppia il bonus. Con [[Thunder Spear]] e [[Ink Cut]] è il miglior offensivo della seconda metà del gioco. È mancabile: completa la Tale [[The Cube]].",
+   "pro": [
+    "Vale per tutte le Edge",
+    "Ottima lucidatura"
+   ],
+   "contro": [
+    "Mancabile"
+   ],
+   "best": "build Phantom Edge"
+  },
+  "Acolyte Whisk": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "Fuoco, ghiaccio, fulmine e veleno caricano energia: a carica piena riavi una [[Remnant Spark]]. Con [[Whiteshadow]], [[Baishan Stormswords]] o [[Venom Pouch]] si ricarica spesso. La lucidatura velocizza la carica.",
+   "pro": [
+    "Edge più frequenti",
+    "Ottimo nelle build elementali"
+   ],
+   "contro": [
+    "Serve infliggere stati",
+    "Lucidatura costosa"
+   ],
+   "best": "build elementali"
+  },
+  "Acolyte Icicle": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 7,
+   "end": 7,
+   "scale": "buono",
+   "review": "Il freddo sui nemici è più forte e dura di più: congeli molto prima. È il compagno ideale di [[Whiteshadow]] e della forma Gelo di [[Freezing Chaos]]. Inutile senza armi di ghiaccio.",
+   "pro": [
+    "Congelamenti più rapidi"
+   ],
+   "contro": [
+    "Solo armi di ghiaccio",
+    "Lucidatura costosa"
+   ],
+   "best": "build gelo"
+  },
+  "Baishan Writ": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Tutti i tuoi attacchi tolgono un po' più Sha-Chi al nemico. Rompi la guardia prima, con qualunque arma. Meno condizionale di [[Seal of Dugu]] e [[Hunter's Insight]].",
+   "pro": [
+    "Sempre attivo",
+    "Vale per ogni attacco"
+   ],
+   "contro": [
+    "Bonus piccolo",
+    "Lucidatura costosa"
+   ],
+   "best": "rottura guardia"
+  },
+  "Talisman of Despair": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 5,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Il colpo successivo diventa più forte se aspetti qualche secondo senza colpire. Premia i colpi singoli e pesanti, come le Edge caricate. Con le armi veloci si azzera di continuo.",
+   "pro": [
+    "Colpo d'apertura più forte"
+   ],
+   "contro": [
+    "Si azzera a ogni colpo",
+    "Poco utile con armi veloci"
+   ],
+   "best": "colpi caricati"
+  },
+  "Crude Radiant Heart": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 7,
+   "late": 8,
+   "end": 8,
+   "scale": "buono",
+   "review": "Gli attacchi pesanti a segno creano [[Remnant Spark]] temporanee usate per prime dalle Edge Marziali. Con [[Thunder Spear]] e [[Ink Cut]] puoi usarle molto più spesso. Lucidato aggiunge anche un piccolo bonus ai danni.",
+   "pro": [
+    "Edge Marziali molto più frequenti"
+   ],
+   "contro": [
+    "Solo Edge Marziali",
+    "Lucidatura costosa"
+   ],
+   "best": "build Edge Marziali"
+  },
+  "Desperate Stand": {
+   "kind": "accessorio",
+   "early": null,
+   "mid": 4,
+   "late": 4,
+   "end": 4,
+   "scale": "medio",
+   "review": "Meno vita hai, più danni fai. È rischioso: per sfruttarlo devi combattere ferito. Meglio con [[Infernal Rouge]], che dopo la rinascita perde vita da sola.",
+   "pro": [
+    "Bonus alto a vita bassa"
+   ],
+   "contro": [
+    "Molto rischioso"
+   ],
+   "best": "giocatori esperti"
+  },
+  "Healing Gourd": {
+   "kind": "medicinale",
+   "early": 7,
+   "mid": 7,
+   "late": 7,
+   "end": 8,
+   "scale": "buono",
+   "review": "La cura di base che hai dall'inizio: cura subito e senza condizioni. È la più economica da potenziare da [[Xie Xiaorong]] e al massimo ha più usi e una cura extra quando sei quasi morto. Tienila sempre in uno dei due slot.",
+   "pro": [
+    "Cura immediata",
+    "Potenziamento economico"
+   ],
+   "contro": [
+    "Nessun bonus extra"
+   ],
+   "best": "cura di base"
+  },
+  "Focus Pill": {
+   "kind": "medicinale",
+   "early": 6,
+   "mid": 5,
+   "late": 4,
+   "end": 4,
+   "scale": "medio",
+   "review": "Riduce il consumo di Sha-Chi per qualche secondo e cura lentamente. Utile a inizio gioco nelle build con tante combo pesanti. Più avanti [[Merciful Dew]] e [[Kuye Dew]] fanno di più, e il potenziamento è caro.",
+   "pro": [
+    "Più combo pesanti per un po'"
+   ],
+   "contro": [
+    "Cura lenta",
+    "Potenziamento costoso"
+   ],
+   "best": "combo pesanti a inizio gioco"
+  },
+  "Vessel Restorative": {
+   "kind": "medicinale",
+   "early": 8,
+   "mid": 6,
+   "late": 5,
+   "end": 6,
+   "scale": "buono",
+   "review": "Una cura grande e immediata, con un aiuto al recupero di Sha-Chi; al massimo cura tutta la vita. È la migliore medicina d'emergenza dei primi capitoli. Ha pochissimi usi, quindi più avanti va affiancata a una medicina con più cariche.",
+   "pro": [
+    "Cura enorme e immediata",
+    "Ottima a inizio gioco"
+   ],
+   "contro": [
+    "Pochissimi usi"
+   ],
+   "best": "emergenze"
+  },
+  "Simmering Brew": {
+   "kind": "medicinale",
+   "early": 6,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Genera Sha-Chi di continuo per qualche secondo e cura piano piano. Al massimo dura di più e accelera molto il recupero di Sha-Chi. Ottima con armi che vivono di combo pesanti.",
+   "pro": [
+    "Sha-Chi continuo",
+    "Si trova presto"
+   ],
+   "contro": [
+    "Cura lenta"
+   ],
+   "best": "build Sha-Chi"
+  },
+  "Kuye Dew": {
+   "kind": "medicinale",
+   "early": 8,
+   "mid": 8,
+   "late": 8,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Riduce i danni subiti per qualche secondo e cura nel tempo. Si trova presto nella [[Crimson Forest]] e al massimo raddoppia la riduzione e ha molti usi. Per molte guide è la migliore seconda medicina per i boss.",
+   "pro": [
+    "Grande riduzione dei danni",
+    "Molti usi da potenziata"
+   ],
+   "contro": [
+    "Cura non immediata"
+   ],
+   "best": "boss difficili"
+  },
+  "Miracle Remedy": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": null,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Cura di più se sei quasi morto: al massimo può ridarti tutta la vita in un colpo. È una cura d'emergenza molto forte. Arriva tardi, nella [[Crimson Forest]] innevata, e il potenziamento è caro.",
+   "pro": [
+    "Cura enorme sotto il 35% di vita"
+   ],
+   "contro": [
+    "Arriva tardi",
+    "Rende poco se sei poco ferito"
+   ],
+   "best": "emergenze"
+  },
+  "Spirit-Returning Broth": {
+   "kind": "medicinale",
+   "early": 5,
+   "mid": 5,
+   "late": 5,
+   "end": 6,
+   "scale": "medio",
+   "review": "Aumenta la rottura guardia per qualche secondo e cura poco. Va bene nelle build di rottura guardia con [[Baishan Writ]] e [[Token of Pursuit]], insieme a [[Lament Draught]]. Come cura è debole.",
+   "pro": [
+    "Guardia rotta più in fretta"
+   ],
+   "contro": [
+    "Cura piccola"
+   ],
+   "best": "build rottura guardia"
+  },
+  "Forbidden Concoction": {
+   "kind": "medicinale",
+   "early": 6,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Aumenta i danni delle Phantom Edge per qualche secondo e cura poco. Bevila prima di spendere tutte le [[Remnant Spark]] con [[Thunder Spear]] o [[Dread Axe]]. Al massimo il bonus raddoppia.",
+   "pro": [
+    "Grosso picco di danni con le Edge"
+   ],
+   "contro": [
+    "Dura poco",
+    "Pochi usi"
+   ],
+   "best": "build Phantom Edge"
+  },
+  "Everflow": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": 5,
+   "late": 5,
+   "end": 5,
+   "scale": "medio",
+   "review": "Cura poco, ma quando finisci gli usi ogni nemico ucciso ne ridà uno. Utile esplorando zone piene di nemici normali. Contro i boss da soli non si ricarica.",
+   "pro": [
+    "Si ricarica uccidendo"
+   ],
+   "contro": [
+    "Cura piccola",
+    "Inutile contro i boss soli"
+   ],
+   "best": "esplorazione"
+  },
+  "Green Serpent Brew": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Toglie tutti gli stati alterati e ti protegge per qualche secondo; è l'unica cura del congelamento. Indispensabile contro i boss che avvelenano, bruciano o congelano. Fuori da quei casi cura poco.",
+   "pro": [
+    "Toglie ogni stato",
+    "Unica cura del congelamento"
+   ],
+   "contro": [
+    "Cura piccola",
+    "Situazionale"
+   ],
+   "best": "boss con stati alterati"
+  },
+  "Merciful Dew": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": 8,
+   "late": 8,
+   "end": 8,
+   "scale": "buono",
+   "review": "Cura molto nel tempo e ha tantissimi usi; al massimo accelera anche il recupero di Sha-Chi. È la medicina migliore per esplorare e ottima anche nei boss lunghi. La cura non è immediata, quindi non usarla quando sei quasi morto.",
+   "pro": [
+    "Tantissimi usi",
+    "Potenziamento economico"
+   ],
+   "contro": [
+    "Cura non immediata"
+   ],
+   "best": "esplorazione e boss lunghi"
+  },
+  "Phantom Remedy": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": 6,
+   "late": 6,
+   "end": 6,
+   "scale": "buono",
+   "review": "Ridà vita e Sha-Chi insieme in pochi secondi. Se vieni colpito il recupero si interrompe, quindi va usata solo in un momento sicuro. Con molti usi è buona nelle zone tranquille.",
+   "pro": [
+    "Vita e Sha-Chi insieme",
+    "Molti usi"
+   ],
+   "contro": [
+    "Si interrompe se ti colpiscono"
+   ],
+   "best": "tra un nemico e l'altro"
+  },
+  "Lament Draught": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": 8,
+   "late": 8,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Aumenta i danni per molti secondi e cura un po'. Al massimo il bonus raddoppia e dura quasi un minuto: più di qualunque accessorio offensivo. Bevila all'inizio di ogni boss che conosci già.",
+   "pro": [
+    "Grosso bonus ai danni",
+    "Dura a lungo"
+   ],
+   "contro": [
+    "Cura modesta"
+   ],
+   "best": "boss"
+  },
+  "Longevity Tonic": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": 7,
+   "late": 7,
+   "end": 8,
+   "scale": "buono",
+   "review": "Ridà tutta la vita in un colpo. Al massimo dà anche un bonus ai danni finché resti a vita piena. Ha pochi usi, quindi tienila per gli errori gravi.",
+   "pro": [
+    "Cura completa",
+    "Bonus ai danni da potenziata"
+   ],
+   "contro": [
+    "Pochi usi",
+    "Potenziamento costoso"
+   ],
+   "best": "emergenze"
+  },
+  "Phantom Brew": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": 7,
+   "late": 8,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Cura molto e ti rende intoccabile per un attimo, che al massimo diventa qualche secondo. È l'unica medicina che non può essere punita dal boss mentre bevi. Ottima a fine gioco, quando i boss colpiscono forte.",
+   "pro": [
+    "Invulnerabile mentre ti curi",
+    "Cura grande"
+   ],
+   "contro": [
+    "Si trova in una zona opzionale"
+   ],
+   "best": "boss di fine gioco"
+  },
+  "Sha-Chi Blood Catalyst": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": 5,
+   "late": 5,
+   "end": 6,
+   "scale": "buono",
+   "review": "Aumenta i danni delle combo Sha-Chi pesanti, ma ti dà fuoco. Usala con [[Flameward]] per annullare la bruciatura. Al massimo il bonus raddoppia, ma resta una medicina da build.",
+   "pro": [
+    "Grosso bonus alle combo pesanti"
+   ],
+   "contro": [
+    "Ti dà fuoco",
+    "Cura piccola"
+   ],
+   "best": "build combo pesanti"
+  },
+  "Ritual Wine": {
+   "kind": "medicinale",
+   "early": null,
+   "mid": null,
+   "late": 7,
+   "end": 8,
+   "scale": "buono",
+   "review": "Aumenta molto l'accumulo di bruciatura, paralisi, congelamento e sanguinamento. Con [[Whiteshadow]], [[Thunder Spear]] o [[Jagged Steel]] blocchi il boss molto prima. Arriva nella [[Mirage Estate]] ed è utile solo nelle build di stati.",
+   "pro": [
+    "Stati alterati molto più rapidi"
+   ],
+   "contro": [
+    "Arriva tardi",
+    "Utile solo con armi di stato"
+   ],
+   "best": "build di stati alterati"
+  },
+  "Blackstone": {
+   "kind": "altro",
+   "early": 10,
+   "mid": 10,
+   "late": 10,
+   "end": 10,
+   "scale": "ottimo",
+   "review": "Ogni [[Blackstone]] completa dà per sempre più attacco e più rottura guardia, e sblocca la riga alta del [[Train Abilities]]. È il potenziamento di danno più economico del gioco. Raccogli tutti i frammenti che trovi.",
+   "pro": [
+    "Bonus permanente",
+    "Si somma a tutto"
+   ],
+   "contro": [
+    "Servono 4 frammenti per una"
+   ],
+   "best": "danni"
+  },
+  "Sha-Chi Amber": {
+   "kind": "altro",
+   "early": 9,
+   "mid": 9,
+   "late": 9,
+   "end": 9,
+   "scale": "ottimo",
+   "review": "Ogni [[Sha-Chi Amber]] completa aumenta per sempre lo Sha-Chi massimo e sblocca la riga centrale delle abilità. Più Sha-Chi vuol dire più combo pesanti e meno guardie rotte. Serve anche per [[Boundless Capacity · Lv. 2]].",
+   "pro": [
+    "Bonus permanente",
+    "Sblocca abilità e slot"
+   ],
+   "contro": [
+    "Servono 4 frammenti per una"
+   ],
+   "best": "Sha-Chi"
+  },
+  "Complete Memory Flower": {
+   "kind": "altro",
+   "early": 8,
+   "mid": 8,
+   "late": 8,
+   "end": 8,
+   "scale": "ottimo",
+   "review": "Ogni fiore completo aumenta per sempre la vita massima e sblocca la riga bassa delle abilità. Ne servono 6 per l'ultimo slot accessorio. Attenzione: alcuni fiori della [[Crimson Forest]] spariscono quando entri nella [[Mirage Estate]].",
+   "pro": [
+    "Bonus permanente",
+    "Servono per il 6° slot"
+   ],
+   "contro": [
+    "In parte mancabili"
+   ],
+   "best": "vita"
+  },
+  "The Banyan's Heart": {
+   "kind": "altro",
+   "early": 7,
+   "mid": 7,
+   "late": 7,
+   "end": 7,
+   "scale": "medio",
+   "review": "Serve per i nodi speciali del [[Train Abilities]], tra cui [[Boundless Capacity · Lv. 3]]. Se ne trovano pochi per partita, quindi scegli bene dove spenderli. Si possono comprare, ma costano moltissimo Dust.",
+   "pro": [
+    "Sblocca abilità chiave"
+   ],
+   "contro": [
+    "Pochi per partita",
+    "Cari da comprare"
+   ],
+   "best": "abilità speciali"
+  },
+  "Weapon Reforge Talisman": {
+   "kind": "altro",
+   "early": 6,
+   "mid": 7,
+   "late": 7,
+   "end": 7,
+   "scale": "medio",
+   "review": "Riporta un'arma al livello iniziale e ti restituisce tutti i materiali e il Dust. Serve per spostare i metalli da un'arma vecchia a una nuova della stessa classe. Costa poco da [[Quick Hand Zhang]], quindi tienine sempre qualcuno.",
+   "pro": [
+    "Rimborso completo",
+    "Economico"
+   ],
+   "contro": [
+    "Oltre il +20 ne servono due"
+   ],
+   "best": "cambiare arma senza perdere materiali"
+  },
+  "Phantom Reforge Talisman": {
+   "kind": "altro",
+   "early": 6,
+   "mid": 7,
+   "late": 7,
+   "end": 7,
+   "scale": "medio",
+   "review": "Come il [[Weapon Reforge Talisman]], ma per le Phantom Edge. Serve per spostare il rame da [[Fire Meteor]] o [[Iron Gauntlets]] a [[Thunder Spear]] o [[Ink Cut]]. Costa poco da [[Quick Hand Zhang]].",
+   "pro": [
+    "Rimborso completo",
+    "Economico"
+   ],
+   "contro": [
+    "Serve solo per le Edge"
+   ],
+   "best": "cambiare Edge senza perdere materiali"
+  }
+ },
+ "method": "I voti sono stime ragionate, non numeri del gioco: partono dal voto e dalla tier di gear.json e li adattano a ogni fase guardando quando si ottiene l'oggetto, il danno base (che decide la forza a ogni livello, perché tutte le armi crescono con la stessa curva: +10% del danno base per livello, x3,9 al +30), i perk sbloccati ai livelli 5/15/25 e la tempra. 'Crescita' indica quanto guadagna con livelli, tempra o lucidatura (per gli accessori quanto migliora il bonus lucidato, per le medicine il salto tra Lv1 e Lv7). Fonti: tier list e guide di allthings.how, GameRant, mobalytics, mmoexp, TheGamer, KeenGamer, Maxroll, metabot.gg (dati di gioco), phantom-blade-zero.games, ldshop e discussioni su r/PhantomBladeZero e Steam.",
+ "notes": "Le tier list della community sono molto diverse tra loro (es. [[Armybreaker]] e [[Parting Hooks]] tra B e S, [[Jagged Steel]] tra C e S): i voti cercano una media. Valori incerti: alcuni numeri base degli accessori differiscono tra gear.json e allthings.how (resistenze elementali, [[Brass Chest Guard]], [[Boulderguard]], [[Manor Medicine Pot]], [[Broken Vessel]]), per questo le recensioni evitano le percentuali. Usi di [[Vessel Restorative]]: 1 per phantom-blade-zero.games e wikily (più 1 con [[Healing Art]]), 2 in gear.json. Non è verificato se il livello di [[Sanguine]] resta dopo la tempra in [[Infernal Rouge]]; danno di [[Tianmiao · Wild Oriole]] dopo la tempra forse più basso. Fasi: [[Ancient Armor Fragment]] considerato da inizio gioco (cortile della [[Crimson Manor]] raggiungibile nel Cap. 1), [[Miraculous Scabbard]] da inizio gioco solo se vinci presto due prove delle [[Lóng Pillar]]; [[Heartrend Pipa]] ha voto anche a fine gioco anche se nel Cap. 7 diventa [[Illusory Pipa]]; [[The Lady's Fan]] e [[Abyssal Bell]] hanno un voto 'late' basso perché arrivano dopo [[Meng Hua]], quasi alla fine; [[Aureate]] solo dopo il finale (NG+). Per gli oggetti di progressione e i talismani di rifusione il voto misura l'utilità, non la forza."
+}

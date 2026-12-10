@@ -1,0 +1,1383 @@
+<title>Guida Phantom Blade Zero</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700;800&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@900&text=%E5%BA%8F%E4%B8%80%E4%BA%8C%E4%B8%89%E5%9B%9B%E4%BA%94%E5%85%AD%E4%B8%83%E5%85%AB%E4%B9%9D%E5%8D%81%E7%AB%A0%E7%BB%88%E5%BD%B1%E5%88%83%E9%9B%B6%E5%A4%96%E4%BC%A0&display=swap">
+<style>
+/* Layout: rotolo d'inchiostro. Barra fissa in alto (titolo, avanzamento, schede), colonna di lettura unica larga max 860px, sigilli rossi per i capitoli. */
+:root{
+  --paper:#eceeeb; --sheet:#f8f9f7; --sheet-2:#e3e6e2; --line:#c9cec8;
+  --ink:#15171c; --ink-2:#4a4f57; --ink-3:#6f757d;
+  --cinnabar:#b0281c; --cinnabar-soft:#f3d9d4;
+  --jade:#2a7a63; --jade-soft:#d3ebe2;
+  --gold:#8a6410; --gold-soft:#f2e6c8;
+  --violet:#5b4a9e; --violet-soft:#e4e0f4;
+  --amber:#a35a00; --amber-soft:#f8e4c8;
+  --steel:#2d5f86; --steel-soft:#d8e6f1;
+  --bronze:#8a5a2b; --bronze-soft:#efe1d2;
+  --teal:#11707a; --teal-soft:#d2eaec;
+  --olive:#5b6b12; --olive-soft:#e6ebcf;
+  --rose:#a8326e; --rose-soft:#f4d9e6;
+  --indigo:#3c4fb0; --indigo-soft:#dde1f6;
+  --c-grey:#5b6068; --c-green:#1d7a43; --c-tan:#7a5532; --c-yellow:#8a6a00; --c-blue:#1f5fd0; --c-cyan:#00788a; --c-red:#c4231a; --c-purple:#7040c8; --c-lime:#4f7300; --c-pink:#b8337a; --c-orange:#b35400;
+  --f-display:"Alegreya SC", "Palatino Linotype", Palatino, Georgia, serif;
+  --f-body:"Alegreya Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --f-seal:"Noto Serif SC", "Songti SC", "SimSun", serif;
+  --r:10px;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --paper:#0d0f13; --sheet:#161a20; --sheet-2:#1e232b; --line:#2c333d;
+  --ink:#ebe8e1; --ink-2:#b3b0a8; --ink-3:#8c8a84;
+  --cinnabar:#e2584a; --cinnabar-soft:#3a1d1b;
+  --jade:#56b896; --jade-soft:#16302a;
+  --gold:#d9ad55; --gold-soft:#33291a;
+  --violet:#a595e6; --violet-soft:#25213c;
+  --amber:#e9a04a; --amber-soft:#36271a;
+  --steel:#7fb1d8; --steel-soft:#1a2a38;
+  --bronze:#d2955a; --bronze-soft:#33261a;
+  --teal:#4cc3cf; --teal-soft:#123036;
+  --olive:#b6c95a; --olive-soft:#262c14;
+  --rose:#ef7fb3; --rose-soft:#3a1c2b;
+  --indigo:#93a3f2; --indigo-soft:#1e2442;
+  --c-grey:#a3a8b0; --c-green:#4cc47a; --c-tan:#c9a27a; --c-yellow:#f2cc3a; --c-blue:#64a0ff; --c-cyan:#33d1dd; --c-red:#ff5b4f; --c-purple:#b98cff; --c-lime:#b9dc4f; --c-pink:#ff7cc1; --c-orange:#ff9a2e;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#0d0f13; --sheet:#161a20; --sheet-2:#1e232b; --line:#2c333d;
+  --ink:#ebe8e1; --ink-2:#b3b0a8; --ink-3:#8c8a84;
+  --cinnabar:#e2584a; --cinnabar-soft:#3a1d1b;
+  --jade:#56b896; --jade-soft:#16302a;
+  --gold:#d9ad55; --gold-soft:#33291a;
+  --violet:#a595e6; --violet-soft:#25213c;
+  --amber:#e9a04a; --amber-soft:#36271a;
+  --steel:#7fb1d8; --steel-soft:#1a2a38;
+  --bronze:#d2955a; --bronze-soft:#33261a;
+  --teal:#4cc3cf; --teal-soft:#123036;
+  --olive:#b6c95a; --olive-soft:#262c14;
+  --rose:#ef7fb3; --rose-soft:#3a1c2b;
+  --indigo:#93a3f2; --indigo-soft:#1e2442;
+  --c-grey:#a3a8b0; --c-green:#4cc47a; --c-tan:#c9a27a; --c-yellow:#f2cc3a; --c-blue:#64a0ff; --c-cyan:#33d1dd; --c-red:#ff5b4f; --c-purple:#b98cff; --c-lime:#b9dc4f; --c-pink:#ff7cc1; --c-orange:#ff9a2e;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.5;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--sheet)}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--steel)}
+b{font-weight:800}
+:focus-visible{outline:2px solid var(--cinnabar);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+
+/* barra in alto */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--sheet);border-bottom:1px solid var(--line)}
+.top-in{max-width:860px;margin:0 auto;padding-block:10px 0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.brand{display:flex;align-items:center;gap:12px}
+.seal{flex:0 0 auto;display:grid;place-items:center;width:40px;height:40px;border-radius:7px;background:var(--cinnabar);color:var(--sheet);font-family:var(--f-seal);font-weight:900;font-size:21px;line-height:1;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--sheet) 35%,transparent)}
+.brand-t{min-width:0;flex:1}
+.brand-t h1{margin:0;font-family:var(--f-display);font-weight:800;font-size:1.22rem;letter-spacing:.02em;line-height:1.1}
+.brand-t .sub{font-size:.8rem;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pct{flex:0 0 auto;text-align:right}
+.pct strong{display:block;font-family:var(--f-display);font-size:1.3rem;line-height:1;font-variant-numeric:tabular-nums}
+.pct span{font-size:.72rem;color:var(--ink-3)}
+.bar{height:4px;background:var(--sheet-2);border-radius:99px;overflow:hidden;margin-top:9px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cinnabar),var(--gold));transition:width .3s}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-top:6px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:0 0 auto;text-decoration:none;color:var(--ink-2);font-weight:700;font-size:.92rem;padding:9px 11px 10px;border-bottom:3px solid transparent}
+.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--cinnabar)}
+
+/* contenuto */
+main{max-width:860px;margin:0 auto;padding-block:18px 130px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h2{font-family:var(--f-display);font-weight:800;font-size:1.55rem;line-height:1.15;margin:0 0 6px;text-wrap:balance}
+h3{font-family:var(--f-display);font-weight:700;font-size:1.18rem;line-height:1.2;margin:0;text-wrap:balance}
+h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin:18px 0 6px;font-weight:800}
+p{margin:0 0 10px}
+.lead{color:var(--ink-2);margin-bottom:14px}
+.stack{display:flex;flex-direction:column;gap:12px}
+.muted{color:var(--ink-3)}
+.small{font-size:.86rem}
+
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;min-width:0}
+.card>summary{list-style:none;cursor:pointer;display:flex;gap:10px;align-items:flex-start}
+.card>summary::-webkit-details-marker{display:none}
+.card>summary .chev{margin-left:auto;flex:0 0 auto;color:var(--ink-3);transition:transform .2s;padding-top:2px}
+.card[open]>summary .chev{transform:rotate(90deg)}
+.card .body{margin-top:12px;min-width:0}
+
+/* sezioni a scelta (capitoli, filtri) */
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin:0 0 14px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--sheet);border-radius:99px;padding:7px 13px;font-size:.88rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
+.chip .n{font-weight:500;opacity:.75;margin-left:4px;font-variant-numeric:tabular-nums}
+
+/* capitolo */
+.ch-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:12px}
+.ch-seal{flex:0 0 auto;width:58px;height:58px;border-radius:9px;background:var(--cinnabar);color:var(--sheet);display:grid;place-items:center;font-family:var(--f-seal);font-weight:900;font-size:1.5rem;line-height:1;writing-mode:vertical-rl;letter-spacing:-.05em}
+.ch-head .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--cinnabar)}
+.ch-meta{font-size:.9rem;color:var(--ink-2)}
+.ch-prog{display:flex;align-items:center;gap:10px;margin:4px 0 14px;font-size:.85rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.ch-prog .bar{flex:1;margin:0}
+
+.warn{border-radius:var(--r);padding:12px 14px 12px 14px;background:var(--sheet);border:1px solid var(--line);border-left:5px solid var(--amber);margin:0 0 14px}
+.warn strong{color:var(--amber);display:block;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;margin-bottom:4px}
+.warn ul{margin:0;padding-left:20px}
+.warn li{margin:6px 0}
+.danger{border-left-color:var(--cinnabar)}
+.danger strong{color:var(--cinnabar)}
+.okbox{border-left-color:var(--jade)}
+.okbox strong{color:var(--jade)}
+
+/* passi */
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.step{display:grid;grid-template-columns:34px 1fr;gap:10px;background:var(--sheet);border:1px solid var(--line);border-left:4px solid var(--k,var(--line));border-radius:var(--r);padding:11px 12px 11px 8px;min-width:0}
+.step.done{opacity:.55}
+.step.done .st-title{text-decoration:line-through;text-decoration-thickness:1px}
+.step .num{font-family:var(--f-display);font-size:.8rem;color:var(--ink-3);text-align:center;font-variant-numeric:tabular-nums;padding-top:3px}
+.ck{appearance:none;-webkit-appearance:none;width:26px;height:26px;border:2px solid var(--ink-3);border-radius:7px;display:block;margin:0 auto 4px;cursor:pointer;background:var(--sheet);position:relative;flex:0 0 auto}
+.ck:checked{background:var(--jade);border-color:var(--jade)}
+.ck:checked::after{content:"";position:absolute;left:7px;top:2px;width:7px;height:13px;border:solid var(--sheet);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.st-body{min-width:0}
+.st-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-bottom:3px}
+.st-title{font-weight:800;line-height:1.3}
+.tag{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:2px 7px;border-radius:5px;background:color-mix(in srgb,var(--k,var(--ink-3)) 17%,var(--sheet));color:var(--k,var(--ink-2));border:1px solid color-mix(in srgb,var(--k,var(--ink-3)) 45%,transparent);white-space:nowrap}
+.st-text{color:var(--ink-2)}
+.st-text p:last-child{margin:0}
+.loot{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.loot span{font-size:.84rem;font-weight:700;background:var(--gold-soft);color:var(--gold);border-radius:6px;padding:3px 8px}
+.k-main,.k-loot,.k-tale,.k-secret,.k-tip,.k-note,.k-build{--k:var(--c-grey)}
+.k-shrine{--k:var(--c-green)}
+.k-rare,.k-weapon{--k:var(--c-yellow)}
+.k-boss{--k:var(--c-red)}
+.k-miss{--k:var(--c-orange)}
+.k-ponr{--k:var(--c-red)}
+.tag.k-ponr,.k-ponr .tag{background:var(--c-red);color:#fff;border-color:var(--c-red)}
+.step.k-ponr{border:2px solid var(--c-red);border-left-width:8px;background:color-mix(in srgb,var(--c-red) 8%,var(--sheet))}
+.step.k-miss{background:color-mix(in srgb,var(--c-orange) 7%,var(--sheet))}
+.step.imp .st-title{color:var(--k)}
+.step.imp{border-left-width:6px}
+.step .tag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:2px;background:var(--k);margin-right:5px;vertical-align:1px}
+.legend .tag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:2px;background:var(--k);margin-right:5px;vertical-align:1px}
+
+.endlist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+.endlist li{display:flex;gap:10px;align-items:flex-start}
+.endlist .ck{margin:0;width:22px;height:22px}
+.endlist .ck:checked::after{left:5px;top:1px;width:6px;height:11px}
+.endlist li.done span{opacity:.55;text-decoration:line-through}
+
+.pager{display:flex;gap:10px;margin-top:18px}
+.pager button{flex:1;min-width:0;border:1px solid var(--line);background:var(--sheet);border-radius:var(--r);padding:11px 12px;cursor:pointer;text-align:left;font-weight:700}
+.pager button:last-child{text-align:right}
+.pager small{display:block;font-weight:500;color:var(--ink-3);font-size:.78rem}
+.pager button[disabled]{visibility:hidden}
+
+/* nomi */
+.nm{font-weight:650;color:var(--ink)}
+.nm.tr{cursor:pointer}
+.nm.t-pl{color:var(--c-green)} .nm.t-bs{color:var(--c-red)} .nm.t-wp,.nm.t-it{color:var(--c-yellow)}
+mark{border-radius:4px;padding:0 3px;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+mark.hl-d{background:color-mix(in srgb,var(--c-orange) 20%,var(--sheet));color:var(--c-orange)}
+mark.hl-x{background:var(--c-red);color:#fff}
+mark.hl-n{background:none;color:inherit;font-weight:800;padding:0}
+mark .nm,mark .nm.nm{color:inherit}
+.lines{margin:2px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.lines li{position:relative;padding-left:15px}
+.lines li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--k,var(--ink-3));opacity:.8}
+.musts{margin:0 0 14px}
+.musts .legend{margin:8px 0 0}
+.musts .tag{font-size:.74rem;padding:4px 9px}
+.namekey{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0}
+.namekey span{font-size:.92rem}
+.nm .en{font-weight:500;font-style:italic;color:var(--ink-3);font-size:.88em}
+.nm.untr{font-style:italic}
+
+/* righe chiave: valore */
+.kv{display:grid;grid-template-columns:minmax(90px,max-content) 1fr;gap:6px 14px;margin:10px 0 0;font-size:.95rem}
+.kv dt{color:var(--ink-3);font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.05em;padding-top:2px}
+.kv dd{margin:0;min-width:0}
+@media (max-width:480px){.kv{grid-template-columns:1fr;gap:2px}.kv dd{margin-bottom:8px}}
+
+.badge{display:inline-block;max-width:100%;overflow-wrap:anywhere;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;border:1px solid currentColor}
+.b-miss{color:var(--amber)} .b-true{color:var(--violet)} .b-done{color:var(--jade)} .b-boss{color:var(--cinnabar)} .b-tier{color:var(--gold)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+
+.pips{display:inline-flex;gap:3px;vertical-align:middle}
+.pips i{width:9px;height:9px;border-radius:2px;background:var(--sheet-2);transform:rotate(45deg)}
+.pips i.on{background:var(--cinnabar)}
+
+.moves{width:100%;border-collapse:collapse;font-size:.92rem}
+.moves td{border-top:1px solid var(--line);padding:7px 6px;vertical-align:top}
+.moves td:first-child{width:22px;padding-left:0}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-top:4px;border:1px solid var(--line)}
+.c-blu,.c-blue{background:#3b82f6}.c-oro,.c-gold,.c-giallo{background:#e0b030}.c-rosso,.c-red{background:#e0392b}.c-viola,.c-purple{background:#8b5cf6}.c-nero,.c-black{background:#1a1a1a}.c-bianco,.c-white{background:#f4f4f4}.c-verde,.c-green{background:#22a06b}.c-nessuno{background:transparent;border-style:dashed}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.item{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start}
+.item .ck{margin:2px 0 0;width:24px;height:24px}
+.item .ck:checked::after{left:6px;top:1px}
+.item.done h3{opacity:.6}
+
+.searchbox{width:100%;background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;font-size:1rem;margin-bottom:12px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;align-items:center}
+.toggle{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--sheet);border-radius:99px;padding:6px 12px;font-size:.88rem;font-weight:700;cursor:pointer}
+.toggle input{accent-color:var(--cinnabar);width:16px;height:16px}
+
+.spoiler{position:relative}
+.spoiler .veil{border:1px dashed var(--line);border-radius:var(--r);padding:14px;text-align:center;cursor:pointer;background:var(--sheet-2);font-weight:700;width:100%}
+.spoiler.open .veil{display:none}
+.spoiler:not(.open) .hid{display:none}
+
+.res{display:block;text-decoration:none;color:inherit}
+.res small{color:var(--ink-3)}
+.gtable{width:100%;border-collapse:collapse;font-size:.92rem}
+.gtable th,.gtable td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.gtable th{font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3)}
+.scroll{overflow-x:auto}
+
+.btn{border:1px solid var(--line);background:var(--sheet);border-radius:9px;padding:9px 14px;font-weight:700;cursor:pointer}
+.btn.red{color:var(--cinnabar);border-color:color-mix(in srgb,var(--cinnabar) 50%,transparent)}
+.btn.solid{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
+textarea{width:100%;min-height:90px;background:var(--sheet);border:1px solid var(--line);border-radius:9px;padding:10px;font:inherit;font-size:.85rem;color:var(--ink)}
+.save-chip{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;color:var(--ink-3)}
+.save-chip i{width:8px;height:8px;border-radius:50%;background:var(--ink-3)}
+.save-chip.cloud i{background:var(--jade)}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.empty{color:var(--ink-3);font-style:italic;padding:18px;text-align:center;border:1px dashed var(--line);border-radius:var(--r)}
+.src{font-size:.8rem;color:var(--ink-3);word-break:break-word}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--sheet);padding:10px 16px;border-radius:99px;font-weight:700;font-size:.9rem;z-index:80;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+.chip.locked{color:var(--ink-3);border-style:dashed}
+.lockcard{text-align:left;border-style:dashed}
+.moreahead{margin-top:10px;border-style:dashed}
+.blur{cursor:pointer}
+.blur .item>div{filter:blur(6px);user-select:none}
+.from{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:2px 0 6px;font-size:.95rem}
+.lbl{font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 6px;border-radius:4px;background:color-mix(in srgb,var(--c-green) 18%,var(--sheet));color:var(--c-green);white-space:nowrap}
+.route{list-style:none;counter-reset:r;margin:4px 0 8px;padding:0;display:flex;flex-direction:column;gap:4px;border-left:2px dashed var(--line);padding-left:12px}
+.route li{counter-increment:r;position:relative;padding-left:24px;font-size:.95rem}
+.route li::before{content:counter(r);position:absolute;left:0;top:.15em;width:18px;height:18px;border-radius:50%;background:var(--sheet-2);color:var(--ink-2);font-size:.7rem;font-weight:800;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+.see{margin-top:8px;font-size:.92rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.see .lbl{background:var(--sheet-2);color:var(--ink-2)}
+.uplist{display:flex;flex-direction:column;gap:8px}
+.up{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--sheet)}
+.up-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.up-to{flex:0 0 auto;font-family:var(--f-display);font-weight:800;color:var(--c-yellow);font-variant-numeric:tabular-nums}
+.up-mat{font-size:.9rem;margin-top:3px}
+.up-why{font-size:.88rem;color:var(--ink-3);margin-top:2px}
+.inv{margin:0 0 14px}
+.invlist{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.invlist li{font-size:.88rem;border:1px solid var(--line);border-radius:6px;padding:3px 8px;background:var(--sheet)}
+.invlist li.new{border-color:var(--c-yellow);background:color-mix(in srgb,var(--c-yellow) 12%,var(--sheet))}
+.linkbtn{border:0;background:none;padding:0;color:var(--c-blue);text-decoration:underline;cursor:pointer;font:inherit}
+.bells{display:flex;flex-direction:column;gap:6px}
+.cmpsel{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:end;margin:0 0 12px}
+.cmpsel>div{min-width:0}
+.cmpsel select{width:100%}
+@media (max-width:480px){.cmpsel{grid-template-columns:1fr}.cmpsel #cmp-swap{justify-self:center}}
+.cmptab{width:100%;border-collapse:collapse;font-size:.92rem}
+.cmptab th,.cmptab td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmptab th{font-size:.95rem}
+.cmptab td:first-child{color:var(--ink-3);font-size:.84rem;width:34%}
+.cmptab td.win{color:var(--c-green);font-weight:800}
+.cmptab td.win::after{content:" ✓"}
+.installbar{display:flex;gap:8px;align-items:center;max-width:860px;margin:10px auto 0;padding:10px 12px;margin-left:max(16px,env(safe-area-inset-left,0px));margin-right:max(16px,env(safe-area-inset-right,0px));background:var(--sheet);border:1px solid var(--c-green);border-radius:12px;font-size:.9rem}
+.installbar span{flex:1;min-width:0}
+@media (min-width:900px){.installbar{margin-left:auto;margin-right:auto}}
+.rating{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 6px}
+.rbox{border:1px solid var(--line);background:var(--sheet);border-radius:12px;padding:8px 10px;display:block;min-width:0}
+.rbox small,.rbox em{display:block}
+.rbox small{font-size:.7rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.rbox b{font-family:var(--f-display);font-size:1.7rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.rbox i{font-style:normal;color:var(--ink-3);font-size:.8rem;margin-left:2px}
+.rbox em{font-style:normal;font-size:.72rem;color:var(--ink-3);line-height:1.2}
+.rbox.sc b{font-size:1.15rem;padding-top:6px}
+.sc-ottimo{color:var(--c-green)} .sc-buono{color:var(--c-green)} .sc-medio{color:var(--c-orange)} .sc-scarso{color:var(--c-red)}
+.phases{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 4px}
+.phases span{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--ink-2)}
+.phases span.on{border-color:var(--ink);color:var(--ink)}
+.procon{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.pro,.con{font-size:.92rem;padding-left:20px;position:relative}
+.pro::before{content:"+";position:absolute;left:4px;color:var(--c-green);font-weight:900}
+.con::before{content:"−";position:absolute;left:4px;color:var(--c-red);font-weight:900}
+.rmini{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.84rem;color:var(--ink-2);margin:6px 0 2px}
+.rmini b{color:var(--ink)}
+.leave{border-left:5px solid var(--c-orange)}
+.belllist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.belllist li{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:9px;padding:8px 10px;background:var(--sheet)}
+.belllist li .ck{margin:0;flex:0 0 auto}
+.belllist li.done{border-color:color-mix(in srgb,var(--c-green) 50%,var(--line))}
+.belllist li.done span{opacity:.7}
+.bellbtn{border:1px solid var(--line);background:var(--sheet);border-radius:9px;padding:9px 12px;text-align:left;cursor:pointer;font-weight:600;color:var(--ink)}
+.bellbtn:hover{border-color:var(--c-green)}
+.here{border:2px solid var(--c-green)}
+.here .eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--c-green)}
+.mini{background:var(--sheet);border:1px solid var(--line);border-left:5px solid var(--k);border-radius:var(--r);padding:10px 12px}
+.mini .st-title{font-weight:800}
+.tale-now{border-left:5px solid var(--c-grey)}
+.ponr-card{border:2px solid var(--c-red)}
+.res{display:block;width:100%;text-align:left;cursor:pointer;color:inherit;font:inherit}
+.nm{cursor:pointer}
+#sheet{position:fixed;inset:0;z-index:90}
+.sh-back{position:absolute;inset:0;background:rgb(0 0 0 / .5)}
+.sh-panel{position:absolute;left:0;right:0;bottom:0;max-height:86vh;overflow:auto;background:var(--paper);border-radius:16px 16px 0 0;padding:14px max(16px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));box-shadow:0 -8px 30px rgb(0 0 0 / .35)}
+@media (min-width:700px){.sh-panel{left:50%;transform:translateX(-50%);width:640px;bottom:24px;border-radius:16px}}
+.sh-x{position:sticky;top:0;display:block;margin:0 0 6px auto;border:1px solid var(--line);background:var(--sheet);border-radius:99px;padding:6px 12px;font-weight:700;cursor:pointer;z-index:2}
+#shbody h3{font-size:1.3rem;margin:4px 0}
+.ks .ksrow{border-top:1px solid var(--line);padding:10px 0}
+.kshead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:6px}
+.ksctl{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.kssel{background:var(--sheet);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:.88rem;max-width:100%}
+.ksprev{background:var(--sheet);border:1px dashed var(--line);border-radius:9px;padding:10px 12px;margin:0 0 6px;line-height:1.9}
+.ent h3{margin:2px 0}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:flex;background:var(--sheet);border-top:1px solid var(--line);padding:4px max(6px,env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px))}
+.bn{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;text-decoration:none;color:var(--ink-3);font-size:.72rem;font-weight:700;border:0;background:none;cursor:pointer;border-radius:10px}
+.bn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bn.on{color:var(--ink);background:color-mix(in srgb,var(--cinnabar) 14%,transparent)}
+.bn.on svg{stroke:var(--cinnabar)}
+@media (max-width:899px){.tabs{display:none}.top-in{padding-block:10px 10px}}
+@media (min-width:900px){.bnav{display:none}}
+.sumrow{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 4px}
+.sum{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);background:var(--sheet);border-radius:12px;padding:10px 12px;cursor:pointer;color:var(--ink)}
+.sum b{font-family:var(--f-display);font-size:1.6rem;line-height:1;font-variant-numeric:tabular-nums}
+.sum span{font-size:.82rem;line-height:1.25;color:var(--ink-2)}
+.sum.s-o b{color:var(--c-orange)} .sum.s-r b{color:var(--c-red)} .sum.s-g b{color:var(--c-green)}
+.sum.s-o{border-left:4px solid var(--c-orange)} .sum.s-r{border-left:4px solid var(--c-red)} .sum.s-g{border-left:4px solid var(--c-green)}
+.sum.zero{opacity:.55;border-left-color:var(--line)}
+.altro{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.alt{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--sheet);border-radius:12px;padding:12px}
+.alt small{color:var(--ink-3);font-size:.8rem}
+.here-step{outline:3px solid var(--c-green);outline-offset:2px;position:relative}
+.herebadge{position:absolute;top:-11px;right:10px;background:var(--c-green);color:#06140c;font-size:.68rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:99px}
+.now{border-color:color-mix(in srgb,var(--jade) 50%,var(--line));margin:0 0 14px}
+.now h3{color:var(--jade)}
+.rate{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;margin:10px 0 2px;font-size:.84rem;max-width:340px}
+.rate span{color:var(--ink-3);font-weight:700}
+.rate .rb{height:6px;background:var(--sheet-2);border-radius:99px;overflow:hidden}
+.rate .rb i{display:block;height:100%;background:var(--gold)}
+.rate b{font-variant-numeric:tabular-nums}
+.vote{flex:0 0 auto;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--gold);color:var(--gold);font-family:var(--f-display);font-weight:800;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.eqhead{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.fab{position:fixed;right:max(16px,calc(env(safe-area-inset-right,0px) + 12px));bottom:calc(80px + env(safe-area-inset-bottom,0px));z-index:40;border:0;background:var(--cinnabar);color:var(--sheet);border-radius:99px;padding:12px 16px;font-weight:800;box-shadow:0 4px 18px rgb(0 0 0 / .25);cursor:pointer}
+.fab[hidden]{display:none}
+</style>
+
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <div class="seal" aria-hidden="true">影</div>
+      <div class="brand-t">
+        <h1>Phantom Blade Zero</h1>
+        <div class="sub" id="sub">Guida completa al 100%</div>
+      </div>
+      <div class="pct" title="Avanzamento totale"><strong id="pct">0%</strong><span id="pctn">0 / 0</span></div>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="pbar"></i></div>
+    <nav class="tabs" id="tabs" aria-label="Sezioni della guida"></nav>
+  </div>
+</header>
+<div id="installbar" class="installbar" hidden><span>Installa la guida come app: si apre dall'icona e funziona senza internet.</span><button class="btn solid" id="install2">Installa</button><button class="btn" id="install-x" aria-label="Chiudi">✕</button></div>
+<main id="app"><p class="muted">Caricamento della guida…</p></main>
+<button class="fab" id="fab" hidden>Prossimo passo ↓</button>
+<nav class="bnav" id="bnav" aria-label="Navigazione principale"></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="sheet" hidden><div class="sh-back" data-close></div><div class="sh-panel" role="dialog" aria-modal="true" aria-label="Scheda"><button class="sh-x" data-close>Chiudi ✕</button><div id="shbody"></div></div></div>
+
+<script>
+/*DATA*/
+(function(){
+"use strict";
+const $=(s,r=document)=>r.querySelector(s);
+const app=$('#app');
+let G=null;
+
+/* ---------- testo, nomi ---------- */
+const ESC={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'};
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>ESC[c]);
+let GL={}; // en minuscolo -> {it, en, conf}
+let showEN=false;
+function lookup(en){return GL[en.trim().toLowerCase()]||null}
+function nameHTML(en){
+  en=en.trim();
+  const g=lookup(en);const tc=g&&g.c?' t-'+g.c:'';
+  if(g&&g.it&&g.it!==en){
+    return '<span class="nm tr'+tc+'" data-en="'+esc(en)+'">'+esc(g.it)+(showEN?' <span class="en">('+esc(en)+')</span>':'')+'</span>';
+  }
+  return '<span class="nm'+tc+(g&&(g.same||g.it===en)?'':' untr')+'" data-en="'+esc(en)+'">'+esc(en)+'</span>';
+}
+function plainName(en){const g=lookup(en);return g&&g.it?g.it:en}
+/* evidenziatori automatici: scadenze, rischi, note */
+const O='\u0001',C='\u0002';
+const HL_X=/\b(?:mancabil[ei]|punti? di non ritorno|non (?:potrai|puoi|si può|si potrà|potrai) più[^.,;:!?()\[<\u0001\u0002]*|(?:la|lo|li|le) perdi(?: per sempre)?|pers[oaie] per sempre|per sempre|fallisce|fallirà|falliscono|irrecuperabil[ei]|diventa(?:no)? ostil[ei]|spariscono|sparisce|scompare|scompaiono|non tornare indietro)/gi;
+const HL_N=/\b(?:salva(?: a mano| il gioco| la partita)?|torna(?:ci)?(?: qui)? (?:più avanti|più tardi|dopo)|ricordati(?: di)?|non saltare|importante|attenzione)\b/gi;
+const HL_D=/\b(?:[Pp]rima (?:di|che)|[Ee]ntro|[Pp]rima del(?:la|lo|l'|le)?)\b(?:(?! e (?:la|il|lo|le|i|gli|l'|poi|usa|con|non)\b)(?:[^.,;:!?()\[<\u0001\u0002]|\[\[[^\]]+\]\]))*/g;
+function mark(s){
+  return s.replace(HL_X,m=>O+'x'+m+C).replace(HL_N,m=>O+'n'+m+C).replace(HL_D,m=>m.trim().length<9?m:O+'d'+m.replace(/\s+$/,'')+C+(m.match(/\s+$/)||[''])[0]);
+}
+function T(s,noHL){
+  if(s==null)return '';
+  if(Array.isArray(s))return s.map(x=>T(x,noHL)).join(', ');
+  s=String(s); if(!noHL)s=mark(s);
+  return s.split(/(\[\[[^\]]+?\]\])/).map((part,i)=>i%2?nameHTML(part.slice(2,-2)):esc(part).replace(/&lt;(\/?)b&gt;/g,'<$1b>').replace(/&lt;br\s*\/?&gt;/g,'<br>')).join('')
+   .replace(/\u0001([dxn])/g,'<mark class="hl-$1">').replace(/\u0002/g,'</mark>');
+}
+const TT=s=>T(s,true);
+/* testo lungo → righe corte con pallino */
+function L(s){
+  if(s==null)return '';
+  if(Array.isArray(s))return '<ul class="lines">'+s.map(x=>'<li>'+T(x)+'</li>').join('')+'</ul>';
+  s=String(s);
+  if(P(s).length<170)return T(s);
+  const parts=s.split(/(?<=[.!?])(?<!\b(?:Lv|lv|Liv|liv|n|N|nr|es|ecc|pag|cap|Cap|vs|St|ca)\.)\s+(?=[A-ZÀÈÉÌÒÙ\[<"«])/);
+  if(parts.length<2)return T(s);
+  let open=false;const out=[];
+  for(let p of parts){if(open)p='<b>'+p;const o=(p.match(/<b>/g)||[]).length,c=(p.match(/<\/b>/g)||[]).length;if(o>c){p+='</b>';open=true}else open=false;out.push('<li>'+T(p)+'</li>')}
+  return '<ul class="lines">'+out.join('')+'</ul>';
+}
+function P(s){ // testo semplice (per ricerca e titoli)
+  if(s==null)return '';
+  if(Array.isArray(s))return s.map(P).join(' ');
+  return String(s).replace(/<[^>]+>/g,'').replace(/\[\[([^\]]+?)\]\]/g,(m,n)=>plainName(n));
+}
+function PEN(s){if(s==null)return '';if(Array.isArray(s))return s.map(PEN).join(' ');return String(s).replace(/\[\[([^\]]+?)\]\]/g,'$1')}
+const strip=s=>String(s||'').replace(/^\[\[|\]\]$/g,'');
+
+/* ---------- avanzamento (spunte) ---------- */
+const LS='pbz_guida_v1';
+let ST={}; // id -> [0|1, ts]
+let cloud=null, uid=null, saveTimer=null, saving=false, again=false;
+function lsGet(){try{return JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch(e){return {}}}
+function lsSet(){try{localStorage.setItem(LS,JSON.stringify(ST))}catch(e){}}
+function prefsGet(){try{return JSON.parse(localStorage.getItem(LS+'_p')||'{}')||{}}catch(e){return {}}}
+function prefsSet(p){try{localStorage.setItem(LS+'_p',JSON.stringify(p))}catch(e){}}
+function merge(a,b){const o=Object.assign({},a);for(const k in b){const v=b[k];if(!Array.isArray(v))continue;if(!o[k]||(v[1]||0)>(o[k][1]||0))o[k]=v}return o}
+const isDone=id=>!!(ST[id]&&ST[id][0]);
+const sidOf=(c,s,j)=>'s:'+c.id+':'+(s&&s.sid!=null?s.sid:j);
+/* spoiler: fin dove è arrivato il giocatore (indice del capitolo) */
+let RC=null;
+function reach(){if(RC==null)RC=calcReach();return RC}
+function calcReach(){
+  let r=ST.reach&&Array.isArray(ST.reach)?+ST.reach[0]||0:0;
+  (G.story||[]).forEach((c,i)=>{if(i<=r)return;const pre=[ 's:'+c.id+':','l:'+c.id+':','e:'+c.id+':'];for(const k in ST){if(ST[k]&&ST[k][0]&&pre.some(p=>k.startsWith(p))){r=i;break}}});
+  return r;
+}
+function setReach(i){ST.reach=[i,Date.now()];RC=null;lsSet();queueCloud()}
+const vis=at=>opts.all||at==null||at<=reach();
+function setDone(id,v){ST[id]=[v?1:0,Date.now()];RC=null;lsSet();queueCloud();updateTotals()}
+function queueCloud(){if(!cloud)return;clearTimeout(saveTimer);saveTimer=setTimeout(pushCloud,1200)}
+async function pushCloud(){
+  if(!cloud)return; if(saving){again=true;return}
+  saving=true;
+  try{await cloud.set({st:JSON.stringify(ST),at:Date.now()});setSaveChip(true)}
+  catch(e){setSaveChip(false,e&&e.code)}
+  saving=false; if(again){again=false;pushCloud()}
+}
+async function initCloud(){
+  try{
+    if(!window.claude||!window.claude.use)return;
+    const [db,user]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);
+    if(!db||!user)return;
+    uid=await user.id(); if(!uid)return;
+    const ref=db.doc('data/users/'+uid+'/progress');
+    const snap=await ref.get();
+    if(snap.exists){try{const remote=JSON.parse(snap.data().st||'{}');ST=merge(ST,remote);RC=null;lsSet()}catch(e){}}
+    cloud=ref; setSaveChip(true);
+    await pushCloud(); render(); updateTotals();
+  }catch(e){cloud=null}
+}
+let saveState='local';
+function setSaveChip(ok,code){saveState=ok?'cloud':'local';const c=$('#savechip');if(c)c.outerHTML=saveChipHTML()}
+function saveChipHTML(){return saveState==='cloud'?'<span id="savechip" class="save-chip cloud"><i></i>Progressi salvati sul tuo account (telefono e PC)</span>':'<span id="savechip" class="save-chip"><i></i>Progressi salvati solo su questo dispositivo</span>'}
+
+/* ---------- elenco di tutte le cose spuntabili ---------- */
+let ALL=[]; // {id, sec}
+function collect(){
+  ALL=[];
+  (G.story||[]).forEach(c=>{(c.steps||[]).forEach((s,i)=>ALL.push({id:sidOf(c,s,i),sec:'storia'}));(c.beforeLeave||[]).forEach((s,i)=>ALL.push({id:'l:'+c.id+':'+i,sec:'storia'}));(c.end||[]).forEach((s,i)=>ALL.push({id:'e:'+c.id+':'+i,sec:'storia'}))});
+  (G.tales||[]).forEach(t=>{(t.steps||[]).forEach((s,i)=>ALL.push({id:'t:'+t.id+':'+i,sec:'racconti'}))});
+  (G.bosses||[]).forEach(b=>ALL.push({id:'b:'+b.id,sec:'boss'}));
+  ['weapons','edges','gear'].forEach(k=>(G.gear[k]||[]).forEach((w,i)=>ALL.push({id:'w:'+k+':'+slug(w.en)+':'+i,sec:'armi'})));
+  (G.extra.secrets||[]).forEach((x,i)=>ALL.push({id:'x:'+i+':'+slug(x.en),sec:'segreti'}));
+  (G.extra.collectibles||[]).forEach((c,ci)=>(c.list||[]).forEach((x,i)=>ALL.push({id:'c:'+ci+':'+i+':'+slug(x.en),sec:'segreti'})));
+  (G.extra.trophies||[]).forEach((t,i)=>ALL.push({id:'tr:'+slug(t.en),sec:'trofei'}));
+}
+function slug(s){return P(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)}
+function count(filter){let d=0,n=0;for(const x of ALL){if(filter&&!filter(x))continue;n++;if(isDone(x.id))d++}return [d,n]}
+function updateTotals(){
+  const [d,n]=count();const p=n?Math.round(d*100/n):0;
+  $('#pct').textContent=p+'%';$('#pctn').textContent=d+' / '+n;$('#pbar').style.width=p+'%';
+  document.querySelectorAll('[data-prog]').forEach(el=>{const pre=el.dataset.prog;const [a,b]=count(x=>x.id.startsWith(pre));el.textContent=a+' / '+b;const bar=el.parentElement.querySelector('.bar i');if(bar)bar.style.width=(b?a*100/b:0)+'%'});
+}
+function ck(id,label){return '<input type="checkbox" class="ck" data-id="'+esc(id)+'" aria-label="'+esc(label||'Fatto')+'"'+(isDone(id)?' checked':'')+'>'}
+
+/* ---------- viste ---------- */
+const VIEWS=[
+  ['adesso','Dove sono'],['inizia','Inizia qui'],['storia','Storia'],['racconti','Racconti'],['boss','Boss'],['armi','Armi'],['build','Build'],['segreti','Segreti'],['trofei','Trofei'],['finali','Finali'],['cerca','Cerca']
+];
+let chosenCh=null;
+let view='inizia', chapter=null, opts=prefsGet(), pendingScroll=null, pendingPos=null;
+showEN=!!opts.en;
+const ICO={
+  adesso:'<path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/>',
+  storia:'<path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/>',
+  cerca:'<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>',
+  racconti:'<path d="M7 4h10v16l-5-3-5 3z"/>',
+  altro:'<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>'
+};
+const BNAV=[['adesso','Dove sono'],['storia','Storia'],['cerca','Cerca'],['racconti','Missioni'],['altro','Altro']];
+const ALTRO=[['boss','Boss','Tutti i boss con attacchi e consigli'],['armi','Armi','Armi, Eteree, accessori, potenziamenti'],['build','Build','Build consigliate'],['segreti','Segreti','Collezionabili e oggetti rari'],['trofei','Trofei','Trofei e percorso per il platino'],['finali','Finali','Finali e Nuova partita +'],['inizia','Guida e impostazioni','Come usare la guida, colori, salvataggi']];
+function tabs(){
+  $('#tabs').innerHTML=VIEWS.map(([k,l])=>'<a href="#'+k+'"'+(view===k?' aria-current="page"':'')+'>'+(k==='racconti'?'Missioni':l)+'</a>').join('');
+  const inAltro=ALTRO.some(a=>a[0]===view);
+  $('#bnav').innerHTML=BNAV.map(([k,l])=>{const cur=k==='altro'?inAltro:view===k;return (k==='altro'?'<button data-altro':'<a href="#'+k+'"')+' class="bn'+(cur?' on':'')+'"'+(cur?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true">'+ICO[k]+'</svg><span>'+l+'</span>'+(k==='altro'?'</button>':'</a>')}).join('');
+}
+function altroHTML(){return '<h3>Altre sezioni</h3><div class="altro">'+ALTRO.map(([k,l,d])=>'<a class="alt" href="#'+k+'"><b>'+l+'</b><small>'+d+'</small></a>').join('')+'</div>'}
+function route(){
+  const h=(location.hash||'').replace('#','');
+  const pm=h.match(/^pos-([a-z0-9]+)-([a-z0-9]+)$/);
+  if(pm){const q=stepAt({c:pm[1],s:pm[2]});if(q){pendingPos=q;view='adesso';render();window.scrollTo(0,0);return}}
+  const m=h.match(/^storia-(.+)$/);
+  if(m&&G.story.some(c=>c.id===m[1])){view='storia';chapter=m[1]}
+  else if(VIEWS.some(v=>v[0]===h))view=h;
+  else view=curPos()?'adesso':'inizia';
+  if(view==='storia'&&!m){const cp=curPos();chapter=chosenCh||(cp?G.story[cp.ci].id:null)||(opts.ch&&G.story.some(c=>c.id===opts.ch)?opts.ch:(G.story[0]&&G.story[0].id))}
+  render(); window.scrollTo(0,0);
+}
+function render(){
+  tabs();
+  const f={adesso:vAdesso,inizia:vInizia,storia:vStoria,racconti:vRacconti,boss:vBoss,armi:vArmi,build:vBuild,segreti:vSegreti,trofei:vTrofei,finali:vFinali,cerca:vCerca}[view];
+  app.innerHTML=f();
+  if(view==='cerca'){const i=$('#q');if(i){i.value=opts.q||'';i.focus({preventScroll:true});doSearch()}}
+  if(pendingScroll){const el=document.getElementById(pendingScroll);pendingScroll=null;if(el){setTimeout(()=>{el.scrollIntoView({behavior:'smooth',block:'start'})},40)}}
+  updateTotals(); fab();
+}
+function li(a,fn){return (a||[]).map(x=>'<li>'+(fn?fn(x):T(x))+'</li>').join('')}
+function warnBox(title,items,cls){if(!items||!items.length)return '';return '<div class="warn '+(cls||'')+'"><strong>'+esc(title)+'</strong><ul>'+li(items,x=>T(x,true))+'</ul></div>'}
+const KIND={main:'Storia',shrine:'Checkpoint',loot:'Oggetto',rare:'Oggetto raro',weapon:'Arma',tale:'Racconto',boss:'Boss',secret:'Segreto',tip:'Consiglio',note:'Nota importante',build:'Build',miss:'Mancabile',ponr:'Punto di non ritorno'};
+const IMP=['ponr','miss','rare','weapon','boss','secret','tale'];
+const KORD=['main','shrine','loot','rare','weapon','tale','boss','secret','tip','note','build','miss','ponr'];
+const KSYN={item:'loot',chest:'loot',checkpoint:'shrine',edge:'weapon',side:'tale',quest:'tale',hidden:'secret',warning:'note',warn:'note',upgrade:'build',missable:'miss'};
+function kindOf(k){k=String(k||'main').toLowerCase();if(KIND[k])return k;if(KSYN[k])return KSYN[k];return 'main'}
+
+function vInizia(){
+  const x=G.extra, h=[];
+  h.push('<h2>Prima di iniziare</h2><p class="lead">Segui la <b>Storia</b> capitolo per capitolo e spunta ogni passo. I passi con la striscia rossa sono <b>punti di non ritorno</b>, quelli arancioni sono <b>cose mancabili</b>. Le missioni secondarie (nel gioco si chiamano Racconti) hanno una scheda tutta loro con scadenze e passi.</p>');
+  h.push('<div class="toolbar">'+saveChipHTML()+'</div>');
+  h.push('<div class="card now"><h3>Dove sei arrivato nel gioco?</h3><p class="muted small" style="margin:6px 0 10px">La guida ti mostra solo quello che hai già raggiunto, così non ti rovina la sorpresa. Scegli il capitolo in cui sei adesso.</p><select id="reachsel" class="searchbox" style="margin:0">'+G.story.map((c,i)=>'<option value="'+i+'"'+(i===reach()?' selected':'')+'>'+esc(P(c.num))+(i<=reach()?' · '+esc(P('[['+strip(c.en)+']]')):'')+'</option>').join('')+'</select><div class="toolbar" style="margin:10px 0 0"><a class="btn solid" href="#storia-'+esc(G.story[reach()]?G.story[reach()].id:'')+'" style="text-decoration:none">Vai al capitolo</a></div></div>');
+  h.push('<h4>Cosa vogliono dire i colori</h4><div class="card"><div class="legend" style="margin:0">'+KORD.map(k=>'<span class="tag k-'+k+'">'+KIND[k]+'</span>').join('')+'</div><p class="muted small" style="margin:10px 0 0">Solo quattro colori: rosso per boss e punti di non ritorno, arancione per le cose mancabili, giallo per oggetti rari e armi, verde per le campane. Il resto è grigio.</p></div>');
+  h.push(ksPanelHTML());
+  h.push('<h4>Evidenziatori nel testo</h4><div class="card stack" style="gap:8px"><div><mark class="hl-d">prima di sconfiggere il boss</mark> scadenza: fallo prima di quel momento</div><div><mark class="hl-x">mancabile</mark> rischio: se lo salti lo perdi</div><div><mark class="hl-n">salva a mano</mark> nota da ricordare (in grassetto)</div></div>');
+  // punti di non ritorno
+  const pn=[];
+  let pnHidden=0;
+  (G.story||[]).forEach((c,ci)=>(c.steps||[]).forEach((s,i)=>{const k=kindOf(s.k);if(k==='ponr'||k==='miss'){if(vis(ci))pn.push({c,s,i,k});else pnHidden++}}));
+  if(pn.length){
+    h.push('<h4>Tutte le cose mancabili e i punti di non ritorno, in ordine</h4><div class="stack">');
+    h.push('<details class="card"><summary><div><h3>'+pn.length+' avvisi lungo la storia</h3><div class="muted small">Leggili prima di ogni capitolo. Tocca per aprire.'+(pnHidden?' Altri '+pnHidden+' compariranno quando arrivi più avanti.':'')+'</div></div><span class="chev">›</span></summary><div class="body"><ul class="endlist">'+pn.map(o=>'<li><span class="tag k-'+o.k+'">'+(o.k==='ponr'?'Non ritorno':'Mancabile')+'</span><span><a href="#storia-'+esc(o.c.id)+'">'+esc(P(o.c.num))+'</a> · <b>'+T(o.s.title)+'</b>: '+T(o.s.text)+'</span></li>').join('')+'</ul></div></details>');
+    h.push('</div>');
+  }
+  if(G.order&&G.order.length){
+    h.push('<h4>Ordine consigliato: storia e racconti</h4><div class="stack">'+G.order.filter(o=>vis(o.at)).map(o=>'<div class="card"><h3>'+TT(o.when)+'</h3><ul>'+li(o.do)+'</ul></div>').join('')+'</div>');
+  }
+  if(G.routeNote&&vis(G.routeAt))h.push('<div class="card" style="margin-top:12px"><h3>Regioni facoltative: in che ordine</h3><p class="st-text" style="margin-top:6px">'+T(G.routeNote)+'</p></div>');
+  if(x.colors)h.push('<h4>I colori degli attacchi</h4><div class="card"><div class="st-text">'+L(x.colors)+'</div></div>');
+  if(x.basics&&x.basics.length)h.push('<h4>Le basi del combattimento</h4><div class="stack">'+x.basics.map(tipCard).join('')+'</div>');
+  if(x.hidden&&x.hidden.length)h.push('<h4>Cose che il gioco non ti spiega</h4><div class="card"><ul>'+li(x.hidden)+'</ul></div>');
+  if(x.mistakes&&x.mistakes.length)h.push('<h4>Errori da evitare</h4><div class="card"><ul>'+li(x.mistakes)+'</ul></div>');
+  if(x.advanced&&x.advanced.length)h.push('<h4>Consigli avanzati</h4><div class="stack">'+x.advanced.map(tipCard).join('')+'</div>');
+  if(x.farm)h.push('<h4>Come fare soldi ed esperienza all\'inizio</h4><div class="card"><div class="st-text">'+L(x.farm)+'</div></div>');
+  if(x.settings)h.push('<h4>Impostazioni consigliate</h4><div class="card"><div class="st-text">'+L(x.settings)+'</div></div>');
+  const patch=[].concat(x.patch||[],G.gear.patch||[]);
+  if(patch.length){const seen={};h.push('<h4>Aggiornamenti del gioco</h4><div class="stack">'+patch.filter(p=>{const k=p.ver+p.date;if(seen[k])return false;seen[k]=1;return true}).sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(p=>'<div class="card"><h3>'+esc(p.ver||'')+' <span class="muted small">'+esc(fmtDate(p.date))+'</span></h3><p class="st-text" style="margin-top:6px">'+T(p.changes)+'</p></div>').join('')+'</div>')}
+  if(x.bugs&&x.bugs.length)h.push('<h4>Problemi noti che possono bloccarti</h4><div class="stack">'+x.bugs.map(b=>'<div class="card"><b>'+T(b.bug)+'</b><p class="st-text" style="margin:6px 0 0">'+T(b.avoid)+'</p></div>').join('')+'</div>');
+  h.push(settingsBlock());
+  return h.join('');
+}
+/* ---------- app installabile (solo nella versione pubblicata come app) ---------- */
+let installEv=null;
+const isStandalone=()=>{try{return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}catch(e){return false}};
+const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent||'');
+function installHTML(){
+  if(!window.PWA)return '';
+  if(isStandalone())return '<p class="small" style="margin:0"><b>App installata.</b> La apri dall\'icona nella schermata Home e funziona anche senza internet.</p>';
+  if(installEv)return '<button class="btn solid" id="install" style="align-self:flex-start">Installa l\'app sul telefono</button>';
+  if(isIOS())return '<p class="small" style="margin:0"><b>Per installarla su iPhone:</b> in Safari tocca <b>Condividi</b> (il quadrato con la freccia) → <b>Aggiungi alla schermata Home</b> → <b>Aggiungi</b>.</p>';
+  return '<p class="small" style="margin:0"><b>Per installarla:</b> nel menu del browser (⋮ in alto a destra in Chrome) tocca <b>Installa app</b> oppure <b>Aggiungi a schermata Home</b>.</p>';
+}
+if(window.PWA){
+  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEv=e;const b=document.getElementById('installbar');if(b&&!opts.noInstallBar)b.hidden=false;if(view==='inizia')render()});
+  window.addEventListener('appinstalled',()=>{installEv=null;const b=document.getElementById('installbar');if(b)b.hidden=true;toast('App installata')});
+  if('serviceWorker' in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})})}
+}
+function tipCard(t){return '<div class="card"><h3>'+TT(t.title)+'</h3><div class="st-text" style="margin:6px 0 0">'+L(t.text)+'</div></div>'}
+function fmtDate(d){if(!d)return '';const m=String(d).match(/^(\d{4})-(\d{2})-(\d{2})/);if(!m)return d;const M=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];return (+m[3])+' '+M[+m[2]-1]+' '+m[1]}
+
+function settingsBlock(){
+  return '<h4>Impostazioni della guida</h4><div class="card stack">'+
+  '<label class="toggle" style="align-self:flex-start"><input type="checkbox" id="opt-all"'+(opts.all?' checked':'')+'> Mostra tutto, anche gli spoiler</label>'+
+  '<label class="toggle" style="align-self:flex-start"><input type="checkbox" id="opt-en"'+(showEN?' checked':'')+'> Mostra anche i nomi inglesi</label>'+
+  '<p class="muted small" style="margin:0">Utile per cercare video su YouTube. I nomi in corsivo non hanno ancora una traduzione italiana confermata: li lascio in inglese per non inventarli.</p>'+
+  installHTML()+
+  '<div class="toolbar" style="margin:0"><button class="btn" id="exp">Copia il codice dei progressi</button><button class="btn" id="imp">Incolla un codice</button><button class="btn red" id="rst">Azzera i progressi</button></div>'+
+  '<div id="setx"></div></div>';
+}
+
+function chSeal(c,i){
+  const n=['序','一','二','三','四','五','六','七','八','九','十'];
+  if(c.seal)return c.seal;
+  if(/prolog/i.test(c.num))return '序章';
+  if(/epilog|final/i.test(c.num))return '终章';
+  const m=String(c.num).match(/(\d+)/); if(m){const k=+m[1];return (k<=10?n[k]:k)+'章'}
+  return '外传';
+}
+function vStoria(){
+  const S=G.story;const h=[];
+  h.push('<div class="chips" role="tablist" aria-label="Capitoli">'+S.map(c=>{const [a,b]=count(x=>/^[sle]:/.test(x.id)&&x.id.slice(2).startsWith(c.id+':'));const ci=S.indexOf(c);return '<button class="chip'+(vis(ci)?'':' locked')+'" data-ch="'+esc(c.id)+'" aria-pressed="'+(c.id===chapter)+'">'+esc(P(c.num))+(vis(ci)?'<span class="n">'+(b?Math.round(a*100/b):0)+'%</span>':'<span class="n">chiuso</span>')+'</button>'}).join('')+'</div>');
+  const i=S.findIndex(c=>c.id===chapter);const c=S[i];if(!c)return h.join('')+'<p class="empty">Capitolo non trovato.</p>';
+  if(!vis(i)){
+    h.push('<div class="card lockcard"><div class="ch-seal" aria-hidden="true" style="margin:0 auto 12px">'+esc(chSeal(c,i))+'</div><h2 style="text-align:center">'+esc(P(c.num))+'</h2><p class="lead" style="text-align:center">Questo capitolo è chiuso per non rovinarti la sorpresa. Aprilo quando ci arrivi nel gioco.</p><div class="toolbar" style="justify-content:center"><button class="btn solid" data-unlock="'+i+'">Sono arrivato qui: apri il capitolo</button></div></div>');
+    return h.join('');
+  }
+  h.push('<div class="toolbar"><label class="toggle"><input type="checkbox" id="opt-hide"'+(opts.hide?' checked':'')+'> Nascondi i passi fatti</label><label class="toggle"><input type="checkbox" id="opt-only"'+(opts.only?' checked':'')+'> Solo le cose da non saltare</label></div>');
+  h.push('<div class="ch-head"><div class="ch-seal" aria-hidden="true">'+esc(chSeal(c,i))+'</div><div style="min-width:0"><div class="eyebrow">'+esc(P(c.num))+'</div><h2>'+T('[['+strip(c.en)+']]')+'</h2><div class="ch-meta">'+T(c.region)+'</div></div></div>');
+  h.push('<div class="ch-prog"><div class="bar"><i></i></div><span data-prog="s:'+esc(c.id)+':"></span></div>');
+  if(c.summary)h.push('<p class="lead">'+T(c.summary)+'</p>');
+  {const cnt={};(c.steps||[]).forEach(s=>{const k=kindOf(s.k);if(IMP.includes(k))cnt[k]=(cnt[k]||0)+1});
+   const order=['ponr','miss','rare','weapon','boss','secret','tale'];const lab={ponr:['punto di non ritorno','punti di non ritorno'],miss:['cosa mancabile','cose mancabili'],rare:['oggetto raro','oggetti rari'],weapon:['arma','armi'],boss:['boss','boss'],secret:['segreto','segreti'],tale:['racconto','racconti']};
+   if(Object.keys(cnt).length)h.push('<div class="card musts"><h3>Da non saltare in questo capitolo</h3><div class="legend">'+order.filter(k=>cnt[k]).map(k=>'<span class="tag k-'+k+'">'+cnt[k]+' '+lab[k][cnt[k]>1?1:0]+'</span>').join('')+'</div><p class="muted small" style="margin:8px 0 0">Nell\'elenco sotto li riconosci dal bordo spesso e dal titolo colorato.</p></div>')}
+  h.push(warnBox('Attenzione in questo capitolo',c.warn,'danger'));
+  const lo=G.loadout&&G.loadout[c.id];
+  if(lo)h.push(loadoutHTML(lo));
+  h.push(invHTML(i));
+  const gn=c.gearNow;
+  if(gn&&(gn.use||gn.upgrade||gn.skills))h.push(lo?'<details class="card now"><summary><div><h3>Altri consigli su armi e abilità</h3></div><span class="chev">›</span></summary><div class="body"><dl class="kv">'+(gn.use?'<dt>Usa</dt><dd>'+L(gn.use)+'</dd>':'')+(gn.upgrade?'<dt>Potenzia</dt><dd>'+L(gn.upgrade)+'</dd>':'')+(gn.skills?'<dt>Abilità</dt><dd>'+L(gn.skills)+'</dd>':'')+'</dl></div></details>':'<div class="card now"><h3>A questo punto del gioco</h3><dl class="kv">'+(gn.use?'<dt>Usa</dt><dd>'+L(gn.use)+'</dd>':'')+(gn.upgrade?'<dt>Potenzia</dt><dd>'+L(gn.upgrade)+'</dd>':'')+(gn.skills?'<dt>Abilità</dt><dd>'+L(gn.skills)+'</dd>':'')+'</dl></div>');
+  h.push('<h4>Passo per passo</h4><div class="legend">'+KORD.filter(k=>(c.steps||[]).some(s=>kindOf(s.k)===k)).map(k=>'<span class="tag k-'+k+'">'+KIND[k]+'</span>').join('')+'</div>');
+  const HERE=curPos();
+  if(HERE&&HERE.ci===i)h.push('<div class="toolbar"><button class="btn solid" data-goto="'+esc(c.id)+':'+HERE.j+'">Vai a dove sei (passo '+(HERE.j+1)+')</button></div>');
+  h.push('<ol class="steps">');
+  const steps=c.steps||[];
+  let firstOpen=steps.findIndex((s,j)=>!isDone(sidOf(c,s,j))); if(firstOpen<0)firstOpen=steps.length;
+  const ahead=(opts.ah&&opts.ah[c.id])||8;
+  const limit=opts.all?steps.length:Math.min(steps.length,firstOpen+ahead);
+  steps.forEach((s,j)=>{
+    if(j>=limit)return;
+    const id=sidOf(c,s,j), d=isDone(id), k=kindOf(s.k);const here=HERE&&HERE.ci===i&&HERE.j===j;
+    if(opts.hide&&d)return; if(opts.only&&!IMP.includes(k))return;
+    h.push('<li class="step k-'+k+(IMP.includes(k)?' imp':'')+(d?' done':'')+(here?' here-step':'')+'" id="st-'+j+'">'+(here?'<div class="herebadge">Sei qui</div>':'')+'<div>'+ck(id,'Passo '+(j+1)+' fatto')+'<div class="num">'+(j+1)+'</div></div><div class="st-body"><div class="st-top"><span class="tag">'+KIND[k]+'</span><span class="st-title">'+TT(s.title)+'</span></div>'+(s.from?'<div class="from"><span class="lbl">Parti da</span>'+T(s.from,true)+'</div>':'')+(s.route&&s.route.length?'<ol class="route">'+s.route.map(r=>'<li>'+T(r)+'</li>').join('')+'</ol>':'')+'<div class="st-text">'+L(s.text)+'</div>'+(s.see?'<div class="see"><span class="lbl">Sei nel posto giusto se</span>'+T(s.see,true)+'</div>':'')+(s.loot&&s.loot.length?'<div class="loot">'+s.loot.map(l=>'<span>'+T(l)+'</span>').join('')+'</div>':'')+'</div></li>');
+  });
+  h.push('</ol>');
+  if(limit<steps.length){
+    h.push('<div class="card moreahead"><p style="margin:0 0 10px">Altri <b>'+(steps.length-limit)+' passi</b> in questo capitolo. Li vedi man mano che spunti quelli fatti, così non scopri in anticipo cosa ti aspetta.</p><button class="btn" data-more="'+esc(c.id)+'">Mostra i prossimi 8 passi</button></div>');
+    h.push(pagerHTML(S,i));
+    return h.join('');
+  }
+  if(c.beforeLeave&&c.beforeLeave.length){h.push('<h4>Prima di lasciare la zona: prendi e fai tutto</h4><div class="card"><ul class="endlist">'+c.beforeLeave.map((e,j)=>{const id='l:'+c.id+':'+j;return '<li class="'+(isDone(id)?'done':'')+'">'+ck(id,'Fatto')+'<span>'+T(e,true)+'</span></li>'}).join('')+'</ul></div>')}
+  if(c.end&&c.end.length){h.push('<h4>Prima di passare al capitolo dopo</h4><div class="card"><ul class="endlist">'+c.end.map((e,j)=>{const id='e:'+c.id+':'+j;return '<li class="'+(isDone(id)?'done':'')+'">'+ck(id,'Controllo fatto')+'<span>'+T(e)+'</span></li>'}).join('')+'</ul></div>')}
+  h.push(pagerHTML(S,i));
+  return h.join('');
+}
+function loadoutHTML(lo){
+  const d=lo.dmg||{};const h=['<div class="card now"><h3>Per fare più danni adesso</h3><dl class="kv">'];
+  if(d.main)h.push('<dt>Arma principale</dt><dd>'+L(d.main)+'</dd>');
+  if(d.second)h.push('<dt>Seconda arma</dt><dd>'+L(d.second)+'</dd>');
+  if(d.edges&&d.edges.length)h.push('<dt>Eteree</dt><dd>'+L([].concat(d.edges))+'</dd>');
+  if(d.gear&&d.gear.length)h.push('<dt>Accessori</dt><dd>'+L([].concat(d.gear))+'</dd>');
+  if(d.skills&&d.skills.length)h.push('<dt>Abilità</dt><dd>'+L([].concat(d.skills))+'</dd>');
+  h.push('</dl>');
+  if(lo.upgrade&&lo.upgrade.length)h.push('<h4>Potenzia adesso</h4><div class="uplist">'+lo.upgrade.map(u=>'<div class="up"><div class="up-top"><span class="up-item">'+T(u.item,true)+'</span><span class="up-to">'+esc(P(u.to||''))+'</span></div>'+(u.mat?'<div class="up-mat">'+T(u.mat)+'</div>':'')+(u.why?'<div class="up-why">'+T(u.why)+'</div>':'')+'</div>').join('')+'</div>');
+  if(lo.howto&&lo.howto.length)h.push('<h4>Come usarle</h4>'+L([].concat(lo.howto)));
+  if(lo.boss)h.push('<h4>Contro il boss del capitolo</h4><div class="st-text">'+L(lo.boss)+'</div>');
+  if(lo.skip)h.push('<h4>Non sprecare</h4><div class="st-text">'+L(lo.skip)+'</div>');
+  h.push('</div>');return h.join('');
+}
+const IVG=[['arm','Armi'],['ete','Eteree'],['acc','Accessori'],['med','Medicinali'],['key','Oggetti speciali e chiavi'],['mat','Materiali'],['doc','Documenti e Fiori della memoria'],['oth','Altro']];
+function invHTML(ci){
+  const S=G.story,c=S[ci];
+  const lastDone=(ch)=>{let p=-1;(ch.steps||[]).forEach((s,j)=>{if(isDone(sidOf(ch,s,j)))p=j});return p};
+  const pos=lastDone(c);
+  const items=new Map();const missed=[];
+  for(let x=0;x<=ci;x++){
+    const ch=S[x];const until=x<ci?(ch.steps||[]).length-1:pos;const tracked=lastDone(ch)>=0;
+    (ch.steps||[]).forEach((s,j)=>{
+      if(j>until||!s.loot)return;
+      const done=isDone(sidOf(ch,s,j));
+      [].concat(s.loot).forEach(l=>{
+        const str=String(l);const mm=str.match(/(?:x|×)\s*(\d+)|(\d+)\s*(?:x|×)/i);const qty=mm?+(mm[1]||mm[2]):1;
+        const ns=[...str.matchAll(/\[\[([^\]]+?)\]\]/g)].map(m=>m[1].trim());
+        ns.forEach(n=>{const g=lookup(n);const iv=(g&&g.iv)||'oth';if(iv==='cur')return;
+          const key=n.toLowerCase();const o=items.get(key)||{n,iv,qty:0,ch:x,j,cur:x===ci};o.qty+=qty;items.set(key,o);
+          if(!done&&tracked&&(x<ci||j<pos))missed.push({n,ch:ch,x,j,title:s.title});});
+      });
+    });
+  }
+  if(!items.size)return '';
+  const h=['<details class="card inv"><summary><div style="min-width:0"><h3>Cosa dovresti avere adesso</h3><div class="muted small">'+items.size+' oggetti raccolti fin qui seguendo la guida'+(missed.length?' · <b style="color:var(--c-red)">'+missed.length+' forse saltati</b>':'')+'</div></div><span class="chev">›</span></summary><div class="body">'];
+  h.push('<p class="muted small" style="margin:0 0 8px">Conta tutto quello che la guida ti fa prendere fino all\'ultimo passo che hai spuntato in questo capitolo. Confrontalo con il tuo inventario. In giallo i nuovi di questo capitolo.</p>');
+  if(missed.length)h.push('<div class="warn danger" style="margin:0 0 12px"><strong>Forse li hai saltati</strong><ul>'+missed.map(m=>'<li>'+T('[['+m.n+']]',true)+' · <button class="linkbtn" data-goto="'+esc(m.ch.id)+':'+m.j+'">'+esc(P(m.ch.num))+', passo '+(m.j+1)+'</button></li>').join('')+'</ul></div>');
+  IVG.forEach(([g,l])=>{const L2=[...items.values()].filter(o=>o.iv===g);if(!L2.length)return;
+    h.push('<h4>'+l+' ('+L2.length+')</h4><ul class="invlist">'+L2.map(o=>'<li'+(o.cur?' class="new"':'')+'>'+T('[['+o.n+']]',true)+(o.qty>1?' <span class="muted">×'+o.qty+'</span>':'')+'</li>').join('')+'</ul>')});
+  h.push('</div></details>');return h.join('');
+}
+function pagerHTML(S,i){
+  const h=[];
+  const pv=S[i-1],nx=S[i+1];
+  if(nx&&!vis(i+1)){
+    h.push('<div class="card lockcard" style="margin-top:18px"><p style="margin:0 0 10px"><b>Hai finito '+esc(P(S[i].num))+'?</b> Il prossimo capitolo è chiuso per evitare spoiler.</p><button class="btn solid" data-unlock="'+(i+1)+'">Apri '+esc(P(nx.num))+'</button></div>');
+    if(pv)h.push('<div class="pager"><button data-ch="'+esc(pv.id)+'"><small>← Indietro</small>'+esc(P(pv.num))+'</button><button disabled></button></div>');
+    return h.join('');
+  }
+  h.push('<div class="pager"><button data-ch="'+(pv?esc(pv.id):'')+'"'+(pv?'':' disabled')+'><small>← Indietro</small>'+(pv?esc(P(pv.num)):'')+'</button><button data-ch="'+(nx?esc(nx.id):'')+'"'+(nx?'':' disabled')+'><small>Avanti →</small>'+(nx?esc(P(nx.num)):'')+'</button></div>');
+  return h.join('');
+}
+
+function regKey(t){const m=String(t.region||'').match(/\[\[([^\]]+?)\]\]/);return m?plainName(m[1]):P(t.region)}
+function regionsOf(list){const r=[];list.forEach(t=>{const k=regKey(t);if(k&&!r.includes(k))r.push(k)});return r}
+function vRacconti(){
+  const L=G.tales||[];const h=[];
+  h.push('<h2>Missioni secondarie</h2>');
+  const TABS=[['Tales','Racconti'],['Mysteries','Misteri'],['Collectibles','Collezionabili'],['other','Capitolo facoltativo']];
+  const tabOf=t=>TABS.some(x=>x[0]===t.tab)?t.tab:'other';
+  const tb=opts.ttab||'Tales';
+  h.push('<p class="lead">Nel diario del gioco sono divise in tre schede: <b>Racconti</b> (33), <b>Misteri</b> (11, icona viola: servono per il finale vero) e <b>Collezionabili</b> (10). Le frasi di dialogo tra virgolette sono in inglese quando non ho trovato il testo italiano: scegli la risposta con lo stesso significato.</p>');
+  h.push('<div class="chips">'+TABS.filter(x=>L.some(t=>tabOf(t)===x[0])).map(([k,l])=>'<button class="chip" data-ttab="'+k+'" aria-pressed="'+(tb===k)+'">'+l+'<span class="n">'+L.filter(t=>tabOf(t)===k).length+'</span></button>').join('')+'</div>');
+  if(vis(G.trueAt))h.push(warnBox('Requisiti del finale vero',G.trueEnding,'okbox'));
+  const regs=regionsOf(L.filter(t=>vis(t.at)&&(TABS.some(x=>x[0]===t.tab)?t.tab:'other')===(opts.ttab||'Tales')));const fr=opts.treg||'';
+  h.push('<div class="chips"><button class="chip" data-treg="" aria-pressed="'+(!fr)+'">Tutti<span class="n">'+L.filter(t=>tabOf(t)===tb&&vis(t.at)).length+'</span></button>'+regs.map(r=>'<button class="chip" data-treg="'+esc(r)+'" aria-pressed="'+(fr===r)+'">'+esc(r)+'<span class="n">'+L.filter(t=>regKey(t)===r&&tabOf(t)===tb&&vis(t.at)).length+'</span></button>').join('')+'</div>');
+  h.push('<div class="toolbar"><label class="toggle"><input type="checkbox" id="opt-tmiss"'+(opts.tmiss?' checked':'')+'> Solo mancabili</label><label class="toggle"><input type="checkbox" id="opt-ttrue"'+(opts.ttrue?' checked':'')+'> Solo per il finale vero</label><label class="toggle"><input type="checkbox" id="opt-tdone"'+(opts.tdone?' checked':'')+'> Nascondi i completati</label></div>');
+  let n=0;
+  h.push('<div class="stack">');
+  let th=0;
+  L.forEach(t=>{
+    if(tabOf(t)!==tb)return;
+    if(!vis(t.at)){th++;return}
+    if(fr&&regKey(t)!==fr)return; if(opts.tmiss&&!t.miss)return; if(opts.ttrue&&!t.trueEnding)return;
+    const pre='t:'+t.id+':';const [a,b]=count(x=>x.id.startsWith(pre));const done=b&&a===b;
+    if(opts.tdone&&done)return; n++;
+    h.push('<details class="card" id="tale-'+esc(t.id)+'"'+(opts.open===t.id?' open':'')+'><summary><div style="min-width:0"><h3>'+T('[['+strip(t.en)+']]')+'</h3><div class="muted small">'+T(t.region)+(t.giver?' · '+T(t.giver):'')+'</div><div class="badges">'+(t.miss?'<span class="badge b-miss">Mancabile</span>':'')+(t.trueEnding?'<span class="badge b-true">Finale vero</span>':'')+(done?'<span class="badge b-done">Completato</span>':'<span class="badge" style="color:var(--ink-3)">'+a+' / '+b+'</span>')+'</div></div><span class="chev">›</span></summary><div class="body">');
+    h.push('<dl class="kv">'+(t.start?'<dt>Come inizia</dt><dd>'+L(t.start)+'</dd>':'')+(t.unlock?'<dt>Da quando</dt><dd>'+T(t.unlock)+'</dd>':'')+(t.deadline?'<dt>Scadenza</dt><dd'+(t.miss?' style="color:var(--amber);font-weight:700"':'')+'>'+T(t.deadline)+'</dd>':'')+'</dl>');
+    h.push('<h4>Passi</h4><ul class="endlist">'+(t.steps||[]).map((s,j)=>{const id=pre+j;return '<li class="'+(isDone(id)?'done':'')+'">'+ck(id,'Passo fatto')+'<span>'+T(s)+'</span></li>'}).join('')+'</ul>');
+    if(t.choices)h.push('<h4>Scelte</h4><div class="st-text">'+L(t.choices)+'</div>');
+    if(t.reward&&t.reward.length)h.push('<h4>Ricompense</h4><div class="loot">'+[].concat(t.reward).map(r=>'<span>'+T(r)+'</span>').join('')+'</div>');
+    if(t.trophy)h.push('<p class="small muted" style="margin-top:10px">Trofeo: '+T(t.trophy)+'</p>');
+    h.push('</div></details>');
+  });
+  h.push('</div>');
+  if(!n)h.push('<p class="empty">Nessun racconto con questi filtri.</p>');
+  if(th)h.push('<p class="empty" style="margin-top:12px">'+th+' racconti sono ancora nascosti: compaiono quando arrivi nella loro zona.</p>');
+  if(G.missables&&G.missables.length)h.push('<h4>Tutti i racconti mancabili e la loro scadenza</h4><div class="card scroll"><table class="gtable"><thead><tr><th>Racconto</th><th>Va finito entro</th></tr></thead><tbody>'+G.missables.filter(m=>vis(m.at)).map(m=>'<tr><td>'+T(m.en)+'</td><td>'+T(m.deadline)+'</td></tr>').join('')+'</tbody></table></div>');
+  return h.join('');
+}
+
+function pips(n){n=Math.max(0,Math.min(5,+n||0));let s='<span class="pips" aria-label="Difficoltà '+n+' su 5">';for(let i=1;i<=5;i++)s+='<i class="'+(i<=n?'on':'')+'"></i>';return s+'</span>'}
+const BTYPE={storia:'Storia',opzionale:'Facoltativo',racconto:'Da racconto',segreto:'Segreto',mini:'Mini boss',finale:'Finale'};
+function vBoss(){
+  const L=G.bosses||[];const h=[];
+  h.push('<h2>Tutti i boss</h2><p class="lead">In ordine di gioco. Spunta il quadrato quando lo sconfiggi.</p>');
+  if(G.bossColors)h.push('<div class="card" style="margin-bottom:12px"><h3>Come leggere gli attacchi</h3><p class="st-text" style="margin-top:6px">'+T(G.bossColors)+'</p></div>');
+  const ty=opts.btype||'';const types=[...new Set(L.map(b=>b.type))].filter(Boolean);
+  h.push('<div class="chips"><button class="chip" data-btype="" aria-pressed="'+(!ty)+'">Tutti<span class="n">'+L.length+'</span></button>'+types.map(t=>'<button class="chip" data-btype="'+esc(t)+'" aria-pressed="'+(ty===t)+'">'+esc(BTYPE[t]||t)+'<span class="n">'+L.filter(b=>b.type===t).length+'</span></button>').join('')+'</div>');
+  h.push('<div class="stack">');
+  let bh=0;
+  L.forEach(b=>{
+    if(ty&&b.type!==ty)return;
+    if(!vis(b.at)){bh++;return}
+    const id='b:'+b.id;
+    h.push('<details class="card'+(isDone(id)?' done':'')+'" id="boss-'+esc(b.id)+'"'+(opts.open===b.id?' open':'')+'><summary><div class="item" style="flex:1;min-width:0">'+ck(id,'Sconfitto')+'<div style="min-width:0"><h3>'+T(b.en)+(b.epithet?' <span class="muted" style="font-weight:500">· '+T(b.epithet)+'</span>':'')+'</h3><div class="muted small">'+T(b.region)+(b.when?' · '+T(b.when):'')+'</div><div class="badges"><span class="badge b-boss">'+esc(BTYPE[b.type]||b.type||'Boss')+'</span>'+(b.miss?'<span class="badge b-miss">Mancabile</span>':'')+' '+pips(b.diff)+'</div></div></div><span class="chev">›</span></summary><div class="body">');
+    h.push('<dl class="kv">'+(b.where?'<dt>Dove</dt><dd>'+T(b.where)+'</dd>':'')+(b.gear?'<dt>Porta</dt><dd>'+T(b.gear)+'</dd>':'')+(b.reward&&b.reward.length?'<dt>Premio</dt><dd>'+T([].concat(b.reward))+'</dd>':'')+(b.trophy?'<dt>Trofeo</dt><dd>'+T(b.trophy)+'</dd>':'')+'</dl>');
+    if(b.phases&&b.phases.length)h.push('<h4>Fasi</h4><ul>'+li(b.phases)+'</ul>');
+    if(b.moves&&b.moves.length)h.push('<h4>Attacchi e come reagire</h4><div class="scroll"><table class="moves"><tbody>'+b.moves.map(m=>'<tr><td><span class="dot c-'+esc(String(m.c||'nessuno').toLowerCase().split(/[\s\/|]/)[0])+'" title="'+esc(m.c||'')+'"></span></td><td><b>'+T(m.n)+'</b><br><span class="st-text">'+T(m.fix)+'</span></td></tr>').join('')+'</tbody></table></div>');
+    if(b.tips&&b.tips.length)h.push('<h4>Consigli</h4><ul>'+li(b.tips)+'</ul>');
+    h.push('</div></details>');
+  });
+  h.push('</div>');
+  if(bh)h.push('<p class="empty" style="margin-top:12px">'+bh+' boss sono ancora nascosti: compaiono quando arrivi al capitolo in cui li incontri.</p>');
+  if(G.bossGeneral&&G.bossGeneral.length)h.push('<h4>Consigli generali per tutti i boss</h4><div class="card"><ul>'+li(G.bossGeneral)+'</ul></div>');
+  return h.join('');
+}
+
+const TIER={S:'Tier S',A:'Tier A',B:'Tier B',C:'Tier C'};
+/* ---------- confronto tra due armi / equipaggiamenti ---------- */
+const CMPK=[['weapons','Armi'],['edges','Eteree'],['gear','Accessori e oggetti']];
+function equipList(){const L=[];CMPK.forEach(([k,lab])=>(G.gear[k]||[]).forEach((w,i)=>{const n=(String(w.en).match(/\[\[([^\]]+?)\]\]/)||[])[1]||strip(w.en);L.push({n,w,k,lab,i})}));return L}
+function cmpPick(id,val,L){
+  return '<select id="'+id+'" class="searchbox" style="margin:0">'+'<option value="">Scegli…</option>'+CMPK.map(([k,lab])=>'<optgroup label="'+esc(lab)+'">'+L.filter(o=>o.k===k&&(vis(o.w.at)||opts.all||o.n===val)).map(o=>'<option value="'+esc(o.n)+'"'+(o.n===val?' selected':'')+'>'+esc(plainName(o.n))+'</option>').join('')+'</optgroup>').join('')+'</select>';
+}
+function compareHTML(){
+  const L=equipList();const A=opts.cmpA||'',B=opts.cmpB||'';
+  const h=['<p class="lead">Scegli due armi, Eteree o accessori e confronta i voti uno accanto all\'altro. Il migliore di ogni riga è in verde.</p>'];
+  h.push('<div class="cmpsel"><div><small class="muted">Prima</small>'+cmpPick('cmp-a',A,L)+'</div><button class="btn" id="cmp-swap" aria-label="Scambia">⇄</button><div><small class="muted">Seconda</small>'+cmpPick('cmp-b',B,L)+'</div></div>');
+  const oa=L.find(o=>o.n===A),ob=L.find(o=>o.n===B);
+  if(!oa||!ob){h.push('<p class="empty">Scegli tutte e due per vedere il confronto. Puoi anche aprire la scheda di un\'arma e toccare «Confronta».</p>');return h.join('')}
+  const ra=ratingOf(A)||{},rb=ratingOf(B)||{};const ph=curPhase();
+  const nowOf=r=>{let v=r[ph];if(v==null){const k=['early','mid','late'].find(x=>r[x]!=null);v=k?r[k]:null}return v};
+  const SC={ottimo:4,buono:3,medio:2,scarso:1};const SCL={ottimo:'Ottimo',buono:'Buono',medio:'Medio',scarso:'Scarso'};
+  const TI={S:4,A:3,B:2,C:1};
+  const rows=[
+    ['Adesso (al tuo punto)',nowOf(ra),nowOf(rb),'n'],
+    ['Inizio gioco',ra.early,rb.early,'n'],['Metà gioco',ra.mid,rb.mid,'n'],['Fine gioco (capitoli)',ra.late,rb.late,'n'],
+    ['Tutta potenziata',ra.end,rb.end,'n'],
+    ['Scala (crescita)',ra.scale,rb.scale,'s'],
+    ['Voto complessivo',oa.w.vote,ob.w.vote,'n'],['Danno',oa.w.dmg,ob.w.dmg,'n'],['Efficacia',oa.w.eff,ob.w.eff,'n'],
+    ['Tier',oa.w.tier,ob.w.tier,'t']
+  ];
+  const val=(x,t)=>x==null||x===''?null:t==='s'?SC[x]||null:t==='t'?TI[x]||null:+x;
+  const show=(x,t)=>x==null||x===''?'–':t==='s'?(SCL[x]||x):String(x);
+  h.push('<div class="card scroll"><table class="cmptab"><thead><tr><th></th><th>'+T('[['+A+']]',true)+'</th><th>'+T('[['+B+']]',true)+'</th></tr></thead><tbody>');
+  let winNow=0,winEnd=0;
+  rows.forEach(([lab,x,y,t],ri)=>{const vx=val(x,t),vy=val(y,t);const wa=vx!=null&&vy!=null&&vx>vy,wb=vx!=null&&vy!=null&&vy>vx;if(ri===0)winNow=(vx||0)-(vy||0);if(ri===4)winEnd=(vx||0)-(vy||0);
+    h.push('<tr><td>'+esc(lab)+'</td><td class="'+(wa?'win':'')+'">'+esc(show(x,t))+'</td><td class="'+(wb?'win':'')+'">'+esc(show(y,t))+'</td></tr>')});
+  h.push('<tr><td>Potenziarla?</td><td>'+T(String(oa.w.upgradePriority||'–').split(/[:.—-]/)[0],true)+'</td><td>'+T(String(ob.w.upgradePriority||'–').split(/[:.—-]/)[0],true)+'</td></tr>');
+  h.push('<tr><td>Tipo</td><td>'+esc(oa.w.type||oa.w.cat||oa.lab)+'</td><td>'+esc(ob.w.type||ob.w.cat||ob.lab)+'</td></tr>');
+  h.push('<tr><td>Migliore per</td><td>'+T(ra.best||'–',true)+'</td><td>'+T(rb.best||'–',true)+'</td></tr>');
+  h.push('</tbody></table></div>');
+  const nA=plainName(A),nB=plainName(B);
+  const say=(d,when)=>d>0?'<b>'+esc(when)+' conviene '+esc(nA)+'</b> (+'+d+')':d<0?'<b>'+esc(when)+' conviene '+esc(nB)+'</b> (+'+(-d)+')':'<b>'+esc(when)+' sono pari</b>';
+  h.push('<div class="card now cmpverdict"><h3>In breve</h3><p style="margin:6px 0 0">'+say(winNow,'Adesso')+'.<br>'+say(winEnd,'A fine gioco, tutte e due potenziate,')+'.</p><p class="muted small" style="margin:8px 0 0">Voti stimati da classifiche della comunità e danni base, non numeri del gioco.</p></div>');
+  h.push('<div class="grid2" style="margin-top:12px">'+[[A,ra],[B,rb]].map(([n,r])=>'<div class="card"><h3>'+T('[['+n+']]',true)+'</h3>'+((r.pro||[]).map(x=>'<div class="pro">'+T(x,true)+'</div>').join('')+(r.contro||[]).map(x=>'<div class="con">'+T(x,true)+'</div>').join('')||'<p class="muted small">Nessuna recensione.</p>')+'<button class="linkbtn" data-ent="'+esc(n)+'" style="margin-top:8px">Leggi la recensione</button></div>').join('')+'</div>');
+  return h.join('');
+}
+function equipCard(w,key,i){
+  const id='w:'+key+':'+slug(w.en)+':'+i;
+  const bar=(l,v)=>v==null||v===''?'':'<span>'+l+'</span><div class="rb"><i style="width:'+Math.max(0,Math.min(10,+v))*10+'%"></i></div><b>'+esc(v)+'/10</b>';
+  const rate=(w.dmg!=null||w.eff!=null)?'<div class="rate">'+bar('Danno',w.dmg)+bar('Efficacia',w.eff)+'</div>':'';
+  const up=w.upgradePriority?'<dt>Potenziarla?</dt><dd>'+T(w.upgradePriority)+'</dd>':'';
+  const nm0=(String(w.en).match(/\[\[([^\]]+?)\]\]/)||[])[1]||strip(w.en);const rmini=ratingHTML(nm0,true);
+  return '<div class="card"><div class="item'+(isDone(id)?' done':'')+'">'+ck(id,'Ottenuto')+'<div style="min-width:0"><div class="eqhead"><h3>'+T(w.en)+'</h3>'+(w.vote!=null&&w.vote!==''?'<div class="vote" title="Voto complessivo">'+esc(w.vote)+'</div>':'')+'</div>'+rate+(rmini?rmini+'<button class="linkbtn" data-ent="'+esc(nm0)+'" style="margin:2px 0 6px">Leggi la recensione</button>':'')+'<div class="badges">'+(w.type||w.cat?'<span class="badge" style="color:var(--ink-2)">'+esc(w.type||w.cat)+'</span>':'')+(w.tier?'<span class="badge b-tier">'+esc(TIER[w.tier]||w.tier)+'</span>':'')+(w.miss?'<span class="badge b-miss">Mancabile</span>':'')+'</div>'+
+  '<dl class="kv">'+(w.traits?'<dt>Com\'è</dt><dd>'+T(w.traits)+'</dd>':'')+(w.effect?'<dt>Effetto</dt><dd>'+T(w.effect)+'</dd>':'')+(w.where?'<dt>Dove</dt><dd>'+T(w.where)+'</dd>':'')+(w.how?'<dt>Come</dt><dd>'+L(w.how)+'</dd>':'')+(w.when?'<dt>Quando</dt><dd>'+T(w.when)+'</dd>':'')+(w.why?'<dt>Giudizio</dt><dd>'+L(w.why)+'</dd>':'')+up+'</dl></div></div></div>';
+}
+function vArmi(){
+  const g=G.gear;const h=[];const tab=opts.atab||'prog';
+  const tabsA=[['cmp','Confronta'],['prog','Cosa usare e quando'],['weapons','Armi'],['edges','Phantom Edge'],['gear','Accessori e oggetti'],['up','Potenziamenti'],['skills','Abilità']];
+  h.push('<h2>Armi ed equipaggiamento</h2><p class="lead">Spunta ciò che hai già. I nomi in corsivo sono quelli inglesi: la traduzione italiana non è ancora confermata.</p>');
+  h.push('<div class="chips">'+tabsA.map(([k,l])=>{const n=(k==='up'||k==='skills'||k==='prog'||k==='cmp')?'':((g[k]||[]).length);return '<button class="chip" data-atab="'+k+'" aria-pressed="'+(tab===k)+'">'+(k==='edges'?T('[[Phantom Edge]]').replace(/<[^>]+>/g,''):l)+(n!==''?'<span class="n">'+n+'</span>':'')+'</button>'}).join('')+'</div>');
+  if(tab==='cmp'){h.push(compareHTML());return h.join('')}
+  if(tab==='prog'){
+    if(g.progression&&g.progression.length)h.push('<div class="stack">'+g.progression.filter(p=>vis(p.at)).map(p=>'<div class="card"><h3>'+T(p.when)+'</h3><dl class="kv">'+(p.use?'<dt>Usa</dt><dd>'+T(p.use)+'</dd>':'')+(p.upgrade?'<dt>Potenzia</dt><dd>'+T(p.upgrade)+'</dd>':'')+(p.why?'<dt>Perché</dt><dd>'+T(p.why)+'</dd>':'')+'</dl></div>').join('')+'</div>');
+    if(!opts.all&&reach()<G.story.length-1)h.push('<p class="muted small" style="margin-top:12px">Le classifiche complete delle armi si vedono con «Mostra tutto» nelle impostazioni (pagina Inizia qui), perché citano armi che trovi più avanti.</p>');
+    else if(g.topDamage&&g.topDamage.length)h.push('<h4>Le armi che fanno più danno</h4><div class="card"><ol>'+li(g.topDamage)+'</ol></div>');
+    if((opts.all||reach()>=G.story.length-1)&&g.bestUpgrade&&g.bestUpgrade.length)h.push('<h4>Dove conviene spendere i materiali</h4><div class="card"><ol>'+li(g.bestUpgrade)+'</ol></div>');
+    return h.join('');
+  }
+  if(tab==='up'){
+    const u=g.upgrades||{};
+    h.push('<div class="card"><h3>Come si potenzia</h3><p class="st-text" style="margin-top:6px">'+T(u.how)+'</p>'+(u.npcs?'<p class="st-text">'+T(u.npcs)+'</p>':'')+'</div>');
+    if(G.loadoutRules&&G.loadoutRules.length)h.push('<h4>Regole dei potenziamenti</h4><div class="card">'+L([].concat(G.loadoutRules))+'</div>');
+    if(u.materials&&u.materials.length)h.push('<h4>Materiali</h4><div class="card scroll"><table class="gtable"><thead><tr><th>Materiale</th><th>Dove trovarlo</th></tr></thead><tbody>'+u.materials.map(m=>'<tr><td>'+T(m.en)+'</td><td>'+T(m.where)+'</td></tr>').join('')+'</tbody></table></div>');
+    return h.join('');
+  }
+  if(tab==='skills'){
+    const s=g.skills||{};
+    if(s.how)h.push('<div class="card"><h3>Come funziona la crescita</h3><p class="st-text" style="margin-top:6px">'+T(s.how)+'</p></div>');
+    if(s.first&&s.first.length)h.push('<h4>Cosa sbloccare per primo</h4><div class="card"><ol>'+li(s.first)+'</ol></div>');
+    if(s.list&&s.list.length)h.push('<h4>Elenco</h4><div class="card scroll"><table class="gtable"><thead><tr><th>Abilità</th><th>Effetto</th><th>Costo</th></tr></thead><tbody>'+s.list.map(m=>'<tr><td>'+T(m.en)+'</td><td>'+T(m.effect)+'</td><td>'+T(m.cost)+'</td></tr>').join('')+'</tbody></table></div>');
+    return h.join('');
+  }
+  let L=(g[tab]||[]).map((w,i)=>({w,i}));
+  if(opts.wsort==='vote')L.sort((a,b)=>(+b.w.vote||0)-(+a.w.vote||0));
+  if(opts.wsort==='dmg')L.sort((a,b)=>(+b.w.dmg||0)-(+a.w.dmg||0));
+  if((g[tab]||[]).some(w=>w.vote!=null))h.push('<div class="chips"><button class="chip" data-wsort="" aria-pressed="'+(!opts.wsort)+'">Ordine di gioco</button><button class="chip" data-wsort="vote" aria-pressed="'+(opts.wsort==='vote')+'">Voto più alto</button><button class="chip" data-wsort="dmg" aria-pressed="'+(opts.wsort==='dmg')+'">Più danno</button></div>');
+  const grp=w=>String(w.type||w.cat||'').split(' (')[0];
+  const types=[...new Set(L.map(o=>grp(o.w)).filter(Boolean))];const ft=opts.wtype&&types.includes(opts.wtype)?opts.wtype:'';
+  if(types.length>1)h.push('<div class="chips"><button class="chip" data-wtype="" aria-pressed="'+(!ft)+'">Tutti</button>'+types.map(t=>'<button class="chip" data-wtype="'+esc(t)+'" aria-pressed="'+(ft===t)+'">'+esc(t)+'</button>').join('')+'</div>');
+  const wh=L.filter(o=>!vis(o.w.at)).length;
+  h.push('<div class="stack">'+L.map(o=>(ft&&grp(o.w)!==ft)||!vis(o.w.at)?'':equipCard(o.w,tab,o.i)).join('')+'</div>');
+  if(wh)h.push('<p class="empty" style="margin-top:12px">'+wh+' oggetti sono ancora nascosti: compaiono quando arrivi dove si trovano.</p>');
+  return h.join('');
+}
+
+function vBuild(){
+  const L=G.gear.builds||[];const h=[];
+  h.push('<h2>Build consigliate</h2><p class="lead">Ogni build dice da quando puoi averla e come si gioca.</p><div class="stack">');
+  let bdh=0;
+  L.forEach(b=>{
+    if(!vis(b.at)){bdh++;return}
+    h.push('<details class="card"'+(L.length<3?' open':'')+'><summary><div style="min-width:0"><h3>'+T(b.name)+'</h3><div class="muted small">'+T(b.when)+'</div></div><span class="chev">›</span></summary><div class="body"><dl class="kv">'+
+    (b.weapons&&b.weapons.length?'<dt>Armi</dt><dd>'+T(b.weapons)+'</dd>':'')+(b.edges&&b.edges.length?'<dt>'+T('[[Phantom Edge]]').replace(/<[^>]+>/g,'')+'</dt><dd>'+T(b.edges)+'</dd>':'')+(b.gear&&b.gear.length?'<dt>Accessori</dt><dd>'+T(b.gear)+'</dd>':'')+(b.skills&&b.skills.length?'<dt>Abilità</dt><dd>'+T(b.skills)+'</dd>':'')+'</dl>'+
+    (b.how?'<h4>Come si gioca</h4><div class="st-text">'+L(b.how)+'</div>':'')+(b.why?'<h4>Perché funziona</h4><div class="st-text">'+L(b.why)+'</div>':'')+'</div></details>');
+  });
+  h.push('</div>');
+  if(bdh)h.push('<p class="empty" style="margin-top:12px">'+bdh+' build usano armi che trovi più avanti: compaiono quando ci arrivi.</p>');
+  return h.join('');
+}
+
+function vSegreti(){
+  const x=G.extra;const h=[];
+  h.push('<h2>Segreti, collezionabili e oggetti rari</h2>');
+  if(x.collectibles&&x.collectibles.length){
+    x.collectibles.forEach((c,ci)=>{
+      h.push('<details class="card" style="margin-bottom:10px"><summary><div style="min-width:0"><h3>'+T(c.cat)+(c.total?' <span class="muted small">('+esc(c.total)+')</span>':'')+'</h3><div class="muted small"><span data-prog="c:'+ci+':"></span></div></div><span class="chev">›</span></summary><div class="body">'+(c.how?'<p class="st-text">'+T(c.how)+'</p>':'')+'<ul class="endlist">'+(c.list||[]).map((it,i)=>{if(!vis(it.at))return '';const id='c:'+ci+':'+i+':'+slug(it.en);return '<li class="'+(isDone(id)?'done':'')+'">'+ck(id,'Preso')+'<span><b>'+T(it.en)+'</b>'+(it.where?': '+T(it.where):'')+'</span></li>'}).join('')+'</ul></div></details>');
+    });
+  }
+  if(x.secrets&&x.secrets.length){
+    const cats=[...new Set(x.secrets.filter(s=>vis(s.at)).map(s=>P(s.cat)))];
+    const sh=x.secrets.filter(s=>!vis(s.at)).length;
+    if(sh)h.push('<p class="muted small">'+sh+' segreti sono ancora nascosti: compaiono quando arrivi nella loro zona.</p>');
+    cats.forEach(cat=>{
+      h.push('<h4>'+esc(cat)+'</h4><div class="stack">');
+      x.secrets.forEach((s,i)=>{if(P(s.cat)!==cat||!vis(s.at))return;const id='x:'+i+':'+slug(s.en);h.push('<div class="card"><div class="item'+(isDone(id)?' done':'')+'">'+ck(id,'Trovato')+'<div style="min-width:0"><h3>'+T(s.en)+'</h3>'+(s.miss?'<div class="badges"><span class="badge b-miss">Mancabile</span></div>':'')+'<dl class="kv">'+(s.where?'<dt>Dove</dt><dd>'+T(s.where)+'</dd>':'')+(s.how?'<dt>Come</dt><dd>'+T(s.how)+'</dd>':'')+(s.reward?'<dt>Premio</dt><dd>'+T(s.reward)+'</dd>':'')+'</dl></div></div></div>')});
+      h.push('</div>');
+    });
+  }
+  return h.join('');
+}
+
+const TTYPE={bronzo:'Bronzo',argento:'Argento',oro:'Oro',platino:'Platino',steam:'Solo PC (Steam)'};
+function vTrofei(){
+  const L=G.extra.trophies||[];const h=[];
+  h.push('<h2>Trofei e obiettivi</h2>');
+  if(G.extra.roadmap&&G.extra.roadmap.length)h.push('<div class="card" style="margin-bottom:12px"><h3>Percorso per il platino</h3><ol style="margin:8px 0 0;padding-left:20px">'+li(G.extra.roadmap)+'</ol></div>');
+  h.push('<div class="toolbar"><label class="toggle"><input type="checkbox" id="opt-trm"'+(opts.trm?' checked':'')+'> Solo mancabili</label><label class="toggle"><input type="checkbox" id="opt-trps"'+(opts.trps?' checked':'')+'> Solo trofei PS5</label></div><div class="stack">');
+  L.forEach(t=>{if(opts.trm&&!t.miss)return;if(opts.trps&&t.type==='steam')return;const id='tr:'+slug(t.en);const hid=!vis(t.at)&&!isDone(id);h.push('<div class="card'+(hid?' blur':'')+'"'+(hid?' data-unblur tabindex="0" title="Tocca per leggere (spoiler)"':'')+'><div class="item'+(isDone(id)?' done':'')+'">'+ck(id,'Sbloccato')+'<div style="min-width:0"><h3>'+T(t.en)+'</h3><div class="badges"><span class="badge b-tier">'+esc(TTYPE[t.type]||t.type||'')+'</span>'+(t.miss?'<span class="badge b-miss">Mancabile</span>':'')+'</div>'+(t.desc?'<p class="muted small" style="margin:6px 0 0">'+T(t.desc)+'</p>':'')+(t.how?'<p class="st-text" style="margin:6px 0 0">'+T(t.how)+'</p>':'')+'</div></div></div>')});
+  h.push('</div>');
+  return h.join('');
+}
+
+function vFinali(){
+  const h=[];
+  h.push('<h2>Finali e Nuova partita +</h2>');
+  if(!vis(G.story.length-1)){h.push('<div class="card lockcard"><p class="lead" style="margin:0 0 10px">I finali si aprono quando arrivi all\'ultimo capitolo. Se vuoi sapere già ora cosa serve per il finale migliore, guarda i requisiti nella pagina Racconti quando compaiono, oppure attiva «Mostra tutto» in Inizia qui.</p></div>');return h.join('')}
+  h.push('<p class="lead">I dettagli della trama sono coperti. Tocca un riquadro per leggerlo.</p><div class="stack">');
+  (G.endings||[]).forEach((e,i)=>{
+    h.push('<div class="card"><h3>'+T('[['+strip(e.en)+']]')+'</h3>'+(e.req&&e.req.length?'<h4>Requisiti</h4><ul>'+li(e.req)+'</ul>':'')+(e.how?'<h4>Come ottenerlo</h4><div class="st-text">'+L(e.how)+'</div>':'')+(e.spoiler?'<div class="spoiler" style="margin-top:10px"><button class="veil" data-spoil>Mostra cosa succede (spoiler)</button><p class="hid st-text">'+T(e.spoiler)+'</p></div>':'')+'</div>');
+  });
+  h.push('</div>');
+  if(G.ngplus)h.push('<h4>Nuova partita +</h4><div class="card"><p class="st-text">'+T(G.ngplus)+'</p></div>');
+  return h.join('');
+}
+
+/* ---------- ricerca ---------- */
+/* ---------- posizione del giocatore ---------- */
+const cmpP=(a,b)=>a.ci-b.ci||a.j-b.j;
+function stepAt(key){ // {c,s} → {ci,j}
+  if(!key)return null;const ci=G.story.findIndex(c=>c.id===key.c);if(ci<0)return null;
+  const j=(G.story[ci].steps||[]).findIndex((s,jj)=>String(s.sid!=null?s.sid:jj)===String(key.s));return j<0?null:{ci,j};
+}
+function curPos(){
+  let best=null;
+  if(ST.pos&&ST.pos[0]&&typeof ST.pos[0]==='string'){const [c,s]=ST.pos[0].split('|');best=stepAt({c,s})}
+  G.story.forEach((c,ci)=>(c.steps||[]).forEach((s,j)=>{if(isDone(sidOf(c,s,j))){const p={ci,j};if(!best||cmpP(p,best)>0)best=p}}));
+  return best;
+}
+function setPos(ci,j,mark){
+  const c=G.story[ci],s=c.steps[j];
+  ST.pos=[c.id+'|'+(s.sid!=null?s.sid:j),Date.now()];
+  if(mark){const now=Date.now();for(let x=0;x<=ci;x++){const ch=G.story[x];(ch.steps||[]).forEach((st,jj)=>{if(x<ci||jj<j)ST[sidOf(ch,st,jj)]=[1,now]})}}
+  if(ci>reach())ST.reach=[ci,Date.now()];
+  RC=null;lsSet();queueCloud();
+}
+function lastBell(p){
+  for(let ci=p.ci;ci>=0;ci--){const st=G.story[ci].steps||[];for(let j=(ci===p.ci?p.j:st.length-1);j>=0;j--){if(kindOf(st[j].k)==='shrine')return {ci,j}}}
+  return null;
+}
+function goBtn(ci,j,label){return '<button class="linkbtn" data-goto="'+esc(G.story[ci].id)+':'+j+'">'+(label||esc(P(G.story[ci].num))+', passo '+(j+1))+'</button>'}
+const taleDone=t=>{const n=(t.steps||[]).length;if(!n)return false;for(let j=0;j<n;j++)if(!isDone('t:'+t.id+':'+j))return false;return true};
+const taleNext=t=>{const n=(t.steps||[]).length;for(let j=0;j<n;j++)if(!isDone('t:'+t.id+':'+j))return j;return -1};
+function miniStep(ci,j){
+  const c=G.story[ci],s=c.steps[j],k=kindOf(s.k);
+  return '<div class="mini k-'+k+'"><div class="st-top"><span class="tag">'+KIND[k]+'</span><span class="st-title">'+TT(s.title)+'</span></div>'+(s.from?'<div class="from"><span class="lbl">Parti da</span>'+T(s.from,true)+'</div>':'')+(s.route&&s.route.length?'<ol class="route">'+s.route.slice(0,4).map(r=>'<li>'+T(r)+'</li>').join('')+'</ol>':'<div class="st-text small">'+T(String(P(s.text)).length>220?s.text.split(/(?<=[.!?])\s+/)[0]:s.text)+'</div>')+'<div style="margin-top:6px">'+goBtn(ci,j,'Apri questo passo ('+esc(P(c.num))+', passo '+(j+1)+')')+'</div></div>';
+}
+function finderHTML(){
+  const S=G.story;let fc=opts.fch!=null?+opts.fch:(curPos()?curPos().ci:reach());
+  if(opts.fch==null&&!curPos()){const k=S.findIndex((x,i)=>i>=fc&&(x.steps||[]).some(s=>kindOf(s.k)==='shrine'));if(k>=0)fc=k}
+  const c=S[fc]||S[0];
+  const bells=(c.steps||[]).map((s,j)=>({s,j})).filter(o=>kindOf(o.s.k)==='shrine');
+  const h=['<div class="card now"><h3>Spunta le campane che hai toccato</h3><p class="muted small" style="margin:6px 0 10px">Ogni volta che nel gioco accendi una campana, spuntala qui: la guida capisce da sola dove sei. Puoi cambiare capitolo dal menu.</p>'];
+  h.push('<select id="fchsel" class="searchbox" style="margin:0 0 10px">'+S.map((x,i)=>'<option value="'+i+'"'+(i===fc?' selected':'')+'>'+esc(P(x.num))+(vis(i)?' · '+esc(P('[['+strip(x.en)+']]')):'')+'</option>').join('')+'</select>');
+  h.push(bells.length?'<ul class="belllist">'+bells.map(o=>{const id=sidOf(c,o.s,o.j);const d=isDone(id);return '<li class="'+(d?'done':'')+'"><input type="checkbox" class="ck" data-id="'+esc(id)+'" data-bell="'+fc+':'+o.j+'" aria-label="Campana toccata"'+(d?' checked':'')+'><span>'+TT(o.s.title)+' <small class="muted">· passo '+(o.j+1)+'</small></span></li>'}).join('')+'</ul>':'<p class="empty">In questo capitolo non ci sono campane.</p>');
+  h.push('<div class="toolbar" style="margin:10px 0 0"><button class="btn" data-here="'+fc+':0">Sono all\'inizio del capitolo</button></div>');
+  h.push('<p class="muted small" style="margin:12px 0 6px">Oppure scrivi il nome di una campana, di una missione del diario o di un boss:</p><input id="hq" class="searchbox" type="search" placeholder="Es. Avamposto, Peng Meng, cascata…" autocomplete="off" style="margin:0"><div id="hres" class="stack" style="margin-top:8px"></div>');
+  h.push('<div id="hconf"></div></div>');
+  return h.join('');
+}
+function hereSearch(){
+  const q=norm(($('#hq')||{}).value||'');const out=$('#hres');if(!out)return;
+  if(q.length<2){out.innerHTML='';return}
+  const words=q.split(/\s+/);const r=[];
+  G.story.forEach((c,ci)=>(c.steps||[]).forEach((s,j)=>{const k=kindOf(s.k);if(!['shrine','boss','tale','main','ponr'].includes(k))return;const hay=norm(P(s.title)+' '+PEN(s.title)+' '+P(s.from||''));if(words.every(w=>hay.includes(w)))r.push({ci,j,s,k})}));
+  out.innerHTML=r.slice(0,12).map(o=>'<button class="bellbtn" style="text-align:left" data-here="'+o.ci+':'+o.j+'"><small class="muted">'+esc(P(G.story[o.ci].num))+' · passo '+(o.j+1)+' · '+KIND[o.k]+'</small><br>'+TT(o.s.title)+'</button>').join('')||'<p class="empty">Niente trovato. Prova con un\'altra parola.</p>';
+}
+let SUM={};
+function vAdesso(){SUM={leave:0,soon:0,active:0,missed:0};
+  const h=['<h2>Dove sono</h2>'];
+  if(pendingPos){const q=pendingPos,st=G.story[q.ci].steps[q.j];
+    h.push('<div class="warn okbox"><strong>Ti porto qui</strong>'+esc(P(G.story[q.ci].num))+' · passo '+(q.j+1)+': <b>'+TT(st.title)+'</b><p class="small" style="margin:8px 0">Hai già fatto tutti i passi prima di questo? Se sì li segno fatti, così la guida sa cosa ti manca davvero.</p><div class="toolbar" style="margin:0"><button class="btn solid" data-setpos="'+q.ci+':'+q.j+':1">Sì, li ho fatti</button><button class="btn" data-setpos="'+q.ci+':'+q.j+':0">No, salva solo la posizione</button></div></div>')}
+  const p=curPos();
+  if(!p){h.push('<p class="lead">La guida non sa ancora dove sei. Dimmelo qui sotto: da lì ti dico cosa fare, quali missioni hai in corso e cosa rischi di perdere.</p>');h.push(finderHTML());return h.join('')}
+  const c=G.story[p.ci],lb=lastBell(p);
+  h.push('<div class="card here"><div class="eyebrow">Sei qui</div><h3>'+esc(P(c.num))+' · '+T('[['+strip(c.en)+']]',true)+'</h3><div class="ch-meta">'+T(c.region,true)+'</div>'+(lb?'<p style="margin:8px 0 0">Ultima campana: <b>'+TT(String(G.story[lb.ci].steps[lb.j].title).replace(/^\s*(Prima\s+)?\[\[Bells?\]\]\s*:?\s*/i,''))+'</b></p>':'')+'<p class="muted small" style="margin:4px 0 0">Passo '+(p.j+1)+' di '+c.steps.length+': '+TT(c.steps[p.j].title)+'</p><div class="toolbar" style="margin:10px 0 0">'+'<button class="btn solid" data-goto="'+esc(c.id)+':'+p.j+'">Vai al passo</button></div></div>');
+  if(opts.fch==null||opts.fopen)opts.fch=p.ci;
+  h.push('%%SUMMARY%%');
+  // prossimi passi
+  const nxt=[];for(let ci=p.ci;ci<G.story.length&&nxt.length<3;ci++){if(!vis(ci))break;const st=G.story[ci].steps||[];for(let j=(ci===p.ci?p.j+1:0);j<st.length&&nxt.length<3;j++){if(!isDone(sidOf(G.story[ci],st[j],j)))nxt.push({ci,j})}}
+  h.push('<h4>Adesso fai questo</h4>');
+  h.push(nxt.length?'<div class="stack">'+nxt.map(o=>miniStep(o.ci,o.j)).join('')+'</div>':'<p class="empty">Hai finito i passi del capitolo: controlla qui sotto «Prima di lasciare questa zona», poi apri il capitolo dopo.</p>');
+  if(c.warn&&c.warn.length)h.push('<div id="sec-warn"></div>'+warnBox('Attenzione in questo capitolo: cose che puoi perdere',c.warn,'danger'));
+  {const bl=(c.beforeLeave||[]).map((e,j)=>({e,id:'l:'+c.id+':'+j})).concat((c.end||[]).map((e,j)=>({e,id:'e:'+c.id+':'+j})));
+   const todo=bl.filter(o=>!isDone(o.id)),done=bl.length-todo.length;
+   SUM.leave=todo.length;
+   if(bl.length)h.push('<h4 id="sec-leave">Prima di lasciare questa zona</h4><div class="card leave"><p class="muted small" style="margin:0 0 8px">Spunta man mano. Quando sono tutte spuntate puoi andare avanti tranquillo. Fatte: <b>'+done+' di '+bl.length+'</b>.</p><ul class="endlist">'+todo.map(o=>'<li>'+ck(o.id,'Fatto')+'<span>'+T(o.e,true)+'</span></li>').join('')+'</ul>'+(done?'<p class="muted small" style="margin:8px 0 0">'+done+' già fatte (le vedi nel capitolo).</p>':'')+'</div>')}
+  // racconti
+  const T2=(G.tales||[]).map(t=>({t,s:stepAt(t.startAt),d:stepAt(t.dlAt)}));
+  const started=T2.filter(o=>o.s&&cmpP(o.s,p)<=0&&!taleDone(o.t));
+  const soon=started.filter(o=>o.d&&cmpP(o.d,p)>0&&o.d.ci<=p.ci+1);
+  const lost=started.filter(o=>o.d&&cmpP(o.d,p)<=0);
+  const later=T2.filter(o=>o.s&&o.s.ci===p.ci&&cmpP(o.s,p)>0).length;
+  SUM.soon=soon.length;SUM.active=started.filter(o=>!lost.includes(o)).length;
+  h.push('<h4 id="sec-tales">Missioni secondarie</h4>');
+  if(soon.length)h.push('<div class="warn danger"><strong>Scadono presto: finiscile prima di andare avanti</strong><ul>'+soon.map(o=>'<li><b>'+T('[['+strip(o.t.en)+']]',true)+'</b>: '+T(o.t.deadline,true)+' '+'<button class="linkbtn" data-tale="'+esc(o.t.id)+'">Apri</button></li>').join('')+'</ul></div>');
+  const active=started.filter(o=>!lost.includes(o));
+  if(active.length)h.push('<div class="stack">'+active.map(o=>{const j=taleNext(o.t);const st=j>=0?o.t.steps[j]:'';return '<div class="card tale-now"><div class="st-top"><span class="tag k-tale">In corso</span>'+(o.t.miss?'<span class="tag k-miss">Mancabile</span>':'')+(o.t.trueEnding?'<span class="tag k-secret">Finale vero</span>':'')+'</div><h3 style="margin-top:4px">'+T('[['+strip(o.t.en)+']]',true)+'</h3>'+(st?'<p class="st-text" style="margin:6px 0 0"><span class="lbl">Prossimo passo</span> '+T(st)+'</p>':'')+'<div style="margin-top:8px"><button class="linkbtn" data-tale="'+esc(o.t.id)+'">Apri la missione</button></div></div>'}).join('')+'</div>');
+  else h.push('<p class="empty">Nessuna missione secondaria in corso fin qui.</p>');
+  if(lost.length)h.push('<div class="warn" style="margin-top:12px"><strong>Probabilmente scadute</strong><ul>'+lost.map(o=>'<li>'+T('[['+strip(o.t.en)+']]',true)+': '+T(o.t.deadline,true)+' Se non l\'hai finita, ricarica un salvataggio precedente o recuperala in Nuova partita +.</li>').join('')+'</ul></div>');
+  if(later)h.push('<p class="muted small">In questo capitolo puoi ancora iniziare <b>'+later+'</b> '+(later>1?'missioni secondarie':'missione secondaria')+': le trovi lungo i passi.</p>');
+  // prossimo punto di non ritorno
+  let ponr=null;for(let ci=p.ci;ci<G.story.length&&!ponr;ci++){const st=G.story[ci].steps||[];for(let j=(ci===p.ci?p.j+1:0);j<st.length;j++){if(kindOf(st[j].k)==='ponr'){ponr={ci,j};break}}}
+  h.push('<h4>Prima del prossimo punto di non ritorno</h4>');
+  if(!ponr)h.push('<p class="empty">Non ci sono altri punti di non ritorno.</p>');
+  else if(!vis(ponr.ci))h.push('<p class="card">Il prossimo punto di non ritorno è in un capitolo che non hai ancora aperto. Per ora sei tranquillo.</p>');
+  else{
+    const todo=[];for(let ci=p.ci;ci<=ponr.ci;ci++){const st=G.story[ci].steps||[];for(let j=0;j<st.length;j++){const q={ci,j};if(cmpP(q,ponr)>=0)break;const k=kindOf(st[j].k);if(k==='miss'&&!isDone(sidOf(G.story[ci],st[j],j)))todo.push(q)}}
+    const tl=started.filter(o=>o.t.miss&&!lost.includes(o));
+    h.push('<div class="card ponr-card"><p style="margin:0 0 8px"><span class="tag k-ponr">Non ritorno</span> <b>'+TT(G.story[ponr.ci].steps[ponr.j].title)+'</b> · '+goBtn(ponr.ci,ponr.j)+'</p>'+(todo.length||tl.length?'<p class="small" style="margin:0 0 6px">Prima di arrivarci chiudi:</p><ul>'+todo.map(o=>'<li>'+TT(G.story[o.ci].steps[o.j].title)+' · '+goBtn(o.ci,o.j)+'</li>').join('')+tl.map(o=>'<li>'+T('[['+strip(o.t.en)+']]',true)+' <button class="linkbtn" data-tale="'+esc(o.t.id)+'">Apri</button></li>').join('')+'</ul>':'<p class="small" style="margin:0">Hai già fatto tutte le cose mancabili prima di questo punto.</p>')+'</div>');
+  }
+  // forse saltati
+  const missed=[];G.story.forEach((ch,ci)=>{if(ci>p.ci)return;let tracked=false;(ch.steps||[]).forEach((s,j)=>{if(isDone(sidOf(ch,s,j)))tracked=true});if(!tracked)return;(ch.steps||[]).forEach((s,j)=>{const q={ci,j};if(cmpP(q,p)>=0)return;const k=kindOf(s.k);if(['miss','rare','weapon','secret'].includes(k)&&!isDone(sidOf(ch,s,j)))missed.push({ci,j,k,s})})});
+  SUM.missed=missed.length;
+  h.push('<h4 id="sec-missed">Forse hai saltato</h4>');
+  h.push(missed.length?'<div class="card"><ul class="endlist">'+missed.slice(0,opts.mall?999:12).map(o=>'<li><span class="tag k-'+o.k+'">'+KIND[o.k]+'</span><span>'+TT(o.s.title)+' · '+goBtn(o.ci,o.j)+'</span></li>').join('')+'</ul>'+(missed.length>12&&!opts.mall?'<button class="btn" id="mall" style="margin-top:10px">Mostra tutti ('+missed.length+')</button>':'')+'<p class="muted small" style="margin:10px 0 0">Conto solo i capitoli in cui hai spuntato almeno un passo. Se li hai fatti, spuntali nel capitolo.</p></div>':'<p class="empty">Niente di importante lasciato indietro nei capitoli che hai spuntato.</p>');
+  h.push('<h4>Sei andato avanti?</h4>');h.push(finderHTML());
+  const sum='<div class="sumrow">'+[['sec-leave',SUM.leave,'da fare prima di andare avanti','o'],['sec-tales',SUM.soon,'missioni che scadono presto','r'],['sec-tales',SUM.active,'missioni in corso','g'],['sec-missed',SUM.missed,'forse saltati','r']].map(([id,n,l,c])=>'<button class="sum s-'+c+(n?'':' zero')+'" data-scroll="'+id+'"><b>'+(n||0)+'</b><span>'+l+'</span></button>').join('')+'</div>';
+  return h.join('').replace('%%SUMMARY%%',sum);
+}
+
+/* ---------- aspetto delle parole chiave (scelto dal giocatore) ---------- */
+const KCAT=[['bs','Boss e nemici','Bai Chilian'],['it','Oggetti e materiali','Chiave della cella'],['wp','Armi ed Eteree','Lama Dentellata'],['pl','Luoghi e campane','Selva Cremisi'],['np','Personaggi','Yu\'er'],['qu','Missioni','Giglio del Sangue'],['mc','Abilità e meccaniche','Parata Perfetta']];
+const KCOL=[['red','Rosso','--c-red'],['orange','Arancione','--c-orange'],['yellow','Giallo','--c-yellow'],['green','Verde','--c-green'],['cyan','Azzurro','--c-cyan'],['blue','Blu','--c-blue'],['purple','Viola','--c-purple'],['pink','Rosa','--c-pink'],['tan','Marrone','--c-tan'],['grey','Grigio','--c-grey'],['ink','Colore del testo','--ink']];
+const KSTY=[['none','Solo colore'],['hl','Evidenziatore'],['ul','Sottolineato'],['wavy','Sottolineato ondulato'],['dash','Sottolineato a trattini'],['box','Riquadro'],['pill','Etichetta piena'],['glow','Bagliore'],['caps','Maiuscoletto'],['italic','Corsivo']];
+const KICO=[['','Nessun simbolo'],['◆','◆ Rombo'],['★','★ Stella'],['●','● Pallino'],['▲','▲ Triangolo'],['✦','✦ Scintilla'],['■','■ Quadrato'],['➤','➤ Freccia'],['✚','✚ Croce']];
+const KS_PRESETS={
+  consigliato:{bs:{c:'red',s:'none',b:1},it:{c:'yellow',s:'none',b:1},wp:{c:'yellow',s:'none',b:1},pl:{c:'green',s:'none',b:1},np:{c:'ink',s:'none',b:1},qu:{c:'ink',s:'none',b:1},mc:{c:'ink',s:'none',b:1}},
+  evidenziatore:{bs:{c:'red',s:'hl',b:1},it:{c:'yellow',s:'hl',b:1},wp:{c:'blue',s:'hl',b:1},pl:{c:'green',s:'hl',b:1},np:{c:'purple',s:'hl',b:0},qu:{c:'cyan',s:'hl',b:0},mc:{c:'ink',s:'none',b:1}},
+  sottolineato:{bs:{c:'red',s:'ul',b:1},it:{c:'yellow',s:'ul',b:1},wp:{c:'blue',s:'ul',b:1},pl:{c:'green',s:'dash',b:0},np:{c:'ink',s:'none',b:1},qu:{c:'cyan',s:'wavy',b:0},mc:{c:'ink',s:'none',b:0}},
+  etichette:{bs:{c:'red',s:'pill',b:1,i:'◆'},it:{c:'yellow',s:'pill',b:1,i:'●'},wp:{c:'blue',s:'pill',b:1,i:'▲'},pl:{c:'green',s:'pill',b:1,i:'➤'},np:{c:'purple',s:'box',b:0},qu:{c:'cyan',s:'box',b:0},mc:{c:'ink',s:'none',b:1}},
+  essenziale:{bs:{c:'red',s:'none',b:1},it:{c:'yellow',s:'none',b:1},wp:{c:'yellow',s:'none',b:1},pl:{c:'ink',s:'none',b:0},np:{c:'ink',s:'none',b:0},qu:{c:'ink',s:'none',b:0},mc:{c:'ink',s:'none',b:0}},
+  normale:{bs:{c:'ink',s:'none',b:1},it:{c:'ink',s:'none',b:1},wp:{c:'ink',s:'none',b:1},pl:{c:'ink',s:'none',b:1},np:{c:'ink',s:'none',b:1},qu:{c:'ink',s:'none',b:1},mc:{c:'ink',s:'none',b:1}}
+};
+const KS_NAMES=[['consigliato','Consigliato'],['evidenziatore','Evidenziatore'],['sottolineato','Sottolineato'],['etichette','Etichette'],['essenziale','Solo boss e oggetti'],['normale','Tutto normale']];
+function ksGet(){const d=JSON.parse(JSON.stringify(KS_PRESETS.consigliato));const o=opts.ks||{};for(const k in d)Object.assign(d[k],o[k]||{});return d}
+function applyKS(){
+  const ks=ksGet();const css=[];
+  KCAT.forEach(([k])=>{const v=ks[k];const col=(KCOL.find(x=>x[0]===v.c)||KCOL[10])[2];const C='var('+col+')';const r=[];
+    const sty=v.s||'none';
+    if(sty==='hl'){r.push('color:var(--ink)','background:linear-gradient(transparent 52%,color-mix(in srgb,'+C+' 42%,transparent) 52%)','padding:0 2px','border-radius:2px')}
+    else if(sty==='pill'){r.push('color:'+C,'background:color-mix(in srgb,'+C+' 18%,var(--sheet))','padding:0 6px','border-radius:99px')}
+    else{r.push('color:'+C)}
+    if(sty==='ul')r.push('text-decoration:underline 2px '+C,'text-underline-offset:3px');
+    if(sty==='wavy')r.push('text-decoration:underline wavy '+C,'text-underline-offset:3px');
+    if(sty==='dash')r.push('text-decoration:underline dashed 2px '+C,'text-underline-offset:3px');
+    if(sty==='box')r.push('border:1.5px solid '+C,'border-radius:4px','padding:0 3px');
+    if(sty==='glow')r.push('text-shadow:0 0 10px color-mix(in srgb,'+C+' 70%,transparent)');
+    if(sty==='caps')r.push('font-variant:small-caps','letter-spacing:.03em');
+    if(sty==='italic')r.push('font-style:italic');
+    r.push('font-weight:'+(v.b?'750':'500'));
+    css.push('.nm.t-'+k+'{'+r.join(';')+';-webkit-box-decoration-break:clone;box-decoration-break:clone}');
+    if(v.i)css.push('.nm.t-'+k+'::before{content:"'+v.i+' ";font-size:.8em}');
+  });
+  if(opts.hlOff)css.push('mark.hl-d,mark.hl-x,mark.hl-n{background:none!important;color:inherit!important;padding:0!important;font-weight:inherit!important}');
+  let el=document.getElementById('ks');if(!el){el=document.createElement('style');el.id='ks';document.head.appendChild(el)}
+  el.textContent=css.join('\n');
+}
+function ksPanelHTML(){
+  const ks=ksGet();
+  const sel=(id,list,val)=>'<select id="'+id+'" class="kssel">'+list.map(([v,l])=>'<option value="'+esc(v)+'"'+(String(val||'')===v?' selected':'')+'>'+esc(l)+'</option>').join('')+'</select>';
+  const h=['<h4>Aspetto delle parole chiave</h4><div class="card ks"><p class="muted small" style="margin:0 0 10px">Scegli tu come vedere ogni tipo di nome: colore, stile e simbolo. Vale in tutta la guida. Tocca un nome mentre leggi per aprire la sua scheda.</p>'];
+  h.push('<div class="chips">'+KS_NAMES.map(([k,l])=>'<button class="chip" data-kspre="'+k+'">'+l+'</button>').join('')+'</div>');
+  h.push('<p class="ksprev">Sconfiggi <span class="nm t-bs">Bai Chilian</span> nella <span class="nm t-pl">Selva Cremisi</span>, prendi la <span class="nm t-it">Chiave della cella</span> e la <span class="nm t-wp">Lama Dentellata</span>, parla con <span class="nm t-np">Yu\'er</span> per <span class="nm t-qu">Giglio del Sangue</span> e usa la <span class="nm t-mc">Parata Perfetta</span>.</p>');
+  KCAT.forEach(([k,l,ex])=>{const v=ks[k];
+    h.push('<div class="ksrow"><div class="kshead"><b>'+l+'</b><span class="nm t-'+k+'">'+esc(ex)+'</span></div><div class="ksctl">'+sel('ks-'+k+'-c',KCOL.map(x=>[x[0],x[1]]),v.c)+sel('ks-'+k+'-s',KSTY,v.s)+sel('ks-'+k+'-i',KICO,v.i||'')+'<label class="toggle"><input type="checkbox" id="ks-'+k+'-b"'+(v.b?' checked':'')+'> Grassetto</label></div></div>');
+  });
+  h.push('<label class="toggle" style="margin-top:10px"><input type="checkbox" id="opt-hl"'+(opts.hlOff?'':' checked')+'> Evidenzia nel testo scadenze e rischi</label></div>');
+  return h.join('');
+}
+
+/* ---------- schede: tocchi un nome e vedi tutto ---------- */
+let ENT=null,ENTL=[];
+const lc=s=>String(s||'').trim().toLowerCase();
+function buildEnt(){
+  ENT=new Map();ENTL=[];if(!ITEMS)buildItems();
+  const put=(n,o)=>{const k=lc(n);if(!k)return;if(!ENT.has(k))ENT.set(k,[]);const arr=ENT.get(k);if(!arr.includes(o)){arr.push(o);ENTL.push([n,o])}};
+  const nm=s=>[...String(s||'').matchAll(/\[\[([^\]]+?)\]\]/g)].map(m=>m[1].trim());
+  (G.bosses||[]).forEach(b=>{const o={t:'boss',b};nm(b.en).concat(nm(b.epithet)).forEach(n=>put(n,o))});
+  (G.tales||[]).forEach(t=>put(strip(t.en),{t:'tale',x:t}));
+  G.story.forEach((c,ci)=>put(strip(c.en),{t:'chap',ci}));
+  ['weapons','edges','gear'].forEach(key=>(G.gear[key]||[]).forEach((w,i)=>nm(w.en).forEach(n=>put(n,{t:'equip',w,key,i}))));
+  ITEMS.forEach((it,k)=>{if(it.pick.length)put(it.en,{t:'item',it})});
+  const places=new Map();G.story.forEach((c,ci)=>nm(c.region).forEach(n=>{if(!places.has(lc(n)))places.set(lc(n),{t:'place',en:n})}));
+  places.forEach(o=>put(o.en,o));
+}
+function entsOf(en){if(!ENT)buildEnt();return ENT.get(lc(en))||[]}
+function entOf(en,idx){const a=entsOf(en);return a[idx||0]||a[0]||{t:'name',en}}
+const ETL={boss:'Boss',tale:'Missione secondaria',chap:'Missione principale',equip:'Arma o equipaggiamento',item:'Oggetto',place:'Luogo'};
+const mentionCache=new Map();
+function mentions(en,max){
+  const key=lc(en);if(!mentionCache.has(key)){const tok='[['+key+']]';const r=[];G.story.forEach((c,ci)=>(c.steps||[]).forEach((s,j)=>{const hay=lc(JSON.stringify([s.title,s.text,s.from,s.route,s.loot]));if(hay.includes(tok))r.push({ci,j})}));mentionCache.set(key,r)}
+  return mentionCache.get(key).slice(0,max||999);
+}
+function bossPos(b){
+  const ns=[...String(b.en+' '+(b.epithet||'')).matchAll(/\[\[([^\]]+?)\]\]/g)].map(m=>m[1]);
+  let first=null;
+  for(const n of ns){for(const p of mentions(n)){const k=kindOf(G.story[p.ci].steps[p.j].k);if(k==='boss'){if(!first||cmpP(p,first)<0)first=p;break}}}
+  if(!first)for(const n of ns){const m=mentions(n,1)[0];if(m&&(!first||cmpP(m,first)<0))first=m}
+  return first;
+}
+function stepLine(p){return '<li>'+TT(G.story[p.ci].steps[p.j].title)+' · '+goBtn(p.ci,p.j)+'</li>'}
+function nameFooter(en){const g=lookup(en);return '<p class="muted small" style="margin:14px 0 0">Nome nel gioco: <b>'+esc(plainName(en))+'</b>'+(g&&g.it&&g.it!==en?' · in inglese: '+esc(en):'')+'</p>'}
+const PH={early:'inizio (Cap. 1-3)',mid:'metà (Cap. 4-7)',late:'fine (Cap. 8-9)'};
+function ratingOf(en){const k=lc(en);return (G.ratings||{})[k]||null}
+function curPhase(){const p=curPos();const ci=p?p.ci:reach();const c=G.story[ci];return (G.phaseOf||{})[c&&c.id]||'early'}
+function ratingHTML(en,compact){
+  const r=ratingOf(en);if(!r)return '';
+  const ph=curPhase();let now=r[ph],note='al tuo punto';
+  if(now==null){const order=['early','mid','late'];const k=order.find(x=>r[x]!=null);now=k?r[k]:null;note=k?'quando la trovi ('+PH[k]+')':''}
+  const sc={ottimo:'Ottimo',buono:'Buono',medio:'Medio',scarso:'Scarso'}[r.scale]||r.scale||'';
+  const box=(lab,val,sub,cls)=>'<div class="rbox'+(cls?' '+cls:'')+'"><small>'+lab+'</small><b>'+esc(val==null?'–':val)+'</b>'+(typeof val==='number'?'<i>/10</i>':'')+(sub?'<em>'+esc(sub)+'</em>':'')+'</div>';
+  if(compact)return '<div class="rmini"><span>Adesso <b>'+esc(now==null?'–':now)+'</b></span><span>Fine gioco <b>'+esc(r.end==null?'–':r.end)+'</b></span><span>Scala <b class="sc-'+esc(r.scale||'')+'">'+esc(sc)+'</b></span></div>';
+  const h=['<div class="rating">'+box('Adesso',now,note)+box('Fine gioco',r.end,'tutto potenziato')+box('Scala',sc,'crescita','sc sc-'+esc(r.scale||''))+'</div>'];
+  h.push('<div class="phases">'+['early','mid','late'].map(k=>'<span class="'+(k===ph?'on':'')+'">'+PH[k].split(' (')[0]+' <b>'+esc(r[k]==null?'–':r[k])+'</b></span>').join('')+'</div>');
+  if(r.review)h.push('<h4>La mia recensione</h4><div class="st-text">'+L(r.review)+'</div>');
+  if((r.pro&&r.pro.length)||(r.contro&&r.contro.length))h.push('<div class="procon">'+(r.pro||[]).map(x=>'<div class="pro">'+T(x,true)+'</div>').join('')+(r.contro||[]).map(x=>'<div class="con">'+T(x,true)+'</div>').join('')+'</div>');
+  if(r.best)h.push('<p class="small" style="margin:8px 0 0"><b>Migliore per:</b> '+T(r.best,true)+'</p>');
+  h.push('<p class="muted small" style="margin:8px 0 0">Voti stimati da classifiche della comunità e danni base, non sono numeri del gioco.</p>');
+  return h.join('');
+}
+function sheetHTML(en,force,idx){
+  const e=entOf(en,idx);const h=[];
+  const all=entsOf(en);if(all.length>1)h.push('<div class="chips" style="margin:0 0 8px">'+all.map((o,i)=>'<button class="chip" data-ent="'+esc(en)+'" data-eidx="'+i+'" aria-pressed="'+(o===e)+'">'+esc(ETL[o.t]||'Nome')+'</button>').join('')+'</div>');
+  const spoil=(ci)=>{if(ci==null||vis(ci)||force)return false;h.push('<h3>'+T('[['+en+']]',true)+'</h3><p class="lead">Questo è più avanti nel gioco rispetto a dove sei. Vuoi vederlo lo stesso?</p><button class="btn solid" data-entall="'+esc(en)+'">Sì, mostra (spoiler)</button>');return true};
+  if(e.t==='boss'){
+    const b=e.b,p=bossPos(b);if(spoil(p?p.ci:b.at))return h.join('');
+    h.push('<small class="muted">'+esc(BTYPE[b.type]||'Boss')+(p?' · '+esc(P(G.story[p.ci].num)):'')+'</small><h3>'+T(b.en,true)+(b.epithet?' <span class="muted" style="font-weight:500">· '+T(b.epithet,true)+'</span>':'')+'</h3><div class="badges">'+pips(b.diff)+(b.miss?'<span class="badge b-miss">Mancabile</span>':'')+'</div>');
+    h.push('<dl class="kv">'+(b.where?'<dt>Dove</dt><dd>'+T(b.where)+'</dd>':'')+(b.when?'<dt>Quando</dt><dd>'+T(b.when)+'</dd>':'')+(b.gear?'<dt>Porta</dt><dd>'+T(b.gear)+'</dd>':'')+(b.reward&&b.reward.length?'<dt>Premio</dt><dd>'+T([].concat(b.reward))+'</dd>':'')+'</dl>');
+    if(p)h.push('<div class="toolbar" style="margin:10px 0 0"><button class="btn solid" data-goto="'+esc(G.story[p.ci].id)+':'+p.j+'">Vai al passo del boss</button></div>');
+    if(p){
+      const before=[];(G.story[p.ci].steps||[]).forEach((s,j)=>{if(j>=p.j)return;const k=kindOf(s.k);if(['miss','ponr','rare','weapon'].includes(k)&&!isDone(sidOf(G.story[p.ci],s,j)))before.push({ci:p.ci,j})});
+      const key=G.story[p.ci].id+'|'+G.story[p.ci].steps[p.j].sid;
+      const tl=(G.tales||[]).filter(t=>t.dlAt&&(t.dlAt.c+'|'+t.dlAt.s)===key&&!taleDone(t));
+      if(before.length||tl.length)h.push('<div class="warn danger" style="margin-top:12px"><strong>Prima di affrontarlo non perdere</strong><ul>'+before.map(stepLine).join('')+tl.map(t=>'<li>'+T('[['+strip(t.en)+']]',true)+': '+T(t.deadline,true)+' <button class="linkbtn" data-tale="'+esc(t.id)+'">Apri</button></li>').join('')+'</ul></div>');
+      const lo=G.loadout&&G.loadout[G.story[p.ci].id];
+      if(lo){const d=lo.dmg||{};h.push('<h4>Build consigliata a questo punto</h4><dl class="kv">'+(d.main?'<dt>Arma principale</dt><dd>'+L(d.main)+'</dd>':'')+(d.second?'<dt>Seconda arma</dt><dd>'+L(d.second)+'</dd>':'')+(d.edges&&d.edges.length?'<dt>Eteree</dt><dd>'+L([].concat(d.edges))+'</dd>':'')+(d.gear&&d.gear.length?'<dt>Accessori</dt><dd>'+L([].concat(d.gear))+'</dd>':'')+'</dl>');
+        if(lo.upgrade&&lo.upgrade.length)h.push('<h4>Potenzia prima</h4><ul>'+lo.upgrade.slice(0,4).map(u=>'<li>'+T(u.item,true)+' <b>'+esc(P(u.to||''))+'</b>'+(u.mat?' · '+T(u.mat,true):'')+'</li>').join('')+'</ul>');
+        if(lo.boss)h.push('<h4>Consiglio per il boss</h4><div class="st-text">'+L(lo.boss)+'</div>');}
+    }
+    if(b.phases&&b.phases.length)h.push('<h4>Fasi</h4><ul>'+li(b.phases)+'</ul>');
+    if(b.moves&&b.moves.length)h.push('<h4>Attacchi e come reagire</h4><div class="scroll"><table class="moves"><tbody>'+b.moves.map(m=>'<tr><td><span class="dot c-'+esc(String(m.c||'nessuno').toLowerCase().split(/[\s\/|]/)[0])+'"></span></td><td><b>'+T(m.n,true)+'</b><br><span class="st-text">'+T(m.fix)+'</span></td></tr>').join('')+'</tbody></table></div>');
+    if(b.tips&&b.tips.length)h.push('<h4>Stai attento a</h4><ul>'+li(b.tips)+'</ul>');
+  }else if(e.t==='tale'){
+    const t=e.x,s=stepAt(t.startAt),d=stepAt(t.dlAt);if(spoil(s?s.ci:t.at))return h.join('');
+    const j=taleNext(t);
+    h.push('<small class="muted">Missione secondaria · '+T(t.region,true)+'</small><h3>'+T('[['+strip(t.en)+']]',true)+'</h3><div class="badges">'+(t.miss?'<span class="badge b-miss">Mancabile</span>':'')+(t.trueEnding?'<span class="badge b-true">Finale vero</span>':'')+(taleDone(t)?'<span class="badge b-done">Completata</span>':'')+'</div>');
+    h.push('<dl class="kv">'+(t.giver?'<dt>Chi te la dà</dt><dd>'+T(t.giver)+'</dd>':'')+(t.start?'<dt>Come inizia</dt><dd>'+L(t.start)+'</dd>':'')+(t.deadline?'<dt>Scadenza</dt><dd>'+T(t.deadline)+'</dd>':'')+(j>=0?'<dt>Prossimo passo</dt><dd>'+T(t.steps[j])+'</dd>':'')+(t.reward&&t.reward.length?'<dt>Ricompense</dt><dd>'+T([].concat(t.reward))+'</dd>':'')+'</dl>');
+    h.push('<div class="toolbar" style="margin:10px 0 0">'+(s?'<button class="btn solid" data-goto="'+esc(G.story[s.ci].id)+':'+s.j+'">Vai dove inizia</button>':'')+(d?'<button class="btn" data-goto="'+esc(G.story[d.ci].id)+':'+d.j+'">Vai alla scadenza</button>':'')+'<button class="btn" data-tale="'+esc(t.id)+'">Apri tutti i passi</button></div>');
+  }else if(e.t==='chap'){
+    const c=G.story[e.ci];if(spoil(e.ci))return h.join('');
+    h.push('<small class="muted">Missione principale · '+esc(P(c.num))+'</small><h3>'+T('[['+strip(c.en)+']]',true)+'</h3><div class="ch-meta">'+T(c.region,true)+'</div>'+(c.summary?'<p class="st-text" style="margin-top:8px">'+T(c.summary)+'</p>':'')+'<div class="toolbar" style="margin:10px 0 0"><button class="btn solid" data-goto="'+esc(c.id)+':0">Apri il capitolo</button></div>');
+    if(c.warn&&c.warn.length)h.push(warnBox('Attenzione in questo capitolo',c.warn,'danger'));
+  }else if(e.t==='equip'){
+    const it=ITEMS.get(lc(en));const pk=it?it.pick:[];if(spoil(pk[0]?pk[0].ci:e.w.at))return h.join('');
+    h.push('<small class="muted">'+(e.key==='weapons'?'Arma':e.key==='edges'?'Eterea':'Equipaggiamento')+'</small><h3>'+T(e.w.en,true)+'</h3>'+ratingHTML(en));
+    if(pk.length)h.push('<h4>Dove la trovi nella guida</h4><ul>'+pk.map(stepLine).join('')+'</ul>');
+    h.push('<div class="toolbar" style="margin:10px 0 0"><button class="btn solid" data-cmp="'+esc(en)+'">Confronta con un\'altra</button></div>');
+    h.push('<h4>Scheda completa</h4>'+equipCard(e.w,e.key,e.i));
+  }else if(e.t==='item'){
+    const it=e.it;if(spoil(it.pick[0]&&it.pick[0].ci))return h.join('');
+    const rt=ratingHTML(it.en);if(rt)h.push('<small class="muted">'+esc(IVL[it.iv]||'Oggetto')+'</small><h3>'+T('[['+it.en+']]',true)+'</h3>'+rt);
+    h.push(itemCard(it));
+  }else if(e.t==='place'){
+    const chs=G.story.map((c,ci)=>({c,ci})).filter(o=>lc(JSON.stringify(o.c.region)).includes('[['+lc(en)+']]'));
+    if(spoil(chs[0]?chs[0].ci:null))return h.join('');
+    h.push('<small class="muted">Luogo</small><h3>'+T('[['+en+']]',true)+'</h3>');
+    if(chs.length)h.push('<h4>Capitoli in questa zona</h4><ul>'+chs.filter(o=>vis(o.ci)||force).map(o=>'<li>'+esc(P(o.c.num))+' · '+T('[['+strip(o.c.en)+']]',true)+' · <button class="linkbtn" data-goto="'+esc(o.c.id)+':0">Apri</button></li>').join('')+'</ul>');
+    const bells=[];chs.forEach(o=>{if(!vis(o.ci)&&!force)return;(o.c.steps||[]).forEach((st,j)=>{if(kindOf(st.k)==='shrine')bells.push({ci:o.ci,j})})});
+    if(bells.length)h.push('<h4>Campane della zona</h4><ul>'+bells.map(stepLine).join('')+'</ul>');
+    const tl=(G.tales||[]).filter(t=>lc(JSON.stringify(t.region)).includes('[['+lc(en)+']]')&&vis(t.at));
+    if(tl.length)h.push('<h4>Missioni secondarie della zona</h4><ul>'+tl.map(t=>'<li>'+T('[['+strip(t.en)+']]',true)+(t.miss?' <span class="badge b-miss">Mancabile</span>':'')+' <button class="linkbtn" data-ent="'+esc(strip(t.en))+'">Scheda</button></li>').join('')+'</ul>');
+  }else{
+    const m=mentions(en).filter(p=>vis(p.ci)||force);
+    const g=lookup(en);const cat={bs:'Nemico',np:'Personaggio',pl:'Luogo',qu:'Missione',mc:'Abilità o meccanica',it:'Oggetto',wp:'Arma'}[g&&g.c]||'Nome';
+    h.push('<small class="muted">'+cat+'</small><h3>'+T('[['+en+']]',true)+'</h3>');
+    h.push(m.length?'<h4>Dove compare nella guida</h4><ul>'+m.slice(0,15).map(stepLine).join('')+'</ul>'+(m.length>15?'<p class="muted small">… e altri '+(m.length-15)+' passi. Cercalo nella scheda Cerca per vederli tutti.</p>':''):'<p class="empty">Non compare nei passi della storia che hai già aperto.</p>');
+  }
+  h.push(nameFooter(en));
+  return h.join('');
+}
+function openSheet(en,force,idx){const s=$('#sheet');$('#shbody').innerHTML=sheetHTML(en,force,idx);s.hidden=false;s.querySelector('.sh-panel').scrollTop=0;document.body.style.overflow='hidden'}
+function closeSheet(){const s=$('#sheet');if(s&&!s.hidden){s.hidden=true;document.body.style.overflow=''}}
+function entSummary(e,en){
+  if(e.t==='boss'){const p=bossPos(e.b);return ['Boss'+(p?' · '+P(G.story[p.ci].num):''),p]}
+  if(e.t==='tale'){const s=stepAt(e.x.startAt);return ['Missione secondaria · '+P(e.x.region),s]}
+  if(e.t==='chap')return ['Missione principale · '+P(G.story[e.ci].num),{ci:e.ci,j:0}];
+  if(e.t==='equip'){const it=ITEMS.get(lc(en));const p=it&&it.pick[0];return [(e.key==='weapons'?'Arma':e.key==='edges'?'Eterea':'Accessorio o oggetto')+(p?' · '+P(G.story[p.ci].num):''),p]}
+  if(e.t==='item'){const p=e.it.pick[0];return [(IVL[e.it.iv]||'Oggetto')+(p?' · '+P(G.story[p.ci].num):''),p]}
+  if(e.t==='place'){const ci=G.story.findIndex(c=>lc(JSON.stringify(c.region)).includes('[['+lc(en)+']]'));return ['Luogo'+(ci>=0?' · '+P(G.story[ci].num):''),ci>=0?{ci,j:0}:null]}
+  return ['Nome',mentions(en,1)[0]];
+}
+
+/* ---------- ricerca intelligente ---------- */
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[’']/g,"'").trim();
+let IDX=null,ITEMS=null;
+const IVL={arm:'Arma',ete:'Eterea',acc:'Accessorio',med:'Medicinale',key:'Oggetto speciale o chiave',mat:'Materiale',doc:'Documento',oth:'Oggetto'};
+function buildItems(){
+  ITEMS=new Map();
+  const get=n=>{const k=n.toLowerCase();if(!ITEMS.has(k)){const g=lookup(n);ITEMS.set(k,{en:n,iv:(g&&g.iv)||null,pick:[],use:[],tales:[]})}return ITEMS.get(k)};
+  G.story.forEach((c,ci)=>(c.steps||[]).forEach((s,j)=>{
+    const lootN=new Set();[].concat(s.loot||[]).forEach(l=>String(l).replace(/\[\[([^\]]+?)\]\]/g,(m,n)=>{n=n.trim();const g=lookup(n);if(g&&g.iv&&g.iv!=='cur'){lootN.add(n.toLowerCase());get(n).pick.push({ci,j})}return m}));
+    String((s.title||'')+' '+(s.text||'')).replace(/\[\[([^\]]+?)\]\]/g,(m,n)=>{n=n.trim();const g=lookup(n);if(g&&g.iv&&g.iv!=='cur'&&!lootN.has(n.toLowerCase())){const it=get(n);if(!it.use.some(u=>u.ci===ci&&u.j===j))it.use.push({ci,j})}return m});
+  }));
+  (G.tales||[]).forEach(t=>JSON.stringify([t.steps,t.start,t.reward]).replace(/\[\[([^\]]+?)\]\]/g,(m,n)=>{n=n.trim();const g=lookup(n);if(g&&g.iv&&g.iv!=='cur'){const it=get(n);if(!it.tales.includes(t))it.tales.push(t)}return m}));
+}
+function buildIndex(){
+  IDX=[];
+  const add=(title,text,href,where,at,go)=>IDX.push({title,href,where,at,go,hay:norm(P(title)+' '+PEN(title)+' '+P(text)+' '+PEN(text)),text:P(text)});
+  G.story.forEach((c,ci)=>(c.steps||[]).forEach((s,j)=>add(s.title,[s.text,s.loot,s.from],'#storia-'+c.id,P(c.num)+' · passo '+(j+1),ci,c.id+':'+j)));
+  (G.tales||[]).forEach(t=>add('[['+strip(t.en)+']]',[t.start,t.steps,t.reward,t.region],'#racconti','Missione secondaria · '+P(t.region),t.at,'tale:'+t.id));
+  (G.bosses||[]).forEach(b=>add(b.en,[b.epithet,b.where,b.region,b.reward],'#boss','Boss · '+P(b.region),b.at));
+  ['weapons','edges','gear'].forEach(k=>(G.gear[k]||[]).forEach(w=>add(w.en,[w.where,w.how,w.type,w.effect],'#armi',k==='weapons'?'Arma':k==='edges'?'Eterea':'Oggetto',w.at)));
+  (G.extra.secrets||[]).forEach(s=>add(s.en,[s.where,s.how,s.reward],'#segreti','Segreto',s.at));
+  (G.extra.trophies||[]).forEach(t=>add(t.en,[t.desc,t.how],'#trofei','Trofeo',t.at));
+}
+const CATQ=[[/^chiav[ei]$/,it=>/chiave|key/i.test(it.en+' '+plainName(it.en))],[/^manovell[ae]$/,it=>/manovella|crank/i.test(it.en+' '+plainName(it.en))],[/^(armi|arma)$/,it=>it.iv==='arm'],[/^(eteree|eterea)$/,it=>it.iv==='ete'],[/^accessori[o]?$/,it=>it.iv==='acc'],[/^(medicinali|medicinale|cure|cura|pozioni)$/,it=>it.iv==='med'],[/^(materiali|materiale)$/,it=>it.iv==='mat'],[/^(documenti|documento|lettere|lettera|fiori|fiori della memoria)$/,it=>it.iv==='doc'],[/^(oggetti chiave|oggetti missione|oggetto missione|oggetti speciali|oggetti)$/,it=>it.iv==='key']];
+function vCerca(){
+  return '<h2>Cerca</h2><p class="lead">Scrivi quello che ti serve o che ti manca, in italiano o in inglese: un oggetto, una chiave, un boss, un luogo, una missione. Funzionano anche le categorie: <b>chiavi</b>, <b>manovelle</b>, <b>armi</b>, <b>eteree</b>, <b>accessori</b>, <b>medicinali</b>, <b>materiali</b>, <b>documenti</b>, <b>oggetti missione</b>.</p><input id="q" class="searchbox" type="search" placeholder="Es. chiave, manovella, Peng Meng, cascata…" autocomplete="off"><div id="results" class="stack"></div>'+glossaryBlock();
+}
+function itemCard(it){
+  const pk=it.pick.filter(p=>vis(p.ci)),us=it.use.filter(p=>vis(p.ci)&&!(pk[0]&&cmpP(p,pk[0])<0)).slice(0,5);
+  return '<div class="card"><small class="muted">'+esc(IVL[it.iv]||'Oggetto')+'</small><h3>'+T('[['+it.en+']]',true)+'</h3><dl class="kv">'+(pk.length?'<dt>Dove lo trovi</dt><dd>'+pk.map(p=>TT(G.story[p.ci].steps[p.j].title)+' · '+goBtn(p.ci,p.j)).join('<br>')+'</dd>':'')+(us.length?'<dt>Dove serve</dt><dd>'+us.map(p=>TT(G.story[p.ci].steps[p.j].title)+' · '+goBtn(p.ci,p.j)).join('<br>')+'</dd>':'')+(it.tales.length?'<dt>Missioni</dt><dd>'+it.tales.filter(t=>vis(t.at)).map(t=>T('[['+strip(t.en)+']]',true)+' <button class="linkbtn" data-tale="'+esc(t.id)+'">Apri</button>').join('<br>')+'</dd>':'')+'</dl></div>';
+}
+function doSearch(){
+  const raw=($('#q').value||'').trim();const q=norm(raw);opts.q=raw;prefsSet(opts);
+  const out=$('#results');if(!out)return;
+  if(q.length<2){out.innerHTML='';return}
+  if(!IDX)buildIndex();if(!ITEMS)buildItems();
+  const words=q.split(/\s+/);
+  const cat=CATQ.find(([re])=>re.test(q));
+  let items=[...ITEMS.values()].filter(it=>it.pick.length&&it.pick.some(p=>vis(p.ci)));
+  items=cat?items.filter(cat[1]):items.filter(it=>{const hay=norm(it.en+' '+plainName(it.en));return words.every(w=>hay.includes(w))});
+  items.sort((a,b)=>cmpP(a.pick[0],b.pick[0]));
+  const r=cat?[]:IDX.filter(x=>vis(x.at)&&words.every(w=>x.hay.includes(w))).slice(0,40);
+  const h=[];
+  if(!cat){
+    if(!ENT)buildEnt();const seenO=new Set();const ents=[];
+    for(const [n,o] of ENTL){if(seenO.has(o))continue;const it=norm(plainName(n)),en2=norm(n);const hay=it+' '+en2;if(!words.every(w=>hay.includes(w)))continue;seenO.add(o);ents.push({n,o,score:(it===q||en2===q)?0:(it.startsWith(q)||en2.startsWith(q))?1:2})}
+    ents.sort((a,b)=>a.score-b.score);
+    if(ents.length)h.push('<h4>Schede ('+ents.length+')</h4>'+ents.slice(0,12).map(x=>{const [lab,p]=entSummary(x.o,x.n);const later=p&&!vis(p.ci);return '<div class="card ent"><small class="muted">'+esc(lab)+(later?' · più avanti nel gioco':'')+'</small><h3>'+T('[['+x.n+']]',true)+'</h3><div class="toolbar" style="margin:8px 0 0"><button class="btn solid" data-ent="'+esc(x.n)+'" data-eidx="'+Math.max(0,entsOf(x.n).indexOf(x.o))+'">Apri scheda</button>'+(p&&!later?'<button class="btn" data-goto="'+esc(G.story[p.ci].id)+':'+p.j+'">Vai al punto</button>':'')+'</div></div>'}).join(''));
+  }
+  if(cat&&items.length)h.push('<h4>Oggetti ('+items.length+')</h4>'+items.slice(0,40).map(itemCard).join(''));
+  if(r.length)h.push('<h4>Nella guida ('+r.length+')</h4>'+r.map(x=>{const t=x.text;const i=norm(t).indexOf(words[0]);const snip=i<0?t.slice(0,140):(i>60?'…':'')+t.slice(Math.max(0,i-60),i+100)+'…';
+    const btn=x.go&&x.go.startsWith('tale:')?'data-tale="'+esc(x.go.slice(5))+'"':x.go?'data-goto="'+esc(x.go)+'"':'data-href="'+esc(x.href)+'"';
+    return '<button class="card res" '+btn+'><small>'+esc(x.where)+'</small><h3>'+TT(x.title)+'</h3><div class="st-text small">'+esc(snip)+'</div></button>'}).join(''));
+  out.innerHTML=h.join('')||'<p class="empty">Nessun risultato per «'+esc(raw)+'». Prova con una parola sola o con il nome inglese.</p>';
+}
+function glossaryBlock(){
+  const L=(G.glossary||[]).filter(g=>g.it&&g.it!==g.en);if(!L.length)return '';
+  if(!opts.all)return '<h4>Glossario inglese → italiano</h4><div class="card"><p class="muted small" style="margin:0">Il glossario completo contiene nomi di boss e luoghi di fine gioco. Lo vedi attivando «Mostra tutto» nella pagina Inizia qui.</p></div>';
+  return '<h4>Glossario inglese → italiano ('+L.length+' nomi confermati)</h4><div class="card scroll"><table class="gtable"><thead><tr><th>Inglese</th><th>Italiano nel gioco</th></tr></thead><tbody>'+L.sort((a,b)=>a.en.localeCompare(b.en)).map(g=>'<tr><td>'+esc(g.en)+'</td><td>'+esc(g.it)+'</td></tr>').join('')+'</tbody></table></div>';
+}
+
+/* ---------- pulsante "prossimo passo" ---------- */
+function fab(){
+  const b=$('#fab');
+  if(view!=='storia'){b.hidden=true;return}
+  const ci=G.story.findIndex(x=>x.id===chapter);const c=G.story[ci];if(!c||!vis(ci)){b.hidden=true;return}
+  const j=(c.steps||[]).findIndex((s,i)=>!isDone(sidOf(c,s,i)));
+  b.hidden=j<0||!!opts.hide; b.dataset.j=j;
+}
+
+/* ---------- eventi ---------- */
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),1800)}
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.classList.contains('ck')){
+    setDone(t.dataset.id,t.checked);
+    const row=t.closest('.step,.item,li,details');if(row)row.classList.toggle('done',t.checked);
+    if(view==='storia'&&opts.hide&&t.checked){const r=t.closest('.step');if(r)setTimeout(()=>r.remove(),250)}
+    if(view==='racconti'){const d=t.closest('details');if(d){const id=d.id.replace('tale-','');const pre='t:'+id+':';const [a,b]=count(x=>x.id.startsWith(pre));const bd=d.querySelector('.badges');if(bd){const last=bd.lastElementChild;if(a===b){last.className='badge b-done';last.removeAttribute('style');last.textContent='Completato'}else{last.className='badge';last.style.color='var(--ink-3)';last.textContent=a+' / '+b}}}}
+    fab();
+    if(t.dataset.bell&&t.checked){const [ci,j]=t.dataset.bell.split(':').map(Number);
+      const earlier=G.story.slice(0,ci+1).some((ch,x)=>(ch.steps||[]).some((st,jj)=>(x<ci||jj<j)&&!isDone(sidOf(ch,st,jj))));
+      render();
+      if(earlier){const box=$('#hconf');if(box){box.innerHTML='<div class="warn okbox" style="margin:12px 0 0"><strong>Campana spuntata</strong>Vuoi segnare fatti anche tutti i passi prima di questa campana? Fallo solo se li hai davvero fatti: così la lista «Forse hai saltato» resta giusta.<div class="toolbar" style="margin:10px 0 0"><button class="btn solid" data-setpos="'+ci+':'+j+':1">Sì, li ho fatti</button><button class="btn" data-setpos="'+ci+':'+j+':0">No, lascia così</button></div></div>';box.scrollIntoView({behavior:'smooth',block:'nearest'})}}
+      else toast('Sei alla campana: '+P(G.story[ci].steps[j].title));
+    }
+    return;
+  }
+  const map={'opt-hide':'hide','opt-only':'only','opt-tmiss':'tmiss','opt-ttrue':'ttrue','opt-tdone':'tdone','opt-trm':'trm','opt-trps':'trps'};
+  if(map[t.id]){opts[map[t.id]]=t.checked;prefsSet(opts);render();return}
+  const km=t.id&&t.id.match(/^ks-(\w\w)-([csib])$/);
+  if(km){opts.ks=opts.ks||{};opts.ks[km[1]]=Object.assign({},ksGet()[km[1]],opts.ks[km[1]]||{});opts.ks[km[1]][km[2]]=km[2]==='b'?(t.checked?1:0):t.value;prefsSet(opts);applyKS();return}
+  if(t.id==='opt-hl'){opts.hlOff=!t.checked;prefsSet(opts);applyKS();return}
+  if(t.id==='opt-all'){opts.all=t.checked;prefsSet(opts);IDX=null;render();return}
+  if(t.id==='cmp-a'||t.id==='cmp-b'){opts[t.id==='cmp-a'?'cmpA':'cmpB']=t.value;prefsSet(opts);render();return}
+  if(t.id==='fchsel'){opts.fch=+t.value;prefsSet(opts);const y=window.scrollY;render();window.scrollTo(0,y);return}
+  if(t.id==='reachsel'){setReach(+t.value);toast('Fatto: la guida mostra fino a '+P(G.story[+t.value].num));render();return}
+  if(t.id==='opt-en'){showEN=t.checked;opts.en=showEN;prefsSet(opts);IDX=null;render();return}
+});
+document.addEventListener('click',e=>{
+  const ub=e.target.closest('[data-unblur]');if(ub){ub.classList.remove('blur');ub.removeAttribute('data-unblur');return}
+  if(e.target.closest('[data-close]')){closeSheet();return}
+  const t=e.target.closest('button')||e.target.closest('summary')||e.target.closest('.nm');if(!t)return;
+  if(t.dataset&&(t.dataset.goto!==undefined||t.dataset.tale!==undefined||t.dataset.href!==undefined))closeSheet();
+  if(t.hasAttribute&&t.hasAttribute('data-altro')){$('#shbody').innerHTML=altroHTML();$('#sheet').hidden=false;document.body.style.overflow='hidden';return}
+  if(t.dataset.scroll!==undefined){const el=document.getElementById(t.dataset.scroll);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return}
+  if(t.dataset.ent!==undefined){openSheet(t.dataset.ent,false,+(t.dataset.eidx||0));return}
+  if(t.dataset.entall!==undefined){openSheet(t.dataset.entall,true);return}
+  if(t.dataset.kspre!==undefined){opts.ks=JSON.parse(JSON.stringify(KS_PRESETS[t.dataset.kspre]||KS_PRESETS.consigliato));prefsSet(opts);applyKS();const y=window.scrollY;render();window.scrollTo(0,y);toast('Stile applicato');return}
+  if(t.matches('summary')&&e.target.closest('.ck')){return}
+  if(t.dataset.ch!==undefined&&t.dataset.ch){chapter=t.dataset.ch;chosenCh=chapter;opts.ch=chapter;prefsSet(opts);history.replaceState(null,'','#storia-'+chapter);render();window.scrollTo(0,0);return}
+  if(t.dataset.ttab!==undefined){opts.ttab=t.dataset.ttab;opts.treg='';prefsSet(opts);render();return}
+  if(t.dataset.treg!==undefined){opts.treg=t.dataset.treg;prefsSet(opts);render();return}
+  if(t.dataset.btype!==undefined){opts.btype=t.dataset.btype;prefsSet(opts);render();return}
+  if(t.dataset.atab!==undefined){opts.atab=t.dataset.atab;opts.wtype='';prefsSet(opts);render();return}
+  if(t.dataset.wsort!==undefined){opts.wsort=t.dataset.wsort;prefsSet(opts);render();return}
+  if(t.dataset.wtype!==undefined){opts.wtype=t.dataset.wtype;prefsSet(opts);render();return}
+  if(t.dataset.here!==undefined){const [ci,j]=t.dataset.here.split(':').map(Number);const box=$('#hconf');const s=G.story[ci].steps[j];
+    if(box){box.innerHTML='<div class="warn okbox" style="margin:12px 0 0"><strong>Sei qui?</strong>'+esc(P(G.story[ci].num))+' · '+TT(s.title)+'<p class="small" style="margin:8px 0">Vuoi che spunti come fatti tutti i passi prima di questo punto?</p><div class="toolbar" style="margin:0"><button class="btn solid" data-setpos="'+ci+':'+j+':1">Sì, segna fatti i passi prima</button><button class="btn" data-setpos="'+ci+':'+j+':0">No, salva solo la posizione</button></div></div>';box.scrollIntoView({behavior:'smooth',block:'nearest'})}return}
+  if(t.dataset.setpos!==undefined){const [ci,j,m]=t.dataset.setpos.split(':').map(Number);pendingPos=null;setPos(ci,j,!!m);opts.fopen=false;opts.fch=null;prefsSet(opts);IDX=null;toast('Posizione salvata');location.hash='adesso';render();window.scrollTo(0,0);updateTotals();return}
+  if(t.id==='chgpos'){opts.fopen=!opts.fopen;prefsSet(opts);render();return}
+  if(t.id==='mall'){opts.mall=true;prefsSet(opts);render();return}
+  if(t.dataset.tale!==undefined){const tl=(G.tales||[]).find(x=>x.id===t.dataset.tale);if(tl){const TABS=['Tales','Mysteries','Collectibles'];opts.ttab=TABS.includes(tl.tab)?tl.tab:'other';opts.treg='';opts.tmiss=false;opts.ttrue=false;opts.tdone=false;opts.open=tl.id;prefsSet(opts);pendingScroll='tale-'+tl.id;if(location.hash==='#racconti')render();else location.hash='racconti'}return}
+  if(t.dataset.href!==undefined){location.hash=t.dataset.href;return}
+  if(t.dataset.goto!==undefined){const [cid,j]=t.dataset.goto.split(':');chapter=cid;opts.ch=cid;prefsSet(opts);history.replaceState(null,'','#storia-'+cid);render();setTimeout(()=>{const el=document.getElementById('st-'+j);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.animate&&el.animate([{boxShadow:'0 0 0 3px var(--c-red)'},{boxShadow:'0 0 0 0 transparent'}],{duration:1400})}},60);return}
+  if(t.dataset.unlock!==undefined){const i=+t.dataset.unlock;if(i>reach())setReach(i);chapter=G.story[i].id;opts.ch=chapter;prefsSet(opts);history.replaceState(null,'','#storia-'+chapter);render();window.scrollTo(0,0);return}
+  if(t.dataset.more!==undefined){opts.ah=opts.ah||{};opts.ah[t.dataset.more]=((opts.ah[t.dataset.more])||8)+8;prefsSet(opts);const y=window.scrollY;render();window.scrollTo(0,y);return}
+  if(t.hasAttribute('data-spoil')){t.parentElement.classList.add('open');return}
+  if(t.classList.contains('nm')){if(t.dataset.en)openSheet(t.dataset.en);return}
+  if(t.id==='fab'){const j=t.dataset.j;const el=document.getElementById('st-'+j);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.animate&&el.animate([{boxShadow:'0 0 0 3px var(--cinnabar)'},{boxShadow:'0 0 0 0 transparent'}],{duration:1200})}return}
+  if(t.dataset.cmp!==undefined){closeSheet();opts.cmpA=t.dataset.cmp;if(opts.cmpB===opts.cmpA)opts.cmpB='';opts.atab='cmp';prefsSet(opts);if(location.hash==='#armi')render();else location.hash='armi';window.scrollTo(0,0);return}
+  if(t.id==='cmp-swap'){const a=opts.cmpA;opts.cmpA=opts.cmpB;opts.cmpB=a;prefsSet(opts);render();return}
+  if(t.id==='install'||t.id==='install2'){if(installEv){installEv.prompt();installEv.userChoice.finally(()=>{installEv=null;const b=document.getElementById('installbar');if(b)b.hidden=true;render()})}return}
+  if(t.id==='install-x'){const b=document.getElementById('installbar');if(b)b.hidden=true;opts.noInstallBar=true;prefsSet(opts);return}
+  if(t.id==='exp'){const code=btoa(unescape(encodeURIComponent(JSON.stringify(ST))));const box=$('#setx');box.innerHTML='<p class="small muted">Copia questo codice e incollalo sull\'altro dispositivo con «Incolla un codice».</p><textarea id="expcode" readonly></textarea>';const ta=$('#expcode');ta.value=code;const done=()=>toast('Codice copiato');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done,()=>{ta.select()})}else ta.select();return}
+  if(t.id==='imp'){$('#setx').innerHTML='<p class="small muted">Incolla qui il codice copiato dall\'altro dispositivo. I progressi si uniscono a quelli che hai già.</p><textarea id="impcode"></textarea><div class="toolbar" style="margin-top:8px"><button class="btn solid" id="impgo">Carica i progressi</button></div>';$('#impcode').focus();return}
+  if(t.id==='impgo'){try{const o=JSON.parse(decodeURIComponent(escape(atob($('#impcode').value.trim()))));ST=merge(ST,o);RC=null;lsSet();queueCloud();toast('Progressi caricati');render()}catch(err){toast('Codice non valido: ricopialo intero')}return}
+  if(t.id==='rst'){$('#setx').innerHTML='<div class="warn danger"><strong>Sei sicuro?</strong>Tutte le spunte verranno tolte, anche quelle salvate sul tuo account. Non si può annullare.<div class="toolbar" style="margin:10px 0 0"><button class="btn red" id="rstgo">Sì, azzera tutto</button><button class="btn" id="rstno">No, lascia stare</button></div></div>';return}
+  if(t.id==='rstgo'){const now=Date.now();for(const k in ST)ST[k]=[0,now];RC=null;lsSet();queueCloud();toast('Progressi azzerati');render();return}
+  if(t.id==='rstno'){$('#setx').innerHTML='';return}
+});
+document.addEventListener('toggle',e=>{const d=e.target;if(d.tagName==='DETAILS'&&d.open&&d.id){opts.open=d.id.replace(/^(tale|boss)-/,'');prefsSet(opts)}},true);
+document.addEventListener('input',e=>{if(e.target.id==='q')doSearch();if(e.target.id==='hq')hereSearch()});
+window.addEventListener('hashchange',()=>{closeSheet();route()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+
+/* ---------- avvio ---------- */
+function prepare(d){
+  G=d;
+  G.story=G.story||[];G.gear=G.gear||{};G.extra=G.extra||{};
+  GL={};(G.glossary||[]).forEach(g=>{if(g&&g.en)GL[g.en.trim().toLowerCase()]=g});
+  if(G.meta&&G.meta.sub)$('#sub').textContent=G.meta.sub;
+  ST=lsGet(); applyKS(); collect(); route(); initCloud();
+}
+if(window.GUIDE)prepare(window.GUIDE);
+else fetch('guide.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(prepare).catch(()=>{app.innerHTML='<p class="empty">La guida non si è caricata. Ricarica la pagina.</p>'});
+})();
+</script>

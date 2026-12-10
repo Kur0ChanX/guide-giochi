@@ -1,0 +1,3898 @@
+{
+ "bosses": [
+  {
+   "id": "b01",
+   "en": "[[Zuo Shang]]",
+   "epithet": "[[The Order's Shadow Sovereign]]",
+   "type": "storia",
+   "region": "Prologo",
+   "where": "Cortile di allenamento del prologo: prima un duello di prova (barra «[[Zuo Shang]]»), poi lo scontro vero (barra «[[Zuo Shang, the Order's Shadow Sovereign]]»).",
+   "when": "Prologo, missione [[Diverging Paths]]. Lo scontro finisce con un filmato.",
+   "miss": false,
+   "diff": 2,
+   "phases": [
+    "Fase 1 (allenamento): ti insegna parata, schivata, attacchi blu e rossi con compiti a schermo.",
+    "Fase 2 (barra «[[The Order's Shadow Sovereign]]»): spade evocate, lanci di spada e combo aeree. Si chiude con un filmato, non serve vincere davvero."
+   ],
+   "moves": [
+    {
+     "n": "Combo di spada con colpi a distanza che arrivano da dietro di lui",
+     "c": "nessuno",
+     "fix": "Guarda alle sue spalle e tieni la guardia quando senti il segnale sonoro."
+    },
+    {
+     "n": "Schiocco delle dita: pioggia di spade, poi colpo pesante e una mazza gigante volante",
+     "c": "nessuno",
+     "fix": "Tieni la guardia contro le spade, poi schiva il colpo pesante e la mazza."
+    },
+    {
+     "n": "Lancio della spada, affondo e combo da 7 colpi",
+     "c": "blu",
+     "fix": "Para l'ultimo colpo quando brilla di blu: interrompi la sequenza e fai il [[Ghoststep]]."
+    },
+    {
+     "n": "Affondo, giro di spada, quattro calci, quattro colpi a distanza dall'aria e colpo pesante",
+     "c": "nessuno",
+     "fix": "Resta in guardia durante i calci, schiva il colpo pesante finale e poi contrattacca."
+    },
+    {
+     "n": "Attacco segnalato in rosso (scia rossa sullo schermo)",
+     "c": "rosso",
+     "fix": "Non parare: premi schivata un attimo prima dell'impatto. È il compito del tutorial."
+    }
+   ],
+   "tips": [
+    "È un tutorial: completa i compiti (3 parate, 2 attacchi blu, 2 attacchi rossi). I tutorial restano in Impostazioni > Aiuto.",
+    "Tra una combo e l'altra colpisci per svuotare la sua barra di [[Sha-Chi]]."
+   ],
+   "gear": "Equipaggiamento iniziale.",
+   "reward": [
+    "Nessuna ricompensa"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b02",
+   "en": "[[The Hunt]]",
+   "epithet": "[[Hunter of the Order]] (1° scontro)",
+   "type": "storia",
+   "region": "[[Weeping Creek Valley]]",
+   "where": "Su un carro trainato da cavalli che corre lungo una strada di montagna nella nebbia.",
+   "when": "Missione [[Reckless Pursuit]] (inizio del gioco). Lo scontro dura poco e finisce con un filmato.",
+   "miss": false,
+   "diff": 2,
+   "phases": [
+    "Fase unica: lui attacca dall'alto con le catene, tu combatti sul carro."
+   ],
+   "moves": [
+    {
+     "n": "Apertura: cinque colpi di catena, l'ultimo parabile",
+     "c": "blu",
+     "fix": "Para l'ultimo colpo, poi premi il tasto che appare a schermo per il [[Ghoststep]]: togli subito tanta vita."
+    },
+    {
+     "n": "Si sposta in fondo al carro e colpisce",
+     "c": "blu",
+     "fix": "Approfitta della pausa per prepararti e para al lampo blu."
+    },
+    {
+     "n": "Salto in aria con le catene: 4 colpi di catena, atterraggio e breve affondo",
+     "c": "blu",
+     "fix": "Tieni la guardia sui 4 colpi, poi para l'affondo finale quando brilla di blu."
+    }
+   ],
+   "tips": [
+    "Non attaccare a caso: la maggior parte dei danni la fai dopo le parate blu."
+   ],
+   "gear": "Equipaggiamento iniziale.",
+   "reward": [
+    "Nessuna ricompensa"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b03",
+   "en": "[[Jagged Steel]]",
+   "epithet": "[[The Frenzied Brute]]",
+   "type": "storia",
+   "region": "[[Weeping Creek Valley]]",
+   "where": "Letto del fiume ai piedi di una cascata, oltre la [[Red Thread Barrier]] (campana vicina: [[Red Thread Barrier]]). Quando arrivi sta combattendo contro due guerrieri.",
+   "when": "Missione [[Against the Flow]].",
+   "miss": false,
+   "diff": 2,
+   "phases": [
+    "Fase unica (una sola barra della vita)."
+   ],
+   "moves": [
+    {
+     "n": "Attacco rotante, poi due colpi e un terzo colpo",
+     "c": "blu",
+     "fix": "Blocca i primi due e para il terzo: lo sbilanci presto."
+    },
+    {
+     "n": "Fendente dal basso verso l'alto, poi 4 colpi e un quinto colpo da schivare",
+     "c": "rosso",
+     "fix": "Blocca i 4 colpi e schiva il quinto: hai tanto tempo per colpirlo."
+    },
+    {
+     "n": "Combo base che inizia con una debole luce rossa nella mano destra: 5 colpi e un attacco finale",
+     "c": "rosso",
+     "fix": "Blocca i 5 colpi, poi schiva l'attacco finale."
+    },
+    {
+     "n": "[[Blade Combo]]: due colpi veloci e un fendente lento",
+     "c": "blu",
+     "fix": "Blocca i due colpi e para il fendente lento."
+    },
+    {
+     "n": "[[Slamming Tantrum]]: due colpi a terra, poi salto con schianto",
+     "c": "nessuno",
+     "fix": "Allontanati durante i primi due e para lo schianto finale."
+    },
+    {
+     "n": "[[Front Flip Slash]]: affondo e capriola con fendente",
+     "c": "nessuno",
+     "fix": "Fai un passo indietro sull'affondo, poi colpisci."
+    }
+   ],
+   "tips": [
+    "Quasi tutti i suoi colpi si bloccano: gioca in difesa e colpisci dopo i lampi.",
+    "I suoi attacchi vanno dritti: spostati di lato per arrivare alle sue spalle, da dietro lo fai barcollare."
+   ],
+   "gear": "Equipaggiamento iniziale ([[Sanguine]]).",
+   "reward": [
+    "[[Jagged Steel]] (arma a una mano, causa [[Bleeding]])"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b04",
+   "en": "[[Aberrant Three-Faced Puppet]]",
+   "epithet": "",
+   "type": "opzionale",
+   "region": "[[Weeping Creek Valley]]",
+   "where": "Dentro la fenditura dorata ([[Sha-Chi Rift]]) nella statua della Signora, accanto alla campana [[The Lady's Rift]]. Dentro c'è il cortile di un vecchio maniero con portantine e marionette.",
+   "when": "Disponibile presto, ma è molto resistente: conviene tornare dopo il [[Village of Lu]]. Entrare avvia il racconto [[Triple Threat]], anche se perdi.",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fino a metà vita: entra nei portali e ne esce con attacchi diversi.",
+    "Da metà vita: aggiunge una lunga combo rossa (Killer Move)."
+   ],
+   "moves": [
+    {
+     "n": "Esce dal portale di sinistra con un fendente orizzontale",
+     "c": "nessuno",
+     "fix": "Para con un attimo di ritardo."
+    },
+    {
+     "n": "Esce dal portale centrale con un fendente dall'alto",
+     "c": "nessuno",
+     "fix": "Para con un attimo di ritardo."
+    },
+    {
+     "n": "Esce dal portale di destra con un calcio",
+     "c": "nessuno",
+     "fix": "Para subito, appena esce."
+    },
+    {
+     "n": "Combo da metà vita: due fendenti verso l'alto, due fendenti lenti (il secondo toglie [[Sha-Chi]]), poi corsa con fendenti e colpo dall'alto",
+     "c": "rosso",
+     "fix": "Quando salta alla fine della corsa, schiva subito: fai il [[Ghoststep]]."
+    },
+    {
+     "n": "[[Reality Rift]]: colpo veloce, salto nel portale e fendente in salto da un portale davanti a te",
+     "c": "nessuno",
+     "fix": "Passa oltre il portale in avanti e contrattacca."
+    },
+    {
+     "n": "[[Reverse Slash Combo]]: due fendenti al contrario con caricamento lento",
+     "c": "nessuno",
+     "fix": "Blocca o para."
+    }
+   ],
+   "tips": [
+    "Fa grandi fendenti che lo lasciano scoperto: usa armi veloci.",
+    "Porta una medicina che ricarica lo [[Sha-Chi]], per esempio il [[Vessel Restorative]].",
+    "Una guida consiglia armi al livello 15."
+   ],
+   "gear": "[[Fiend Saws]] (arma veloce che premia l'attacco) o altre armi rapide; [[Vessel Restorative]].",
+   "reward": [
+    "[[Three-Headed Doll]] (oggetto della storia)"
+   ],
+   "trophy": "Nessuno (conta però per il racconto di [[Yucong]])"
+  },
+  {
+   "id": "b05",
+   "en": "[[Peng Meng]]",
+   "epithet": "[[The Axemaster]]",
+   "type": "storia",
+   "region": "[[Weeping Creek Valley]]",
+   "where": "Appena fuori dal [[Valley Outpost]] (campana vicina: [[Outpost]]; una fonte la chiama [[The Axemaster's Fall]]). Arena aperta sull'acqua. Si libera dalle catene quando arrivi.",
+   "when": "Missione [[Against the Flow]], a metà regione.",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Prima metà: combo lente e ben annunciate, quasi sempre chiuse da un colpo blu.",
+    "Seconda metà: più affondi improvvisi e salti imparabili, ritmo più disordinato.",
+    "Sotto il 5% circa: lo schermo diventa in bianco e nero e appare un tasto (Triangolo su PS5) per il colpo finale."
+   ],
+   "moves": [
+    {
+     "n": "Colpo dal basso con l'ascia trascinata, poi fendente dall'alto ([[Ax Rush]]); le serie che iniziano dal basso finiscono sempre con un colpo blu",
+     "c": "blu",
+     "fix": "Blocca il primo colpo e para quello finale per il [[Ghoststep]]."
+    },
+    {
+     "n": "Ascia appoggiata sulla spalla a due mani, si gira e fa un grande colpo",
+     "c": "blu",
+     "fix": "Il lampo blu appare dopo che si gira: para in quel momento."
+    },
+    {
+     "n": "Pestone lento e presa con il braccio sinistro (con urlo)",
+     "c": "rosso",
+     "fix": "Non si para né si blocca: schiva circa mezzo secondo dopo l'inizio. Premere a ripetizione non serve."
+    },
+    {
+     "n": "Attacchi con aura di fumo nero (lo schermo perde colore)",
+     "c": "nero",
+     "fix": "Schiva sempre: se li blocchi perdi quasi tutto lo [[Sha-Chi]]. Sono i primi attacchi neri del gioco."
+    },
+    {
+     "n": "[[Battle Cry]]: ruggito che ti spinge indietro",
+     "c": "nessuno",
+     "fix": "Non correre subito verso di lui: dopo arriva spesso un pestone, una panciata o la presa rossa."
+    },
+    {
+     "n": "Corsa con fendente e poi colpo di gomito con l'ascia ([[Axe Drop]])",
+     "c": "nessuno",
+     "fix": "Resta in difesa: blocca il colpo di gomito e colpisci mentre si rialza."
+    },
+    {
+     "n": "Carica di gomito in tuffo ([[Elbow Charge]])",
+     "c": "nessuno",
+     "fix": "Schiva verso destra e colpisci mentre si rialza."
+    },
+    {
+     "n": "Doppio pestone ad area ([[Ground Stomp]])",
+     "c": "nessuno",
+     "fix": "Allontanati dall'area."
+    }
+   ],
+   "tips": [
+    "Resta vicino e concentrati su blocchi e parate: quasi tutte le sue mosse si bloccano.",
+    "Colpisci da dietro: i suoi colpi vanno quasi tutti in avanti.",
+    "Resta al centro: se arretri verso la riva la telecamera si incastra.",
+    "Se ti rompe la guardia, cambia arma: lo [[Sha-Chi]] torna pieno."
+   ],
+   "gear": "[[Jagged Steel]] (è sensibile al [[Bleeding]]), [[Sanguine Twin]]; accessori [[Battle Wraps]] e [[Hunter's Insight]].",
+   "reward": [
+    "[[Dread Axe]] (primo [[Phantom Edge]]: rompe muri e catene)",
+    "[[Guardian Idol Fragment: Arm]]",
+    "[[The Axemaster's Final Request]] (secondo i dati del gioco)"
+   ],
+   "trophy": "[[The Axe's Grudge]] (bronzo)"
+  },
+  {
+   "id": "b06",
+   "en": "[[Hua]]",
+   "epithet": "[[Deadly Betrothed]]",
+   "type": "opzionale",
+   "region": "[[Weeping Creek Valley]]",
+   "where": "Sotto la prima [[Sha-Chi Tower]] della valle. Dalla campana [[Valley Sha-Chi Tower 1st Floor]] scendi al piano terra della pagoda, angolo in fondo a destra: c'è un buco nel pavimento. Scendi nella grotta, attraversa il ponte sospeso a sinistra e arrivi a un campo di gigli rossi con un altare (i [[Flesh Lily Fields]]).",
+   "when": "Dopo aver raggiunto la [[Sha-Chi Tower]] della valle, prima di lasciare la regione.",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: molto mobile, si teletrasporta e usa fiori come trappole."
+   ],
+   "moves": [
+    {
+     "n": "Fiori bianchi ([[White Lotus]]) che fluttuano verso di te",
+     "c": "nessuno",
+     "fix": "Non bloccarli: corri di lato con un ampio arco. Se un fiore ti tocca, lei si teletrasporta su di te. Subito dopo può fare due fendenti o la presa rossa."
+    },
+    {
+     "n": "Presa con affondo improvviso (lampo rosso sopra la testa)",
+     "c": "rosso",
+     "fix": "Schiva circa un quarto di secondo dopo il segnale sonoro. Non fare combo lunghe: ti prende a metà."
+    },
+    {
+     "n": "Fendente dall'alto con lampo blu sulla lama",
+     "c": "blu",
+     "fix": "Para quando la lama scende: togli tanto [[Sha-Chi]]."
+    },
+    {
+     "n": "Colpo pesante con fumo nero (lo schermo perde colore)",
+     "c": "nero",
+     "fix": "Schiva di lato o indietro."
+    },
+    {
+     "n": "Doppio fendente rotante",
+     "c": "nessuno",
+     "fix": "Blocca il primo e para il secondo. Può seguire un attacco rosso: schivalo."
+    },
+    {
+     "n": "Agguato: si abbassa, sparisce nella nebbia rossa e cade dall'alto",
+     "c": "nessuno",
+     "fix": "Tieni la telecamera centrata e para o schiva quando ricompare in discesa."
+    },
+    {
+     "n": "Gigli rossi che spuntano sotto di te",
+     "c": "nessuno",
+     "fix": "Spostati: tolgono [[Sha-Chi]], avvelenano ed esplodono dopo 2 secondi."
+    },
+    {
+     "n": "Anello di fiori rossi in tutta l'arena (dopo un passo indietro rotante)",
+     "c": "nessuno",
+     "fix": "Togli il blocco del bersaglio e corri verso il bordo esterno. Nel frattempo può attaccare in blu o in rosso."
+    },
+    {
+     "n": "Fendente dall'alto lento",
+     "c": "nessuno",
+     "fix": "Puoi interromperlo colpendola mentre carica, altrimenti fai un passo indietro."
+    }
+   ],
+   "tips": [
+    "Gioca in difesa e reagisci: se attacchi troppo, ti prende con la presa.",
+    "Si teletrasporta vicino a te prima di attaccare: puoi portare lo scontro in una zona più sicura.",
+    "È una marionetta: secondo una guida è immune al [[Bleeding]].",
+    "Porta le armi al livello 5 per sbloccare l'abilità bonus.",
+    "La [[Focus Pill]] dà una cura in più (dietro una barricata vicino al villaggio, da rompere con la [[Dread Axe]])."
+   ],
+   "gear": "[[Sanguine Twin]] o [[Sanguine]] al livello 5 + [[Dread Axe]] (il colpo caricato la butta a terra); [[Focus Pill]].",
+   "reward": [
+    "[[Scarlet Wraithblade]] (arma)",
+    "[[Flesh Lily]] (oggetto per il racconto dei gigli)"
+   ],
+   "trophy": "[[Scarlet Wraithblade]] (bronzo)"
+  },
+  {
+   "id": "b07",
+   "en": "[[The Hunt]]",
+   "epithet": "[[Hunter of the Order]] → [[The Hunt, Sixfold Scythe]]",
+   "type": "storia",
+   "region": "[[Weeping Creek Valley]]",
+   "where": "Fiume basso sotto la [[Great Waterfall]] (campana vicina: [[Great Waterfall]]).",
+   "when": "Missione [[Steel and Steam]], fine della regione.",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase 1 «[[The Hunt, Hunter of the Order]]»: due falci a catena, combo da 5 colpi, salti laterali, tornado d'acqua.",
+    "Fase 2 «[[The Hunt, Sixfold Scythe]]»: dopo un filmato diventa una massa di arti con lame. Combo più lunghe e veloci, attacchi a distanza. Se muori in questa fase, ricominci dalla fase 2."
+   ],
+   "moves": [
+    {
+     "n": "Apertura: combo da 5 fendenti e colpo pesante",
+     "c": "blu",
+     "fix": "Tieni la guardia o arretra, poi para il colpo pesante."
+    },
+    {
+     "n": "Due salti laterali, affondo con doppio fendente e colpo finale",
+     "c": "blu",
+     "fix": "Resta in guardia e para al lampo blu. Lo ripete spesso."
+    },
+    {
+     "n": "Tre fendenti ad area e tornado d'acqua, poi affondo",
+     "c": "blu",
+     "fix": "Evita il tornado e para l'affondo. Se hai poca vita, prima curati."
+    },
+    {
+     "n": "(Fase 2) Quattro colpi a distanza, salto con 5 fendenti di catena e rotazione finale",
+     "c": "blu",
+     "fix": "Tieni la guardia e para poco prima che la rotazione finisca: è veloce."
+    },
+    {
+     "n": "(Fase 2) [[Sickle Whips]]: alza le falci e le frusta con le catene",
+     "c": "blu",
+     "fix": "Blocca, poi para al lampo blu per scattare verso di lui."
+    },
+    {
+     "n": "(Fase 2) [[Sickle Combo]]: lancia le falci in fuori, poi due fendenti rotanti",
+     "c": "rosso",
+     "fix": "Schiva quando lancia le falci, poi blocca i fendenti."
+    },
+    {
+     "n": "(Fase 2) [[Fissure]]: due proiettili di vento, schianto e crepa in linea retta",
+     "c": "nessuno",
+     "fix": "Spostati di lato."
+    },
+    {
+     "n": "(Fase 2) [[Chain Rain]]: sparisce, catene cadono da portali viola, poi riappare con un affondo",
+     "c": "nessuno",
+     "fix": "Muoviti nella direzione in cui si spostano i portali e preparati all'affondo finale."
+    },
+    {
+     "n": "(Fase 2) [[Kusarigama Whip]]: frustate alternate e lancio di entrambe le falci",
+     "c": "nessuno",
+     "fix": "Blocca le prime due e para l'ultimo colpo."
+    }
+   ],
+   "tips": [
+    "Gioca in difesa: quasi tutto si blocca; colpisci solo dopo i lampi blu o rossi.",
+    "Resta vicino: da lontano lancia le falci.",
+    "Se sbagli una schivata nella fase 2 ti prende tutta la combo: curati solo nelle pause."
+   ],
+   "gear": "[[Scarlet Wraithblade]] (svuota bene lo [[Sha-Chi]]) + [[Jagged Steel]] (abilità [[Jagged Steel Rampage]] per il [[Bleeding]]); [[Dread Axe]]; [[Healing Gourd]].",
+   "reward": [
+    "[[Hunter's Chain Sickle]] ([[Phantom Edge]]: rampino per raggiungere punti lontani)"
+   ],
+   "trophy": "[[The Hunt]] (argento)"
+  },
+  {
+   "id": "b08",
+   "en": "[[The Gold-Masked One]]",
+   "epithet": "(1° di 5 duelli)",
+   "type": "opzionale",
+   "region": "[[Weeping Creek Valley]]",
+   "where": "Dentro il [[Lóng Pillar]] della valle: attraversa il ponte del [[Lóng Pillar Overlook]] ed entra nella grotta; il pilastro è in mezzo all'acqua (parte est della valle).",
+   "when": "Appena trovi il pilastro. Serve per il racconto [[Bloodline Awakening]] (5 pilastri) e quindi per il finale vero.",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: duellante veloce con salti e calci."
+   ],
+   "moves": [
+    {
+     "n": "Lancia la spada in aria, salta, la riprende e colpisce dall'alto",
+     "c": "rosso",
+     "fix": "Schivata perfetta sul colpo dall'alto per il [[Ghoststep]]."
+    },
+    {
+     "n": "Attacchi in salto (più vistosi, brillano di blu alla fine)",
+     "c": "blu",
+     "fix": "Para. Unica eccezione: il salto con la spada lanciata, che va schivato."
+    },
+    {
+     "n": "[[Sword Wave Attack]]: il quinto colpo è un salto",
+     "c": "blu",
+     "fix": "Para il quinto colpo."
+    },
+    {
+     "n": "Capriola all'indietro e fendente",
+     "c": "blu",
+     "fix": "Para quando lo vedi fare la capriola."
+    },
+    {
+     "n": "[[Leaping Slash Combo]]: fendente verticale in salto, fendenti rotanti e colpo finale",
+     "c": "rosso",
+     "fix": "Schiva di lato il primo colpo, blocca i fendenti e schiva l'ultimo."
+    },
+    {
+     "n": "[[Drop Kick]]: due fendenti rotanti e calcio che ti allontana",
+     "c": "nessuno",
+     "fix": "Blocca i fendenti e para il calcio."
+    },
+    {
+     "n": "[[Crimson Vortex]]: salto indietro, onde di proiettili, poi fendente in salto",
+     "c": "nessuno",
+     "fix": "Blocca i proiettili e para il fendente."
+    },
+    {
+     "n": "[[Aerial Slash]]: calci in aria e fendente con capriola",
+     "c": "rosso",
+     "fix": "Blocca i calci e schiva il fendente."
+    }
+   ],
+   "tips": [
+    "Aspetta la fine delle sue combo, fai il [[Ghoststep]] e colpisci da dietro.",
+    "Da lontano usa attacchi per avvicinarsi più facili da leggere."
+   ],
+   "gear": "Arma veloce; nessuna arma obbligatoria.",
+   "reward": [
+    "[[Counterstrike Bracers]] (accessorio)",
+    "Avanzamento di [[Bloodline Awakening]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b09",
+   "en": "[[Hua Qianxiao]]",
+   "epithet": "[[The Sword Fanatic]]",
+   "type": "storia",
+   "region": "[[Crimson Forest]]",
+   "where": "Sul ponte verso [[Pangzhen]], oltre la campana [[Pangzhen Bridge Overlook]]. Un ubriaco mascherato vestito di blu ti aspetta sul ponte.",
+   "when": "Missione [[Snake's Reflection]], primo boss della [[Crimson Forest]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: stile ubriaco con magia d'acqua; quando beve dalla zucca prepara le mosse più forti."
+   ],
+   "moves": [
+    {
+     "n": "Beve dalla zucca: carica un attacco ad area in due colpi che ti respinge, poi 10 fendenti",
+     "c": "rosso",
+     "fix": "Appena inizia a bere, interrompilo con la [[Dread Axe]]: barcolla del tutto. Se non ci riesci, blocca i fendenti e schiva l'ultimo al lampo rosso."
+    },
+    {
+     "n": "[[Bubble Shield]]: beve e si chiude in una bolla protettiva",
+     "c": "nessuno",
+     "fix": "Colpisci la bolla finché si rompe: lui resta stordito e hai tanto tempo per attaccare."
+    },
+    {
+     "n": "Salti laterali con la spada in alto, combo da 7 colpi e colpo a distanza in aria (il paesaggio diventa grigio)",
+     "c": "nero",
+     "fix": "Blocca i 7 colpi e schiva l'ultimo: è letale con poca vita."
+    },
+    {
+     "n": "Calcio a due piedi, poi 5 fendenti in avanzata e un colpo finale",
+     "c": "rosso",
+     "fix": "Blocca i 5 fendenti e schiva il colpo rosso: in questo modo gli rimandi indietro la spada."
+    },
+    {
+     "n": "[[Tidal Sword]]: si piega all'indietro e la spada gira intorno a lui",
+     "c": "nessuno",
+     "fix": "Allontanati."
+    },
+    {
+     "n": "[[Bladefall]]: lancia la spada in linea retta",
+     "c": "nessuno",
+     "fix": "Blocca o schiva di lato mentre carica."
+    },
+    {
+     "n": "[[Flying Sword]]: fendente dal basso e capriola con tagli",
+     "c": "nessuno",
+     "fix": "Blocca il primo colpo e arretra."
+    }
+   ],
+   "tips": [
+    "Lascia pochissimo spazio: il momento migliore per colpire è dopo aver interrotto la bevuta o rotto la bolla.",
+    "Carica quasi sempre in linea retta: muoviti di lato."
+   ],
+   "gear": "[[Dread Axe]] (indispensabile per interrompere la bevuta).",
+   "reward": [
+    "[[The Fanatic's Broken Blade]] (arma)"
+   ],
+   "trophy": "[[A Thousand Cups Drained]] (bronzo)"
+  },
+  {
+   "id": "b10",
+   "en": "[[Jing Ye]]",
+   "epithet": "[[The Outlaw]]",
+   "type": "storia",
+   "region": "[[Crimson Forest]]",
+   "where": "Arena vicino alla campana [[Outlaw Trap]].",
+   "when": "Missione [[Snake's Reflection]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase 1 a cavallo (circa fino al 60% di vita): cariche, fendenti verso la sua destra, proiettili.",
+    "Fase 2 a piedi con scudo: rompi lo scudo e la sua barra blu.",
+    "Fase 3 con la spada, dopo aver rotto lo scudo: salti lunghi e nubi di sabbia."
+   ],
+   "moves": [
+    {
+     "n": "Apertura: salto con il cavallo",
+     "c": "blu",
+     "fix": "Para: se ti prende ti toglie molta vita."
+    },
+    {
+     "n": "Combo da 3 colpi che inizia con un fendente verso l'alto (la usa spesso a cavallo)",
+     "c": "rosso",
+     "fix": "Blocca i primi colpi e schiva l'ultimo."
+    },
+    {
+     "n": "[[Horseback Slash Combo]]: due fendenti verso la sua destra in corsa, poi si gira verso di te",
+     "c": "rosso",
+     "fix": "Blocca i primi due e schiva il terzo. Stai sul suo lato sinistro: attacca quasi sempre a destra."
+    },
+    {
+     "n": "Stringe un sacchetto nella mano sinistra e lancia missili rossi",
+     "c": "nessuno",
+     "fix": "Blocca i proiettili; di solito segue la combo da 3 colpi."
+    },
+    {
+     "n": "[[Spinning Blade]] e [[Crimson Rain]]: lama rotante e pioggia di gocce di sangue",
+     "c": "nessuno",
+     "fix": "Blocca o schiva di lato poco prima dell'impatto; dopo la pioggia arriva un fendente."
+    },
+    {
+     "n": "(A piedi) Salto lungo verso di te, seguito da un fendente velocissimo (lo schermo diventa grigio)",
+     "c": "blu",
+     "fix": "Para il fendente subito dopo il salto. Attento: alcuni suoi attacchi rossi e neri si somigliano."
+    },
+    {
+     "n": "(A piedi) [[Jumping Slash]]: pianta la lama a terra, si spinge in alto e colpisce",
+     "c": "rosso",
+     "fix": "Blocca o schiva il primo colpo, schiva il fendente finale."
+    },
+    {
+     "n": "(A piedi) [[Sand Dive]] e [[Blinding Slash]]: nube di sabbia e balzo; colpo che ti acceca",
+     "c": "nessuno",
+     "fix": "Allontanati dalla nube per vedere il balzo; blocca i colpi e arretra prima del colpo di sabbia."
+    }
+   ],
+   "tips": [
+    "Nella fase a cavallo blocca tutto tranne i lampi blu e rossi, e attacca solo quando barcolla.",
+    "Nella fase con lo scudo usa la [[Dread Axe]] o colpi pesanti per rompere lo scudo."
+   ],
+   "gear": "[[Dread Axe]] per lo scudo; arma a due mani per i colpi pesanti.",
+   "reward": [
+    "[[Outlaw Warblade]] (arma a due mani: rompe gli scudi e ruba vita)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b11",
+   "en": "[[Stone Hand Iron Fever]]",
+   "epithet": "",
+   "type": "storia",
+   "region": "[[Crimson Forest]]",
+   "where": "Arena vicino alla campana [[Mirrorwood Entrance]] (ingresso del [[Mirrorwood]]).",
+   "when": "Missione [[Snake's Reflection]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase 1: maestro di pugni, imprevedibile, può deviare i tuoi colpi e contrattaccare.",
+    "Fase 2 (circa 50% di vita, [[Perfect Transcension]]): più aggressivo, combo più lunghe e alcuni colpi diventano rossi."
+   ],
+   "moves": [
+    {
+     "n": "Due pugni e colpo di taglio dall'alto ([[Punch and Chop Combo]])",
+     "c": "nessuno",
+     "fix": "Blocca i pugni e para il colpo dall'alto, che ha una carica."
+    },
+    {
+     "n": "[[Piercing Kicks]]: due calci sospeso in aria",
+     "c": "nessuno",
+     "fix": "Blocca il primo e para il secondo."
+    },
+    {
+     "n": "[[Flying Combo]]: si accuccia, tre pugni in tuffo e pugno a due mani",
+     "c": "nessuno",
+     "fix": "Blocca i tre pugni e para l'ultimo."
+    },
+    {
+     "n": "Capriola in aria dopo una raffica di pugni da sospeso",
+     "c": "rosso",
+     "fix": "Quando smette di colpire e sale di quota, schiva."
+    },
+    {
+     "n": "(Fase 2) [[Unarmed Dash]]: carica in avanti",
+     "c": "rosso",
+     "fix": "Ha una carica visibile: schiva quando parte."
+    },
+    {
+     "n": "[[Headbutt]]: unisce le braccia e dà una testata",
+     "c": "nessuno",
+     "fix": "Allontanati quando unisce le braccia."
+    },
+    {
+     "n": "[[Pounce]]: striscia in cerchio e salta su di te",
+     "c": "nessuno",
+     "fix": "Schiva di lato e contrattacca."
+    },
+    {
+     "n": "[[Reverse Kip Kick]]: calcio rialzandosi, in linea retta",
+     "c": "nessuno",
+     "fix": "Schiva indietro e colpisci prima che si riprenda."
+    }
+   ],
+   "tips": [
+    "È solo da mischia e non ha attacchi improvvisi per avvicinarsi: da lontano puoi colpirlo con i [[Flying Daggers]].",
+    "Con la [[Outlaw Warblade]] carica il colpo mentre lui prepara una combo: resisti ai suoi colpi. Non caricare quando è fermo, perché para."
+   ],
+   "gear": "[[Outlaw Warblade]]; [[Flying Daggers]] come [[Phantom Edge]].",
+   "reward": [
+    "[[Iron Gauntlets]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b12",
+   "en": "[[The Gold-Masked One]]",
+   "epithet": "(2° di 5 duelli)",
+   "type": "opzionale",
+   "region": "[[Crimson Forest]]",
+   "where": "[[Mirrorwood Lóng Pillar]]: dopo i [[Burial Grounds]] vai a nord fino a una cascata; il pilastro è davanti alla cascata.",
+   "when": "Durante la visita della [[Crimson Forest]]. Serve per [[Bloodline Awakening]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: stesse mosse del primo duello più due nuove mosse nere."
+   ],
+   "moves": [
+    {
+     "n": "Due nuovi attacchi: lo schermo diventa in bianco e nero",
+     "c": "nero",
+     "fix": "Schiva: se li blocchi perdi tutto lo [[Sha-Chi]]. Li infila tra le altre mosse e dopo può seguire subito un attacco rosso o blu."
+    },
+    {
+     "n": "Mosse del primo duello (salti blu, spada lanciata rossa, capriola blu)",
+     "c": "blu",
+     "fix": "Para i salti e la capriola, schiva il colpo con la spada lanciata."
+    }
+   ],
+   "tips": [
+    "Stessa strategia del primo duello: aspetta la fine delle combo, [[Ghoststep]] e attacco alle spalle.",
+    "Guarda sempre il colore dello schermo, soprattutto in mischia."
+   ],
+   "gear": "Come per il primo duello.",
+   "reward": [
+    "[[Miraculous Scabbard]] (accessorio)",
+    "Avanzamento di [[Bloodline Awakening]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b13",
+   "en": "[[Jing Ye]]",
+   "epithet": "[[The Outlaw]] (rivincita all'albero)",
+   "type": "racconto",
+   "region": "[[Crimson Forest]]",
+   "where": "[[Human-Faced Banyan]] nel fiume: dalla campana [[Parting Mists]] (angolo sud-ovest) scendi e vai verso il grande albero. Interagisci per entrare nella prova ([[Discordance]]).",
+   "when": "Dopo aver battuto [[Jing Ye]], dopo la scena con [[Illusion of Inanis]] vicino a [[Parting Mists]]. Fa parte del racconto [[Heart of the Banyan]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Ondata 1: 2 banditi, 2 banditi veterani, 1 ladro.",
+    "Ondata 2: 2 banditi a cavallo, 1 bandito veterano, 1 ladro.",
+    "Ondata 3: versione ombra di [[Jing Ye]] a cavallo con 2 banditi, poi a piedi con scudo."
+   ],
+   "moves": [
+    {
+     "n": "Colpo con lo scudo seguito da uno schianto",
+     "c": "nessuno",
+     "fix": "Blocca il colpo di scudo, poi allontanati: lo schianto non si blocca."
+    },
+    {
+     "n": "Salto con presa: ti blocca a terra e ti colpisce più volte",
+     "c": "nessuno",
+     "fix": "Appena salta, allontanati."
+    },
+    {
+     "n": "Mosse del primo scontro (combo rossa a cavallo, salto blu, scudo)",
+     "c": "rosso",
+     "fix": "Vedi la scheda del primo scontro."
+    }
+   ],
+   "tips": [
+    "Se muori riparti dall'ondata in corso, con le cure ricaricate: le ondate finite restano finite.",
+    "Elimina prima il ladro e i nemici con lo scudo. Poi il cavallo e i due banditi: così resta solo lui.",
+    "Tieni da parte 2 cariche per usare la [[Dread Axe]] sullo scudo di [[Jing Ye]].",
+    "Quando appare il tasto sopra di lui, premilo per il colpo finale."
+   ],
+   "gear": "[[Dread Axe]] o [[Outlaw Warblade]]; [[Shieldbreaker Talisman]]; [[Hunter's Chain Sickle]] per i nemici piccoli.",
+   "reward": [
+    "[[The Banyan's Heart]] (sblocca abilità speciali in [[Train Abilities]])"
+   ],
+   "trophy": "[[Even Trees Know Sorrow]] (argento) dopo tutti e 5 gli alberi"
+  },
+  {
+   "id": "b14",
+   "en": "[[Bai Chilian]]",
+   "epithet": "[[Lady of the Twin Serpents]] → [[Bai Chilian, the Sacrificial Serpent]]",
+   "type": "storia",
+   "region": "[[Crimson Forest]]",
+   "where": "Oltre la campana [[Threadbound Great Tree]] (il grande albero legato con i fili).",
+   "when": "Missione [[Snake's Reflection]], boss finale della [[Crimson Forest]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase 1 «[[Lady of the Twin Serpents]]»: a terra con due spade serpente, sparisce e riappare alle tue spalle.",
+    "Fase 2 «[[The Sacrificial Serpent]]»: posseduta, vola appesa ai fili e colpisce con le teste di serpente anche da lontano. Se muori qui, riparti dalla fase 2."
+   ],
+   "moves": [
+    {
+     "n": "Due fendenti e scompare, poi riappare",
+     "c": "nessuno",
+     "fix": "Con la [[Outlaw Warblade]] carica il colpo mentre è sparita e rilascialo quando riappare: mentre carichi non può interromperti."
+    },
+    {
+     "n": "Rotolata laterale in aria, raffica di pugnali, poi teletrasporto alle spalle e due colpi",
+     "c": "nessuno",
+     "fix": "Tieni la guardia, blocca i due colpi e contrattacca subito: resta scoperta a lungo."
+    },
+    {
+     "n": "Attacco a sorpresa alle spalle dopo essere sparita (lo schermo diventa grigio), poi 3 colpi e un affondo",
+     "c": "nero",
+     "fix": "Schiva appena si avvicina, poi schiva anche l'affondo finale."
+    },
+    {
+     "n": "[[Cyclone]]: due fendenti e rotazione in volo in avanti",
+     "c": "rosso",
+     "fix": "Blocca i due fendenti e schiva la rotazione."
+    },
+    {
+     "n": "Capriola indietro ed evoca un serpente: attacco ritardato del serpente, pugnale lanciato e affondo rapido",
+     "c": "nessuno",
+     "fix": "Continua a bloccare finché trovi spazio."
+    },
+    {
+     "n": "[[Burrowed Serpents]]: pugno a terra e serpenti che escono dal terreno",
+     "c": "nessuno",
+     "fix": "Schiva i serpenti e tieni d'occhio lei."
+    },
+    {
+     "n": "(Fase 2) Apertura: 5 colpi aggressivi, 5 colpi di serpente e affondo",
+     "c": "blu",
+     "fix": "Blocca tutto e para l'affondo: barcolla molto."
+    },
+    {
+     "n": "(Fase 2) Si alza ruotando, 5 colpi rotanti oscillando e colpo finale dall'alto",
+     "c": "rosso",
+     "fix": "Blocca le rotazioni e schiva l'ultimo: può stordirti."
+    },
+    {
+     "n": "(Fase 2) [[Spinning Serpents]] e [[Striking Vipers]]: serpenti che girano o colpiscono, poi carica",
+     "c": "nessuno",
+     "fix": "Allontanati quando si sposta; blocca le teste e schiva di lato la carica."
+    },
+    {
+     "n": "(Fase 2) [[Sacrificial Serpents]]: vola in alto, serpenti dal terreno e tuffo",
+     "c": "nessuno",
+     "fix": "Schiva i serpenti, poi un passo indietro sul tuffo."
+    }
+   ],
+   "tips": [
+    "Nella fase 2 la colpisci bene solo quando barcolla ed è a terra: aspetta le aperture.",
+    "Può concatenare un attacco nero e uno rosso: schiva due volte.",
+    "Curati lontano: le teste di serpente arrivano anche a distanza."
+   ],
+   "gear": "[[Outlaw Warblade]] (colpo caricato quando sparisce).",
+   "reward": [
+    "[[White Serpent & Crimson Viper]] (armi doppie)",
+    "[[Resonance Talisman]]",
+    "[[Broken Illusory Pipa]]"
+   ],
+   "trophy": "[[The Shattered Mirror]] (argento)"
+  },
+  {
+   "id": "b15",
+   "en": "[[Zhuo Bi]]",
+   "epithet": "[[The Gatekeeper]]",
+   "type": "storia",
+   "region": "[[Village of Lu]]",
+   "where": "Cortile sotto la porta coperta, nella parte bassa della valle del [[Village of Lu]]. Le fonti citano come campana vicina [[Young Master Lan's Hideout]] oppure [[Old Man Gen's Hideout]] (lui sta a ovest): nome della campana da verificare.",
+   "when": "Missione [[Heartless Remnant]], all'arrivo al [[Village of Lu]].",
+   "miss": false,
+   "diff": 2,
+   "phases": [
+    "Fase unica: guerriero lento con un enorme scudo. Rompi lo scudo e la barra blu per farlo barcollare."
+   ],
+   "moves": [
+    {
+     "n": "Serie di colpi di scudo a terra ([[Earthblast Combo]]); l'ultimo colpo",
+     "c": "blu",
+     "fix": "Blocca i primi colpi e para l'ultimo."
+    },
+    {
+     "n": "[[Shield Glide]]: scivola sullo scudo verso di te per tre volte (lo schermo diventa grigio)",
+     "c": "rosso",
+     "fix": "Schiva di lato le prime due scivolate e fai la schivata perfetta sulla terza. Se ti prende, perdi [[Sha-Chi]]. Puoi interromperla con l'abilità dell'arma."
+    },
+    {
+     "n": "[[Shield Spin]]: carica lo scudo dietro di sé e gira una volta",
+     "c": "rosso",
+     "fix": "Schiva al lampo rosso: salti sopra lo scudo e contrattacchi."
+    },
+    {
+     "n": "[[Shield Dive]]: salto altissimo e tuffo su di te",
+     "c": "rosso",
+     "fix": "Schiva al lampo rosso."
+    },
+    {
+     "n": "Salto indietro, colpo di scudo, rocce dal terreno e secondo colpo quando rialza lo scudo ([[Aftershock]])",
+     "c": "nessuno",
+     "fix": "Preparati quando salta e schiva entrambi i colpi, oppure mettiti alle sue spalle."
+    },
+    {
+     "n": "[[Sonic Blast]]: salto indietro e onda d'urto davanti a lui",
+     "c": "nessuno",
+     "fix": "Parte veloce e copre un'area larga: meglio bloccare che schivare."
+    },
+    {
+     "n": "[[Shield Slam]]: più colpi a terra davanti a sé e onda finale",
+     "c": "nessuno",
+     "fix": "Carica lentamente: allontanati e cammina di lato."
+    }
+   ],
+   "tips": [
+    "Stai attaccato alle sue spalle: quasi tutti i colpi vanno in avanti.",
+    "Davanti allo scudo usa colpi pesanti: lo fai barcollare in pochi colpi.",
+    "Usa la [[Dread Axe]] caricata per rompere lo scudo e la barra blu."
+   ],
+   "gear": "[[Dread Axe]]; armi con molto [[Guard Break]].",
+   "reward": [
+    "[[Bastion]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b16",
+   "en": "[[Master Bi Yuan]]",
+   "epithet": "[[of the Tianxuan Sect]]",
+   "type": "storia",
+   "region": "[[Village of Lu]]",
+   "where": "Dentro le [[Statue Grounds]], salendo le scale vicino alla campana [[Statue Grounds Entrance]].",
+   "when": "Missione [[Heartless Remnant]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: spadaccino che para e contrattacca. Premia la pazienza."
+   ],
+   "moves": [
+    {
+     "n": "Fendente verticale con una posa di carica ben riconoscibile (da solo o in fondo a una combo)",
+     "c": "blu",
+     "fix": "È il suo unico colpo blu: para per il [[Ghoststep]]."
+    },
+    {
+     "n": "[[Overhead Slashes]]: fendente caricato dall'alto e secondo colpo veloce",
+     "c": "blu",
+     "fix": "Arretra sul primo e para il secondo."
+    },
+    {
+     "n": "Salto da lontano con fendente verticale ([[Bladefall]], parte da una posizione a gambe larghe)",
+     "c": "rosso",
+     "fix": "È l'unica mossa in cui attacca dopo essere saltato: schiva subito dopo il lampo rosso."
+    },
+    {
+     "n": "Parata con la mano sinistra e contrattacco",
+     "c": "rosso",
+     "fix": "Smetti di colpire quando para; se scatta, schiva."
+    },
+    {
+     "n": "Posa di parata con la spada",
+     "c": "nessuno",
+     "fix": "Non attaccarlo in questa posa: para tutto e ti punisce. Se ci cadi, blocca o schiva il contrattacco."
+    },
+    {
+     "n": "[[Energy Blast]]: si accuccia e spinge un'onda di energia in avanti",
+     "c": "nessuno",
+     "fix": "Schiva di lato quando affonda la spada."
+    }
+   ],
+   "tips": [
+    "Quando inizia a bloccare i tuoi colpi, smetti subito di attaccare.",
+    "Resta a distanza corta o media: da lontano usa onde di energia veloci."
+   ],
+   "gear": "Qualsiasi arma; conta la pazienza.",
+   "reward": [
+    "[[Tianxuan Bronze Sword]] (arma)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b17",
+   "en": "[[Master Bi Hai]]",
+   "epithet": "[[of Kuye Temple]]",
+   "type": "storia",
+   "region": "[[Village of Lu]]",
+   "where": "Nello [[Smuggler's Tunnel]], oltre il ladro ferito ([[Wounded Thief]]); campana vicina [[Smuggler's Tunnel Entrance]]. Arena vicino al fiume.",
+   "when": "Missione [[Heartless Remnant]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase base: colpi di palmo veloci e proiettili.",
+    "Fasi con aiutanti: evoca monaci di bronzo ([[Fist Bronze Men]]) che non barcollano finché non rompi la pelle di bronzo."
+   ],
+   "moves": [
+    {
+     "n": "Urlo / luce concentrata dalla testa ([[Lethal Concentration]])",
+     "c": "rosso",
+     "fix": "Il colpo arriva un attimo dopo il lampo: ritarda un po' la schivata. Se schivi presto, schiva ancora: l'urlo resta attivo e conta lo stesso."
+    },
+    {
+     "n": "[[Tempest Bell]]: campana di energia intorno a lui e monaci di bronzo",
+     "c": "nessuno",
+     "fix": "Elimina i monaci per rompere la campana; uccidi l'ultimo da lontano e schiva l'esplosione."
+    },
+    {
+     "n": "[[Ethereal Fist]]: pugno di energia lento in linea retta",
+     "c": "nessuno",
+     "fix": "Schiva di lato."
+    },
+    {
+     "n": "Colpi di palmo rapidi",
+     "c": "nessuno",
+     "fix": "Sono quasi tutti in linea retta: schiva di lato. Puoi interromperlo, ma alcuni colpi partono senza preavviso."
+    }
+   ],
+   "tips": [
+    "Non farti circondare: usa le schivate per riposizionarti.",
+    "Usa armi e mosse con molto [[Guard Break]] per rompere la pelle di bronzo dei monaci."
+   ],
+   "gear": "Armi con molto [[Guard Break]] (per esempio [[Outlaw Warblade]]).",
+   "reward": [
+    "[[Kuye Temple Prayer Beads]] (evocano monaci che ti aiutano)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b18",
+   "en": "[[Dusk]]",
+   "epithet": "[[The Puppeteer]]",
+   "type": "segreto",
+   "region": "[[Village of Lu]]",
+   "where": "Burrone nascosto sotto il villaggio. Raccogli i [[Memory Flower]] delle lucciole del [[Village of Lu]] (sei), interagisci con la barriera di nebbia dietro il [[Temple of Blue Fireflies]], segui il sentiero fino alla campana [[Broken Puppet Pit Entrance]] e salta giù dalla sporgenza.",
+   "when": "Durante la visita al [[Village of Lu]], dopo aver raccolto i fiori.",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase 1: evoca marionette e mani giganti, lancia pietre e fili rossi.",
+    "Fase 2 (vita bassa): si divide in due copie con lo stesso nome, con attacchi ad area in più."
+   ],
+   "moves": [
+    {
+     "n": "[[Flying Swipes]]: avanza sospeso e ti colpisce con le braccia",
+     "c": "rosso",
+     "fix": "Blocca fino all'ultimo colpo e schiva quello rosso."
+    },
+    {
+     "n": "[[Swiping Flips]]: giri in verticale e orizzontale con mani e piedi",
+     "c": "blu",
+     "fix": "Blocca tutto e para il colpo finale blu."
+    },
+    {
+     "n": "[[Rapid Fire]]: raffica di proiettili",
+     "c": "nessuno",
+     "fix": "Muoviti di lato sempre nella stessa direzione; da lontano puoi rimandarli indietro con la parata."
+    },
+    {
+     "n": "[[Arm Crash]]: un enorme braccio di marionetta si schianta (fili rossi sopra di lui)",
+     "c": "nessuno",
+     "fix": "Allontanati dal punto."
+    },
+    {
+     "n": "(Fase 2) [[Field of Puppets]]: mani che escono dal terreno nei cerchi rossi",
+     "c": "nessuno",
+     "fix": "Esci dal cerchio rosso."
+    },
+    {
+     "n": "(Fase 2) [[Flying Palm]]: un braccio gigante vola in linea retta",
+     "c": "nessuno",
+     "fix": "Spostati fuori dalla traiettoria."
+    },
+    {
+     "n": "[[Bloody Strings]]: fili che girano intorno a lui e marionette in tuffo",
+     "c": "nessuno",
+     "fix": "Parte quasi senza preavviso: blocca o resta a distanza."
+    }
+   ],
+   "tips": [
+    "Elimina subito le marionette evocate: muoiono in pochi colpi.",
+    "Nella fase 2 abbatti una copia alla volta: con una sola copia torna facile come la fase 1."
+   ],
+   "gear": "Arma veloce per le marionette.",
+   "reward": [
+    "[[Puppeteer's Bell]] ([[Phantom Edge]] che evoca marionette; con la tempra diventa [[Abyssal Bell]])",
+    "[[Illusory Pipa Head]] (primo pezzo della [[Illusory Pipa]])"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b19",
+   "en": "[[Acolyte Yanru]]",
+   "epithet": "",
+   "type": "opzionale",
+   "region": "[[Village of Lu]]",
+   "where": "Spaventapasseri con il talismano presso gli [[Engine Giant Remains]], subito a est della campana [[Terraces]]. Interagisci e vieni portato in un'arena in fiamme.",
+   "when": "Durante la visita al [[Village of Lu]].",
+   "miss": false,
+   "diff": 2,
+   "phases": [
+    "Fase unica: maga di fuoco, vola sull'arena e lascia mine e fiamme a terra."
+   ],
+   "moves": [
+    {
+     "n": "Palle di fuoco in serie da lontano",
+     "c": "nessuno",
+     "fix": "Bloccale: tornano contro di lei e le tolgono [[Sha-Chi]]."
+    },
+    {
+     "n": "Evoca palle di fuoco sulla tua posizione",
+     "c": "nessuno",
+     "fix": "Interrompila colpendola, da vicino o con i [[Flying Daggers]]."
+    },
+    {
+     "n": "Cloni in tuffo che lasciano fuoco a terra",
+     "c": "nessuno",
+     "fix": "Schiva invece di bloccare, così ti sposti dal fuoco."
+    },
+    {
+     "n": "Lanciafiamme (gira su se stessa in mischia)",
+     "c": "nessuno",
+     "fix": "Muoviti di lato e attaccala dal fianco, mai di fronte: il getto gira lentamente."
+    },
+    {
+     "n": "[[Flame Mines]]: sfere di fuoco che esplodono se ti avvicini",
+     "c": "nessuno",
+     "fix": "Avvicinati e schiva quando esplodono, così le ripulisci."
+    },
+    {
+     "n": "[[Rain of Flames]] e [[FlameBlast]]: dall'alto lancia fiamme e grandi palle di fuoco",
+     "c": "nessuno",
+     "fix": "Muoviti di lato: vanno dritte. Schiva quando la palla sta per atterrare."
+    },
+    {
+     "n": "[[Eruption]]: lava che esplode in un'area",
+     "c": "nessuno",
+     "fix": "Schiva il primo colpo e contrattacca."
+    }
+   ],
+   "tips": [
+    "Resta vicino a lei per tenerla sotto pressione.",
+    "Tieni d'occhio la vita: la [[Burning]] fa danni anche a distanza."
+   ],
+   "gear": "Accessorio [[Flameward]] (dimezza i danni da fuoco e l'accumulo di [[Burning]]); [[Flying Daggers]].",
+   "reward": [
+    "[[Yanru's Blazing Mask]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b20",
+   "en": "[[Yuzan]]",
+   "epithet": "[[No. 3 Musician Puppet]]",
+   "type": "storia",
+   "region": "[[Village of Lu]]",
+   "where": "[[Puppet Testing Grounds]] dentro il pozzo del villaggio: edificio nella caverna oltre la campana [[Beneath the Well]].",
+   "when": "Missione [[Heartless Remnant]], verso la fine del [[Village of Lu]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: combatte da lontano con la pipa e attacchi di vento e suono."
+   ],
+   "moves": [
+    {
+     "n": "Sfere luminose che ti inseguono mentre suona sospesa in aria, poi proiettile rosso veloce",
+     "c": "rosso",
+     "fix": "Tieni la guardia: le sfere rimbalzano contro di lei. Mentre tornano indietro, preparati a schivare il proiettile rosso. È la sua mossa più frequente."
+    },
+    {
+     "n": "Carica lo strumento con scintille rosse (può aprire lo scontro così)",
+     "c": "rosso",
+     "fix": "Schiva il colpo carico."
+    },
+    {
+     "n": "Scintilla blu mentre si piega e cammina indietro, poi scintilla rossa: ogni scintilla manda due lame sonore",
+     "c": "blu",
+     "fix": "Para con precisione le lame blu: tornano contro di lei. Schiva quelle rosse."
+    },
+    {
+     "n": "Area rossa e blu intorno a lei mentre suona",
+     "c": "nessuno",
+     "fix": "Allontanati e interrompila con i pugnali da lancio."
+    },
+    {
+     "n": "[[Sonic Blades]]: tre lame in linea retta",
+     "c": "nessuno",
+     "fix": "Schiva la prima per evitare anche le altre; se ti colpisce, blocca le successive."
+    },
+    {
+     "n": "[[Wind Vortex]]: vortice che ti intrappola",
+     "c": "nessuno",
+     "fix": "Se resti dentro, schiva con il tempo giusto i colpi successivi."
+    },
+    {
+     "n": "[[Wind Barrage]] e [[Cyclone]]: molte sfere d'aria e vortici a terra",
+     "c": "nessuno",
+     "fix": "Vai al bordo dell'arena e devia le sfere verso di lei: le fai molto danno."
+    }
+   ],
+   "tips": [
+    "Resta sempre in movimento e avvicinati dopo i suoi attacchi.",
+    "Deviare i suoi proiettili è la fonte di danno principale."
+   ],
+   "gear": "[[Flying Daggers]] o altri pugnali da lancio.",
+   "reward": [
+    "[[Heartrend Pipa]]",
+    "16.200 [[Remnant Dust]]"
+   ],
+   "trophy": "[[The Four Freed]] (oro, 1 di 4)"
+  },
+  {
+   "id": "b21",
+   "en": "[[Mu Xiaokui]]",
+   "epithet": "[[Young Mistress of the Order]] → [[Mu Xiaokui, Queen of Iron and Jade]]",
+   "type": "storia",
+   "region": "[[Village of Lu]]",
+   "where": "Campo sulla riva del lago: prendi l'ascensore a ovest dei [[Puppet Testing Grounds]] (campana vicina: [[Puppet Testing Grounds]]).",
+   "when": "Missione [[Heartless Remnant]], boss finale del [[Village of Lu]], dopo [[Yuzan]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase 1 «[[Young Mistress of the Order]]»: spada sottile, lame lanciate, scatti e colpi che tolgono [[Sha-Chi]].",
+    "Fase 2 «[[Queen of Iron and Jade]]»: apre fenditure viola da cui escono ologrammi di [[Iron Fiend]] e [[Jade Dancer]].",
+    "Fase 3 segreta (solo con il racconto [[Young Mistress]] completato): vedi la scheda di [[Iron Fiend]] e [[Jade Dancer]]."
+   ],
+   "moves": [
+    {
+     "n": "Due salti e due lame rotanti lanciate, sparisce e riappare con un raggio di luce ([[Crimson Pierce]])",
+     "c": "rosso",
+     "fix": "Blocca le lame, poi fai la schivata perfetta sul raggio: hai una lunga finestra per colpire."
+    },
+    {
+     "n": "Affondo che toglie [[Sha-Chi]], raffica di fendenti e lama rotante lanciata",
+     "c": "nessuno",
+     "fix": "Gioca in difesa: schiva o blocca finché vedi un lampo."
+    },
+    {
+     "n": "Salto alto, colpo in salto che toglie [[Sha-Chi]] e affondo",
+     "c": "rosso",
+     "fix": "Schiva l'affondo finale: è letale."
+    },
+    {
+     "n": "[[Charged Pierce]]: gira in aria e affonda atterrando",
+     "c": "nessuno",
+     "fix": "Para quando atterra."
+    },
+    {
+     "n": "[[Impaling Grab]]: colpo che diventa presa",
+     "c": "rosso",
+     "fix": "Schiva al lampo rosso e contrattacca."
+    },
+    {
+     "n": "(Fase 2) Scatto rapido con lampo rosso, poi una lunga sequenza che non puoi interrompere",
+     "c": "rosso",
+     "fix": "Schivata perfetta sullo scatto, altrimenti perdi molta vita."
+    },
+    {
+     "n": "(Fase 2) [[Hollow Palm]]: tre colpi di palmo",
+     "c": "rosso",
+     "fix": "Blocca i primi due e schiva il terzo."
+    },
+    {
+     "n": "(Fase 2) [[Fissure]]: l'ologramma di [[Iron Fiend]] colpisce il suolo (vetro che si frantuma)",
+     "c": "nessuno",
+     "fix": "Schiva di lato quando vedi il vetro rotto."
+    },
+    {
+     "n": "(Fase 2) [[Iron and Jade Combo]] e [[Crescent Kick]]",
+     "c": "nessuno",
+     "fix": "Schiva indietro o di lato; blocca solo se hai [[Sha-Chi]]."
+    }
+   ],
+   "tips": [
+    "Resta vicino e attacca dai fianchi: i suoi colpi vanno dritti.",
+    "Guarda l'ambiente: le fenditure viola annunciano gli ologrammi.",
+    "Dopo lo scontro raccogli la [[Wild Oriole Sword]] sul molo: se lasci il villaggio la perdi."
+   ],
+   "gear": "Arma con molto [[Guard Break]]; [[Resonance Talisman]].",
+   "reward": [
+    "[[Wild Oriole Sword]] (da raccogliere sul molo dopo lo scontro)"
+   ],
+   "trophy": "[[Will We Meet Again?]] (argento)"
+  },
+  {
+   "id": "b22",
+   "en": "[[Iron Fiend]] e [[Jade Dancer]]",
+   "epithet": "[[Young Mistress's Guardian]]",
+   "type": "segreto",
+   "region": "[[Village of Lu]]",
+   "where": "Stessa arena sulla riva del lago, subito dopo la fase 2 di [[Mu Xiaokui]].",
+   "when": "Solo se prima hai completato il racconto [[Young Mistress]]: raccogli tutti e 5 i nastri ([[Ribbon]]) del villaggio (il primo è legato a un cespuglio prima della campana [[Well of Three Puppets]]) PRIMA di affrontare [[Mu Xiaokui]].",
+   "miss": true,
+   "diff": 4,
+   "phases": [
+    "Scontro 2 contro 1. Se muori qui, riprovi direttamente contro i due guardiani senza rifare [[Mu Xiaokui]]."
+   ],
+   "moves": [
+    {
+     "n": "Attacco combinato: l'ultimo dei tre colpi",
+     "c": "blu",
+     "fix": "Blocca i primi due per prendere il ritmo e para il terzo."
+    },
+    {
+     "n": "[[Jade Dancer]]: calci a forbice orizzontali (presa)",
+     "c": "rosso",
+     "fix": "Schiva al lampo e contrattacca con il [[Ghoststep]]."
+    },
+    {
+     "n": "[[Iron Fiend]]: scatto a vortice e ritirata tattica (prese)",
+     "c": "rosso",
+     "fix": "Schiva subito al lampo rosso."
+    },
+    {
+     "n": "[[Heel Pierce]]: [[Jade Dancer]] carica le gambe e scatta con i tacchi a lama",
+     "c": "rosso",
+     "fix": "Schiva e contrattacca."
+    },
+    {
+     "n": "[[Impaling Throw]]: [[Iron Fiend]] lancia [[Jade Dancer]] contro di te",
+     "c": "nessuno",
+     "fix": "Schiva di lato all'ultimo momento."
+    },
+    {
+     "n": "[[Iron Fist Combo]]: pugni veloci e colpo caricato",
+     "c": "nessuno",
+     "fix": "Blocca i pugni e para il colpo caricato."
+    },
+    {
+     "n": "[[Aftershock]]: [[Iron Fiend]] apre una crepa che esplode",
+     "c": "nessuno",
+     "fix": "Schiva di lato la crepa: se ti prende, non eviti l'esplosione."
+    }
+   ],
+   "tips": [
+    "Tienili sempre entrambi nel campo visivo con le schivate direzionali.",
+    "Abbatti prima [[Jade Dancer]]: ha molti attacchi rossi che ti danno aperture. Poi [[Iron Fiend]] è lento: stai ai suoi fianchi.",
+    "Le [[Kuye Temple Prayer Beads]] evocano monaci che distraggono [[Iron Fiend]]."
+   ],
+   "gear": "[[Outlaw Warblade]] (molto [[Guard Break]]); [[Resonance Talisman]] e [[Shenji's Ring]] per avere più [[Sha-Chi]]; [[Kuye Temple Prayer Beads]].",
+   "reward": [
+    "[[Fiend Saws]] (armi doppie)",
+    "[[Fist Fragment: Core]] (serve per il materiale di tempra [[Worldbreaker Fist]] dei [[Iron Gauntlets]])",
+    "[[Puppet No. 44's Eye]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b23",
+   "en": "[[Blaze]]",
+   "epithet": "[[Shadow Warden Captain]] → [[Blaze, Phosphor Consciousness]]",
+   "type": "storia",
+   "region": "[[Pangzhen]]",
+   "where": "Vicino al [[South Gate Bridge]] (campana [[South Gate Bridge]]). Primo boss di [[Pangzhen]].",
+   "when": "Missione [[Town of Death]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase 1 «[[Shadow Warden Captain]]»: due martelli a catena pieni di fosforo, evoca due guerrieri.",
+    "Fase 2 «[[Phosphor Consciousness]]»: attacchi di fosforo e fuoco più aggressivi, prese letali."
+   ],
+   "moves": [
+    {
+     "n": "Vortice laterale con le catene: sei colpi di catena e balzo con la sfera chiodata infuocata",
+     "c": "rosso",
+     "fix": "Blocca le catene e schiva il balzo: parte un'animazione speciale e lui barcolla molto."
+    },
+    {
+     "n": "Catene che girano a destra e sinistra e schianto di fuoco a terra",
+     "c": "nessuno",
+     "fix": "Schiva lo schianto: con la [[Burning]] è letale."
+    },
+    {
+     "n": "[[Blazing Slam]]: giri in verticale e schianto a terra",
+     "c": "rosso",
+     "fix": "Schiva al lampo rosso e contrattacca."
+    },
+    {
+     "n": "[[Rolling Hammers]]: fa rotolare i martelli verso di te, poi schianto",
+     "c": "rosso",
+     "fix": "Blocca i martelli e schiva lo schianto."
+    },
+    {
+     "n": "[[Hammer Throw]]: lancia due volte i martelli in linea retta",
+     "c": "nessuno",
+     "fix": "Blocca il primo e para il secondo per togliergli [[Sha-Chi]]."
+    },
+    {
+     "n": "[[Entangle]]: i martelli diventano verdi, poi ti avvolge con le catene",
+     "c": "nessuno",
+     "fix": "È veloce: schiva appena i martelli brillano di verde."
+    },
+    {
+     "n": "Anello di fuoco in aria che ti segue e poi cade (catene sopra la testa)",
+     "c": "nessuno",
+     "fix": "Non toccare il bordo: saltaci sopra. Poi hai un attimo per colpirlo."
+    },
+    {
+     "n": "(Fase 2) Respiri di fuoco, salto e affondo con presa",
+     "c": "rosso",
+     "fix": "Schiva l'affondo: la presa parte una sequenza che non puoi fermare."
+    },
+    {
+     "n": "(Fase 2) Si piega all'indietro e sbatte la testa a terra: chiazze di fuoco al suolo",
+     "c": "nessuno",
+     "fix": "Esci dalle chiazze: seguono altri attacchi dal terreno."
+    },
+    {
+     "n": "(Fase 2) [[Flaming Sweep]]: getto di fiamme a spazzata e colpo verticale",
+     "c": "rosso",
+     "fix": "Restagli vicino e schiva il colpo verticale."
+    }
+   ],
+   "tips": [
+    "Restagli vicino e sui fianchi: i suoi attacchi sono più pericolosi da lontano.",
+    "Quando evoca i due guerrieri, colpiscine uno solo: quando appare il tasto per l'uccisione speciale, li elimina entrambi. Se lui ha poca vita, ignorali e finiscilo."
+   ],
+   "gear": "Accessorio [[Flameward]] (dimezza danni da fuoco e accumulo di [[Burning]]).",
+   "reward": [
+    "[[Fire Meteor]]",
+    "[[Crimson Flesh Lily]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b24",
+   "en": "[[Cavalrybane]]",
+   "epithet": "[[Elite Shadow Warden]]",
+   "type": "storia",
+   "region": "[[Pangzhen]]",
+   "where": "All'ingresso della taverna sotterranea dell'[[The Order]], vicino alla campana [[Pavilion of Knowledge Crossroads]].",
+   "when": "Missione [[Town of Death]].",
+   "miss": false,
+   "diff": 2,
+   "phases": [
+    "Fase unica: lancia lunga, colpi lenti e dritti."
+   ],
+   "moves": [
+    {
+     "n": "Capriola in avanti con 2 colpi di lancia e attacco finale (la sua mossa più frequente)",
+     "c": "rosso",
+     "fix": "Schiva l'ultimo colpo: parte un contrattacco speciale e la sua barra scende molto."
+    },
+    {
+     "n": "Serie di affondi continui con attacco finale che toglie [[Sha-Chi]]",
+     "c": "nessuno",
+     "fix": "Blocca gli affondi e schiva il colpo finale."
+    },
+    {
+     "n": "Passi rapidi indietro, due fendenti verso l'alto, poi colpo che toglie [[Sha-Chi]] e colpo parabile, oppure la capriola",
+     "c": "blu",
+     "fix": "Quando arretra, aspetta il colore: para il blu, schiva il rosso."
+    },
+    {
+     "n": "[[Two-Hit Combo]]: fendente verticale e secondo fendente girandosi",
+     "c": "rosso",
+     "fix": "Blocca il primo e schiva il secondo."
+    },
+    {
+     "n": "[[Leaping Slam]]: salto con lancia e affondo dove sei",
+     "c": "nessuno",
+     "fix": "Schiva quando atterra."
+    },
+    {
+     "n": "[[Impaling Charge]]: carica con la lancia e affondo",
+     "c": "nessuno",
+     "fix": "Blocca e schiva di lato l'ultimo colpo."
+    }
+   ],
+   "tips": [
+    "Puoi essere aggressivo: i tuoi colpi lo buttano a terra anche senza svuotare lo [[Sha-Chi]]."
+   ],
+   "gear": "Qualsiasi arma.",
+   "reward": [
+    "[[Armybreaker]] (arma)"
+   ],
+   "trophy": "[[Three Wardens Fall]] (bronzo, 1 di 3)"
+  },
+  {
+   "id": "b25",
+   "en": "[[Wu Xuan]]",
+   "epithet": "[[The Fallen General]]",
+   "type": "storia",
+   "region": "[[Pangzhen]]",
+   "where": "Oltre la campana [[Backstreet Archway]].",
+   "when": "Missione [[The Heart's Trail]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase 1: generale corazzato con una mazza a lame, lento ma colpi larghi.",
+    "Fase 2 (circa 50% di vita, trascende): poteri della [[Blight]], sfere che ti inseguono e attacchi più letali."
+   ],
+   "moves": [
+    {
+     "n": "[[Double Slam]]: due colpi a terra veloci",
+     "c": "nessuno",
+     "fix": "Blocca il primo e attaccalo subito per interrompere il secondo."
+    },
+    {
+     "n": "[[Winding Mace]]: gira in avanti e schianta la mazza",
+     "c": "nessuno",
+     "fix": "Schiva di lato e colpisci mentre si riprende."
+    },
+    {
+     "n": "(Fase 2) [[Blighted Slam]]: salto al centro dell'arena, esplosione e sfere che ti seguono",
+     "c": "nessuno",
+     "fix": "Schiva schianto ed esplosione, poi continua a muoverti finché le sfere ti superano."
+    },
+    {
+     "n": "(Fase 2) [[Cyclone]]: gira su se stesso con la mazza",
+     "c": "nessuno",
+     "fix": "Vai verso il bordo e muoviti di lato, oppure blocca/para se hai [[Sha-Chi]]. Si riprende lentamente: colpiscilo."
+    },
+    {
+     "n": "(Fase 2) [[Corrupted Tantrum]]: fa girare la mazza in verticale avanzando",
+     "c": "nessuno",
+     "fix": "Allontanati e para l'ultimo colpo."
+    },
+    {
+     "n": "(Fase 2) [[Reverse Slam]] e [[Rotating Mace]]: caduta all'indietro con la mazza; affondo con lame rotanti",
+     "c": "nessuno",
+     "fix": "Schiva di lato e punisci prima che si rialzi."
+    }
+   ],
+   "tips": [
+    "È lento: usa colpi rapidi per interrompere le sue combo.",
+    "Nella fase 2 sii più paziente: se esageri ti punisce forte. Schiva di lato i suoi colpi larghi."
+   ],
+   "gear": "Arma veloce.",
+   "reward": [
+    "[[Wolfjaw]] ([[Phantom Edge]] o arma: mazza a lame)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b26",
+   "en": "[[Gu Wanyue]]",
+   "epithet": "[[The Wailing Wraith]]",
+   "type": "storia",
+   "region": "[[Pangzhen]]",
+   "where": "Vicino alla campana [[Pond of Fading Song]].",
+   "when": "Missione [[The Heart's Trail]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: spettro simile a un uccello, pugni veloci, voli e tuffi. Copre l'arena di fumo nero."
+   ],
+   "moves": [
+    {
+     "n": "[[Corrupted Orb]]: avvolta da fiamme viola lancia una sfera veloce",
+     "c": "blu",
+     "fix": "Resta lontana e para: la sfera torna contro di lei."
+    },
+    {
+     "n": "[[Spinning Pounce]]: gira in aria e colpisce",
+     "c": "rosso",
+     "fix": "Schiva al lampo: cade a terra e puoi colpirla."
+    },
+    {
+     "n": "[[Screeching Dive]]: urlo a bruciapelo che ti blocca, poi tuffo",
+     "c": "rosso",
+     "fix": "Premi il tasto indicato per liberarti, poi schiva il tuffo per finirle alle spalle."
+    },
+    {
+     "n": "[[Dive Combo]]: colpi in serie, salto indietro e tuffo",
+     "c": "rosso",
+     "fix": "Blocca o para i colpi e schiva il tuffo: cade a terra."
+    },
+    {
+     "n": "[[Cover of Darkness]]: fumo nero su tutta l'arena, attacchi nascosti e presa alle spalle",
+     "c": "rosso",
+     "fix": "Gioca in difesa e blocca tutto; quando arriva la presa, schiva con il tempo giusto."
+    }
+   ],
+   "tips": [
+    "Si sposta di lato dopo ogni combo: colpiscila solo quando si riprende o dopo un lampo.",
+    "Non inseguirla quando vola."
+   ],
+   "gear": "Qualsiasi arma; conta la difesa.",
+   "reward": [
+    "[[Fanatic's Fragment: Fixation]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b27",
+   "en": "[[Stone Hand Iron Fever]] e [[Iron Fiend]]",
+   "epithet": "(rivincita all'albero)",
+   "type": "racconto",
+   "region": "[[Mandate Encampment]]",
+   "where": "[[Human-Faced Banyan]] a nord della campana [[Sunset Path]]: guarda in alto, aggrappati con la [[Hunter's Chain Sickle]] e prosegui. È vicino all'ingresso della regione.",
+   "when": "Appena entri nella [[Mandate Encampment]] (serve la [[Mandate Encampment Outer Gate Key]], che si prende dopo [[Gu Wanyue]] a [[Pangzhen]]). Racconto [[Heart of the Banyan]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Ondata 1: 2 esploratori e 2 guerrieri con doppia lama di [[Baishan]].",
+    "Ondata 2: 6 [[Gold Men]] (lottatori).",
+    "Ondata 3: [[Stone Hand Iron Fever]] e [[Iron Fiend]] insieme."
+   ],
+   "moves": [
+    {
+     "n": "Mosse di [[Stone Hand Iron Fever]] (capriola in aria, carica [[Unarmed Dash]])",
+     "c": "rosso",
+     "fix": "Vedi la sua scheda: schiva le mosse rosse, para gli ultimi colpi delle combo."
+    },
+    {
+     "n": "Mosse di [[Iron Fiend]] (scatto a vortice, ritirata, [[Aftershock]])",
+     "c": "rosso",
+     "fix": "Schiva le prese rosse e di lato la crepa."
+    }
+   ],
+   "tips": [
+    "Se muori, riparti dall'ondata in corso con le cure ricaricate.",
+    "Tieni entrambi i boss davanti a te e abbattine uno alla volta.",
+    "Se è troppo dura, puoi tornare più avanti."
+   ],
+   "gear": "Arma con molto [[Guard Break]]; [[Resonance Talisman]].",
+   "reward": [
+    "[[The Banyan's Heart]]"
+   ],
+   "trophy": "[[Even Trees Know Sorrow]] (argento) dopo tutti e 5 gli alberi"
+  },
+  {
+   "id": "b28",
+   "en": "[[Corpse-Eating Xue]]",
+   "epithet": "",
+   "type": "opzionale",
+   "region": "[[Mandate Encampment]]",
+   "where": "Cimitero della [[Mass Grave]] (campana [[Mass Grave]]), dietro un cancello rosso chiuso. La chiave ([[Mandate Valley Gate Key]]) è sulle piattaforme di legno in alto, oltre la campana [[Cliffside Walkway Overlook]].",
+   "when": "Dopo aver aperto la [[Mandate Encampment]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: [[Xue]] più quattro cadaveri che rinascono all'infinito."
+   ],
+   "moves": [
+    {
+     "n": "Urlo, poi carica con presa",
+     "c": "rosso",
+     "fix": "Quando senti l'urlo allontanati, così la presa arriva a te e puoi schivarla."
+    },
+    {
+     "n": "Cadaveri con la lancia (colpiscono da lontano, anche fuori schermo)",
+     "c": "rosso",
+     "fix": "Ognuno ha mosse rosse e blu: schiva le rosse, para le blu. Elimina per primi quelli con lancia e zappe."
+    },
+    {
+     "n": "Cadaveri con due zappe: colpi multipli e salti",
+     "c": "blu",
+     "fix": "Para i colpi blu, schiva i rossi."
+    }
+   ],
+   "tips": [
+    "Solo il corpo di [[Xue]] o il cadavere avvolto da fiamme verdi prende danno: concentrati su quello.",
+    "Arretra perché i nemici arrivino uno o due alla volta.",
+    "Le armi ad area aiutano molto."
+   ],
+   "gear": "[[Hunter's Chain Sickle]], armi a due mani o [[Fiend Saws]] (danni ad area).",
+   "reward": [
+    "Nessun oggetto: avvia il racconto [[Xue, Admirer of Heroes]] (alla fine dà il [[Sha-Chi Headscarf]])"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b29",
+   "en": "[[Wan Jun]]",
+   "epithet": "[[The Coppermaul]]",
+   "type": "opzionale",
+   "region": "[[Mandate Encampment]]",
+   "where": "Cortile polveroso sotto il portale di legno, vicino alla campana [[Beneath the Watchtower]] (alcune fonti indicano [[Battlefield Ruins]]).",
+   "when": "Lungo il percorso della [[Mandate Encampment]]. Serve batterlo: la [[Bashpole]] apre le assi alla campana [[Main Encampment Gate]] per entrare nel campo.",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: gigante con un martello d'oro a forma di melone; le cariche alzano polvere che copre lo schermo."
+   ],
+   "moves": [
+    {
+     "n": "Presa nascosta nella polvere",
+     "c": "rosso",
+     "fix": "Cerca il lampo rosso dentro la polvere e schiva. Se puoi, esci dalla nuvola."
+    },
+    {
+     "n": "Combo senza polvere che finisce con un colpo dall'alto",
+     "c": "blu",
+     "fix": "Para il colpo finale."
+    },
+    {
+     "n": "Trascina il martello lanciando rocce e polvere, poi colpo",
+     "c": "rosso",
+     "fix": "Stai lontano dal martello trascinato: da vicino segue un colpo rosso."
+    },
+    {
+     "n": "Carica in corsa e placcaggio rotolando (coprono molta distanza)",
+     "c": "nessuno",
+     "fix": "Schiva di lato: allontanarsi dritto spesso non basta. Dopo la carica inciampa e cade: puniscilo."
+    },
+    {
+     "n": "Combo di salti: tre salti, una pausa e un quarto salto ritardato",
+     "c": "nessuno",
+     "fix": "Aspetta il quarto salto prima di muoverti."
+    },
+    {
+     "n": "Rotazioni con il martello",
+     "c": "nessuno",
+     "fix": "Si possono parare, ma da vicino sono difficili da leggere: meglio arretrare e colpirlo mentre si rialza."
+    }
+   ],
+   "tips": [
+    "Sii paziente: aspetta le pause invece di scambiare colpi.",
+    "Quando si siede e la pelle diventa grigia e crepata, colpiscilo.",
+    "Non stare dietro di lui quando cade all'indietro."
+   ],
+   "gear": "Arma con molto [[Guard Break]]. Secondo i dati del gioco è debole al veleno ([[Poison]] +30%).",
+   "reward": [
+    "[[Bashpole]] ([[Phantom Edge]] distruttivo: rompe i pavimenti deboli anche se non equipaggiato)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b30",
+   "en": "[[Red]]",
+   "epithet": "[[The Mysterious Swordswoman]]",
+   "type": "racconto",
+   "region": "[[Mandate Encampment]]",
+   "where": "Tetto della torre [[Dovecote]]. Dalla campana [[Dovecote]] apri la doppia porta, sali le scale e la scala a pioli interne, corri sul muro con i graffi bianchi, esci dalla porticina, vai a sinistra sul bordo e sali la scala esterna fino al tetto.",
+   "when": "Dopo [[Wan Jun]]. Parla prima con la [[Disoriented Swordswoman]] vicino alla porta della torre: avvia il racconto [[Daughter of the Dark Sect]].",
+   "miss": true,
+   "diff": 3,
+   "phases": [
+    "Fase unica sul tetto stretto. Lei non combatte al massimo: è il segnale che puoi andartene."
+   ],
+   "moves": [
+    {
+     "n": "Due fendenti rapidi e colpo all'indietro saltando ([[One-Two Slash]])",
+     "c": "rosso",
+     "fix": "Schiva il colpo finale."
+    },
+    {
+     "n": "Capriola all'indietro e lancio di pugnale",
+     "c": "rosso",
+     "fix": "Il pugnale parte dopo che atterra: ritarda un po' la schivata."
+    },
+    {
+     "n": "[[Air Step Slash]]: raffica di fendenti camminando nell'aria",
+     "c": "blu",
+     "fix": "Blocca e para l'ultimo colpo: resta scoperta."
+    },
+    {
+     "n": "Ti lega con fili cremisi, poi colpo che accorcia la distanza",
+     "c": "nessuno",
+     "fix": "Il colpo arriva sempre: preparati a parare o schivare."
+    },
+    {
+     "n": "Affondo lungo il colmo del tetto con scie rosse",
+     "c": "rosso",
+     "fix": "Spostati dalla traiettoria."
+    },
+    {
+     "n": "Salta sulla guglia e si tuffa su di te",
+     "c": "nessuno",
+     "fix": "Continua a muoverti."
+    }
+   ],
+   "tips": [
+    "NON ucciderla: usa la catena sul lato destro del tetto per andartene. Il diario scrive «Will Red appear again?».",
+    "Se la uccidi qui il racconto fallisce e perdi un [[Memory Flower]] e il [[Twin Fish Pendant]].",
+    "Attento al bordo del tetto: una schivata sbagliata ti fa cadere."
+   ],
+   "gear": "[[Outlaw Warblade]] o [[Dread Axe]] (se vuoi provarla).",
+   "reward": [
+    "Nessun oggetto (circa 72.000 [[Remnant Dust]] secondo i dati del gioco, se la uccidi)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b31",
+   "en": "[[Chief Disciple of the Seven-Stars Formation]]",
+   "epithet": "→ [[Chief Disciple, Sword of Despair]]",
+   "type": "opzionale",
+   "region": "[[Mandate Encampment]]",
+   "where": "Campo bruciato sotto la scala vicino alla campana [[Three Towers]], accanto alle torri di legno in fiamme.",
+   "when": "Dopo il [[Dovecote]]. Serve batterlo per la [[Training Grounds Key]] (e quindi per [[Yubi]]).",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase 1 «[[Seven-Stars Formation]]»: il capo e sei seguaci che si muovono insieme.",
+    "Fase 2 «[[Sword of Despair]]»: il capo da solo, appeso ai fili delle torri, sotto un cielo rosso. Se hai risparmiato [[Red]], lei entra a metà di questa fase."
+   ],
+   "moves": [
+    {
+     "n": "(Fase 1) Salto con fendente usando i seguaci come trampolino, scatto usando i seguaci come scala",
+     "c": "blu",
+     "fix": "Para entrambi."
+    },
+    {
+     "n": "(Fase 1) I sei seguaci colpiscono insieme (due varianti)",
+     "c": "rosso",
+     "fix": "Guarda la formazione e schiva: più colpi insieme possono ucciderti."
+    },
+    {
+     "n": "(Fase 2) Sciame di fili che ti insegue",
+     "c": "nessuno",
+     "fix": "Corri ad angolo retto rispetto a lui, oppure schiva attraverso la coda dello sciame."
+    },
+    {
+     "n": "(Fase 2) Raggio a distanza: i fili che lo reggono diventano rossi",
+     "c": "rosso",
+     "fix": "Schiva al lampo."
+    },
+    {
+     "n": "(Fase 2) Fendenti in mischia",
+     "c": "nessuno",
+     "fix": "Si leggono bene: blocca."
+    },
+    {
+     "n": "(Con [[Red]]) Attacchi blu di entrambi nello stesso momento",
+     "c": "blu",
+     "fix": "Una sola parata li ferma tutti e due. I loro attacchi rossi arrivano uno alla volta."
+    }
+   ],
+   "tips": [
+    "Fase 1: metti tutti i danni sul capo, vestito in modo diverso. I seguaci fanno pochi danni.",
+    "Con [[Red]]: lei usa la sua vita per curare lui. Premi su di lui e finisci lei quando è bassa. Quando lei cade, lui va su tutte le furie con una lunga spada di fili.",
+    "Quando sale in aria e fa piovere fili rossi, allontanati da [[Red]] e corri di lato."
+   ],
+   "gear": "Arma ad area per la fase 1; [[Hunter's Chain Sickle]].",
+   "reward": [
+    "[[Swordsman's Summon]] ([[Phantom Edge]]: evoca un capitano e due discepoli per 15 secondi)",
+    "[[Training Grounds Key]]",
+    "Se [[Red]] era viva: due [[Twin Heroes' Memory Flower]] (+5% vita massima) e il [[Twin Fish Pendant]]"
+   ],
+   "trophy": "[[Sword Against the Seven-Stars]] (argento)"
+  },
+  {
+   "id": "b32",
+   "en": "[[Wu Lengshuang]]",
+   "epithet": "[[The Soft Sword]]",
+   "type": "racconto",
+   "region": "[[Mandate Encampment]]",
+   "where": "Burrone di erba gialla vicino alla campana [[The Confinement]].",
+   "when": "Durante il racconto [[Secrets of the Baishan Sect]] (obiettivo: cercare il capo della setta [[Baishan]] nella [[Mandate Encampment]]). Il racconto è mancabile; non è chiaro se lo sia anche il boss (da verificare).",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica: duello di parate. Lei devia i tuoi colpi con un lampo viola e contrattacca."
+   ],
+   "moves": [
+    {
+     "n": "Deviazione con lampo viola",
+     "c": "viola",
+     "fix": "Smetti subito di attaccare e guarda il lampo che segue."
+    },
+    {
+     "n": "Contrattacco dopo la deviazione con lampo rosso",
+     "c": "rosso",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Contrattacco dopo la deviazione con lampo blu",
+     "c": "blu",
+     "fix": "Para per il [[Ghoststep]]."
+    },
+    {
+     "n": "Contrattacco rapido senza lampo, o pesante con schermo scuro",
+     "c": "nessuno",
+     "fix": "Blocca o schiva."
+    },
+    {
+     "n": "Combo a due mani (l'unica in cui tiene l'elsa con due mani), sempre seguita da un fendente rotante",
+     "c": "rosso",
+     "fix": "Schiva il fendente rotante e contrattacca."
+    },
+    {
+     "n": "Fendente acrobatico: capriola in avanti e taglio ampio (da lontano o tra i fili)",
+     "c": "blu",
+     "fix": "Para per il [[Ghoststep]]."
+    }
+   ],
+   "tips": [
+    "Non attaccare alla cieca: ogni colpo sbagliato viene deviato e punito.",
+    "Tutto ciò che non ha un lampo colorato si blocca o si schiva."
+   ],
+   "gear": "Qualsiasi arma; conta la pazienza.",
+   "reward": [
+    "[[Soft Snake Sword]] (arma)",
+    "[[Blackstone Fragment]]"
+   ],
+   "trophy": "Nessuno (il racconto [[Secrets of the Baishan Sect]] dà [[The Last of Baishan]], bronzo, mancabile)"
+  },
+  {
+   "id": "b33",
+   "en": "[[Yubi]]",
+   "epithet": "[[No. 21 Swordfighter Puppet]]",
+   "type": "opzionale",
+   "region": "[[Mandate Encampment]]",
+   "where": "[[Training Grounds]], in fondo alla [[Mandate Encampment]] (campana [[Training Grounds]]). Il cancello principale si apre con la [[Training Grounds Key]].",
+   "when": "Dopo il [[Chief Disciple of the Seven-Stars Formation]]. Fa parte di [[Secrets of the Baishan Sect]] (obiettivo: sconfiggere la forma di marionetta di [[Bi Taotao]]).",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica: seconda delle quattro grandi marionette."
+   ],
+   "moves": [
+    {
+     "n": "Due fendenti verticali, affondo e fendente in salto",
+     "c": "blu",
+     "fix": "Para il fendente in salto per il [[Ghoststep]]."
+    },
+    {
+     "n": "[[Jump Dash]]: fendenti rotanti verticali, salto e scatto in avanti",
+     "c": "blu",
+     "fix": "Para lo scatto."
+    },
+    {
+     "n": "[[Cyclone Thrust]]: fendente sinistro e affondo pesante destro",
+     "c": "blu",
+     "fix": "Para l'affondo."
+    },
+    {
+     "n": "[[Flip Kick]]: calcio con capriola (chiude le combo o parte da fermo)",
+     "c": "rosso",
+     "fix": "Schivata perfetta: il contrattacco toglie circa il 15-20% della sua guardia."
+    },
+    {
+     "n": "Fendenti rotanti in ginocchio, poi affondo",
+     "c": "rosso",
+     "fix": "Quando la vedi girare in basso, preparati a schivare l'affondo."
+    }
+   ],
+   "tips": [
+    "Pazienza e parate perfette sono il modo più sicuro per svuotarle la guardia."
+   ],
+   "gear": "Arma veloce per punire dopo le parate.",
+   "reward": [
+    "[[Baishan Stormswords]] (armi)",
+    "[[Broken Vessel]]",
+    "[[Illusory Pipa Backplate]] (pezzo della [[Illusory Pipa]])"
+   ],
+   "trophy": "[[The Four Freed]] (oro, 2 di 4)"
+  },
+  {
+   "id": "b34",
+   "en": "[[Xie Qiudong]]",
+   "epithet": "[[The Divine Healer]]",
+   "type": "storia",
+   "region": "[[Pangzhen]]",
+   "where": "Cortile fuori dal [[Well of Wei Sanchuan]] (campana [[Well of Wei Sanchuan]]; una fonte lo mette vicino alla [[Green Serpent House]]).",
+   "when": "Missione [[The Heart's Trail]], al ritorno a [[Pangzhen]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase sospesa: fluttua legato con fili rossi e radici a sei corpi/abitanti sparsi nel cortile. Finché non li elimini non puoi colpirlo, e lui cura le guardie.",
+    "Fase a terra: scende con tre guardie del corpo. Ha poca vita."
+   ],
+   "moves": [
+    {
+     "n": "[[Piercing Vines]]: salta indietro e allunga il braccio di liane",
+     "c": "blu",
+     "fix": "Para mentre salta indietro e contrattacca."
+    },
+    {
+     "n": "[[Life Siphon]]: tocca il suolo, una spina ti blocca e poi ti afferra per curarsi",
+     "c": "rosso",
+     "fix": "Schiva al lampo rosso: così non si cura."
+    },
+    {
+     "n": "[[Root Throw]]: urla e lancia una radice in linea retta",
+     "c": "nessuno",
+     "fix": "Schiva di lato."
+    },
+    {
+     "n": "[[Vine Punch]]: pugno dritto saltando indietro",
+     "c": "nessuno",
+     "fix": "Schiva verso destra e colpisci."
+    },
+    {
+     "n": "[[ScatterShot]]: molte radici a ventaglio",
+     "c": "nessuno",
+     "fix": "Blocca: si allargano e sono difficili da schivare."
+    }
+   ],
+   "tips": [
+    "Segui fili e radici per trovare i corpi legati ed eliminali tutti.",
+    "Poi elimina una o due guardie (prima quelle con doppia lama o pugnali) e concentrati su di lui.",
+    "Usa l'arena grande per non farti circondare; da lontano attento alla presa che lo cura.",
+    "Secondo i dati del gioco è debole al fuoco ([[Fire]] +30%)."
+   ],
+   "gear": "Arma ad area per le guardie.",
+   "reward": [
+    "[[Everflow]] (medicina: cura il 20% della vita)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b35",
+   "en": "[[Chang Hong]]",
+   "epithet": "[[The Thunder Spear]] → [[Chang Hong, the Thunder Lancer]]",
+   "type": "storia",
+   "region": "[[Pangzhen]]",
+   "where": "Oltre la campana [[Ancestral Shrine Square]], a nord-est della [[Lion Dance Hall]].",
+   "when": "Missione [[The Heart's Trail]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase 1 «[[The Thunder Spear]]»: a piedi, lancia carica di fulmini.",
+    "Fase 2 «[[The Thunder Lancer]]»: a cavallo, cariche e onde elettriche sul terreno."
+   ],
+   "moves": [
+    {
+     "n": "[[Flying Thrust]]: gira, salta e affonda dall'alto",
+     "c": "blu",
+     "fix": "Para: finisci alle sue spalle."
+    },
+    {
+     "n": "[[Reverse Slash]]: si gira e colpisce",
+     "c": "blu",
+     "fix": "Para per arrivare alle sue spalle."
+    },
+    {
+     "n": "[[Thunderous Grab]]: fendente elettrico che ti paralizza e ti afferra",
+     "c": "rosso",
+     "fix": "Schiva al lampo: evita la presa e lo lasci scoperto."
+    },
+    {
+     "n": "[[Lightning Dive]]: sospeso in aria si tuffa con un fulmine",
+     "c": "rosso",
+     "fix": "Schiva e contrattacca."
+    },
+    {
+     "n": "[[Lightning Strike]]: alza la lancia e lancia due fulmini in avanti",
+     "c": "nessuno",
+     "fix": "Vai ai suoi fianchi e colpisci."
+    },
+    {
+     "n": "[[Falling Thunder]]: colpo a terra con fulmine a cono",
+     "c": "nessuno",
+     "fix": "Schiva esattamente quando il fulmine ti raggiunge."
+    },
+    {
+     "n": "[[Thunder Plains]]: fulmini casuali nell'arena (con indicatori)",
+     "c": "nessuno",
+     "fix": "Non stare sugli indicatori."
+    },
+    {
+     "n": "(Fase 2) [[Wave of Conviction]]: il cavallo batte gli zoccoli, poi onda di fulmini",
+     "c": "rosso",
+     "fix": "Evita le scariche a terra e schiva l'onda per scivolare dietro di lui."
+    },
+    {
+     "n": "(Fase 2) [[Stormcaller]]: fendente in fuga, poi si gira e colpisce",
+     "c": "blu",
+     "fix": "Blocca il primo e para il secondo."
+    },
+    {
+     "n": "(Fase 2) [[Reckless Rush]], [[Plasma Field]], [[Lightning Waves]]",
+     "c": "nessuno",
+     "fix": "Schiva di lato la carica; allontanati dalle scariche e dalle onde lente."
+    },
+    {
+     "n": "(Fase 2) [[Blinding Kick]]: il cavallo calcia sabbia",
+     "c": "nessuno",
+     "fix": "Schiva indietro o esci dalla portata: la sabbia ti acceca."
+    }
+   ],
+   "tips": [
+    "Lo [[Spinning Slash]] ha una carica lenta: puoi interromperlo con colpi rapidi.",
+    "Secondo i dati del gioco è debole al gelo ([[Frost]] +16%)."
+   ],
+   "gear": "Accessorio [[Thunderward]] (resistenza ai fulmini).",
+   "reward": [
+    "[[Thunder Spear]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b36",
+   "en": "[[You Loong]]",
+   "epithet": "[[Leader of the Blackwater Crew]]",
+   "type": "opzionale",
+   "region": "[[Pangzhen]]",
+   "where": "Specchio d'acqua a ovest della campana [[Green Serpent House]].",
+   "when": "Missione [[The Heart's Trail]]. Fallo prima di [[Flame]]: il suo [[Phantom Edge]] rende quello scontro molto più facile.",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica nell'acqua: tridente e getti d'acqua, si immerge."
+   ],
+   "moves": [
+    {
+     "n": "Attacchi rotanti con il tridente seguiti da un colpo",
+     "c": "rosso",
+     "fix": "Schiva il colpo rosso."
+    },
+    {
+     "n": "Getto d'acqua (colpo rosso)",
+     "c": "rosso",
+     "fix": "Schivalo e poi attaccalo per interromperlo."
+    },
+    {
+     "n": "[[Unpredictable Waters]]: getto, serie di colpi, immersione e lancio del tridente",
+     "c": "nessuno",
+     "fix": "Lunga serie: blocca tutto o para qualche colpo per togliergli [[Sha-Chi]]."
+    },
+    {
+     "n": "[[Trident Throw]]: capriola e lancio del tridente",
+     "c": "nessuno",
+     "fix": "Carica lenta: schiva di lato."
+    },
+    {
+     "n": "[[Water Strike]]: fendente verso l'alto con onda d'acqua",
+     "c": "nessuno",
+     "fix": "Schiva a destra e avvicinati."
+    },
+    {
+     "n": "[[Breath of Water]]: getto d'acqua a spazzata",
+     "c": "nessuno",
+     "fix": "Schiva verso di lui quando l'acqua ti supera e colpisci."
+    },
+    {
+     "n": "[[Spinning Back Slash]]",
+     "c": "nessuno",
+     "fix": "Carica visibile: blocca o para."
+    }
+   ],
+   "tips": [
+    "Quando è sott'acqua guarda le bolle: indicano dove riemerge.",
+    "Secondo i dati del gioco è debole al gelo ([[Frost]] +30%)."
+   ],
+   "gear": "Qualsiasi arma; [[You Loong's Deluge]] non serve: è la sua ricompensa.",
+   "reward": [
+    "[[You Loong's Deluge]] ([[Phantom Edge]] ad acqua: applica [[Wet]] e spegne le fiamme)"
+   ],
+   "trophy": "Conta per [[Master of the Misty Waters]] (bronzo) insieme alla rivincita sul lago (da verificare quale dei due scontri serve)"
+  },
+  {
+   "id": "b37",
+   "en": "[[Master Bi Yuan]]",
+   "epithet": "[[of the Tianxuan Sect]] (rivincita all'albero)",
+   "type": "racconto",
+   "region": "[[Pangzhen]]",
+   "where": "[[Human-Faced Banyan]] nella parte ovest di [[Pangzhen]], oltre la [[Green Serpent House]] e l'arena di [[You Loong]] (a ovest della campana [[Lion Dance Hall]]).",
+   "when": "Al ritorno a [[Pangzhen]]. Racconto [[Heart of the Banyan]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Ondata 1: una [[Village Auntie]] con marionette bambine e 2 abitanti marionetta.",
+    "Ondata 2: 4 [[Yang Puppets]], 1 lanciere e 1 marionetta con spada e scudo.",
+    "Ondata 3: [[Master Bi Yuan]]."
+   ],
+   "moves": [
+    {
+     "n": "Fendente verticale con posa di carica",
+     "c": "blu",
+     "fix": "Para."
+    },
+    {
+     "n": "Salto da lontano con fendente ([[Bladefall]])",
+     "c": "rosso",
+     "fix": "Schiva subito dopo il lampo."
+    },
+    {
+     "n": "Posa di parata con la spada",
+     "c": "nessuno",
+     "fix": "Non attaccare: smetti quando para."
+    }
+   ],
+   "tips": [
+    "Stesse mosse del primo scontro: smetti di attaccare quando blocca.",
+    "Se muori riparti dall'ondata in corso."
+   ],
+   "gear": "Arma ad area per le ondate di marionette.",
+   "reward": [
+    "[[The Banyan's Heart]]"
+   ],
+   "trophy": "[[Even Trees Know Sorrow]] (argento) dopo tutti e 5 gli alberi"
+  },
+  {
+   "id": "b38",
+   "en": "[[Flame]]",
+   "epithet": "[[The Mask-Bound Lion Dance Grandmaster]] → [[The Lion Dance Grandmaster's Final Dance]]",
+   "type": "storia",
+   "region": "[[Pangzhen]]",
+   "where": "Arena dietro la campana [[Lion Dance Hall Depths]]: cortile notturno con pali di legno in fiamme e lanterne rosse.",
+   "when": "Missione [[The Heart's Trail]] (capitolo 7).",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase 1 «[[Flame, the Mask-Bound Lion Dance Grandmaster]]»: enorme costume da leone con lame sulle guance, fuoco e cariche.",
+    "Fase 2 «[[The Lion Dance Grandmaster's Final Dance]]»: a piedi con la testa di leone, salta sui pali e chiama i discepoli. Poi duello di palle di fuoco sui pali. Se muori, riparti dalla fase 2."
+   ],
+   "moves": [
+    {
+     "n": "Palle di fuoco (dopo una giravolta, saltando indietro o alzando la testa)",
+     "c": "blu",
+     "fix": "Tutte hanno un lampo blu: para quando arrivano e le rimandi indietro, togliendo tanto [[Sha-Chi]]."
+    },
+    {
+     "n": "Quattro pestoni in cerchio, il quarto verso di te ([[Tantrum Stomps]])",
+     "c": "blu",
+     "fix": "Allontanati dai primi tre e para il quarto."
+    },
+    {
+     "n": "Si gira per provocarti, poi schianto veloce",
+     "c": "blu",
+     "fix": "Para lo schianto."
+    },
+    {
+     "n": "Lame delle guance che girano veloci: il secondo colpo",
+     "c": "blu",
+     "fix": "Para il secondo colpo (anche in fase 2)."
+    },
+    {
+     "n": "Turbine in avanti che si schianta ed esplode",
+     "c": "rosso",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Getto di fuoco lungo dalla bocca",
+     "c": "nessuno",
+     "fix": "Non bloccarlo: colpisce più volte e rompe la guardia. Scatta di lato e continua a muoverti."
+    },
+    {
+     "n": "Salto con tutto il costume e schianto dove sei",
+     "c": "nessuno",
+     "fix": "Schiva lontano appena si stacca da terra, poi puniscilo."
+    },
+    {
+     "n": "Carica a testa bassa con le corna",
+     "c": "nessuno",
+     "fix": "Schiva di lato quando parte: indietro non basta."
+    },
+    {
+     "n": "(Fase 2) Salti tra i pali e colpo dall'alto: versione veloce o con una posa",
+     "c": "rosso",
+     "fix": "Versione veloce = lampo rosso, schiva. Versione con posa = lampo blu, para."
+    },
+    {
+     "n": "(Fase 2) Salto in avanti con fendente verticale ([[Front Flip Slash]])",
+     "c": "blu",
+     "fix": "Para."
+    },
+    {
+     "n": "(Fase 2) Affondo con la testa chiodata e spazzata larga",
+     "c": "nessuno",
+     "fix": "Spostati di lato; non scambiare colpi dentro la spazzata."
+    }
+   ],
+   "tips": [
+    "Bagnalo con [[You Loong's Deluge]]: spegni il suo fuoco, togli le esplosioni ai colpi e disattivi alcune mosse.",
+    "Fase 2: quando sale sui pali e arrivano i discepoli con la testa di leone, eliminali ed esegui l'ultimo: inizia la fase sui pali.",
+    "Sui pali raccogli i sacchetti verdi appesi: aumentano il danno allo [[Sha-Chi]] (una guida dice che curano). Muoviti solo quando lui spara.",
+    "Non restare tra i pali in fiamme: ti tolgono vita.",
+    "Secondo i dati del gioco è debole al fulmine ([[Lightning]] +30%)."
+   ],
+   "gear": "[[You Loong's Deluge]]; accessorio [[Flameward]] potenziato; arma veloce per i discepoli.",
+   "reward": [
+    "[[Dormant Flaming Mane]] (più avanti [[Lei Dang]] lo ripara: diventa il [[Phantom Edge]] [[Flaming Mane]], che brucia i rovi)"
+   ],
+   "trophy": "[[The Lion's Spirit Lives On]] (argento)"
+  },
+  {
+   "id": "b39",
+   "en": "[[Acolyte Lei Ting]]",
+   "epithet": "",
+   "type": "opzionale",
+   "region": "[[Pangzhen]]",
+   "where": "Spaventapasseri a nord-est della campana [[Old Man Gen's House]], verso il ponte rotto. Interagisci per entrare nell'arena.",
+   "when": "Al ritorno a [[Pangzhen]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: maga dei fulmini, prima attacca da lontano, poi passa a combo in mischia veloci."
+   ],
+   "moves": [
+    {
+     "n": "[[Lightning Bolt]]: fulmini che ti inseguono (fino a 3 di fila)",
+     "c": "nessuno",
+     "fix": "Muoviti continuamente."
+    },
+    {
+     "n": "[[Electric Field]]: campo elettrico che si allarga",
+     "c": "nessuno",
+     "fix": "Salta poco prima che ti raggiunga."
+    },
+    {
+     "n": "[[Lightning Combo]]: si alza (lo schermo si allarga), affondo e altri 3 colpi, poi si teletrasporta",
+     "c": "nessuno",
+     "fix": "Spostati verso la tua destra o para i colpi. Quando sparisce, corri da lei: è scoperta."
+    },
+    {
+     "n": "[[Thunderstrike Fields]]: scatta nell'arena e lascia anelli dove cadranno i fulmini",
+     "c": "nessuno",
+     "fix": "Non stare fermo."
+    }
+   ],
+   "tips": [
+    "Secondo i dati del gioco è debole all'acqua ([[Water]] +16%)."
+   ],
+   "gear": "Accessorio [[Thunderward]]; [[You Loong's Deluge]].",
+   "reward": [
+    "[[Leiting's Thunder Mask]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b40",
+   "en": "[[Soulclaimer]]",
+   "epithet": "[[Elite Shadow Warden]]",
+   "type": "storia",
+   "region": "[[Pangzhen]]",
+   "where": "Cortile vicino al [[Dockside Warehouse]], ai moli di [[Pangzhen]], prima della barca per il lago (campana [[Dockside Warehouse]]).",
+   "when": "Fine di [[Pangzhen]], prima di andare al [[Meigu Lake]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: due lame a uncino; secondo una fonte combatte con due discepoli di [[Baishan]]."
+   ],
+   "moves": [
+    {
+     "n": "Colpo rapido piegato all'indietro (limbo)",
+     "c": "rosso",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Capriola e salto in avanti",
+     "c": "rosso",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Scappa, poi gira su se stesso di lato verso di te",
+     "c": "blu",
+     "fix": "Para il colpo finale. Puoi anche interrompere la rotazione con l'abilità dell'arma."
+    },
+    {
+     "n": "Salto che toglie [[Sha-Chi]]",
+     "c": "nessuno",
+     "fix": "Si può parare."
+    },
+    {
+     "n": "Incrocia le lame per parare",
+     "c": "nessuno",
+     "fix": "Non attaccare: segue un contrattacco che non puoi interrompere."
+    }
+   ],
+   "tips": [
+    "Quasi tutto si blocca: tieni la guardia e schiva le chiusure rosse.",
+    "Lascialo attaccare per primo, salvo quando barcolla o inizia una combo; resta vicino per infilare colpi."
+   ],
+   "gear": "[[Baishan Stormswords]] (il vento del colpo successivo lo spinge indietro).",
+   "reward": [
+    "[[Parting Hooks]] (arma)"
+   ],
+   "trophy": "[[Three Wardens Fall]] (bronzo, 2 di 3)"
+  },
+  {
+   "id": "b41",
+   "en": "[[Zhu Yuan]]",
+   "epithet": "[[The Searing Blade]]",
+   "type": "opzionale",
+   "region": "[[Meigu Lake]] / [[Pangzhen]]",
+   "where": "Sala della fornace in fondo alla [[Pangzhen Sha-Chi Tower]] (campana [[Pangzhen Sha-Chi Tower Furnace]], a circa 23 m). Dai [[Pangzhen Docks]] segui i moli a sinistra fino alla torre; attira il nemico con il barile esplosivo ([[Powderkeg]]) contro la gabbia/muro centrale per aprire la strada e scendi con l'ascensore. Una guida lo lega all'inizio del racconto [[A Severed Mindseal]] (il [[Friendly Shadow Warden]] alla campana della cima).",
+   "when": "All'inizio del percorso del [[Meigu Lake]], dopo [[Soulclaimer]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: spadaccino di fuoco con ombrello di carta. Secondo i dati del gioco aggiunge nuove mosse sotto il 75% di vita."
+   ],
+   "moves": [
+    {
+     "n": "Combo in mischia e fendente rotante grande (chiusura)",
+     "c": "blu",
+     "fix": "Para il colpo finale."
+    },
+    {
+     "n": "Due colpi con affondo finale",
+     "c": "blu",
+     "fix": "Para l'affondo."
+    },
+    {
+     "n": "Fendente caricato (brilla di arancione)",
+     "c": "rosso",
+     "fix": "Schiva lontano o interrompilo con un attacco che rompe la guardia."
+    },
+    {
+     "n": "Salto, spesso seguito da un attacco rosso",
+     "c": "rosso",
+     "fix": "Aspetta che ti raggiunga davvero prima di fare la schivata perfetta."
+    },
+    {
+     "n": "Rotolata in aria, colpo di testa con carica, doppio salto con colpo che toglie [[Sha-Chi]]",
+     "c": "nessuno",
+     "fix": "Si schivano."
+    },
+    {
+     "n": "Rotazione che manda fuoco sul terreno",
+     "c": "nessuno",
+     "fix": "Esci dalla linea di fuoco invece di bloccare."
+    },
+    {
+     "n": "Esplosione circolare che si divide in palle di fuoco con scia",
+     "c": "nessuno",
+     "fix": "Resta lontano per vederle e infilati negli spazi tra le scie."
+    },
+    {
+     "n": "Salta indietro e fa due fendenti a distanza (versione normale o infuocata)",
+     "c": "nessuno",
+     "fix": "Blocca quella normale, schiva quella infuocata (dà [[Burning]])."
+    }
+   ],
+   "tips": [
+    "Blocca con pazienza e colpisci tra una serie e l'altra o quando barcolla.",
+    "Esci dalle chiazze di fuoco a terra.",
+    "È immune al fuoco: secondo i dati del gioco è debole al gelo e all'acqua ([[Frost]] e [[Water]] +16%)."
+   ],
+   "gear": "Accessorio [[Flameward]]; [[You Loong's Deluge]] (spegne la lama); [[Green Serpent Brew]] (toglie [[Burning]]).",
+   "reward": [
+    "[[Scorching Flames]] (materiale di tempra per la [[Sanguine Reach]])"
+   ],
+   "trophy": "[[The Two Blade Masters]] (bronzo, con [[Bi Feng]]). Serve per il finale vero."
+  },
+  {
+   "id": "b42",
+   "en": "[[Grief-Stricken Jin]]",
+   "epithet": "",
+   "type": "racconto",
+   "region": "[[Meigu Lake]]",
+   "where": "Acque basse sotto il [[Village of Lu]], a circa 50 m dalla campana [[Village of Lu Shallows Dock]] (ci arrivi in barca).",
+   "when": "Racconto [[A Brother Once More]] (si avvia dal [[Memory Flower]] di [[Xiu]] a [[Pangzhen]]).",
+   "miss": false,
+   "diff": 2,
+   "phases": [
+    "Fase unica: scontro di gruppo. [[Jin]] guida soldati in rosso ([[HuaShan Red Troop]])."
+   ],
+   "moves": [
+    {
+     "n": "Lampo rosso sulla lama, poi colpo rapidissimo",
+     "c": "rosso",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Salto verso di te con la lama rossa alzata",
+     "c": "nessuno",
+     "fix": "Schiva o para mentre scende."
+    },
+    {
+     "n": "Onda rossa a cupola che porta avanti una nuova fila di soldati",
+     "c": "nessuno",
+     "fix": "Muoviti per non farti circondare."
+    }
+   ],
+   "tips": [
+    "Elimina prima i soldati più deboli: fanno la maggior parte dei danni. Poi è un duello normale.",
+    "Dopo lo scontro, sul molo trovi un [[Memory Flower]] e l'accessorio [[Rouge Box]]."
+   ],
+   "gear": "Arma ad area.",
+   "reward": [
+    "[[Embroidered Shoes]] (materiale di tempra per la [[Scarlet Wraithblade]])",
+    "Sul molo: [[Rouge Box]] (accessorio)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b43",
+   "en": "[[One-Eyed Archer]]",
+   "epithet": "",
+   "type": "opzionale",
+   "region": "[[Meigu Lake]]",
+   "where": "Isola orientale del lago, campana [[One-Eyed Isle Dock]]: villaggio in rovina con un canale.",
+   "when": "Dopo aver ottenuto la barca sul [[Meigu Lake]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Prima parte: tira frecce da oltre il canale, poi si avvicina con la spada.",
+    "Con poca vita: l'arena diventa tutta rossa, compaiono occhi fluttuanti che sparano laser."
+   ],
+   "moves": [
+    {
+     "n": "Tiro mirato: una lunga linea rossa ti attraversa prima della freccia",
+     "c": "nessuno",
+     "fix": "La linea è l'avviso: spostati o blocca."
+    },
+    {
+     "n": "Frecce continue e frecce di fuoco dall'altra riva",
+     "c": "nessuno",
+     "fix": "Blocca le raffiche e avvicinati negli spazi."
+    },
+    {
+     "n": "Calcio a distanza ravvicinata (il suo unico colpo imparabile)",
+     "c": "rosso",
+     "fix": "Schiva. Non ha attacchi blu: in generale conviene schivare."
+    },
+    {
+     "n": "Si abbassa con un bagliore rosso e la spada, poi fendenti, mezzaluna rossa e affondo con arco e freccia",
+     "c": "nessuno",
+     "fix": "Tieni più distanza del solito: la mezzaluna e l'affondo arrivano oltre la portata del braccio."
+    },
+    {
+     "n": "Si carica al centro e spara laser rossi in tutte le direzioni",
+     "c": "nessuno",
+     "fix": "Corri verso il bordo prima che spari, così gli spazi tra i raggi sono più larghi. Salta quelli che arrivano al bordo."
+    },
+    {
+     "n": "(Vita bassa) Occhi fluttuanti con laser e raggi a ventaglio da un punto a terra",
+     "c": "nessuno",
+     "fix": "Schiva di lato in anticipo: a riflessi è quasi impossibile. Bloccare consuma tanto [[Sha-Chi]]."
+    }
+   ],
+   "tips": [
+    "Il suo schema si ripete: tira da lontano, scatta per una serie di fendenti, poi arretra e riprende l'arco.",
+    "Puoi curarti mentre lui resta sull'altra riva a mirare."
+   ],
+   "gear": "Qualsiasi arma; molte cure.",
+   "reward": [
+    "[[One-Eyed Bow]] ([[Phantom Edge]] a distanza: abbatte oggetti appesi anche se non equipaggiato)",
+    "[[Reinforced Bowstring]] (secondo i dati del gioco)"
+   ],
+   "trophy": "[[Master of the Misty Waters]] (bronzo, 1 dei 3)"
+  },
+  {
+   "id": "b44",
+   "en": "[[You Loong]]",
+   "epithet": "[[The Frenzied Blackwater Crew Leader]] (rivincita)",
+   "type": "opzionale",
+   "region": "[[Meigu Lake]]",
+   "where": "Cortile allagato sull'isola della campana [[Blackwater Crew Dock]]: dalla campana [[Meigu Village East Dock]] vai in barca a nord fino all'isola successiva.",
+   "when": "Dopo il primo scontro a [[Pangzhen]], quando esplori il lago in barca.",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica: più veloce della prima volta; secondo una guida apre con un attacco rosso."
+   ],
+   "moves": [
+    {
+     "n": "Attacco di apertura",
+     "c": "rosso",
+     "fix": "Preparati a schivare appena inizia."
+    },
+    {
+     "n": "Colonne d'acqua che salgono sotto di te (anche quando si accuccia vicino all'acqua)",
+     "c": "nessuno",
+     "fix": "Muoviti: sono tra i colpi che fanno più danno."
+    },
+    {
+     "n": "Colpo rotante ravvicinato che ti butta in acqua",
+     "c": "nessuno",
+     "fix": "Non restare attaccato durante la rotazione; dopo la caduta sei scoperto."
+    },
+    {
+     "n": "Affondi e spazzate con il tridente (anche onda d'acqua a mezzaluna)",
+     "c": "nessuno",
+     "fix": "Si possono parare: guarda il movimento e para."
+    },
+    {
+     "n": "Sfere d'acqua che attraversano il cortile",
+     "c": "nessuno",
+     "fix": "Schiva di lato; non curarti sulla loro traiettoria."
+    },
+    {
+     "n": "Bolle che girano intorno ai tuoi piedi",
+     "c": "nessuno",
+     "fix": "Spostati subito."
+    },
+    {
+     "n": "Salto con atterraggio di piedi e carica con il tridente",
+     "c": "nessuno",
+     "fix": "Schiva quando scende o di lato sulla carica."
+    }
+   ],
+   "tips": [
+    "Riposa alla campana, poi supera i due pescatori ([[Blackwater Angler]]) ed entra nel cortile senza combatterli sul pontile.",
+    "Il ritmo della prima volta non vale più: rimani in difesa all'inizio."
+   ],
+   "gear": "Arma con buone parate; il fulmine e il gelo fanno più danno ai nemici bagnati.",
+   "reward": [
+    "[[Loong Trident]] ([[Phantom Edge]]: tutti i colpi applicano [[Wet]])",
+    "[[High-Power Pump]] (materiale di tempra per [[You Loong's Deluge]])"
+   ],
+   "trophy": "[[Master of the Misty Waters]] (bronzo, 1 dei 3): conta questo scontro, non quello di [[Pangzhen]]. Su Steam c'è anche [[Turning the Tide]] per entrambi gli scontri."
+  },
+  {
+   "id": "b45",
+   "en": "[[Yan Qiansui]]",
+   "epithet": "[[The Zither Maiden]]",
+   "type": "racconto",
+   "region": "[[Meigu Lake]]",
+   "where": "Cortile vicino alla campana [[Meigu Songhouse Dock]].",
+   "when": "Racconto [[Allure of Vanity]]: raccogli in barca i sei [[Yan'er's Memory Flower]] nell'acqua intorno alla prima isola, poi attracca al [[Meigu Songhouse]]. Senza il racconto la casa non si apre.",
+   "miss": false,
+   "diff": 2,
+   "phases": [
+    "Fase unica: non prende danni finché non le rompi la guardia."
+   ],
+   "moves": [
+    {
+     "n": "Sfere blu che manda verso di te mentre suona",
+     "c": "blu",
+     "fix": "Para le sfere blu: rompono la sua guardia. Poi colpiscila con le combo più forti."
+    },
+    {
+     "n": "Sfere rosse mescolate a quelle blu",
+     "c": "rosso",
+     "fix": "Non si parano: schivale e tieni il tempo delle parate intorno a loro."
+    }
+   ],
+   "tips": [
+    "Una volta capito il meccanismo è uno scontro facile."
+   ],
+   "gear": "Qualsiasi arma.",
+   "reward": [
+    "[[Illusory Pipa Strings]] (con [[Illusory Pipa Head]] e [[Illusory Pipa Backplate]] ripari la pipa rotta di [[Chord]] alla [[Myst's Tavern]] di [[Pangzhen]])",
+    "[[Fanatic's Fragment: Attachment]] (completa il materiale di tempra [[Fanatic's Obsession]])"
+   ],
+   "trophy": "[[Master of the Misty Waters]] (bronzo, 1 dei 3)"
+  },
+  {
+   "id": "b46",
+   "en": "[[Heartpiercer]]",
+   "epithet": "[[Elite Shadow Warden]]",
+   "type": "storia",
+   "region": "[[Meigu Lake]]",
+   "where": "Cortile di bambù dietro le porte della [[White Serpent House]] (campana [[White Serpent House]]).",
+   "when": "Missione [[The Four Serpent Houses]]: apri la casa con il [[Loong Emblem]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: due asce pesanti."
+   ],
+   "moves": [
+    {
+     "n": "Capriola all'indietro con colpo",
+     "c": "rosso",
+     "fix": "Schiva (una guida dice che si può anche bloccare tenendo la guardia: nel dubbio schiva)."
+    },
+    {
+     "n": "Affondo rapido con la mano sinistra",
+     "c": "rosso",
+     "fix": "Come sopra: schiva o tieni la guardia e aspetta la fine della combo."
+    },
+    {
+     "n": "Calcio in salto che toglie [[Sha-Chi]], poi rotazione",
+     "c": "blu",
+     "fix": "È la sua sequenza più letale: schiva il calcio; se lo sbagli, para la rotazione."
+    }
+   ],
+   "tips": [
+    "Gioca in difesa, colpisci un paio di volte dopo ogni chiusura di combo e resta vicino quando barcolla."
+   ],
+   "gear": "Qualsiasi arma.",
+   "reward": [
+    "[[Sundering Dual Axes]] (armi)",
+    "[[White Serpent Eye]] (apre la [[Serpent Door]])"
+   ],
+   "trophy": "[[Three Wardens Fall]] (bronzo, 3 di 3)"
+  },
+  {
+   "id": "b47",
+   "en": "[[Acolyte Guhe]]",
+   "epithet": "",
+   "type": "racconto",
+   "region": "[[Meigu Lake]]",
+   "where": "Spaventapasseri sotto un albero con lanterne e uccelli, all'estremità dell'isola della campana [[Meigu Village East Dock]] (bordo est). Sull'isola non c'è una campana: riposa prima di salpare.",
+   "when": "Quando hai la barca. È il terzo dei quattro accoliti nascosti del racconto [[Secrets at the Heart of the Lake]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica: [[Guhe]] e quattro copie su una pianura verde avvelenata. Ha molta più vita degli altri accoliti."
+   ],
+   "moves": [
+    {
+     "n": "Colpi di veleno verdi in continuazione (lei e le copie da più lati)",
+     "c": "nessuno",
+     "fix": "Continua a spostarti di lato tra i proiettili."
+    },
+    {
+     "n": "Colpo di veleno pesante all'inizio di una raffica",
+     "c": "nessuno",
+     "fix": "È veloce: preparati a schivarlo."
+    },
+    {
+     "n": "Cerchio verde sotto di te, poi lampo rosso",
+     "c": "rosso",
+     "fix": "Aspetta il lampo e fai la schivata perfetta: [[Soul]] si teletrasporta da quella vera e hai qualche secondo di colpi gratis (una fonte dice che funziona anche la parata)."
+    },
+    {
+     "n": "Colpo con un grande ventaglio da vicino",
+     "c": "nessuno",
+     "fix": "Blocca o schiva."
+    }
+   ],
+   "tips": [
+    "Restale vicino (entro 4 metri circa): da lontano prendi molti più danni.",
+    "Se sei bloccato, potenzia le armi e torna dopo."
+   ],
+   "gear": "Accessorio [[Preservation Jar]] (resistenza al veleno); [[Green Serpent Brew]] e [[Longevity Tonic]].",
+   "reward": [
+    "[[Guhe's Venom Mask]] (una delle quattro maschere per le [[Phantom Illusionist Ruins]])"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b48",
+   "en": "[[Cavalrybane]] e [[Soulclaimer]]",
+   "epithet": "(rivincita all'albero)",
+   "type": "racconto",
+   "region": "[[Meigu Lake]]",
+   "where": "[[Human-Faced Banyan]] su un'isola a sud-est del lago, vicino alla campana [[Lake Banyan Dock]].",
+   "when": "Quando hai la barca, dopo aver battuto i due guardiani. Racconto [[Heart of the Banyan]].",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Ondata 1: 3 [[Shadow Warden]] e 1 moschettiere.",
+    "Ondata 2: 1 [[Shadow Warden]] in bianco, 1 con trombone e 2 con fuoco.",
+    "Ondata 3: [[Cavalrybane]] e [[Soulclaimer]] insieme."
+   ],
+   "moves": [
+    {
+     "n": "[[Cavalrybane]]: capriola in avanti con lancia",
+     "c": "rosso",
+     "fix": "Schiva l'ultimo colpo."
+    },
+    {
+     "n": "[[Soulclaimer]]: rotazione laterale dopo una fuga",
+     "c": "blu",
+     "fix": "Para."
+    },
+    {
+     "n": "[[Soulclaimer]]: incrocia le lame",
+     "c": "nessuno",
+     "fix": "Non attaccare: contrattacca."
+    }
+   ],
+   "tips": [
+    "Tienili entrambi davanti a te; [[Cavalrybane]] cade facilmente sotto pressione.",
+    "Se muori riparti dall'ondata in corso."
+   ],
+   "gear": "Arma ad area per le ondate.",
+   "reward": [
+    "[[The Banyan's Heart]]"
+   ],
+   "trophy": "[[Even Trees Know Sorrow]] (argento) dopo tutti e 5 gli alberi"
+  },
+  {
+   "id": "b49",
+   "en": "[[The Gold-Masked One]]",
+   "epithet": "(3° di 5 duelli)",
+   "type": "opzionale",
+   "region": "[[Meigu Lake]]",
+   "where": "[[Midlake Lóng Pillar]] (campana [[Midlake Lóng Pillar Dock]]): vai in barca fino al bordo est del lago; il pilastro è sorvegliato da nemici, tra cui un macellaio ([[Butcher]]).",
+   "when": "Quando hai la barca. Serve per [[Bloodline Awakening]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica: in questo duello ricarica lo [[Sha-Chi]] molto in fretta, quindi rompergli la guardia è quasi impossibile."
+   ],
+   "moves": [
+    {
+     "n": "Combo aeree che finiscono con un lampo blu",
+     "c": "blu",
+     "fix": "Para."
+    },
+    {
+     "n": "Combo aeree che finiscono con un lampo nero",
+     "c": "nero",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Presa",
+     "c": "rosso",
+     "fix": "Schiva a ogni costo: se ti prende ti massacra."
+    },
+    {
+     "n": "Fendente fulmineo che toglie un grosso pezzo di vita (duelli avanzati)",
+     "c": "nessuno",
+     "fix": "Resta in difesa e reagisci al colore."
+    }
+   ],
+   "tips": [
+    "Punta sui danni alla vita dopo i [[Ghoststep]], non sulla rottura della guardia."
+   ],
+   "gear": "[[Outlaw Warblade]] (ti cura quando colpisci).",
+   "reward": [
+    "[[Flaming Grip]] / [[The Quenched Flaming Grip]] (materiale di tempra per la [[Sanguine Reach]])"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b50",
+   "en": "[[Iron Butcher]]",
+   "epithet": "[[The Frenzied Brute]]",
+   "type": "opzionale",
+   "region": "[[Mountain of Imprisonment]]",
+   "where": "Cortile con impalcature tra rovine nella giungla, vicino alla campana [[The Lady's Path]]. Salta giù dalla scogliera con l'ascia alzata.",
+   "when": "All'inizio del [[Mountain of Imprisonment]]: regione opzionale del finale vero, si apre con la [[Illusory Pipa]] riparata.",
+   "miss": false,
+   "diff": 3,
+   "phases": [
+    "Fase unica: bruto con ascia e vasi di fuoco viola."
+   ],
+   "moves": [
+    {
+     "n": "Due colpi d'ascia, una pausa, poi colpo dall'alto",
+     "c": "blu",
+     "fix": "Para il colpo finale."
+    },
+    {
+     "n": "Due fendenti orizzontali e due attacchi in salto, l'ultimo",
+     "c": "rosso",
+     "fix": "Schiva l'ultimo salto."
+    },
+    {
+     "n": "Lancia tre vasi viola (veleno)",
+     "c": "nessuno",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Lancia un solo vaso viola, poi subito un esplosivo",
+     "c": "nessuno",
+     "fix": "Schiva anche il secondo: fa molto danno."
+    },
+    {
+     "n": "Vaso di fuoco che esplode in arancione",
+     "c": "nessuno",
+     "fix": "Schiva: esiste anche una versione imparabile e una che lascia fiamme viola a terra."
+    },
+    {
+     "n": "Spazzata larga, colpo dall'alto, salto da lontano",
+     "c": "nessuno",
+     "fix": "Blocca o schiva."
+    }
+   ],
+   "tips": [
+    "Tutti i vasi hanno una carica lenta e riconoscibile: schivali sempre.",
+    "Esci subito dalle fiamme viola a terra.",
+    "Secondo i dati del gioco è debole al fulmine ([[Lightning]] +16%)."
+   ],
+   "gear": "Qualsiasi arma; cure per il veleno.",
+   "reward": [
+    "[[Iron Butcher Mask]] (materiale di tempra per la [[Jagged Steel]])"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b51",
+   "en": "[[Bi Feng]]",
+   "epithet": "[[Giant Saber Commander]]",
+   "type": "opzionale",
+   "region": "[[Mountain of Imprisonment]]",
+   "where": "[[Commander's Platform]] nella parte ovest della montagna, accanto a un grande albero legato con nastri rossi. Supera la campana [[Cavern Passage]] (dopo la grotta della gabbia appesa); c'è anche la campana [[Commander's Platform]].",
+   "when": "Durante la salita del [[Mountain of Imprisonment]]. Legato al racconto [[The Broad Saber]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica (anche sotto il 30% non cambia fase, ma le combo diventano continue). Finisce con un QTE obbligatorio: se lo sbagli puoi ripeterlo."
+   ],
+   "moves": [
+    {
+     "n": "Due fendenti veloci, poi colpo",
+     "c": "blu",
+     "fix": "Quando i fendenti di carica sono più rapidi arriva il blu: para."
+    },
+    {
+     "n": "Due fendenti più lenti, poi colpo",
+     "c": "rosso",
+     "fix": "Quando i fendenti sono più lenti arriva il rosso: schiva."
+    },
+    {
+     "n": "Salto in alto e sciabola piantata a terra con spuntoni di roccia",
+     "c": "rosso",
+     "fix": "Schiva ed aspetta un attimo: le rocce volano ancora intorno all'impatto. Si riprende lentamente dalla schivata perfetta: colpiscilo."
+    },
+    {
+     "n": "Piccolo passo indietro e carica con la spalla sinistra (presa)",
+     "c": "rosso",
+     "fix": "Schiva subito: la presa non si interrompe ed è letale."
+    },
+    {
+     "n": "Corpo che diventa rosso e schermo rosso, poi fendente",
+     "c": "rosso",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Combo che toglie [[Sha-Chi]]: fendente diagonale, colpo dall'alto, 3 fendenti verso l'alto, gomitata e colpo pesante",
+     "c": "nessuno",
+     "fix": "Se sbagli la prima schivata, blocca i colpi veloci e schiva quello pesante."
+    },
+    {
+     "n": "Onde di sciabola da media e lunga distanza",
+     "c": "nessuno",
+     "fix": "Si possono parare e rimandare indietro per fermare la combo."
+    },
+    {
+     "n": "Affondo lungo, rotazione bassa, detriti lanciati",
+     "c": "nessuno",
+     "fix": "Ha una portata enorme: non basta un passo indietro."
+    }
+   ],
+   "tips": [
+    "Quasi tutto si blocca: tieni le schivate per i lampi.",
+    "Provocarlo a media distanza lo spinge a usare il salto rosso, facile da evitare e da punire.",
+    "Se dopo una morte un muro invisibile blocca l'ingresso, è un problema noto (da verificare la soluzione)."
+   ],
+   "gear": "[[Wild Oriole Sword]] o [[Soft Snake Sword]] (consigliate da una guida).",
+   "reward": [
+    "[[Juggernaut]] (arma a due mani: rompe gli scudi e accumula [[Red Edge]])",
+    "Dopo lo scontro: [[Ritual Cauldron Fragment III]] dal [[Wulin Fighter]]"
+   ],
+   "trophy": "[[The Two Blade Masters]] (bronzo, con [[Zhu Yuan]]). Serve per il finale vero."
+  },
+  {
+   "id": "b52",
+   "en": "[[Kui Yanyan]]",
+   "epithet": "[[The Deranged]]",
+   "type": "opzionale",
+   "region": "[[Mountain of Imprisonment]]",
+   "where": "Scalinata in rovina alla campana [[Shrine Outer Gate]].",
+   "when": "Sulla strada verso [[The Lady's Shrine]].",
+   "miss": false,
+   "diff": 2,
+   "phases": [
+    "Fase unica: donna in lilla con fili rossi e lama lunga."
+   ],
+   "moves": [
+    {
+     "n": "Pugnali lanciati",
+     "c": "nessuno",
+     "fix": "Para."
+    },
+    {
+     "n": "Fili rossi e spazzata rossa larga",
+     "c": "rosso",
+     "fix": "Schiva al lampo."
+    }
+   ],
+   "tips": [
+    "Restale vicino per interrompere i suoi attacchi: è uno scontro rapido."
+   ],
+   "gear": "Qualsiasi arma.",
+   "reward": [
+    "[[Missing Lift Crank]] (fa funzionare l'ascensore)",
+    "[[Sha-Chi Amber Fragment]]"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b53",
+   "en": "[[Jade-Face]]",
+   "epithet": "",
+   "type": "opzionale",
+   "region": "[[Mountain of Imprisonment]]",
+   "where": "Cortile oltre il grande portone di legno vicino alla campana [[The Lady's Shrine]]. Il portone si apre con la [[Shrine Gate Key]] (la lasciano tre nemici mascherati).",
+   "when": "Prima di [[Huangxing]], nel racconto [[Pillars of Kunlun]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica: [[Jade-Face]] con due doppi, [[Gold Mask]] e [[Iron Mask]], ognuno con la sua barra della vita."
+   ],
+   "moves": [
+    {
+     "n": "Serie di scatti istantanei (blink) che finisce con un fendente a due mani o un colpo dall'alto a una mano",
+     "c": "blu",
+     "fix": "Tieni la guardia durante gli scatti e para la chiusura blu."
+    },
+    {
+     "n": "Attacco che toglie [[Sha-Chi]]",
+     "c": "nessuno",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Lancio di lame ad anello con scia verde (restano a terra)",
+     "c": "nessuno",
+     "fix": "Guarda sempre lui anche mentre combatti le maschere."
+    },
+    {
+     "n": "Salto da scale e ringhiere con l'anello alzato",
+     "c": "nessuno",
+     "fix": "Schiva quando scende."
+    },
+    {
+     "n": "Nube di frammenti blu da vicino (lo schermo si sfoca)",
+     "c": "nessuno",
+     "fix": "Allontanati."
+    }
+   ],
+   "tips": [
+    "Elimina prima i compagni: togli il blocco del bersaglio per colpirli più facilmente. Le maschere hanno poca vita.",
+    "Non farti chiudere contro scale o ringhiere: le maschere ti colpiscono a raffica.",
+    "Avvicinati quando appare il tasto per l'esecuzione."
+   ],
+   "gear": "Arma ad area o veloce.",
+   "reward": [
+    "[[Seamless Death]] (arma)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b54",
+   "en": "[[Huangxing]]",
+   "epithet": "[[The Kunlun Renegade]] → [[Huangxing, the Whirling Executioner]]",
+   "type": "opzionale",
+   "region": "[[Mountain of Imprisonment]]",
+   "where": "Sala rossa con colonne dentro [[The Lady's Shrine]], in cima al monte.",
+   "when": "Fine del [[Mountain of Imprisonment]]. Batterlo completa [[Whence the Weeping]] (ricompensa [[Inanis' Radiant Fan]]). Alcune liste lo chiamano boss di storia.",
+   "miss": false,
+   "diff": 5,
+   "phases": [
+    "Fase 1 «[[The Kunlun Renegade]]»: peso a lame su catena (ghigliottina) nella sala con le colonne.",
+    "Fase 2 «[[The Whirling Executioner]]»: dopo un filmato, ruota dentata gigante in un vuoto rosso."
+   ],
+   "moves": [
+    {
+     "n": "Lancia la ghigliottina in aria: la sua ombra ti segue e poi cade",
+     "c": "rosso",
+     "fix": "Schivata perfetta: secondo una guida uccide in un colpo, ma la schivata perfetta apre un contrattacco."
+    },
+    {
+     "n": "Rotazione della catena sopra la testa che accelera",
+     "c": "rosso",
+     "fix": "Quando accelera arriva il rosso: schiva."
+    },
+    {
+     "n": "Colpo a terra",
+     "c": "blu",
+     "fix": "Para: ti dà più occasioni di contrattacco."
+    },
+    {
+     "n": "Colpo dall'alto velocissimo (lampo nero)",
+     "c": "nero",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Arma lanciata da lontano",
+     "c": "nessuno",
+     "fix": "Bloccala (ti spinge indietro), parala o schivala del tutto."
+    },
+    {
+     "n": "(Fase 2) Corre da un lato all'altro, di solito tre volte, e chiude con un colpo",
+     "c": "rosso",
+     "fix": "Schiva le corse e contrattacca dopo la terza."
+    },
+    {
+     "n": "(Fase 2) Due colpi di vento e un fendente, poi colpo blu spesso seguito da uno rosso",
+     "c": "blu",
+     "fix": "Se pari il blu al momento giusto non devi schivare il rosso."
+    },
+    {
+     "n": "(Fase 2) Urla e riempie lo schermo di ombre",
+     "c": "nessuno",
+     "fix": "Allontanati ogni volta che riappare: l'arena è grande."
+    }
+   ],
+   "tips": [
+    "Fase 1: usa le colonne. Con il tasto di arrampicata sali e ti giri alle sue spalle o salti via dagli attacchi.",
+    "Fase 2: entra ed esci dalla sua portata per evitare la ruota.",
+    "Secondo i dati del gioco: fase 1 debole al gelo ([[Frost]] +16%), fase 2 debole al fulmine ([[Lightning]] +30%)."
+   ],
+   "gear": "Arma veloce; molte cure.",
+   "reward": [
+    "[[Flying Guillotine]] ([[Phantom Edge]]: apre i meccanismi di [[Huangxing]] e la leva sotto la statua del santuario)"
+   ],
+   "trophy": "[[Crossroads of Blood]] (argento)"
+  },
+  {
+   "id": "b55",
+   "en": "[[Iron Butcher]] e [[Jagged Steel]]",
+   "epithet": "(rivincita all'albero)",
+   "type": "racconto",
+   "region": "[[Mountain of Imprisonment]]",
+   "where": "[[Human-Faced Banyan]] subito oltre il ponte di corda dopo aver aperto lo [[Shrine Outer Gate]] (campana [[Shrine Outer Gate]]).",
+   "when": "Durante la salita al santuario. Racconto [[Heart of the Banyan]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Ondata 1: sei bruti e pazze di vari tipi.",
+    "Ondata 2: cinque bruti e pazze, tra cui un incendiario.",
+    "Ondata 3: [[Iron Butcher]] e [[Jagged Steel]] insieme."
+   ],
+   "moves": [
+    {
+     "n": "[[Jagged Steel]]: fendente orizzontale e diagonale, lampo blu sul corpo, poi rotazione con la spada",
+     "c": "blu",
+     "fix": "Para, poi allontanati: dopo la rotazione arriva il salto."
+    },
+    {
+     "n": "[[Jagged Steel]]: salto con spada orizzontale e schianto rosso-nero (toglie circa un quarto della vita)",
+     "c": "rosso",
+     "fix": "Allontanati dal punto di caduta o schiva."
+    },
+    {
+     "n": "[[Iron Butcher]]: salto con l'ascia, lampo rosso in aria",
+     "c": "rosso",
+     "fix": "Esci dalla traiettoria."
+    },
+    {
+     "n": "[[Iron Butcher]]: vasi viola e vasi di fuoco (anche da fuori schermo)",
+     "c": "nessuno",
+     "fix": "Tienilo sempre sullo schermo ed esci dal fuoco viola."
+    }
+   ],
+   "tips": [
+    "I vasi di [[Iron Butcher]] fanno la maggior parte dei danni: non perderlo di vista mentre combatti [[Jagged Steel]].",
+    "Se muori, le ondate restano finite ma i due boss tornano a vita piena."
+   ],
+   "gear": "Arma con molto [[Guard Break]].",
+   "reward": [
+    "[[The Banyan's Heart]]"
+   ],
+   "trophy": "[[Even Trees Know Sorrow]] (argento) dopo tutti e 5 gli alberi"
+  },
+  {
+   "id": "b56",
+   "en": "[[The Puppet Scavenger]] e [[Acolyte Hansui]]",
+   "epithet": "",
+   "type": "segreto",
+   "region": "[[Weeping Creek Valley]] ([[Crimson Manor]])",
+   "where": "[[Scavenger Pens]] in fondo al pozzo del [[Crimson Manor]], sotto la [[Valley Sha-Chi Tower]]: suona la campana [[Scavenger Pens]], poi scendi nell'arena allagata.",
+   "when": "Molto avanti. 1) Finisci [[Deep in the Valley]] e, alla base della [[Sha-Chi Tower]], attira il nemico con il barile esplosivo ([[Powderkeg]]) contro le macerie di legno: si apre un ascensore verso la porta del maniero ([[Mute]], senza lingua). 2) Entra nei tre portali di [[The Herald's Illusion]] (nei [[Puppet Testing Grounds]] dopo [[Yuzan]], nella [[Mandate Encampment]] dopo [[Yubi]], nel [[Mountain of Imprisonment]] dopo [[Huangxing]], usando la [[Flying Guillotine]] sul meccanismo). 3) Alla campana [[Puppet Cell]] la marionetta appesa ti dà la [[Puppet's Tongue]] e il [[Crystal Puppet Eye]] [Yin]. 4) Apri la porta, prendi gli oggetti in biblioteca al secondo piano e scendi atterrando sui fili per non farti male.",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase 1: solo [[The Puppet Scavenger]], enorme bestia-marionetta con braccia a falce, lenta.",
+    "Fase 2 (circa 50%): arriva [[Acolyte Hansui]], congela lo [[Scavenger]] e riempie l'arena di ghiaccio.",
+    "Fase 3: lo [[Scavenger]] torna con uno spadone sull'altro braccio."
+   ],
+   "moves": [
+    {
+     "n": "(Scavenger) Colpo all'indietro caricato con la falce",
+     "c": "blu",
+     "fix": "Para. Esiste una variante non parabile con un secondo colpo rapido."
+    },
+    {
+     "n": "(Scavenger) Alza il braccio destro e lo sbatte a terra (presa che ti divora)",
+     "c": "rosso",
+     "fix": "Schiva al momento giusto per contrattaccare."
+    },
+    {
+     "n": "(Scavenger) Rotolata a palla, mannaia gigante, spazzata bassa, colpo dall'alto alzandosi",
+     "c": "nessuno",
+     "fix": "Sono lenti: bloccali o stai fuori portata tra un colpo e l'altro."
+    },
+    {
+     "n": "(Hansui) Cerchi di ghiaccio intorno a te, poi pioggia di ghiaccioli",
+     "c": "nessuno",
+     "fix": "Esci subito dai cerchi."
+    },
+    {
+     "n": "(Hansui) Linea di spuntoni, colonne di ghiaccio, esplosione di gelo da vicino",
+     "c": "nessuno",
+     "fix": "Schiva; le colonne dividono l'arena, tienine conto."
+    },
+    {
+     "n": "(Hansui) Esca dell'accolito che esplode con il gelo",
+     "c": "nessuno",
+     "fix": "Allontanati dall'esca."
+    }
+   ],
+   "tips": [
+    "Quando arriva [[Hansui]], concentrati su di lei: il gelo prima ti rallenta e poi ti congela per alcuni secondi. Solo la [[Green Serpent Brew]] cura il congelamento: non sprecarla sul solo rallentamento.",
+    "Battere [[Hansui]] non chiude lo scontro: poi finisci lo [[Scavenger]].",
+    "Fase 3: stai dal lato del braccio con la falce durante i colpi lenti di spadone.",
+    "Un giocatore riferisce che colpendo lo [[Scavenger]] congelato invece di [[Hansui]] si salta la fase 3 (forse corretto con una patch: da verificare)."
+   ],
+   "gear": "[[Baishan Stormswords]] + [[You Loong's Deluge]] ([[Wet]] aumenta i danni); [[Green Serpent Brew]].",
+   "reward": [
+    "[[Hansui's Frost Mask]] (quarta maschera)",
+    "[[Crystal Puppet Eye]] [Yang]",
+    "[[Alloyed Scythe Blade]] (materiale di tempra per la [[Hunter's Chain Sickle]])"
+   ],
+   "trophy": "[[Nothing Goes to Waste]] (argento)"
+  },
+  {
+   "id": "b57",
+   "en": "[[The Gold-Masked One]]",
+   "epithet": "(4° di 5 duelli)",
+   "type": "segreto",
+   "region": "[[Meigu Lake]] ([[Phantom Illusionist Ruins]])",
+   "where": "[[Lóng Pillar]] nel regno [[Discordance]] delle [[Phantom Illusionist Ruins]]: dopo lo specchio, attraversa il passo di montagna fino al villaggio di pescatori; il pilastro è dall'altro lato della scogliera. Rompi il cancello con la [[Dread Axe]] (una fonte indica la terza campana delle rovine).",
+   "when": "Dopo aver consegnato le quattro maschere degli accoliti al [[Four Guardians' Mirror]] (nord-ovest del lago). Serve per [[Bloodline Awakening]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica: mosse dei duelli precedenti più un fendente fulmineo."
+   ],
+   "moves": [
+    {
+     "n": "Combo aeree con chiusura blu",
+     "c": "blu",
+     "fix": "Para."
+    },
+    {
+     "n": "Combo aeree con chiusura nera",
+     "c": "nero",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Presa",
+     "c": "rosso",
+     "fix": "Schiva sempre."
+    },
+    {
+     "n": "Fendente fulmineo che toglie molta vita",
+     "c": "nessuno",
+     "fix": "Resta in difesa e reagisci al colore."
+    }
+   ],
+   "tips": [
+    "Usa la stessa strategia dei duelli precedenti: aspetta, [[Ghoststep]], colpisci."
+   ],
+   "gear": "[[Outlaw Warblade]].",
+   "reward": [
+    "[[Chaos Iron Fragment I]] (materiale di tempra per la [[Sanguine Twin]]; non tutte le fonti lo confermano)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b58",
+   "en": "[[Blizzard Blademaster]]",
+   "epithet": "",
+   "type": "segreto",
+   "region": "[[Meigu Lake]] ([[Phantom Illusionist Ruins]])",
+   "where": "Accanto al relitto sul lago ghiacciato, campana [[Whiteshadow's Fall]], in fondo alle [[Phantom Illusionist Ruins]].",
+   "when": "Dopo aver consegnato le quattro maschere al [[Four Guardians' Mirror]]. Suona la campana prima: il suo filmato può partire prima che tu la raggiunga. Serve per [[Secrets at the Heart of the Lake]] (finale vero).",
+   "miss": false,
+   "diff": 5,
+   "phases": [
+    "Fase unica; secondo i dati del gioco aggiunge mosse sotto il 60% di vita. Quasi ogni colpo accumula congelamento: a barra piena resti chiuso nel ghiaccio."
+   ],
+   "moves": [
+    {
+     "n": "Scatto d'apertura che ti congela subito (lo ripete più avanti)",
+     "c": "nessuno",
+     "fix": "Impara il tempo e schiva di lato invece di parare."
+    },
+    {
+     "n": "Presa con la lama lunga / breve rotazione della spada",
+     "c": "rosso",
+     "fix": "Schiva appena inizia a girare: se ti prende resti bloccato in un'animazione che non puoi interrompere. Attento: può arrivare subito dopo una parata riuscita."
+    },
+    {
+     "n": "Affondo e fendente in salto",
+     "c": "blu",
+     "fix": "Para."
+    },
+    {
+     "n": "Colpo in aria con fendente successivo, affondo rapido con colpo alla testa",
+     "c": "blu",
+     "fix": "Si parano: hanno cariche lunghe."
+    },
+    {
+     "n": "Fendente verso l'alto con carica, poi colpo alla testa",
+     "c": "nessuno",
+     "fix": "Si schiva."
+    },
+    {
+     "n": "Due fendenti a distanza caricati",
+     "c": "nessuno",
+     "fix": "Esci dalla linea retta. Dopo il secondo colpo interrompilo con [[You Loong's Deluge]] e colpisci."
+    },
+    {
+     "n": "Affondi lunghi da lontano",
+     "c": "nessuno",
+     "fix": "Si bloccano, ma schivali per non accumulare congelamento."
+    },
+    {
+     "n": "Mezzaluna di ghiaccio, ghiaccio dal terreno vicino, disco di ghiaccio intorno a lui («Watch closely. I'll strike only once!»)",
+     "c": "nessuno",
+     "fix": "Muoviti di lato; allontanati dal ghiaccio a terra."
+    }
+   ],
+   "tips": [
+    "Scontro lungo e molto duro: se non passi, potenzia le armi e torna.",
+    "Se il congelamento è alto, arretra un momento e difenditi bene.",
+    "Secondo i dati del gioco è debole al fuoco ([[Fire]] +16%): [[Blazing Edge]] o [[Fire Meteor]]."
+   ],
+   "gear": "Accessorio che riduce i danni elementali; [[Green Serpent Brew]] (toglie il congelamento); [[Longevity Tonic]]; [[You Loong's Deluge]].",
+   "reward": [
+    "[[Whiteshadow]] (arma di gelo)",
+    "150.000 [[Remnant Dust]] (dati del gioco)",
+    "Dopo lo scontro appare la [[Crystal Puppet No. 99]] per [[Secrets at the Heart of the Lake]]"
+   ],
+   "trophy": "[[The White Shadow]] (argento)"
+  },
+  {
+   "id": "b59",
+   "en": "[[The High Elder]]",
+   "epithet": "(rituale nel cuore del lago)",
+   "type": "segreto",
+   "region": "[[Meigu Lake]]",
+   "where": "Lago ghiacciato vicino alla campana [[Whiteshadow's Fall]]: la statua a molte braccia [[Puppet No. 99]] (a circa 40-57 m dalla campana) appare dopo aver battuto il [[Blizzard Blademaster]].",
+   "when": "Con entrambi i [[Crystal Puppet Eye]] ([Yin] dalla campana [[Puppet Cell]], [Yang] dallo [[Scavenger]]) e lo specchio aperto con le quattro maschere. Ultimo passo di [[Secrets at the Heart of the Lake]]. Il filmato parte subito: riposa prima.",
+   "miss": true,
+   "diff": 1,
+   "phases": [
+    "Fase unica: arena allagata dentro una tenda di luce rossa con figure inginocchiate, ognuna con la sua barra (circa 3.646 PV)."
+   ],
+   "moves": [
+    {
+     "n": "Le figure inginocchiate restano ferme e quasi non reagiscono",
+     "c": "nessuno",
+     "fix": "Avvicinati a una alla volta e colpiscila da vicino finché non ne resta nessuna."
+    }
+   ],
+   "tips": [
+    "Non serve curarsi: è più un rituale che uno scontro.",
+    "Dopo, nel [[Realm of Mirage]], parla con [[Inanis]]: ricevi il [[Violet Blossom]]. Questa conversazione conta per il finale vero.",
+    "Le guide non concordano su fino a quando si può fare: alcune dicono prima della [[Mirage Estate]], altre prima di [[Leng Tu]]. Fallo prima di aprire la [[Serpent Door]]."
+   ],
+   "gear": "Qualsiasi arma.",
+   "reward": [
+    "Completa [[Secrets at the Heart of the Lake]]",
+    "[[Violet Blossom]] (da [[Inanis]] subito dopo: materiale di tempra per l'[[Inanis' Radiant Fan]])"
+   ],
+   "trophy": "[[Forbidden Arts Beneath the Lake]] (argento, mancabile)"
+  },
+  {
+   "id": "b60",
+   "en": "[[Yuding]]",
+   "epithet": "[[No. 12 Crescent Blade Puppet]]",
+   "type": "storia",
+   "region": "[[Mirage Estate]]",
+   "where": "Cortile dei [[Training Grounds]] dentro la [[Mirage Estate]]: dalla campana [[Training Grounds]] sali la scalinata (circa 60 m). Prima devi battere cinque ondate di nemici nel cortile.",
+   "when": "A metà della [[Mirage Estate]]. ATTENZIONE: entrare nella [[Mirage Estate]] (mettendo le tre parti del serpente nella [[Serpent Door]] della [[Green Serpent House]]) è un punto di non ritorno per i racconti viola.",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica. Nell'ultimo quarto di vita aggiunge una presa con esecuzione."
+   ],
+   "moves": [
+    {
+     "n": "Spazzate con la lama a mezzaluna, in serie da due o tre (scia verde)",
+     "c": "nessuno",
+     "fix": "Tieni la guardia e para ogni colpo. Non attaccare dopo il primo: spesso ne segue un altro."
+    },
+    {
+     "n": "Affondo rapido con bagliore rosso sulla lama",
+     "c": "rosso",
+     "fix": "Schiva al lampo."
+    },
+    {
+     "n": "Colpo laterale di giada / onda a mezzaluna verde lungo il terreno",
+     "c": "nessuno",
+     "fix": "Schivalo di lato: se ti prende resti rallentato («congelato nel tempo») e non eviti il colpo rosso che segue subito."
+    },
+    {
+     "n": "Attacchi con lampo nero",
+     "c": "nero",
+     "fix": "Schiva: se li blocchi perdi tutto lo [[Sha-Chi]]."
+    },
+    {
+     "n": "Rotazione completa (anello verde a terra)",
+     "c": "nessuno",
+     "fix": "Esci dalla portata: colpisce in ogni direzione."
+    },
+    {
+     "n": "Salto alto e schianto",
+     "c": "nessuno",
+     "fix": "Spostati dal punto di caduta appena salta."
+    },
+    {
+     "n": "Esplosione di fuoco verde con piume nere (da vicino)",
+     "c": "nessuno",
+     "fix": "Schiva del tutto e punisci durante la lunga ripresa."
+    },
+    {
+     "n": "(Ultimo 25%) Ti aggancia il collo con la lama e ti mette in ginocchio",
+     "c": "nessuno",
+     "fix": "Non stare davanti a lei: se ti prende, l'esecuzione è mortale."
+    }
+   ],
+   "tips": [
+    "È veloce fin dal primo colpo: curati presto.",
+    "A media distanza la punta della lama ti prende lo stesso: meglio stare vicino.",
+    "Secondo i dati del gioco è debole al fulmine ([[Lightning]] +16%)."
+   ],
+   "gear": "Arma con buone parate.",
+   "reward": [
+    "[[Crescent Blade]] (arma a due mani)",
+    "Dopo: [[Opera Ticket]] sull'altare in cima alle scale"
+   ],
+   "trophy": "[[The Four Freed]] (oro, 3 di 4)"
+  },
+  {
+   "id": "b61",
+   "en": "[[Qiu Feng]]",
+   "epithet": "[[The Crimson Boneblade]]",
+   "type": "storia",
+   "region": "[[Mirage Estate]]",
+   "where": "Sala innevata dietro le porte rosse vicino alla campana [[Mourning Hall]]. Lo scontro inizia appena entri.",
+   "when": "Nella [[Mirage Estate]], dopo [[Yuding]].",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase unica; secondo i dati del gioco aggiunge mosse sotto l'80%, il 60% e il 50% di vita."
+   ],
+   "moves": [
+    {
+     "n": "Apertura: brilla di rosso all'altare e carica lungo la sala",
+     "c": "rosso",
+     "fix": "Aspetta l'ultimo istante e schiva attraverso la carica."
+    },
+    {
+     "n": "Lampo rosso, poi colpo con la mazza a maschera che esplode (lo ripete)",
+     "c": "rosso",
+     "fix": "Schiva: la parata non serve."
+    },
+    {
+     "n": "Alza entrambe le braccia sopra la testa, due colpi e uno schianto finale",
+     "c": "rosso",
+     "fix": "Allontanati dai primi due e schiva lo schianto."
+    },
+    {
+     "n": "Lampo blu, poi salto su di te",
+     "c": "blu",
+     "fix": "Para mentre scende."
+    },
+    {
+     "n": "Lame rosse lanciate in serie; l'ultima",
+     "c": "blu",
+     "fix": "Parale; l'ultima è blu."
+    },
+    {
+     "n": "Anelli rossi che girano intorno a lui",
+     "c": "nessuno",
+     "fix": "Allontanati: sta per girare su se stesso."
+    },
+    {
+     "n": "Esplosione di scie nere e rosse da vicino",
+     "c": "nessuno",
+     "fix": "Allontanati."
+    },
+    {
+     "n": "Spazzata bassa rossa con la mazza",
+     "c": "nessuno",
+     "fix": "Arretra o schiva."
+    }
+   ],
+   "tips": [
+    "Spesso dopo il secondo fendente fa un affondo: buona finestra per punirlo.",
+    "Curati presto: gli scontri finiscono in pochi secondi se esageri.",
+    "Secondo i dati del gioco non ha debolezze elementali e resiste al veleno."
+   ],
+   "gear": "Arma con molti danni puri.",
+   "reward": [
+    "[[Wraith Mask]] (accessorio: ogni [[Ghoststep]] crea 3 maschere che attaccano)"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b62",
+   "en": "[[Yucong]]",
+   "epithet": "[[No. 34 Twisted Puppet]]",
+   "type": "racconto",
+   "region": "[[Crimson Forest]]",
+   "where": "Neve del [[Mirrorwood]] trasformato, oltre una porta di nebbia a pochi passi dalla campana [[Threadbound Great Tree]].",
+   "when": "Racconto [[Triple Threat]] (iniziato dalla [[Aberrant Three-Faced Puppet]]). Durante il capitolo della [[Mirage Estate]], raccogliendo il terzo [[Memory Flower]] della marionetta, il [[Mirrorwood]] si copre di neve. L'obiettivo chiede di equipaggiare la [[Sanguine Reach]] temprata, cioè la [[Blazing Edge]] ([[Scorching Flames]] di [[Zhu Yuan]] + [[Flaming Grip]] del 3° pilastro).",
+   "miss": false,
+   "diff": 5,
+   "phases": [
+    "Senza [[Blazing Edge]] equipaggiata (secondo una guida): Fase 1 solo la faccia d'acciaio con i portali; Fase 2, dopo un filmato, tutte e tre le facce con gelo bianco e caos viola.",
+    "Con la [[Blazing Edge]] equipaggiata lo scontro cambia: i dati del gioco elencano tre forme separate, [[Steel Yucong]], [[Frost Yucong]] e [[Chaos Yucong]] (dettagli da verificare)."
+   ],
+   "moves": [
+    {
+     "n": "Si tuffa in un portale a terra e riemerge da un portale alto accanto o sopra di te, sempre con un fendente",
+     "c": "nessuno",
+     "fix": "Quando sparisce, girati e preparati. Il tuffo dal portale sopra di te si può parare."
+    },
+    {
+     "n": "Rotazione ampia da vicino",
+     "c": "nessuno",
+     "fix": "Si può parare (scintille arancioni)."
+    },
+    {
+     "n": "Mezzaluna larga, muro di vento verticale, anello di vento in tutte le direzioni",
+     "c": "nessuno",
+     "fix": "Hanno molta portata: muoviti di lato."
+    },
+    {
+     "n": "(Fase 2) Esplosione di ghiaccio bianco intorno a lui e lama di ghiaccio",
+     "c": "nessuno",
+     "fix": "Stai fuori dall'area: se ti prende vieni ricoperto di gelo."
+    },
+    {
+     "n": "(Fase 2) Fuoco viola sulla lama, onde e scie viola, colonna scura lontano da lui",
+     "c": "nessuno",
+     "fix": "Colpiscono anche da lontano: non basta allontanarsi, schiva le onde."
+    }
+   ],
+   "tips": [
+    "Secondo i dati del gioco i suoi attacchi non hanno lampi colorati: devi leggere le animazioni.",
+    "Le parate gli tolgono il 40% in meno di [[Sha-Chi]]: conta più il danno alla vita.",
+    "Debole al fuoco ([[Fire]] +30%) e al fulmine (+16%); immune a veleno e [[Bleeding]]; resiste a gelo e acqua."
+   ],
+   "gear": "[[Blazing Edge]] (richiesta dall'obiettivo, ed è fuoco); arma di fulmine come seconda.",
+   "reward": [
+    "[[Freezing Chaos]] (arma a una mano con l'arte [[Threefold Shift]])"
+   ],
+   "trophy": "[[The Four Freed]] (oro, 4 di 4)"
+  },
+  {
+   "id": "b63",
+   "en": "[[Lei Dang]]",
+   "epithet": "[[The Tiger Cannon]] → [[Lei Dang, One-Armed Tiger]]",
+   "type": "storia",
+   "region": "[[Mirage Estate]]",
+   "where": "Cortile del tempio in fiamme vicino alla campana [[Perfect Vessel Pond]].",
+   "when": "Fine della [[Mirage Estate]]. Il suo [[Tiger Cannon]] serve per aprire la strada verso il [[Mount Soulrend]] (i massi nella [[Mourning Hall]]).",
+   "miss": false,
+   "diff": 5,
+   "phases": [
+    "Fase 1 «[[The Tiger Cannon]]»: colpi di cannone a mano. Alla fine della barra prepara un'esplosione enorme.",
+    "Fase 2 «[[One-Armed Tiger]]»: lascia il cannone e combatte con un braccio in una tempesta viola di detriti."
+   ],
+   "moves": [
+    {
+     "n": "Linea rossa lunga che attraversa l'arena, poi colpo di cannone",
+     "c": "nessuno",
+     "fix": "Muoviti appena la linea si aggancia a te."
+    },
+    {
+     "n": "Raffica: tante linee sottili a ventaglio",
+     "c": "nessuno",
+     "fix": "Continua a muoverti e stai fuori da ogni scia."
+    },
+    {
+     "n": "Colpo dall'alto con il cannone e salto",
+     "c": "nessuno",
+     "fix": "Allontanati dal punto di impatto prima che atterri."
+    },
+    {
+     "n": "Passo laterale e presa se gli resti attaccato o attacchi dopo un suo colpo pesante",
+     "c": "nessuno",
+     "fix": "Non restare appiccicato e non attaccare subito dopo i suoi colpi pesanti."
+    },
+    {
+     "n": "Fine della prima barra: il pavimento si accende di rosso, la testa brilla, salta indietro ed esplode",
+     "c": "nessuno",
+     "fix": "Allontanati il più possibile e stai fuori dalla traiettoria: secondo una guida uccide in un colpo. In alternativa, una [[Phantom Brew]] usata al momento giusto o un bonus di tempra che sopravvive a un colpo fatale."
+    },
+    {
+     "n": "(Fase 2) Salti con massi che cadono e restano a terra",
+     "c": "nessuno",
+     "fix": "Evita i massi che cadono."
+    },
+    {
+     "n": "(Fase 2) Salto e onda su tutta l'arena",
+     "c": "nessuno",
+     "fix": "Nasconditi dietro le rocce rimaste a terra."
+    },
+    {
+     "n": "(Fase 2) Diversi attacchi rossi (i dati del gioco ne contano 4)",
+     "c": "rosso",
+     "fix": "Schiva al lampo."
+    }
+   ],
+   "tips": [
+    "Tienilo sempre davanti: può attaccare da ogni direzione.",
+    "Diverse guide lo considerano lo scontro più duro del gioco.",
+    "Secondo i dati del gioco è debole al gelo ([[Frost]] +16%)."
+   ],
+   "gear": "[[Whiteshadow]] (gelo); molte cure.",
+   "reward": [
+    "[[Tiger Cannon]] ([[Phantom Edge]]: distrugge muri deboli e massi)"
+   ],
+   "trophy": "[[All Return to Dust]] (argento)"
+  },
+  {
+   "id": "b64",
+   "en": "[[Mó Yuan]]",
+   "epithet": "[[Leader of the Bastion of Mó]] (5° duello del [[Lóng Pillar]])",
+   "type": "opzionale",
+   "region": "[[Mirage Estate]]",
+   "where": "[[Lóng Pillar]] nella parte ovest della [[Mirage Estate]]: nel cortile con la [[Wu-Wu Mournful Girl]] legata ad altri nemici, cerca un sentiero sul retro e segui la scogliera. (Una guida dice di partire dalla campana [[Weeping Creek Lóng Pillar]] nella valle: da verificare.)",
+   "when": "Dopo gli altri quattro pilastri, durante la [[Mirage Estate]]. È il duello che completa [[Bloodline Awakening]] (finale vero).",
+   "miss": false,
+   "diff": 5,
+   "phases": [
+    "Fase unica: è il quinto duello contro il «[[The Gold-Masked One]]»; la barra mostra il nome [[Mó Yuan]]. Nell'arena c'è una campana rotta per tornare indietro."
+   ],
+   "moves": [
+    {
+     "n": "Colpo dall'alto in salto con lampo bianco-blu sullo schermo",
+     "c": "blu",
+     "fix": "Para quando scende davvero, non appena vedi il lampo."
+    },
+    {
+     "n": "Colpo dall'alto in salto con lampo rosso (dopo una carica e un salto in cielo)",
+     "c": "rosso",
+     "fix": "Schivata perfetta: quasi uccide in un colpo. Guarda il colore, non il salto."
+    },
+    {
+     "n": "Salto in avanti con una grande mezzaluna rossa",
+     "c": "rosso",
+     "fix": "Schiva e poi rientra per punire."
+    },
+    {
+     "n": "Ginocchiata volante",
+     "c": "nessuno",
+     "fix": "Non aspettare solo i lampi: trattala come una minaccia e schiva."
+    },
+    {
+     "n": "Combo veloci con la lama lunga e scie rosse",
+     "c": "nessuno",
+     "fix": "Non attaccare nelle piccole pause: aspetta una chiusura con lampo o una vera ripresa."
+    },
+    {
+     "n": "Colonne che cadono dal cielo e si spostano",
+     "c": "nessuno",
+     "fix": "Continua a schivare mentre si muovono."
+    },
+    {
+     "n": "Corsa da un capo all'altro dell'arena",
+     "c": "nessuno",
+     "fix": "Allontanarsi dà solo pochi secondi."
+    }
+   ],
+   "tips": [
+    "Dopo una parata o schivata riuscita fai due colpi sicuri, non quattro.",
+    "A vita molto bassa appare il tasto per il colpo finale: usalo.",
+    "I filmati dopo lo scontro chiudono la storia del [[The Gold-Masked One]]."
+   ],
+   "gear": "[[Outlaw Warblade]] o arma veloce.",
+   "reward": [
+    "[[Bastion of Mó Mask]] (materiale di tempra per la [[Sanguine]])",
+    "Completa [[Bloodline Awakening]]"
+   ],
+   "trophy": "Il racconto [[Bloodline Awakening]] dà [[Phantom and Blade]] (argento)"
+  },
+  {
+   "id": "b65",
+   "en": "[[The Crusher and the Saw]]",
+   "epithet": "→ [[The Crusher, Earthshattering Form]]",
+   "type": "storia",
+   "region": "[[Mount Soulrend]]",
+   "where": "Lago ghiacciato in una caverna di ghiaccio, a circa 40 m dalla campana [[The Giant's Lair]].",
+   "when": "Missione [[A Soul's Worth]], primo boss del [[Mount Soulrend]] (ci arrivi sparando con il [[Tiger Cannon]] ai massi della [[Mourning Hall]]).",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase 1 «[[The Crusher and the Saw]]»: un gigante di pelo bianco con palla di ferro alla catena, con [[The Saw]] in groppa. Lento.",
+    "Fase 2 «[[The Crusher, Earthshattering Form]]»: sfonda il ghiaccio e combatte da solo nella caverna sotto, più aggressivo; la palla diventa incandescente. La pelle però è più fragile."
+   ],
+   "moves": [
+    {
+     "n": "Un solo lampo rosso: presa",
+     "c": "rosso",
+     "fix": "Tieni pronta la schivata fino al lampo: la presa può ucciderti."
+    },
+    {
+     "n": "Colpo dritto con la palla e colpo di corpo",
+     "c": "nessuno",
+     "fix": "Parali."
+    },
+    {
+     "n": "Sasso/ghiaccio lanciato con la palla",
+     "c": "nessuno",
+     "fix": "Para."
+    },
+    {
+     "n": "Oscillazione larga della palla a terra",
+     "c": "nessuno",
+     "fix": "Fai un passo indietro: bloccando prendi comunque danno."
+    },
+    {
+     "n": "Salto con schianto sul ghiaccio",
+     "c": "nessuno",
+     "fix": "Rotola via quando salta. Quando atterra hai una lunga apertura: usa combo [[Sha-Chi]] e [[Power Surge]]."
+    },
+    {
+     "n": "(Fase 2) Schianti con la palla incandescente e trascinamenti bassi",
+     "c": "nessuno",
+     "fix": "Dopo ogni schianto c'è una nube di neve di 2-3 secondi: non perdere di vista il boss."
+    }
+   ],
+   "tips": [
+    "Il gelo della [[Whiteshadow]] funziona bene durante le sue lunghe cariche.",
+    "Fase 2: secondo i dati del gioco è debole al veleno ([[Poison]] +30%).",
+    "Più avanti c'è l'ultimo punto di non ritorno (campana [[The Last Chance]]): sistema prima i racconti."
+   ],
+   "gear": "[[Whiteshadow]]; armi da [[Guard Break]].",
+   "reward": [
+    "[[Bonesaw]] (arma)",
+    "[[Baishan Headband]] (solo se prima hai finito il racconto [[Cui]]: materiale di tempra per le [[Baishan Stormswords]])"
+   ],
+   "trophy": "[[Saw It Through]] (argento)"
+  },
+  {
+   "id": "b66",
+   "en": "[[Leng Tu]]",
+   "epithet": "[[Herald of the Veil]]",
+   "type": "finale",
+   "region": "[[Mount Soulrend]]",
+   "where": "Strada innevata a circa 35 m dalla campana [[Soulrend Cliff]], in cima al monte.",
+   "when": "Dopo la campana [[The Last Chance]] e la scelta «[[No turning back now. Forward it is!]]» (punto di non ritorno). Secondo una guida il finale viene deciso all'inizio di questo scontro.",
+   "miss": false,
+   "diff": 4,
+   "phases": [
+    "Fase 1: [[The Puppet Scavenger]] (alleato: [[Peng Meng]]).",
+    "Fase 2: [[Cavalrybane]] e [[Heartpiercer]] insieme (alleati: [[Chief Disciple of the Seven-Stars Formation]] e [[Red]]).",
+    "Fase 3: [[Yuding]] e [[Yubi]] insieme (alleato: [[Blizzard Blademaster]]).",
+    "Fase 4: [[Leng Tu]] in persona (alleati: [[Flame]] e [[Lei Dang]])."
+   ],
+   "moves": [
+    {
+     "n": "Combo rotante con le maniche (il suo unico colpo rosso, finestra stretta)",
+     "c": "rosso",
+     "fix": "Reagisci al lampo, non al movimento, e punisci solo a fine animazione. Non ha colpi blu."
+    },
+    {
+     "n": "Raffiche di fili rossi in linea retta",
+     "c": "nessuno",
+     "fix": "Muoviti di lato."
+    },
+    {
+     "n": "Pali di legno con fili tesi che spuntano dalla neve",
+     "c": "nessuno",
+     "fix": "Non restare nelle zone di fili rossi o viola."
+    },
+    {
+     "n": "Vortice di fili con rocce e neve",
+     "c": "nessuno",
+     "fix": "Allontanati."
+    },
+    {
+     "n": "Mano gigante di marionetta che esce dalla strada (palle di fuoco ed esplosioni)",
+     "c": "nessuno",
+     "fix": "Corri di lato o in cerchio lontano dalla mano."
+    },
+    {
+     "n": "(Fase 1) [[The Puppet Scavenger]] si alza sulle zampe",
+     "c": "nessuno",
+     "fix": "Segnale del colpo di corpo: allontanati."
+    }
+   ],
+   "tips": [
+    "Trattalo come una prova di resistenza: dopo ogni fase controlla vita e [[Sha-Chi]] e risparmia le cure per dopo.",
+    "Nelle fasi in coppia abbatti un bersaglio alla volta e lascia che gli alleati tengano occupato l'altro.",
+    "Riposa alla campana [[Soulrend Cliff]] prima: è il punto di ritorno."
+   ],
+   "gear": "Il tuo equipaggiamento migliore e molte cure.",
+   "reward": [
+    "[[Herald's Lingering Threads]] (alcune liste lo danno come ricompensa di [[Meng Hua]])"
+   ],
+   "trophy": ""
+  },
+  {
+   "id": "b67",
+   "en": "[[Meng Hua]]",
+   "epithet": "[[The Merciful Lady of the Blossom Veil]]",
+   "type": "finale",
+   "region": "[[Mount Soulrend]]",
+   "where": "Riva rosa vicino alla campana [[Soulrend Cliff]], subito dopo [[Leng Tu]].",
+   "when": "Boss finale del finale normale. Senza [[Secrets at the Heart of the Lake]] il gioco finisce qui (finale [[Annihilation]]).",
+   "miss": false,
+   "diff": 5,
+   "phases": [
+    "Una sola barra, senza seconda fase vera: con il calo della vita gli attacchi diventano più caotici, arriva un grande fiore con laser e il campo perde i colori.",
+    "A metà scontro [[Inanis]] la butta a terra una volta («She's yours now. Finish her!»): colpisci forte."
+   ],
+   "moves": [
+    {
+     "n": "Affondi e tuffi con il ventaglio",
+     "c": "blu",
+     "fix": "Para, guardando il lampo e l'animazione: ci sono finte."
+    },
+    {
+     "n": "Colpo a sega rotante con il ventaglio, lancio rotante del ventaglio, presa che ti lega",
+     "c": "rosso",
+     "fix": "Schiva."
+    },
+    {
+     "n": "Sfera bianca prima di un attacco rosso",
+     "c": "rosso",
+     "fix": "Preparati a schivare."
+    },
+    {
+     "n": "Colonne di luce su cerchi rossi a terra",
+     "c": "nessuno",
+     "fix": "Esci dai cerchi appena appaiono."
+    },
+    {
+     "n": "Sale in aria con le braccia alzate e poi esplode ([[Aerial Blast]])",
+     "c": "nessuno",
+     "fix": "Allontanati appena inizia a fluttuare."
+    },
+    {
+     "n": "Lance rosse dall'alto, linee di fuoco dalla lancia piantata, fulmini, onda di gelo a forma di ventaglio",
+     "c": "nessuno",
+     "fix": "Continua a muoverti."
+    },
+    {
+     "n": "Grande fiore con laser che spazzano l'arena",
+     "c": "nessuno",
+     "fix": "Allontanati e pensa solo a schivare i raggi."
+    },
+    {
+     "n": "Colpo supremo: frammenti scuri nell'arena",
+     "c": "nessuno",
+     "fix": "Raccogli i frammenti scuri durante il suo colpo supremo."
+    }
+   ],
+   "tips": [
+    "Non ha debolezze elementali: conta il danno puro e il [[Guard Break]].",
+    "Gelala con la [[Whiteshadow]] e poi usa il [[Power Surge]] della [[Blazing Edge]]; [[You Loong's Deluge]] la bagna; il [[Tiger Cannon]] consuma il congelamento per un grande danno.",
+    "Secondo una guida, se muori non devi rifare [[Leng Tu]] (da verificare)."
+   ],
+   "gear": "[[Whiteshadow]] + [[Blazing Edge]]; accessori [[Baishan Writ]], [[Reflex Device]], [[Quickhand Might]], [[Acolyte Icicle]], [[Feather Fan Plume]], [[Nameless Thumb Ring]]; medicine [[Vessel Restorative]] e [[Ritual Wine]].",
+   "reward": [
+    "[[The Lady's Fan]] (arma)",
+    "[[The Lady's Crown]]",
+    "[[Herald's Lingering Threads]]"
+   ],
+   "trophy": "[[All Dreams Must End]] (oro)"
+  },
+  {
+   "id": "b68",
+   "en": "[[Zuo Shang]]",
+   "epithet": "[[The Order's Shadow Sovereign]] → [[Zuo Shang, the True Lóng]]",
+   "type": "finale",
+   "region": "[[Mount Soulrend]] ([[The Fallen Dream]])",
+   "where": "Portale/colonna dorata in cima al [[Soulrend Cliff]]: porta nel [[The Fallen Dream]], la casa d'infanzia di [[Soul]]. Campane: [[Phantom of The Old House]] e [[The Fallen Dream]].",
+   "when": "Solo nel finale vero: [[Secrets at the Heart of the Lake]] completato (con il dialogo di [[Inanis]] e il [[Violet Blossom]]) e [[Bloodline Awakening]] completato (5 pilastri). Con il lago ma senza i pilastri affronti solo la prima forma (finale [[Lóng's Roar]]).",
+   "miss": true,
+   "diff": 5,
+   "phases": [
+    "Fase 1 «[[The Order's Shadow Sovereign]]»: come nel prologo, con lame d'oro evocate e attacchi ad area.",
+    "Fase 2 «[[The True Lóng]]»: arena in bianco e nero con un drago d'oro; teletrasporti, raggi, prese con tasto da premere. Ha la vita più alta del gioco.",
+    "Finale: lunga serie di QTE (tasti a schermo)."
+   ],
+   "moves": [
+    {
+     "n": "Carica con vento e foglie che si raccolgono intorno a lui",
+     "c": "rosso",
+     "fix": "Schiva dopo il lampo rosso e contrattacca."
+    },
+    {
+     "n": "Scatto con presa (fase 1 e 2)",
+     "c": "rosso",
+     "fix": "Schiva al lampo."
+    },
+    {
+     "n": "[[Ephemeral Swords]]: cinque spade che partono in sequenza, poi fendente in salto e presa",
+     "c": "blu",
+     "fix": "Schiva le spade, para il fendente, poi schiva la presa rossa."
+    },
+    {
+     "n": "[[Ephemeral Spears]]: quattro lance, poi affondo",
+     "c": "rosso",
+     "fix": "Schiva l'affondo."
+    },
+    {
+     "n": "Sciame di spade (fase 1 e 2)",
+     "c": "nessuno",
+     "fix": "Schiva ripetutamente."
+    },
+    {
+     "n": "Attacchi neri lanciati anche dalle lame a distanza",
+     "c": "nero",
+     "fix": "Schiva: sono difficili da vedere."
+    },
+    {
+     "n": "Sale in aria: esplosione di luce dorata dall'alto",
+     "c": "nessuno",
+     "fix": "Spostati."
+    },
+    {
+     "n": "(Fase 2) Raffica di spade all'inizio",
+     "c": "rosso",
+     "fix": "Schiva al lampo per contrattaccare."
+    },
+    {
+     "n": "(Fase 2) Sparisce, spade fantasma e poi fendente pesante",
+     "c": "blu",
+     "fix": "Para il fendente."
+    },
+    {
+     "n": "(Fase 2) Teletrasporto sopra di te e tuffo con la spada",
+     "c": "blu",
+     "fix": "Para; quando le lame si bloccano appare un tasto (E/prompt bianco): premilo subito, altrimenti cadi poco dopo."
+    },
+    {
+     "n": "(Fase 2) Raggio d'oro sull'acqua, spazzata di luce, spirito del drago, anello d'oro, lame che cadono",
+     "c": "nessuno",
+     "fix": "Muoviti e guarda il colore dei lampi; una guida dice che i proiettili a serpente non si bloccano né si deviano."
+    }
+   ],
+   "tips": [
+    "I piccoli proiettili d'oro consumano lo [[Sha-Chi]]: rotola attraverso e accorcia la distanza.",
+    "Para i colpi normali e blu per svuotargli lo [[Sha-Chi]], poi [[Power Surge]] e colpi pesanti.",
+    "Sotto metà vita (secondo una guida) diventa più veloce e può sparire a metà combo.",
+    "Riposa alla campana dopo [[Meng Hua]] e salva prima di toccare la colonna dorata."
+   ],
+   "gear": "[[Whiteshadow]] per rallentarlo; [[Tiger Cannon]] per raggiungerlo quando si allontana. Una guida usa la [[Scarlet Wraithblade]] con [[Wet]]. È di tipo marionetta: regola la build.",
+   "reward": [
+    "[[Aureate]] (arma a una mano)",
+    "[[Broken Lóng Body]] (materiale di tempra per l'[[Aureate]])",
+    "[[Radiant Heart]] (oggetto della storia)",
+    "Costume [[Legacy]]"
+   ],
+   "trophy": "[[With Heart and Blood]] (oro, mancabile)"
+  }
+ ],
+ "general": [
+  "Regola d'oro (lo dice anche una schermata di caricamento): para il blu, schiva il rosso. Il nero si schiva sempre.",
+  "Parata = premi guardia un attimo prima del colpo: non costa [[Sha-Chi]] e ne toglie al nemico. Tenere premuta la guardia blocca, ma consuma [[Sha-Chi]] a ogni colpo e anche mentre la tieni.",
+  "Contro una serie di colpi: para il primo, poi tieni la guardia per gli altri, e para di nuovo la chiusura blu.",
+  "Non premere la parata a ripetizione: se ripremi entro circa 0,4 secondi la finestra successiva diventa un terzo. Lascia circa mezzo secondo tra una pressione e l'altra.",
+  "Schivata normale: circa 0,25 secondi di invulnerabilità. Schivata perfetta (sul colpo rosso): circa 0,6 secondi e [[Ghoststep]] alle spalle del nemico.",
+  "Dopo un [[Ghoststep]] fai una combo corta: due colpi sicuri valgono più di quattro colpi e mezza vita persa.",
+  "Cambiare arma riempie subito lo [[Sha-Chi]] (ogni arma ha la sua barra): usalo quando stai per rompere la guardia o dopo un blocco sbagliato.",
+  "Quando lo [[Sha-Chi]] del boss (barra gialla) si svuota, il boss è rotto ([[Guard-Broken]]): usa lì i colpi più forti e l'esecuzione quando appare il tasto.",
+  "Il [[Power Surge]] (L2) costa una carica di [[Sha-Chi Essence]] e colpisce anche in difesa; può interrompere molti attacchi con lampo. Non sprecarlo quando il boss ha la super armatura: tienilo per quando barcolla.",
+  "Le cariche dei [[Phantom Edge]] si ricaricano a ogni campana: usali senza paura. [[Dread Axe]] e armi a due mani rompono scudi e barre blu.",
+  "Curati nelle pause, non in mezzo a una combo: se ti curi troppo presto rischi di prendere il colpo successivo.",
+  "Riposa sempre alla campana più vicina prima di un boss. Morire non fa perdere nulla. Nei boss a più fasi, se muori nella fase 2 riparti dalla fase 2 (vale per molti, non per tutti).",
+  "Puoi cambiare difficoltà in ogni momento dal menu [[System]]: ricompense e trofei non cambiano.",
+  "L'accessorio [[Reflex Device]] (+2) allarga del 25% le finestre di parata e schivata perfetta, secondo una guida.",
+  "Usa gli accessori di resistenza: [[Flameward]] (fuoco), [[Thunderward]] (fulmine), [[Preservation Jar]] (veleno). La medicina [[Green Serpent Brew]] toglie gli stati come [[Burning]] e congelamento.",
+  "Gli elementi contano: [[Wet]] (da [[You Loong's Deluge]] o [[Loong Trident]]) aumenta i danni da fulmine e gelo e spegne i boss di fuoco; molti boss hanno una debolezza indicata nei dati del gioco.",
+  "Alcuni colpi imparabili (soprattutto prese) non hanno un lampo colorato: i primi tentativi servono a imparare.",
+  "Se un boss è troppo duro, lascialo e torna con armi potenziate: quasi tutti gli opzionali restano disponibili."
+ ],
+ "colors": "Colori verificati su più fonti (tutorial del gioco, IGN, Game8, Maxroll, allthings.how, Fandom). BLU = [[Brutal Move]]: si può bloccare ma costa molto [[Sha-Chi]]; la parata al momento dell'impatto non costa nulla, toglie molto [[Sha-Chi]] al nemico e attiva il [[Ghoststep]] (ti ritrovi alle sue spalle). Si può anche schivare, ma rende meno. ROSSO = [[Killer Move]]: non si blocca e non si para (spesso sono prese); schiva un attimo prima dell'impatto: schivata perfetta e [[Ghoststep]]. Alcuni rossi con animazione speciale danno un contrattacco cinematico (per esempio rimandare la spada a [[Hua Qianxiao]]). NERO = fumo nero e schermo che diventa bianco e nero (si vede la prima volta con [[Peng Meng]]): non bloccarlo, svuota quasi tutto lo [[Sha-Chi]]; una fonte dice che si può parare a caro prezzo, quindi trattalo come da schivare. VIOLA = lampo della deviazione nemica (per esempio [[Wu Lengshuang]]): smetti di attaccare e guarda il colore del contrattacco che segue. ORO = non è un segnale di attacco: la barra gialla/dorata è lo [[Sha-Chi]] del nemico, e le luci dorate di [[Zuo Shang]] sono solo effetti. Nessuna fonte conferma un lampo d'oro come comando.",
+ "notes": "Data di uscita: le fonti indicano il 29 ottobre 2026 (rinviato dal 9 settembre), non settembre. Numero di boss: le liste variano (GamesRecon 61, KeenGamer e phantomblade.guide 62, Kungfupunk 63, Metabot 74 barre del nome contando le fasi). Qui ci sono 68 schede: tutti i boss delle liste più le 5 rivincite agli alberi [[Human-Faced Banyan]] e il rituale di [[The High Elder]]. Ordine: la [[Mandate Encampment]] si apre a metà di [[Pangzhen]]; [[Mountain of Imprisonment]] e [[Crimson Manor]] vanno fatti prima delle [[Phantom Illusionist Ruins]] (servono le quattro maschere). Colori delle mosse: presi dalle guide; i conteggi dai dati del gioco di Metabot a volte non coincidono (per esempio [[Bi Feng]] 0 blu secondo i dati ma un blu secondo Game8; [[Yucong]], [[Bai Chilian]] e [[Aberrant Three-Faced Puppet]] 0 lampi secondo i dati ma con colpi rossi secondo le guide). Da verificare: posizione di [[Hua]] (campana del primo piano o della cima della torre), nome della campana di [[Zhuo Bi]], punto di accesso del 5° pilastro ([[Mirage Estate]] o campana [[Weeping Creek Lóng Pillar]]), accesso al 1° pilastro (ponte del [[Lóng Pillar Overlook]] oppure [[Rusted Loong Key]] dopo [[Deep in the Valley]]), ricompensa [[Herald's Lingering Threads]] ([[Leng Tu]] o [[Meng Hua]]), [[Huangxing]] storia o opzionale, ricompensa del 4° duello del [[The Gold-Masked One]], forme di [[Yucong]] con la [[Blazing Edge]]. Il trofeo [[Master of the Misty Waters]] conta la rivincita di [[You Loong]] sul lago. Su Steam ci sono 66 obiettivi (36 sono i trofei PS5, più altri come [[Turning the Tide]]). Debolezze elementali: dai dati del gioco di Metabot, non provate. Difficoltà 1-5: stima basata sulle guide. New Game+ ([[New Cycle]]): nessun boss nuovo confermato e nessuna boss rush; i boss hanno molta più vita (ciclo 1: [[Peng Meng]] da 18.720 a 153.600 PV, [[Hua]] da 21.060 a 172.800, [[Jagged Steel]] da 8.280 a 112.260 secondo allthings.how); l'affermazione di GameRant su nuovi schemi d'attacco a [[Hellwalker]] non è confermata. Le schede di [[Grief-Stricken Jin]], [[Acolyte Lei Ting]], [[Kui Yanyan]], [[Jade-Face]], [[Leng Tu]] e del 4° [[The Gold-Masked One]] hanno poche fonti. Fonti principali: game8.co, phantombladezero.wiki.fextralife.com, phantomblade.guide, allthings.how, gamesrecon.com, metabot.gg, gmtreks.com, gamespot.com, pcgamesn.com, mobalytics.gg, maxroll.gg, keengamer.com, powerpyx.com, vandal.elespanol.com, ign.com."
+}

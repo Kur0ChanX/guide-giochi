@@ -1,0 +1,1524 @@
+{
+ "tales": [
+  {
+   "id": "t01",
+   "en": "Flesh Lily",
+   "tab": "Tales",
+   "region": "[[Weeping Creek Valley]] → [[Pangzhen]]",
+   "giver": "[[Yu'er]]",
+   "start": "Si attiva da sola nella missione principale [[Against the Flow]]: c'è un filmato con [[Yu'er]] al fuoco da campo sulla riva del torrente, vicino alla campana [[First Meeting with Yu'er]]. Dopo il filmato parlale e scegli <b>\"Ask How to Save Her Father\"</b>.",
+   "unlock": "Capitolo iniziale ([[Against the Flow]]), il primo incontro con [[Yu'er]].",
+   "miss": true,
+   "deadline": "Prendi i fiori e dalli a [[Yu'er]] <b>prima di battere [[Bai Chilian, Lady of the Twin Serpents]]</b> (fine della [[Crimson Forest]]): quando arrivi al [[Village of Lu]] i [[Twin Flesh Lilies]] spariscono. Se arrivi dal padre di [[Yu'er]] a [[Pangzhen]] senza il [[Flesh Lily]], la Tale fallisce. La parte finale a [[Pangzhen]] va chiusa prima che la storia porti ai [[Training Grounds]] (da verificare).",
+   "steps": [
+    "Parla con [[Yu'er]] al fuoco da campo e scegli <b>\"Ask How to Save Her Father\"</b>. Parte la Tale: obiettivo \"Find the Flesh Lily for Yu'er\".",
+    "Vai alla [[Valley Sha-Chi Tower]]. Dalla campana [[Valley Sha-Chi Tower 1st Floor]] gira sul lato destro della torre, scendi dall'apertura sul retro e scivola lungo il ponte di legno rotto: arrivi ai [[Flesh Lily Fields]]. La campana [[Flesh Lily Fields]] è accanto all'altare nuziale: suonala.",
+    "Sconfiggi il boss [[Hua, Deadly Betrothed]] (ti dà anche [[Scarlet Wraithblade]]).",
+    "Dopo il boss raccogli i [[Twin Flesh Lilies]] vicino al padiglione, a circa 15-17 m dalla campana. Prima del boss non ci sono.",
+    "Torna da [[Yu'er]] all'[[Outpost]] (è vicino al fabbro [[Forge]]). Se sei già andato avanti, la trovi al [[Thieves' Camp]] nella [[Crimson Forest]]. Scegli <b>\"Hand the Flesh Lily to Yu'er\"</b>: lei tiene un fiore e ti lascia il [[Flesh Lily]]. <b>Tienilo, ti serve dopo.</b> La Tale resta aperta nel diario: è normale.",
+    "A [[Pangzhen]], nella missione [[Town of Death]], dopo il boss [[Blaze, Shadow Warden Captain]] raccogli il [[Crimson Flesh Lily]] rosso. Non è il fiore giusto e non sostituisce quello bianco.",
+    "Nella missione [[The Heart's Trail]] sconfiggi [[Chang Hong, The Thunder Spear]] nella piazza dopo la campana [[Ancestral Shrine Square]]. Passa il cancello con le lanterne: c'è la campana [[Yu'er's House]]. Sali le scale di legno ed entra in casa: parte il filmato col padre.",
+    "Con il vero [[Flesh Lily]] lo risvegli. Continua a parlargli finché ti dà il [[Blessed Jade Pendant]]: la Tale è finita."
+   ],
+   "choices": "Se non hai il [[Flesh Lily]] bianco, il padre chiede della figlia e puoi rispondere \"She's no longer with us\" o \"She's still alive, but hiding\". La scena va male e perdi il ciondolo. Questa scelta non cambia il finale del gioco.",
+   "reward": [
+    "[[Flesh Lily]]",
+    "[[Blessed Jade Pendant]]"
+   ],
+   "trueEnding": false,
+   "trophy": "[[The Healer's Legacy]] (insieme ad [[Apprentice Healer]] e [[A Healer's Mercy]])"
+  },
+  {
+   "id": "t02",
+   "en": "Apprentice Healer",
+   "tab": "Tales",
+   "region": "[[Weeping Creek Valley]]",
+   "giver": "[[Yu'er]]",
+   "start": "Dopo aver battuto [[Peng Meng, the Axemaster]], [[Yu'er]] compare all'[[Outpost]], a circa 19 m dalla campana [[Outpost]], vicino al fabbro [[Forge]]. Parlale e scegli l'opzione sulla raccolta di erbe: ricevi [[Yu'er's Medicinal Recipe]] e le 3 erbe compaiono sulla mappa.",
+   "unlock": "Capitolo iniziale ([[Against the Flow]]), dopo [[Peng Meng, the Axemaster]].",
+   "miss": true,
+   "deadline": "Consegna le 3 erbe <b>prima di battere [[Jing Ye, The Outlaw]]</b> nella [[Crimson Forest]]. Quando [[Yu'er]] lascia l'[[Outpost]] e va al [[Thieves' Camp]], la Tale non si può più finire.",
+   "steps": [
+    "Parla con [[Yu'er]] all'[[Outpost]] e accetta la ricetta.",
+    "<b>[[Blood-Stopper Vine]]</b>: nel fiume sotto il ponte vicino alla campana [[The Axemaster's Holding Cell]] (circa 110 m dalla campana, più in basso, sulle rocce lungo l'acqua).",
+    "<b>[[Congealeaf]]</b>: oltre la campana [[Lóng Pillar Overlook]], dopo il ponte e le impalcature, vicino alla porta che apri con la [[Rusted Loong Key]] (circa 120 m dalla campana, ai piedi delle rocce tra fiori gialli).",
+    "<b>[[Blemish Goldweed]]</b>: segui il fiume vicino al [[Lóng Pillar]] della valle fino alla fine (circa 95 m dalla campana [[Lóng Pillar Overlook]], più in basso, sulla riva).",
+    "Torna da [[Yu'er]] all'[[Outpost]] e consegna le tre erbe."
+   ],
+   "reward": [
+    "[[Medicine Case]] (accessorio: le medicine curano il 20% in più)"
+   ],
+   "trueEnding": false,
+   "trophy": "[[The Healer's Legacy]] (insieme a [[Flesh Lily]] e [[A Healer's Mercy]])"
+  },
+  {
+   "id": "t03",
+   "en": "Purge the Sect",
+   "tab": "Tales",
+   "region": "[[Weeping Creek Valley]]",
+   "giver": "[[Brooding Old Archer]]",
+   "start": "All'[[Outpost]] guarda in alto: il [[Brooding Old Archer]] è seduto sul tetto di una casetta a est della campana [[Outpost]] (circa 66 m). Sali sul tetto e parlagli.",
+   "unlock": "Capitolo iniziale ([[Against the Flow]]), appena arrivi all'[[Outpost]].",
+   "miss": true,
+   "deadline": "Fallisce se batti <b>[[Bai Chilian, Lady of the Twin Serpents]]</b> senza averla finita.",
+   "steps": [
+    "Parla con il [[Brooding Old Archer]] sul tetto dell'[[Outpost]].",
+    "Passa dalla campana [[Creek Valley Plains Entrance]] e vai al [[Ruthless Archer Camp]]. Suona la sua campana prima di combattere: se muori, riparti lì vicino.",
+    "Elimina tutti i discepoli corrotti del campo (arcieri). Lasciano il [[Broken-String Bow]] e un [[Blackstone Shard]].",
+    "Torna sul tetto dell'[[Outpost]] e dai l'arco al [[Brooding Old Archer]]: lo ripara e te lo regala."
+   ],
+   "reward": [
+    "[[Feather Bow]] (Phantom Edge a distanza)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t04",
+   "en": "Festering Secret",
+   "tab": "Tales",
+   "region": "[[Weeping Creek Valley]]",
+   "giver": "[[Ironchain Gate Guards]] / [[Swordsman Captain]]",
+   "start": "Si attiva quando ti avvicini alla barricata piena di catene a sud-est della campana [[Outpost]], davanti al fabbro (le due guardie [[Ironchain Gate Guards]] non attaccano). Alcune guide dicono che parte da sola dopo aver parlato con [[Forge]].",
+   "unlock": "Capitolo iniziale ([[Against the Flow]]); per entrare serve la [[Dread Axe]] di [[Peng Meng, the Axemaster]].",
+   "miss": true,
+   "deadline": "Fallisce se batti <b>[[Bai Chilian, Lady of the Twin Serpents]]</b> prima di finirla (nel diario resta con un sigillo rosso).",
+   "steps": [
+    "Sconfiggi [[Peng Meng, the Axemaster]] (sul fiume oltre il padiglione con la stele, circa 140 m a sud-ovest dell'[[Outpost]]) per avere la [[Dread Axe]]: rompe le catene anche se non è equipaggiata.",
+    "Torna alla barricata e premi il tasto dell'azione speciale sulle catene. Una guardia corre dal capitano, l'altra combatte con te.",
+    "Sali le scale nel cortile di bambù e sconfiggi i [[Maskwalker]]: uno è all'aperto, uno dentro la casa a destra. Uno lascia uno [[Sha-Chi Amber Shard]].",
+    "Parla con il [[Swordsman Captain]] ([[Zheng Rong]]): è seduto su un ramo vicino a un grande masso, all'ingresso dell'[[Outpost]] (segnalino a sud-est). Ti dà l'ordine scritto da portare al suo luogotenente.",
+    "Vai avanti con la storia: in [[Steel and Steam]] sconfiggi [[The Hunt, Hunter of the Order]] e prendi la [[Hunter's Chain Sickle]]. In cima alla [[Valley Sha-Chi Tower]] prendi la [[Sha-Chi Tower Base Camp Gate Key]] (parte di [[Deep in the Valley]]).",
+    "Apri il cancello vicino alla campana [[Creek Valley Plains Entrance]] ed entra nel campo base. Vicino alla campana [[Lóng Pillar Overlook]] usa il tubo di metallo per salire alla baracca in alto: c'è il luogotenente [[Lieutenant Fu]] (lo spadaccino in blu). Scegli <b>\"The captain's orders\"</b>. Ti dà [[Gu Lingran's Letter to Sect Leader Ming]] (conta anche per [[Four Fierce Axes]]). Attento: intorno al campo ci sono nemici.",
+    "Torna dal [[Swordsman Captain]] all'[[Outpost]] e mostragli la prova. Ti parla di un corpo vestito come [[Gu Lingran]] sulla rupe oltre il burrone. Tale finita."
+   ],
+   "reward": [
+    "Nessuna ricompensa finale (solo lo [[Sha-Chi Amber Shard]] e la pagina per [[Four Fierce Axes]])"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t05",
+   "en": "Four Fierce Axes",
+   "tab": "Tales",
+   "region": "[[Weeping Creek Valley]] → [[Pangzhen]]",
+   "giver": "Pagina [[The \"Four Axes\" Case Files]] / [[Child of Insight]]",
+   "start": "Vai alla campana [[Broken Puppet Valley]] e cammina circa 12 m a nord-est fino al grande albero caduto con un impiccato. Ai piedi c'è un piccolo altare con una pagina verde: leggila ([[The Four Axes Rebellion: Calamity]]). Parte la Tale.",
+   "unlock": "Capitolo iniziale ([[Against the Flow]]).",
+   "miss": true,
+   "deadline": "La pagina di [[Gu Lingran]] arriva da [[Festering Secret]]: se batti <b>[[Bai Chilian, Lady of the Twin Serpents]]</b> prima di averla, non la puoi più prendere e la Tale non si chiude.",
+   "steps": [
+    "Pagina 1 - <b>[[The Four Axes Rebellion: Calamity]]</b>: altare sotto l'albero caduto, 12 m a nord-est della campana [[Broken Puppet Valley]].",
+    "Pagina 2 - <b>[[The Four Axes Rebellion: Chaos]]</b>: sul tavolo della palafitta con la lunga scala sul torrente, subito dietro.",
+    "Pagina 3 - <b>[[The Four Axes Rebellion: Confusion]]</b>: sul tavolo della casa sul lato ovest del cortile, sotto la campana [[Outpost Courtyard]].",
+    "Pagina 4 - <b>[[Captain Wu's Final Letter]]</b>: sul tavolo accanto al fuoco, circa 12 m dalla campana [[The Axemaster's Holding Cell]].",
+    "Pagina 5 - <b>[[Gu Lingran's Letter to Sect Leader Ming]]</b>: te la dà [[Lieutenant Fu]] in [[Festering Secret]], nella baracca in alto vicino a [[Lóng Pillar Overlook]] (circa 32 m dalla campana, ci arrivi dalla terrazza di roccia dietro la casetta della campana).",
+    "Pagina 6 - <b>[[Response from Sect Leader Ming]]</b>: sul tavolino al bordo di un buco nel pavimento, circa 55 m dalla campana [[Valley Sha-Chi Tower Base]], vicino a una catasta di legna e a un grosso tubo. La sorvegliano tre burattini di fuoco [[Bronze Man: Fist]]: allontanali dalle pozze di metallo fuso.",
+    "Pagina 7 - <b>[[Strategist Xu Feng's Secret Letter]]</b>: dalla campana [[The Lady's Cave]] vai per circa 110 m fino al pianoro con le girandole colorate e il forziere di [[Shenji's Ring]]. 16 m oltre c'è un'impalcatura contro la roccia: guarda in alto e aggrappati con la [[Hunter's Chain Sickle]]. La pagina è alla base di una roccia incisa. Alcune guide dicono che questa zona si apre solo quando torni all'[[Outpost]] durante [[Leave None Alive]] (da verificare).",
+    "Con 7/7 vai a [[Pangzhen]]: alla campana [[Pavilion of Knowledge Crossroads]] entra nel grande edificio sorvegliato a destra e sali fino al tetto (al piano sotto corri sul muro della libreria segnata con una grande X). La porta del tetto si apre con la [[Pavilion of Knowledge Rooftop Key]].",
+    "Parla con il [[Child of Insight]] accanto alle casse e scegli <b>\"The Axemaster's Relic\"</b>. Ricevi il [[Blood Oath Dagger]]."
+   ],
+   "reward": [
+    "[[Blood Oath Dagger]] (materiale per il Soul Tempering della [[Dread Axe]])",
+    "Ogni pagina dà anche circa 440 [[Remnant Dust]]"
+   ],
+   "trueEnding": false,
+   "trophy": "Battere [[Peng Meng, the Axemaster]] sblocca il trofeo nascosto [[The Axe's Grudge]]"
+  },
+  {
+   "id": "t06",
+   "en": "A Severed Mindseal",
+   "tab": "Tales",
+   "region": "[[Weeping Creek Valley]] → [[Meigu Lake]] → [[Crimson Forest]] → [[Mount Soulrend]]",
+   "giver": "[[Watchful Shadow Warden]] (lo [[Shadow Warden]] amico) / [[Spectral Blade]]",
+   "start": "In cima alla [[Valley Sha-Chi Tower]]: lo [[Shadow Warden]] amico è sul bordo della piattaforma, a circa 12-19 m dalla campana [[Valley Sha-Chi Tower Summit]], accanto al muro di legno con una X graffiata. Parlagli.",
+   "unlock": "Capitolo [[Steel and Steam]] (salita della [[Valley Sha-Chi Tower]]).",
+   "miss": true,
+   "deadline": "Non si sa con certezza quando fallisce. Per sicurezza consegna la prima [[Primal Stone]] <b>prima di lasciare la [[Weeping Creek Valley]]</b> e fai ogni passo appena puoi.",
+   "steps": [
+    "Parla con lo [[Shadow Warden]] vicino alla campana [[Valley Sha-Chi Tower Summit]].",
+    "Sali sul tetto, scendi la lunga scala e sconfiggi il nemico che porta la [[Sha-Chi Tower Furnace Inspection Crank]].",
+    "Torna alla campana [[Valley Sha-Chi Tower 1st Floor]] e usa la manovella sulla fornace: ottieni la prima [[Primal Stone]]. Riprendi la manovella.",
+    "Porta la pietra allo [[Shadow Warden]] in cima alla torre. Obiettivo: \"Meet the friendly Shadow Warden again\".",
+    "Più avanti, a [[Meigu Lake]], lo ritrovi vicino alla campana [[Pangzhen Sha-Chi Tower Summit]]: ti chiede un'altra pietra. Con la barca gira intorno alla [[Pangzhen Sha-Chi Tower]] per passare sotto, segui il percorso fino in fondo: la [[Primal Stone]] è nella fornace (circa 39 m dalla campana [[Pangzhen Sha-Chi Tower Lower Exterior]]). Riportala in cima.",
+    "Dopo essere entrato nel [[Mirage Estate]], la parte est della [[Crimson Forest]] è ghiacciata. Dalla campana [[Burial Grounds]] vai dritto e sali la collina a destra: c'è la nuova [[Crimson Forest Sha-Chi Tower]]. Parla con lui in cima (campana [[Crimson Forest Sha-Chi Tower 6th Floor]]).",
+    "Prosegui nella torre e scendi con l'ascensore: la terza [[Primal Stone]] è vicino alla campana [[Crimson Forest Sha-Chi Tower Base]] (circa 36 m). Riportala su.",
+    "Nell'ultima regione, sul sentiero di [[Mount Soulrend]], trova l'ultima [[Primal Stone]] e dalla a [[Spectral Blade]] (posizione esatta da verificare). Poi \"Meet Spectral Blade again\" vicino alla campana [[The Last Mandate Encampment]]: ti dà la statua."
+   ],
+   "reward": [
+    "[[Statue of the Loyal Hero]] (materiale per il Soul Tempering della [[Crescent Blade]])"
+   ],
+   "trueEnding": false,
+   "trophy": "[[Spectral Blade]]"
+  },
+  {
+   "id": "t07",
+   "en": "Triple Threat",
+   "tab": "Tales",
+   "region": "[[Weeping Creek Valley]] → [[Mirage Estate]] → [[Crimson Forest]]",
+   "giver": "Statua alla campana [[The Lady's Rift]]",
+   "start": "Alla campana [[The Lady's Rift]] (statue di pietra luminose) interagisci con la statua ed entra nel [[Rift]]. Accetta l'avviso \"Powerful Sha-Chi pours from the Rift...\". Il diario dice \"Quest tracking is not available yet\": è normale.",
+   "unlock": "Disponibile già nella [[Weeping Creek Valley]], ma il boss è fortissimo: conviene tornarci verso la fine della prima visita a [[Pangzhen]]. La parte finale si fa solo a fine gioco.",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata. Il combattimento finale è nella [[Crimson Forest]] ghiacciata, che appare dopo l'ingresso nel [[Mirage Estate]].",
+   "steps": [
+    "Nel [[Rift]] sconfiggi l'[[Aberrant Three-Faced Puppet]] (tre maschere: acciaio, gelo, caos). Ricevi la [[Three-Headed Doll]].",
+    "Nel [[Mirage Estate]] raccogli le [[Memory Flower]] del burattino: una nei [[Training Grounds]] dopo [[Yuding]], una nella [[Mourning Hall]] dopo [[Qiu Feng]], una nello studio di [[Leng Tu]] ([[Leng Tu's Study]]).",
+    "Prepara la [[Blazing Edge]]. Serve la [[Sanguine Reach]] (spadone che trovi all'[[Outpost]]) e il [[Flaming Grip]], che si forma con due pezzi presi a [[Meigu Lake]]: <b>[[Scorching Flames]]</b> (batti [[Zhu Yuan, the Searing Blade]] in fondo alla [[Pangzhen Sha-Chi Tower]], vicino alla campana [[Pangzhen Sha-Chi Tower Furnace]]) e <b>[[The Quenched Flaming Grip]]</b> (premio della terza prova dei [[Lóng Pillar]], per esempio battendo [[The Gold-Masked One]]).",
+    "A [[Pangzhen]] parla con [[Myst]] nella taverna sotterranea, scegli \"Soul Temper\" e trasforma la [[Sanguine Reach]] in [[Blazing Edge]] (5.000 [[Remnant Dust]] + [[Flaming Grip]]).",
+    "Vai alla campana [[Mirrorwood Entrance]] nella [[Crimson Forest]] ghiacciata, poi avanti fino alla campana [[Threadbound Great Tree]] (dove avevi battuto [[Bai Chilian, Lady of the Twin Serpents]]).",
+    "Equipaggia la [[Blazing Edge]] e affronta [[Yucong, No. 34 Twisted Puppet]]. Lo scontro ha più fasi: la seconda forma va battuta <b>con la [[Blazing Edge]]</b>, poi c'è la forma finale ghiaccio-acciaio-caos."
+   ],
+   "reward": [
+    "[[Freezing Chaos]] (arma)",
+    "[[Chaos Iron Fragment II]] (con [[Chaos Iron Fragment I]] forma [[Chaos Twin Daggers]], per il Soul Tempering della [[Sanguine Twin]])"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t08",
+   "en": "Honor Among Thieves",
+   "tab": "Tales",
+   "region": "[[Crimson Forest]]",
+   "giver": "[[Nimble Thief]] (lettera) / [[Gentle Thief]]",
+   "start": "Vicino alla campana [[Outlaw Trap]] (poco a nord) c'è un nemico accanto a un fuoco da campo: è il [[Nimble Thief]]. Sconfiggilo e raccogli la [[Blood Letter from the Nimble Thief]]: parte la Tale.",
+   "unlock": "Capitolo [[Snake's Reflection]] (prima parte della [[Crimson Forest]]).",
+   "miss": true,
+   "deadline": "Fallisce se batti <b>[[Bai Chilian, Lady of the Twin Serpents]]</b> prima di consegnare la lettera.",
+   "steps": [
+    "Sconfiggi il nemico al fuoco da campo vicino alla campana [[Outlaw Trap]] e prendi la [[Blood Letter from the Nimble Thief]].",
+    "Prosegui fino al [[Thieves' Camp]] e trova il [[Gentle Thief]] vicino alla campana [[Thieves' Camp]]. Consegnagli la lettera.",
+    "Lui ti fa 3 domande. Risposte giuste: 1) <b>\"Stole a landowner's jade belt\"</b>; 2) <b>\"Butterfly\"</b>; 3) <b>\"The letter never said. His fate is unknown.\"</b> Se sbagli puoi riprovare."
+   ],
+   "reward": [
+    "[[Silent Wrap]] (accessorio)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t09",
+   "en": "A Healer's Mercy",
+   "tab": "Tales",
+   "region": "[[Crimson Forest]]",
+   "giver": "[[Yu'er]]",
+   "start": "Al [[Thieves' Camp]] parla con [[Yu'er]], a circa 10 m dalla campana [[Thieves' Camp]]. Ricevi 4 [[Yu'er's Life-Saving Pill]] e il registro dei ladri dispersi ([[Record of the Missing Thieves]], chiamato anche Record of the Lost Thieves). Alcune guide dicono che serve aver finito [[Apprentice Healer]] (da verificare).",
+   "unlock": "Capitolo [[Snake's Reflection]], quando arrivi al [[Thieves' Camp]].",
+   "miss": true,
+   "deadline": "Fallisce (non si può più iniziare né finire) se batti <b>[[Bai Chilian, Lady of the Twin Serpents]]</b>: il campo cambia.",
+   "steps": [
+    "Ladro 1: nella piccola grotta vicino alla campana [[Outlaw Trap]], sotto il ponte sospeso (circa 34 m dalla campana, più in basso). Dagli una pillola. Se lo trovi prima di avere la Tale puoi solo esaminarlo: torna dopo.",
+    "Ladro 2: nella grotta sotterranea più grande vicino a [[Outlaw Trap]] (circa 64 m dalla campana), accanto alla parete vicino a un forziere. In questa zona c'è anche la [[Crimson Forest Tunnel Crank]].",
+    "Ladro 3: alla campana [[Cliffside Lodge]] prendi la [[Crimson Forest Cellar Crank]] sul balcone in alto e apri la cantina. Scendi la lunga scala e segui il passaggio sotterraneo: cura il ladro (circa 37 m dalla campana, più in basso) e prendi la [[Thieves' Camp Dungeon Key]].",
+    "Ladro 4: torna al [[Thieves' Camp]], apri la prigione con la [[Thieves' Camp Dungeon Key]] e cura l'ultimo ladro (circa 60 m dalla campana).",
+    "Torna da [[Yu'er]] al [[Thieves' Camp]] e dille che li hai curati tutti."
+   ],
+   "reward": [
+    "[[Calming Gourd]] (accessorio: bere una medicina ti toglie dal Guard Break e per 3 secondi non consumi Sha-Chi)"
+   ],
+   "trueEnding": false,
+   "trophy": "[[The Healer's Legacy]] (insieme a [[Flesh Lily]] e [[Apprentice Healer]])"
+  },
+  {
+   "id": "t10",
+   "en": "Secrets of the Baishan Sect",
+   "tab": "Tales",
+   "region": "[[Crimson Forest]] → [[Mandate Encampment]]",
+   "giver": "[[Lanlan]] (con [[Ju]])",
+   "start": "Sul grande ponte di legno che porta al [[Thieves' Camp]], all'estremità sud, ci sono due discepole del [[Baishan Sect]], [[Ju]] e [[Lanlan]]. Parla con entrambe: il tasto per parlare con [[Lanlan]] compare solo quando le sei proprio accanto. Ti chiede di salvare [[Junior Sister Meng]].",
+   "unlock": "Capitolo [[Snake's Reflection]]; la seconda parte nel capitolo facoltativo [[Hero or Heretic]] ([[Mandate Encampment]]).",
+   "miss": true,
+   "deadline": "<b>Accettala prima di battere [[Bai Chilian, Lady of the Twin Serpents]]</b>, poi non si può più prendere. Nel [[Mandate Encampment]] esamina il corpo di [[Bi Taotao]] <b>prima di combattere [[Yubi, No. 21 Swordfighter Puppet]]</b>: se batti Yubi senza l'obiettivo \"Defeat Bi Taotao's puppet form\" attivo, la Tale fallisce.",
+   "steps": [
+    "Parla con [[Ju]] e [[Lanlan]] sul ponte del [[Thieves' Camp]].",
+    "Vai alla campana [[Cliffside Lodge]]: prendi la [[Crimson Forest Cellar Crank]] sul balcone e apri la cantina del magazzino.",
+    "Scendi e lasciati cadere sull'asse di legno tra le due piattaforme: lì c'è la [[Crimson Forest Secret Chamber Crank]]. Scendi fino in fondo e usala sulla porta della stanza segreta.",
+    "Dentro c'è la discepola ferita ([[Severely Wounded Baishan Disciple]], cioè [[Junior Sister Meng]]): parlale. L'obiettivo \"Find Junior Sister Meng at the mountain lodge\" si spunta.",
+    "Più avanti entra nel [[Mandate Encampment]] (serve la [[Mandate Encampment Outer Gate Key]]). Obiettivo \"Search the Mandate Encampment for the Baishan Sect Leader\" (circa 158 m dalla campana [[Path of the Baishan's Fall]]).",
+    "Dalla campana [[The Confinement]] sconfiggi [[Wu Lengshuang, The Soft Sword]], sali le scale e esamina il corpo di [[Bi Taotao]] steso tra i fiori (circa 124 m dalla campana [[Behind the Encampment Waterfall]]).",
+    "Ora l'obiettivo è \"Defeat Bi Taotao's puppet form\". Vai ai [[Training Grounds]] e sconfiggi [[Yubi, No. 21 Swordfighter Puppet]] (circa 84 m dalla campana [[Training Grounds Depths]]; c'è anche un burattino con la lancia). Parte un filmato speciale: Tale finita."
+   ],
+   "choices": "Nei [[Training Grounds]] c'è anche l'[[Illusory Pipa Backplate]] su un tavolo: puoi prenderla senza combattere [[Yubi, No. 21 Swordfighter Puppet]].",
+   "reward": [
+    "[[Broken Vessel]] (solo se l'obiettivo è attivo quando batti Yubi)",
+    "[[Baishan Stormswords]] (da Yubi in ogni caso)",
+    "[[Soft Snake Sword]] (da [[Wu Lengshuang, The Soft Sword]], da verificare)"
+   ],
+   "trueEnding": false,
+   "trophy": "[[The Last of Baishan]]"
+  },
+  {
+   "id": "t11",
+   "en": "The Wily Hare's Three Dens",
+   "tab": "Collectibles",
+   "region": "[[Crimson Forest]], [[Village of Lu]], [[Pangzhen]], [[Meigu Lake]], [[Mirage Estate]]",
+   "giver": "[[Quick Hand Zhang]]",
+   "start": "Alla campana [[Trail of Cages]] vedi [[Quick Hand Zhang]] chiuso in una gabbia appesa: parlagli e digli che lo aiuti. Segui il sentiero sulla rupe, entra nella caverna a destra e all'uscita tira la leva che abbassa la gabbia (lì c'è anche un forziere con l'accessorio [[Cavalrybane]]). Poi trovalo nel suo covo: dalla campana [[Thieves' Camp]] vai circa 40 m a sud-ovest, corri sul muro di roccia, segui la cengia e apri la porta sbarrata. Scegli <b>\"Are you the real Quick Hand Zhang?\"</b>.",
+   "unlock": "Capitolo [[Snake's Reflection]].",
+   "miss": true,
+   "deadline": "Liberalo appena lo trovi nella [[Crimson Forest]]: se non lo liberi, negozio e Tale restano chiusi (secondo alcune guide sparisce dalla gabbia; momento esatto da verificare).",
+   "steps": [
+    "Covo 1 - [[Crimson Forest]]: quello vicino al [[Thieves' Camp]], conta già (1/5).",
+    "Covo 2 - [[Village of Lu]]: dalla campana [[Covered Bridge]] segui il percorso tra le case fino a un piccolo spiazzo con una barricata. Buttati nel fiume a destra e segui la grotta fino in fondo (campana [[Zhang's Hideout (Village of Lu)]]).",
+    "Covo 3 - [[Pangzhen]]: dalla campana [[Backstreet Archway]] passa l'arena dove hai battuto [[Wu Xuan, The Fallen General]], entra nell'edificio a destra, prosegui nell'altro edificio e lasciati cadere nella grotta (campana [[Zhang's Hideout (Pangzhen)]]).",
+    "Covo 4 - [[Meigu Lake]]: dalla campana [[Meigu Village West Dock]] segui l'isola fino in fondo camminando sulle travi: è davanti a te (campana [[Zhang's Hideout (Meigu Village)]]).",
+    "Covo 5 - [[Mirage Estate]]: dalla campana [[Shaded Bamboo Path]] segui il sentiero fino a un cortile aperto e sali le scale a sinistra (campana [[Zhang's Hideout (Mirage Estate)]], nella grotta del tesoro)."
+   ],
+   "reward": [
+    "[[Maintenance Oil]] (materiale per il Soul Tempering del [[Goldblaze]]) quando trovi tutti e 5 i covi"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t12",
+   "en": "Quick Hand's Request",
+   "tab": "Collectibles",
+   "region": "[[Crimson Forest]], [[Village of Lu]], [[Pangzhen]], [[Meigu Lake]], [[Mirage Estate]]",
+   "giver": "[[Quick Hand Zhang]]",
+   "start": "Nel covo di [[Quick Hand Zhang]] vicino al [[Thieves' Camp]] (vedi [[The Wily Hare's Three Dens]]) scegli <b>\"Relics across the land\"</b>: ricevi la lista dei tesori della regione. In ogni regione apri i forzieri verdi luminosi e consegna il set dal menu di Zhang (tra \"Trade\" e \"Leave\").",
+   "unlock": "Capitolo [[Snake's Reflection]]; gli ultimi tesori nel [[Mirage Estate]].",
+   "miss": true,
+   "deadline": "Prima devi liberare [[Quick Hand Zhang]] nella [[Crimson Forest]]. Il set del [[Mirage Estate]] consegnalo <b>nel covo del [[Mirage Estate]]</b>, altrimenti ricevi [[Quick Hand's Manual]] invece della [[Thundermoon Lantern]]. Diverse guide la mettono tra i requisiti del finale vero: finiscila prima della campana [[The Last Chance]].",
+   "steps": [
+    "<b>[[Crimson Forest]] (3)</b>: [[Sect Leader's Snuff Bottle]] nella grande grotta vicino alla campana [[Outlaw Trap]] (serve la [[Crimson Forest Tunnel Crank]], che è nella piccola grotta lì vicino); [[Bloodstained Seal]] nella grotta dopo la lunga passerella di legno oltre la campana [[Thieves' Camp]] (c'è un nemico che suona una campanella e chiama i cani); [[Ancient Crossbow]] nella prigione del [[Thieves' Camp]] (serve la [[Thieves' Camp Dungeon Key]], sotto la cantina della [[Cliffside Lodge]]). Consegna: \"Lost Treasures of the Crimson Forest\" (va bene anche nel covo del [[Village of Lu]]).",
+    "<b>[[Village of Lu]] (3)</b>: [[Wedding Candles]] in un forziere in un edificio del vicolo vicino alla campana [[Well of the Three Puppets]] (batti il burattino forte, sali la scala, fondo della stanza a sinistra); [[Unveiled Statue]] nel forziere tra le statue vicino alla campana [[The Lady Grounds]]; [[White Jade Twins]] in una piccola grotta vicino alla campana [[Survivors' Courtyard]] (scendi con la corda, vicino alla scorciatoia con scala verso [[Temple of Blue Fireflies]]). Consegna: \"Lost Treasures in Village of Lu\".",
+    "<b>[[Pangzhen]] (4)</b>: [[Tiger Paperweight]] dentro il [[Tianxiang Pavilion]] vicino alla campana [[Huang Manor Crossroads]] (serve la [[Tianxiang Pavilion Key]] di [[The Star Performer]]); [[Ink Stick]]: dalla campana [[Backstreet Archway]] passa l'arena di [[Wu Xuan, The Fallen General]], edificio davanti a sinistra, ultimo piano; [[Carved-Edge Inkstone]]: dalla campana [[Narrow Alley Residence 2nd Floor]] prendi la teleferica ed entra nell'edificio davanti; [[Jade Brush Rest]]: dalla campana [[Marketplace]] spegni il fuoco con [[You Loong's Deluge]], sali sui tetti a destra e seguili fino in fondo.",
+    "<b>[[Meigu Lake]] (3)</b>: [[Blue Blossom Compass]]: dalla campana [[Blackwater Crew Dock]] passa l'arena di [[You Loong]], scendi con la teleferica al molo: è su un isolotto; [[Blight Astrolabe]]: dalla seconda campana [[Phantom Illusionist Ruins]] attraversa le bare, è oltre le travi; [[Sundial of Impermanence]]: dalla settima campana [[Phantom Illusionist Ruins]] vai avanti, teleferica fino alla barca, al piano di sopra. Consegna nel covo di [[Meigu Lake]] (\"Lost relics of Meigu Lake\"): il covo del [[Village of Lu]] non accetta questo set.",
+    "<b>[[Mirage Estate]] (3)</b>: [[General's Bronze Mirror]]: dalla campana [[Training Grounds]] (dopo [[Yuding]]) vai nello spiazzo davanti ed entra nell'edificio a sinistra/destra (in una stanza); [[Gold-and-Silver Sachet]]: entra nell'[[Opera House]] col biglietto ([[Opera Ticket]]), è a sinistra; [[Golden Cloud-Moon Hairpin]]: dalla campana [[Perfect Vessel Estate]], dietro la statua (prima batti i burattini). Consegna nel covo del [[Mirage Estate]]: \"Lost relics of the Mirage Estate\"."
+   ],
+   "reward": [
+    "[[Flying Dagger]] (set [[Crimson Forest]])",
+    "[[Fine Thread]] (set [[Village of Lu]])",
+    "[[Goldblaze]] (set [[Pangzhen]])",
+    "[[Sha-Chi Blood Catalyst]] (set [[Meigu Lake]])",
+    "[[Thundermoon Lantern]] (set [[Mirage Estate]] nel suo covo; altrove [[Quick Hand's Manual]])"
+   ],
+   "trueEnding": true,
+   "trophy": "[[Lost and Found]]"
+  },
+  {
+   "id": "t13",
+   "en": "Illusion of Inanis",
+   "tab": "Mysteries",
+   "region": "[[Crimson Forest]]",
+   "giver": "[[Illusion of Inanis]]",
+   "start": "All'inizio di [[Snake's Reflection]], uscito dalla grotta, vai a est fino alla [[Crane Bell]]: incontri l'illusione di [[Inanis]]. Parlale, poi suona la [[Crane Bell]] per vedere una visione di [[The Chord]].",
+   "unlock": "Capitolo [[Snake's Reflection]] (arrivo nella [[Crimson Forest]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata. Le guide del finale vero la mettono tra le quest viola da finire prima di entrare nel [[Mirage Estate]].",
+   "steps": [
+    "Parla con l'illusione di [[Inanis]] vicino alla [[Crane Bell]] e suona la campana.",
+    "Accanto alla campana raccogli il fiore blu [[Memory Flower Left by Inanis]] (+5% HP massimi; non conta per [[Resonant Strings]]).",
+    "Vai alla campana [[Cliffside Lodge]], scendi le scale a pioli e sconfiggi [[Stone Hand Iron Fever]] (ti dà le [[Iron Gauntlets]]).",
+    "Raccogli i fiori di [[Resonant Strings]] lungo la strada. Dopo il terzo, segui il sentiero fino al bordo della rupe con una lanterna di pietra, prima della campana [[Parting Mists]]: filmato con [[Inanis]], che ti chiede di salvare [[The Chord]]. Qui parte anche [[Heart of the Banyan]]."
+   ],
+   "reward": [
+    "Avanzamento della trama di [[Inanis]]"
+   ],
+   "trueEnding": true
+  },
+  {
+   "id": "t14",
+   "en": "Resonant Strings",
+   "tab": "Collectibles",
+   "region": "[[Crimson Forest]]",
+   "giver": "[[Memory Flower]] di [[Inanis]]",
+   "start": "Si attiva raccogliendo il primo fiore [[Inanis' Memory Flower]] (\"The Performance\") dopo il boss [[Stone Hand Iron Fever]].",
+   "unlock": "Capitolo [[Snake's Reflection]].",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata. Una guida consiglia di prenderli tutti prima del boss finale della [[Crimson Forest]] (da verificare).",
+   "steps": [
+    "Fiore 1 - <b>The Performance</b>: dalla campana [[Mirrorwood Entrance]] (o [[Cliffside Lodge]]) scendi le scale fino alla radura di [[Stone Hand Iron Fever]]. Dietro il grande albero chiaro alla base della seconda scala c'è un passaggio: sali il sentiero di pietra nella gola, dopo circa 45 m gira a sinistra. Il fiore è tra fiori blu sotto un albero contorto, davanti a un muretto.",
+    "Fiore 2 - <b>Gravely Ill</b>: aggrappati al ramo per superare il gas velenoso e suona la campana [[Burial Grounds]]. Il fiore è in una radura a circa 35 m, vicino a una grande roccia e a una tomba. Ci sono 5 nemici.",
+    "Fiore 3 - <b>The Gilded Lotus</b>: prosegui verso l'arco di pietra e nella foresta nebbiosa: il fiore è sotto una luce, vicino a una grande roccia. Segui le luci per non perderti.",
+    "Fiore 4 - <b>An Uninvited Guest</b>: arriva alla rupe con la lanterna di pietra (filmato di [[Illusion of Inanis]]), scendi e suona la campana [[Parting Mists]]. Vai a nord, attraversa la grotta e lasciati cadere dalla cengia: il fiore è sotto.",
+    "Fiore 5 - <b>Soul Displacement Scroll</b>: scendi nella foresta, attraversa il fiume: è accanto alla campana [[Mirrorwood Depths]], vicino a un palo di legno.",
+    "Fiore 6 - <b>New Life</b>: entra nella colonna di pietra (zona degli specchi) vicino alla campana [[Mirrorwood Depths]]: il fiore è accanto al bambino, vicino all'ingresso."
+   ],
+   "reward": [
+    "+10% HP massimi"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t15",
+   "en": "Heart of the Banyan",
+   "tab": "Collectibles",
+   "region": "[[Crimson Forest]], [[Pangzhen]], [[Mandate Encampment]], [[Meigu Lake]], [[Mountain of Imprisonment]]",
+   "giver": "[[Illusion of Inanis]]",
+   "start": "Alla lanterna di pietra sulla rupe prima della campana [[Parting Mists]], dopo il filmato di [[Inanis]], scegli <b>\"Train Abilities\"</b>: ti parla dell'albero con la faccia umana ([[Human-Faced Banyan]]). Parte la Tale. Ogni albero apre una [[Discordance]] con 3 ondate di nemici; se muori ricominci solo l'ondata in corso.",
+   "unlock": "Capitolo [[Snake's Reflection]]; gli altri alberi man mano che apri le regioni.",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata: finiscila prima della battaglia finale (prima della campana [[The Last Chance]]).",
+   "steps": [
+    "<b>[[Crimson Forest]]</b>: dalla campana [[Parting Mists]] scendi verso l'acqua (circa 100 m in discesa, ci sono due salti senza ritorno): il grande albero è nel fiume. Ultima ondata: [[Jing Ye, The Outlaw]] a cavallo.",
+    "<b>[[Pangzhen]]</b>: dalla campana [[Lion Dance Hall]] (circa 220 m) vai oltre l'arena dove hai battuto [[You Loong]]. Ultima ondata: [[Master Bi Yuan]] del [[Tianxuan Sect]].",
+    "<b>[[Mandate Encampment]]</b>: dalla campana [[Sunset Path]] vai dritto e aggrappati alla parete a destra con la [[Hunter's Chain Sickle]]: l'albero è sul pianoro (circa 55 m). Ultima ondata: [[Iron Fiend]] e [[Stone Hand Iron Fever]] insieme.",
+    "<b>[[Meigu Lake]]</b>: vicino alla campana [[Lake Banyan Dock]] (circa 30 m), sull'isola a est (in barca dalla campana [[Village of Lu Shallows Dock]]). Ultima ondata: [[Cavalrybane]] e [[Soulclaimer]].",
+    "<b>[[Mountain of Imprisonment]]</b>: dalla campana [[Shrine Outer Gate]] apri la porta davanti e attraversa il ponte di legno (circa 110 m). Ultima ondata: [[Iron Butcher]] e [[Jagged Steel]]."
+   ],
+   "reward": [
+    "Una [[The Banyan's Heart]] per albero (5 in tutto, servono per l'allenamento delle abilità)"
+   ],
+   "trueEnding": false,
+   "trophy": "[[Even Trees Know Sorrow]] (argento)"
+  },
+  {
+   "id": "t16",
+   "en": "The Journey Home",
+   "tab": "Tales",
+   "region": "[[Village of Lu]] → [[Pangzhen]] → [[Meigu Lake]]",
+   "giver": "[[Old Man Gen]]",
+   "start": "All'inizio del [[Village of Lu]] salvi [[Old Man Gen]] circondato dai burattini (è il vecchio che guidava il tuo carro nella fuga iniziale). Parlagli vicino alla campana [[Old Man Gen's Hideout]] e accetta di aiutarlo.",
+   "unlock": "Capitolo [[Heartless Remnants]] ([[Village of Lu]]).",
+   "miss": true,
+   "deadline": "Dopo aver aperto il [[Smuggler's Tunnel]] <b>torna da Gen prima di entrare a [[Pangzhen]]</b>. Se arrivi al [[Pangzhen Backstreet]] (fine di [[Town of Death]]) con la Tale ancora al primo obiettivo, fallisce.",
+   "steps": [
+    "Parla con [[Old Man Gen]] al suo nascondiglio: obiettivo \"Clear the Smuggler's Tunnel, then return to Old Man Gen\".",
+    "Avanza nella storia finché apri la porta chiusa vicino alla campana [[Puppet Testing Grounds]] (il [[Smuggler's Tunnel]] è libero).",
+    "Torna subito da Gen e scegli <b>\"Immediately agree to Old Man Gen's request\"</b>, poi <b>\"Agree to Old Man Gen's Request\"</b>. Ricevi la [[Old Man Gen's Brass Key]].",
+    "A [[Pangzhen]], quando hai il [[Flaming Mane]], vai alla campana [[Pond of Fading Song]], girati e prendi il sentiero a destra: brucia i rami con il [[Flaming Mane]] e prosegui verso i bassifondi.",
+    "In fondo trovi la casa di Gen (campana [[Old Man Gen's House]]). Apri la porta con la chiave ed esamina il corpo della moglie sul letto: prendi il [[Dusty Old Wooden Comb]].",
+    "Torna al [[Village of Lu]] e dai il pettine a Gen alla porta del villaggio ([[Village of Lu Gate]]).",
+    "Più avanti ritrovi Gen a nord-ovest di [[Meigu Lake]], al [[Frozen Lake Dock]] (zona che si apre con il [[Four Guardians' Mirror]]): ti dà il [[War Wagon]]. Davanti a lui c'è la sua [[Memory Flower]] \"The Final Entrustment\" (+5% HP) con il [[Old Wooden Comb]]."
+   ],
+   "choices": "Se rifiuti la richiesta, Gen va in città da solo: l'obiettivo diventa \"Find Old Man Gen in Pangzhen\" e lo trovi morto. Perdi [[War Wagon]], fiore e trofeo.",
+   "reward": [
+    "[[War Wagon]] (Phantom Edge)",
+    "[[Old Wooden Comb]] (Soul Tempering del [[War Wagon]])",
+    "[[Memory Flower]] di Gen"
+   ],
+   "trueEnding": false,
+   "trophy": "[[Together Till the End]]"
+  },
+  {
+   "id": "t17",
+   "en": "Young Master Lan",
+   "tab": "Tales",
+   "region": "[[Village of Lu]] → [[Pangzhen]]",
+   "giver": "[[Lan Shaodi]]",
+   "start": "Dal nascondiglio di [[Old Man Gen]] lasciati cadere dal ponte e arrampicati sul muro: arrivi alla campana [[Young Master Lan's Hideout]]. Parla con [[Lan Shaodi]] (ti propone un affare).",
+   "unlock": "Capitolo [[Heartless Remnants]] ([[Village of Lu]]).",
+   "miss": true,
+   "deadline": "Dopo aver aperto il [[Smuggler's Tunnel]] <b>torna da Lan prima di entrare a [[Pangzhen]]</b>.",
+   "steps": [
+    "Parla con [[Lan Shaodi]] al suo nascondiglio.",
+    "Apri la porta chiusa vicino alla campana [[Puppet Testing Grounds]] ([[Smuggler's Tunnel]]), poi torna da lui e digli che la strada è libera.",
+    "A [[Pangzhen]], dalla campana [[Pavilion of Knowledge Crossroads]] segui la strada: parte un filmato con Lan, che ti dà la [[Lan Manor Key]].",
+    "Riposa a una campana qualsiasi, poi torna alla [[Lan Manor]].",
+    "Sconfiggi i nemici fuori, parla con Lan ed entra nella villa: un [[Wulin Fighter]] ti dà la ricompensa."
+   ],
+   "reward": [
+    "[[Crimson Resolve]] (accessorio)"
+   ],
+   "trueEnding": false,
+   "trophy": "[[A Wanderer's Honor]]"
+  },
+  {
+   "id": "t18",
+   "en": "Leave None Alive",
+   "tab": "Tales",
+   "region": "[[Village of Lu]] → [[Weeping Creek Valley]] → [[Crimson Forest]]",
+   "giver": "[[Wounded Thief]]",
+   "start": "Nel [[Village of Lu]], dopo l'arena di [[Master Bi Hai]], c'è il [[Wounded Thief]] accanto al cancello sbarrato del tunnel (vicino alla campana [[Smuggler's Tunnel Entrance]]). Parlagli e scegli <b>\"Any Other Requests?\"</b> (con \"Leave\" non parte).",
+   "unlock": "Capitolo [[Heartless Remnants]] ([[Village of Lu]]).",
+   "miss": true,
+   "deadline": "Fai tutto <b>prima di entrare nel pozzo all'ingresso del villaggio</b> (obiettivo \"Enter the well\" di [[Heartless Remnants]]) e prima di attraversare il [[Smuggler's Tunnel]]: dopo, i passi dei ladri falliscono e il ladro muore.",
+   "steps": [
+    "Il ladro ti chiede di scoprire cosa è successo ai suoi compagni nel campo della foresta.",
+    "Viaggia con le campane all'[[Outpost]] della [[Weeping Creek Valley]]: sconfiggi [[Huijue]] (un [[Bronze Man: Fist]]) e il [[Peddler]]. Se la campana è chiusa, elimina prima il gruppo di [[Faceless]] vicino. Prendi le [[Prayer Beads]] (reliquia di [[Huijue]]).",
+    "Viaggia al [[Thieves' Camp]] nella [[Crimson Forest]]: sconfiggi i nemici e prendi il [[Thief's Manual]].",
+    "Torna dal [[Wounded Thief]] e dagli il [[Thief's Manual]] finché è vivo.",
+    "Vai alla campana [[Survivors' Courtyard]]: lo [[Stately Monk]] del [[Kuye Temple]] è seduto vicino a un grande albero. Quando ti chiede della [[Lady of the Veil]] scegli <b>\"Do not believe\"</b> (se scegli di credere diventa di pietra e non ci parli più). Poi scegli <b>\"Huijue's relics\"</b>."
+   ],
+   "reward": [
+    "[[Arrowward]] (accessorio, dal ladro)",
+    "[[Agarwood Prayer Beads]] (accessorio, dal monaco)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t19",
+   "en": "Young Mistress",
+   "tab": "Collectibles",
+   "region": "[[Village of Lu]]",
+   "giver": "Nastri di [[Mu Xiaokui]]",
+   "start": "Dopo aver battuto [[Master Bi Yuan]] nell'arena con le statue, suona la campana [[The Lady Grounds]]: ricevi il primo nastro e parte la Tale (\"Examine the ribbon left by Mu Xiaokui\").",
+   "unlock": "Capitolo [[Heartless Remnants]] ([[Village of Lu]]).",
+   "miss": true,
+   "deadline": "Trova tutti e 5 i nastri <b>prima di combattere [[Mu Xiaokui]]</b> (boss finale del [[Village of Lu]]): solo così il boss ha la terza fase che dà [[Fiend Saws]] e [[Fist Fragment: Core]] (non è chiaro se il boss si possa rifare: da verificare).",
+   "steps": [
+    "Nastro 1: lo ricevi suonando la campana [[The Lady Grounds]].",
+    "Nastro 2: a circa 30 m dalla campana [[Beneath the Well]], su un palo accanto a un braciere sulla piattaforma di assi.",
+    "Nastro 3: a circa 9 m dalla campana [[Temple of Blue Fireflies]], su un cespuglio a sinistra dei gradini.",
+    "Nastro 4: a circa 90 m dalla campana [[Covered Bridge]], su un palo inclinato in un padiglione su palafitte in rovina (sotto il ponte coperto, oltre la barriera di fili).",
+    "Nastro 5: a circa 40 m dalla campana [[Well of the Three Puppets]], su un alberello dalle foglie gialle oltre il ponte di assi (passato il punto dove batti [[Zhuo Bi]]).",
+    "Affronta [[Mu Xiaokui]] sulla riva del lago sopra l'arena di [[Yuzan]]: dopo le prime due barre arrivano [[Jade Dancer, Young Mistress's Guardian]] e [[Iron Fiend, Young Mistress's Guardian]]. Battili."
+   ],
+   "reward": [
+    "[[Fiend Saws]] (arma)",
+    "[[Fist Fragment: Core]] (con [[Fist Fragment: Shell]] forma [[Worldbreaker Fist]])"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t20",
+   "en": "A Puppet's Wooden Heart",
+   "tab": "Tales",
+   "region": "[[Village of Lu]]",
+   "giver": "[[Songstress Puppet]]",
+   "start": "Parla con il [[Songstress Puppet]] accanto al piccolo altare vicino alla campana [[Temple of Blue Fireflies]]: ti dà la [[Songstress Puppet's Letter]].",
+   "unlock": "Capitolo [[Heartless Remnants]] ([[Village of Lu]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Prendi la lettera dal [[Songstress Puppet]].",
+    "Vai alla campana [[Survivors' Courtyard]] e dai la lettera a [[Pei]], l'uomo con la veste viola.",
+    "Vai alla campana [[Engine Giant Remains]] ed entra nei campi: vicino al fuoco da campo trovi il corpo di [[Pei]]. Esaminalo.",
+    "Torna dal [[Songstress Puppet]] al [[Temple of Blue Fireflies]] e raccontale cosa è successo."
+   ],
+   "reward": [
+    "[[A Puppet's Wooden Heart]] (accessorio)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t21",
+   "en": "A Dream of Motherhood",
+   "tab": "Tales",
+   "region": "[[Village of Lu]]",
+   "giver": "[[Sleeping Flower-Masked Weaver]]",
+   "start": "A circa 64 m dalla campana [[Well of the Three Puppets]] c'è una casa con targhe intorno alla porta. Nella stanza con la luce rossa la [[Sleeping Flower-Masked Weaver]] è seduta su un letto a baldacchino: parlale (nessuna scelta).",
+   "unlock": "Capitolo [[Heartless Remnants]] ([[Village of Lu]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Parla con la tessitrice. Prima di uscire prendi l'oggetto luminoso sull'altare con le candele accanto al letto: [[The Lady's Edict]].",
+    "Il burattino con la sua anima è la [[Village Auntie]]: è in una sala-santuario in cima a scale macchiate di sangue con lanterne rosse (circa 120 m dalla campana [[Well of the Three Puppets]], vicino alla campana [[Covered Bridge]]).",
+    "Sconfiggi la [[Village Auntie]]. I burattini accovacciati muoiono con 1-2 colpi. Resta al piano alto della sala: se la porti giù per le scale si cura del tutto.",
+    "Torna nella stanza rossa e esamina il corpo della tessitrice sul letto: Tale finita."
+   ],
+   "reward": [
+    "[[Mother's Talisman]] (accessorio difensivo: recupera il 10% di HP quando subisci Guard Break)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t22",
+   "en": "Dahuang",
+   "tab": "Tales",
+   "region": "[[Village of Lu]] → [[Pangzhen]]",
+   "giver": "[[Sleeping Flower-Masked Hunter]]",
+   "start": "Dalla campana [[Survivors' Courtyard]] esci dalla porta vicina ed entra nel grande edificio di legno a destra con finestre a grata (circa 48 m, più in alto; porta laterale con striscioni rossi). Sul letto in fondo c'è il [[Sleeping Flower-Masked Hunter]]: parlagli. Ricevi la [[Hunter's Dog Bell]].",
+   "unlock": "Capitolo [[Heartless Remnants]] ([[Village of Lu]]); si chiude a [[Pangzhen]].",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Parla con il cacciatore e prendi la [[Hunter's Dog Bell]].",
+    "A [[Pangzhen]], nel [[Pangzhen Backstreet]], vai a circa 67 m dalla campana [[Pond of Fading Song]]: segui il lungo muro di pietre a secco fino in fondo e sali la scala di pietra grezza.",
+    "Supera l'edificio con le finestre a grata e sconfiggi i due [[Frenzied Hound]] che sorvegliano la discesa finale.",
+    "Subito dopo c'è il cane dorato [[Dahuang]], in una conca fangosa alla base del muro. Interagisci con lui mentre hai la campanella. (Altra guida: dalla campana [[Narrow Alley Residence 2nd Floor]] scendi, prendi la teleferica, sali i gradini di pietra e attraversa l'edificio.)"
+   ],
+   "reward": [
+    "Circa 8.886 [[Remnant Dust]]"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t23",
+   "en": "Cui",
+   "tab": "Tales",
+   "region": "[[Village of Lu]] → [[Mountain of Imprisonment]] → [[Mount Soulrend]]",
+   "giver": "[[Cui]] (\"Little Girl Puppet\")",
+   "start": "Dopo aver battuto [[Yuzan]] nelle grotte sotto il pozzo del [[Village of Lu]], sali la scala di pietra accanto all'arena (campana [[Puppet Testing Grounds]]): nella stanza con i fili rossi, a circa 35 m dalla statua della gru, c'è la bambina burattino che piange. Parlale: ricevi il [[Cui's Red Ribbon]] (non è uno dei nastri di [[Young Mistress]]).",
+   "unlock": "Capitolo [[Heartless Remnants]]; il resto nel capitolo facoltativo [[Treason and Confinement]] ([[Mountain of Imprisonment]]) e nell'ultimo capitolo.",
+   "miss": true,
+   "deadline": "Quando liberi [[Lu Sanqian]] devi dargli la [[Rootless Dew]]: se rifiuti non arriva al santuario e perdi il [[Crude Radiant Heart]].",
+   "steps": [
+    "Obiettivo \"Find Cui's grandfather\": il nonno è [[Lu Sanqian]], prigioniero sulla [[Mountain of Imprisonment]].",
+    "Dalla campana [[The Lady's Path]] (o [[Iron Butcher's Camp]]) segui la strada di montagna fino al cortile dei cani sotto il [[Mountain Gate]]. Corri sul muro fino alla cengia e interagisci con la gabbia: obiettivo \"Open the Mountain Gate\".",
+    "Gira dal lato della campana [[Commander's Platform]], trova la sbarra di legno del cancello e aprila. Torna sulla cengia e parla di nuovo con Lu Sanqian.",
+    "Prendi la [[Rootless Dew]]: è in un oggetto da rompere sulle rocce a sud-ovest della campana [[Commander's Platform]] (circa 54 m), oltre il grande gazebo.",
+    "Dalla campana [[Shrine Outer Gate]] scendi fino al campo con tante gabbie (circa 72 m dalla campana [[Cavern Passage]]): sali la lunga scala, usa le leve e libera [[Lu Sanqian]]. Dagli la rugiada scegliendo <b>\"Try this. It may ease your thirst.\"</b>",
+    "Prosegui: prima della campana [[The Lady's Shrine]] trovi Lu Sanqian steso accanto al sentiero. Parlagli: muore e ti lascia [[Lu Sanqian's Final Letter: for Jieyuan]] e il [[Crude Radiant Heart]].",
+    "Ultima regione: dalla campana [[The Last Mandate Encampment]] su [[Mount Soulrend]] aggrappati alla parete di roccia e attraversa il ponte: accanto al braciere parla con i genitori di Cui (obiettivo \"Find Cui's parents\")."
+   ],
+   "choices": "Rugiada: \"Try this. It may ease your thirst.\" (giusta) oppure \"I'm sorry… there's nothing I can do.\" (perdi l'accessorio).",
+   "reward": [
+    "[[Crude Radiant Heart]] (accessorio)",
+    "[[Baishan Headband]] (materiale di Soul Tempering, dopo lo scontro con [[The Crusher and The Saw]] su [[Mount Soulrend]]; da verificare)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t24",
+   "en": "The Sword and the Way",
+   "tab": "Tales",
+   "region": "[[Pangzhen]]",
+   "giver": "[[Daoist Bi Di]]",
+   "start": "Nella taverna sotterranea dell'Ordine ([[Myst's Tavern]]) parla con il [[Daoist Bi Di]], vicino all'acqua.",
+   "unlock": "Capitolo [[Town of Death]] ([[Pangzhen]]), quando arrivi alla campana [[Myst's Tavern]]. Serve la [[Tianxuan Bronze Sword]] (ottenuta nel [[Village of Lu]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Parla con [[Daoist Bi Di]] nella taverna.",
+    "Dalla campana [[Green Serpent House]] aggrappati al tetto a destra e sali la scala. Segui il percorso fino al cortile del fabbro nel [[Pangzhen Backstreet]].",
+    "Interagisci con la fornace: ottieni la [[Bronze Essence]].",
+    "Da [[Myst]] scegli \"Soul Temper\" e potenzia la [[Tianxuan Bronze Sword]] con la [[Bronze Essence]] (serve anche [[Remnant Dust]]).",
+    "Torna da [[Daoist Bi Di]] nella taverna."
+   ],
+   "reward": [
+    "[[Kuye Temple Sutra]] (materiale di Soul Tempering)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t25",
+   "en": "The Star Performer",
+   "tab": "Tales",
+   "region": "[[Pangzhen]]",
+   "giver": "[[Leading Opera Actress]]",
+   "start": "Nella [[Myst's Tavern]] parla con la [[Leading Opera Actress]] (un burattino): ti dà il [[Leading Actress's Rouge]].",
+   "unlock": "Capitolo [[Town of Death]] ([[Pangzhen]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Parla con l'attrice nella taverna.",
+    "Dalla campana [[Myst's Tavern]] torna indietro fino al punto dove hai battuto [[Cavalrybane]] ed entra nel vicolo a destra, accanto al palco dell'opera ([[Pangzhen Opera Stage]]).",
+    "Interagisci con l'incenso e usa il [[Leading Actress's Rouge]]: esce il portiere del [[Tianxiang Pavilion]]. Sconfiggi i nemici e prendi la [[Tianxiang Pavilion Key]].",
+    "Apri il [[Tianxiang Pavilion]] lì vicino (zona campana [[Huang Manor Crossroads]]) e sali al terzo piano. Qui c'è anche il [[Tiger Paperweight]] di [[Quick Hand's Request]].",
+    "Parla con la ballerina: ti dà il [[Tattered Dance Fan]].",
+    "Torna dalla [[Leading Opera Actress]] nella taverna e dalle il ventaglio."
+   ],
+   "reward": [
+    "[[Dance Fan]] (accessorio)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t26",
+   "en": "The Undying Heroic Spirit",
+   "tab": "Tales",
+   "region": "[[Pangzhen]] → [[Mandate Encampment]]",
+   "giver": "[[Purple-Robed \"Wolf\" Leader]]",
+   "start": "Nella sala di allenamento della [[Myst's Tavern]] il [[Purple-Robed \"Wolf\" Leader]] è seduto tra due guardie con la lancia (appare dopo aver suonato la campana [[Myst's Tavern]]). Il tasto per parlare compare solo se gli stai proprio davanti.",
+   "unlock": "Capitolo [[Town of Death]] per il primo dialogo; il resto nel capitolo facoltativo [[Hero or Heretic]] ([[Mandate Encampment]]).",
+   "miss": true,
+   "deadline": "Fallisce se sbagli 3 \"liberazioni\": ogni maestro va ucciso <b>mentre è in ginocchio</b>. Se aspetti troppo (circa 10 secondi) si trasforma, e ucciderlo dopo non dà il fiore.",
+   "steps": [
+    "Parla con il [[Purple-Robed \"Wolf\" Leader]] nella taverna.",
+    "Nel [[Mandate Encampment]] sconfiggi il [[Chief Disciple of the Seven-Stars Formation]] vicino alla campana [[Three Towers]] / [[Tower Rear Exit]].",
+    "Torna dal Wolf Leader e raccontagli cosa è successo: ricevi il [[Shattered \"Hero's Courage\"]], che indica i maestri.",
+    "Trova i maestri del [[Mandate]] (amici che poi diventano nemici). Prima uccidi le loro guardie; poi il maestro ti chiede di porre fine alla sua sofferenza e si inginocchia: <b>colpiscilo subito</b>. Lascia la sua [[Memory Flower]]: raccoglila.",
+    "Posizioni (ne bastano 4 su 6): 1) [[Agonized Twinblade Swordsman]] a circa 30 m dalla campana [[Mass Grave]]; 2) lanciere in viola a circa 30 m dalla campana [[Main Encampment Gate]]; 3) lanciere in viola a circa 170 m dalla campana [[Three Towers]] (scendi a sinistra, salta lo steccato, sali la rampa a destra); 4) [[Defiant Baishan Guardian]] a circa 126 m dalla campana [[Path of the Baishan's Fall]] (dopo la corsa sul muro); 5) spadaccino con due lame a circa 40 m dalla campana [[Pangzhen Slums]] (scendi la collina); 6) guardia [[Baishan Sect]] nel [[Pangzhen Backstreet]] tra le campane [[Narrow Alley Residence 2nd Floor]] e [[Pond of Fading Song]]. Un'altra guida ne indica uno dietro il grande edificio dopo la campana [[Behind the Encampment Waterfall]].",
+    "Al quarto fiore il frammento diventa [[Hero's Courage]]: Tale finita."
+   ],
+   "reward": [
+    "[[Hero's Courage]] (materiale di Soul Tempering per [[Swordsman's Summon]])"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t27",
+   "en": "The Cube",
+   "tab": "Tales",
+   "region": "[[Pangzhen]] → [[Meigu Lake]]",
+   "giver": "[[Fisherman]]",
+   "start": "Nel seminterrato della [[Myst's Tavern]] parla con il [[Fisherman]]: ti parla dei due compagni scomparsi sul lago.",
+   "unlock": "Capitolo [[Town of Death]]; si fa nel capitolo [[The Lake]] ([[Meigu Lake]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Parla con il pescatore nella taverna.",
+    "Compagno 1: dalla campana [[Meigu Village East Dock]] sali le scale a sinistra, poi la scala a pioli, e lasciati cadere in una stanzetta: c'è il corpo con un pezzo del cubo.",
+    "Compagno 2: dalla campana [[Blackwater Crew Dock]] segui la costa dell'isola verso destra e sconfiggi il [[Maskwalker]] vicino al tempietto: lascia l'altro pezzo.",
+    "Torna dal pescatore nella taverna e digli cosa è successo.",
+    "Sali al piano di sopra e parla con [[Myst]] del cubo."
+   ],
+   "reward": [
+    "[[Remnant Spark Cube]] (accessorio)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t28",
+   "en": "A Brother Once More",
+   "tab": "Tales",
+   "region": "[[Pangzhen]] → [[Meigu Lake]]",
+   "giver": "[[Memory Flower]] di [[Xiu]] / [[Shopkeeper Niu]]",
+   "start": "Parla con [[Shopkeeper Niu]] vicino alla campana [[Myst's Tavern]]: ti dà la [[Huang Manor Key]]. Apri la [[Huang Manor]] vicino alla campana [[Huang Manor Crossroads]], sali nella camera da letto ed esamina le cose di [[Xiu]] e la sua [[Memory Flower]]: parte la Tale.",
+   "unlock": "Capitolo [[Town of Death]] ([[Pangzhen]]); finale nel capitolo [[The Lake]].",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Entra nella [[Huang Manor]] e raccogli la [[Memory Flower]] al piano di sopra.",
+    "Torna da [[Shopkeeper Niu]]: ti dice che [[Jin]], il fratello di Xiu, è stato visto a [[Meigu Lake]].",
+    "A [[Meigu Lake]] vai alle secche vicino al [[Village of Lu]] (campana [[Village of Lu Shallows Dock]]; dalla campana [[Meigu Songhouse Dock]] vai in barca verso sud-est e approda sulla costa).",
+    "Sconfiggi [[Grief-Stricken Jin]].",
+    "Raccogli la [[Memory Flower]] che appare sul molo di legno."
+   ],
+   "reward": [
+    "[[Rouge Box]] (accessorio)",
+    "[[Embroidered Shoes]] (materiale di Soul Tempering, da [[Grief-Stricken Jin]])"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t29",
+   "en": "Kin Against Kin",
+   "tab": "Tales",
+   "region": "[[Pangzhen]] → [[Meigu Lake]]",
+   "giver": "[[Memory Flower]] del contadino",
+   "start": "Dalla campana [[Lion Dance Hall]] segui il sentiero, aggrappati al ponte di pietra lì vicino, gira a sinistra e raccogli la [[Memory Flower]] a destra: parte la Tale (il contadino e il fratello minore scomparso).",
+   "unlock": "Capitolo [[Town of Death]] ([[Pangzhen]]); finale nel capitolo [[The Lake]].",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Raccogli il primo fiore sul ponte vicino alla campana [[Lion Dance Hall]].",
+    "A [[Meigu Lake]], dalla campana [[Meigu Village East Dock]] cammina fino all'incrocio e gira a sinistra, poi ancora a sinistra: c'è un edificio davanti.",
+    "Dentro raccogli la seconda [[Memory Flower]]. Una guida parla di un [[Blackwater Diver]] solitario da battere qui (da verificare)."
+   ],
+   "reward": [
+    "[[Longevity Tonic]] (medicina)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t30",
+   "en": "A Mother's Heart",
+   "tab": "Tales",
+   "region": "[[Pangzhen]]",
+   "giver": "[[Memory Flower]] della madre",
+   "start": "Dalla campana [[Black Hill Pavilion]] segui la cresta e lasciati cadere sulla piattaforma più bassa: nel forziere c'è la [[Backstreet Cellar Crank]]. Abbassa la scala lì vicino e raccogli la [[Memory Flower]] sotto: parte la Tale.",
+   "unlock": "Capitolo [[Town of Death]] / [[The Heart's Trail]] ([[Pangzhen Backstreet]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Prendi la [[Backstreet Cellar Crank]] e il primo fiore vicino a [[Black Hill Pavilion]].",
+    "Vai alla campana [[Old Man Gen's House]], girati e usa la manovella sul meccanismo accanto alla casa: si apre la cantina.",
+    "Segui il passaggio nella cantina, sconfiggi i burattini e il nemico in cima alla scala.",
+    "Raccogli la seconda [[Memory Flower]]: scopri cosa è successo al figlio."
+   ],
+   "reward": [
+    "[[Merciful Dew]] (medicina)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t31",
+   "en": "Lion Dance Hall Depths",
+   "tab": "Collectibles",
+   "region": "[[Pangzhen]]",
+   "giver": "[[Memory Flower]] del [[Lion Dance Grandmaster]]",
+   "start": "Si attiva raccogliendo il primo dei 6 fiori del [[Lion Dance Grandmaster]] (obiettivo \"Collect the Memory Flowers of the Lion Dance Grandmaster\").",
+   "unlock": "Capitolo [[Town of Death]] / [[The Heart's Trail]] ([[Pangzhen]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Fiore I <b>New Year's Greetings</b>: a circa 21 m dalla campana [[Marketplace]], nel negozio aperto dall'altra parte della strada, sull'angolo di un tavolo vicino a un albero secco in vaso.",
+    "Fiore II <b>The Introduction</b>: scendi per circa 89 m dalla campana [[Pavilion of Knowledge Crossroads]] fino a una bancarella sotto tendoni rossi.",
+    "Fiore III <b>Truth and Illusion</b>: circa 237 m a piedi dalla campana [[Pavilion of Knowledge Crossroads]], vicino a una lanterna di pietra in cima a una scala, su una terrazza piena di radici. Lo sorvegliano due [[Vessel Vagrant]], altri due [[Blue Rider]] sono in fondo alla scala.",
+    "Fiore IV <b>Wondrous Art</b>: circa 80 m dalla campana [[Pond of Fading Song]], in una sala buia con tende dentro un cortile murato.",
+    "Fiore V <b>The Unexpected Turn</b>: circa 145 m a piedi dalla campana [[Lion Dance Hall]], su un vicolo di pietra accanto a un cortile di magazzini a gradoni.",
+    "Fiore VI <b>Wooden Man</b>: circa 125 m dalla campana [[Lion Dance Hall]], oltre il doppio cancello rosso, ai piedi di una scala sotto una piattaforma. Il gruppo di nemici nel cortile non ti attacca se resti a più di 30 m."
+   ],
+   "reward": [
+    "+10% HP massimi (set completo)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t32",
+   "en": "Don't Forget Me",
+   "tab": "Tales",
+   "region": "[[Pangzhen]] → [[Mountain of Imprisonment]]",
+   "giver": "[[Yu Ling]] (la donna della locanda) / [[Zhou Ping]]",
+   "start": "A [[Pangzhen]], vicino alla campana [[Marketplace]] (circa 33 m), c'è una locanda: al piano alto (o sul tetto) una donna ripete \"Senior Brother Zhou\". È [[Yu Ling]]. Secondo alcune guide l'edificio è dietro una nebbia che si toglie con l'[[Illusory Pipa]]. Elimina i nemici dei due piani e parlale. La Tale può partire anche parlando con [[Zhou Ping]] nella sua gabbia.",
+   "unlock": "Capitolo [[Town of Death]] per l'incontro; il resto nel capitolo facoltativo [[Treason and Confinement]] ([[Mountain of Imprisonment]]).",
+   "miss": true,
+   "deadline": "Sulla [[Mountain of Imprisonment]] <b>parla con [[Zhou Ping]] nella gabbia prima di raccogliere il [[Tiger-Head Switch]]</b>: se prendi prima l'interruttore, Zhou Ping muore e la Tale non si può finire.",
+   "steps": [
+    "Parla con [[Yu Ling]] nella locanda vicino alla campana [[Marketplace]].",
+    "Sulla [[Mountain of Imprisonment]], dalla campana [[Commander's Platform]] segui il sentiero verso le scale e scendi la collina (circa 106 m). Butta giù l'albero a sinistra dove c'è il burattino e apri la cella: libera [[Zhou Ping]] e parlagli stando accanto alla gabbia.",
+    "Prosegui: dopo aver battuto [[Kui Yanyan, The Deranged]], vicino alla campana [[Shrine Outer Gate]] (circa 46 m, a nord-est dell'arena) ritrovi [[Zhou Ping]] / il suo corpo: ricevi la sua ultima lettera ([[Letter to Yu Ling]]).",
+    "Torna a [[Pangzhen]] alla campana [[Marketplace]], sali al piano di [[Yu Ling]] e parlale mentre hai la lettera."
+   ],
+   "reward": [
+    "[[Ultimate Talisman]] (accessorio offensivo)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t33",
+   "en": "Mandate Encampment",
+   "tab": "Story (capitolo facoltativo)",
+   "region": "[[Mandate Encampment]]",
+   "giver": "Si attiva da sola",
+   "start": "Compare quando raggiungi la strada di montagna del [[Mandate Encampment]]. Per entrare serve la [[Mandate Encampment Outer Gate Key]]: è nel [[Pangzhen Backstreet]], sotto la campana [[Well of Wei Sanchuan]] (vicino a [[Pond of Fading Song]]). Passa il carro macchiato di sangue, entra nel deposito di giare, prendi lo stretto passaggio fino alla piattaforma con le candele rosse e lasciati cadere nella cantina: la chiave brilla per terra accanto a un fiore blu (la sorveglia un gruppo di [[Heartless Healer]]).",
+   "unlock": "Dopo [[The Heart's Trail]] (alcune guide: dopo il boss [[Gu Wanyue]]). Capitolo facoltativo [[Hero or Heretic]].",
+   "miss": false,
+   "deadline": "Non serve per la storia normale, ma diverse guide lo considerano necessario per il finale vero (contiene passi di [[Pillars of Kunlun]], [[The Herald's Illusion]] e [[Illusory Pipa]]).",
+   "steps": [
+    "Apri il portone rosso in cima alla scalinata, a circa 9 m dalla campana [[Mandate Encampment Outer Gate]] (obiettivo \"Reach the main gate of the Mandate Encampment\").",
+    "Alla campana [[Main Encampment Gate]] sconfiggi [[Wan Jun, the Coppermaul]]: ottieni il [[Bashpole]]. Rompi le assi e prendi il tunnel che sale nel campo (\"Venture Deeper into the Mandate Encampment\").",
+    "Qui fai [[Xue, Admirer of Heroes]], [[Daughter of the Dark Sect]], [[The Seven-Stars Formation]], [[The Undying Heroic Spirit]] e la seconda parte di [[Secrets of the Baishan Sect]]."
+   ],
+   "reward": [
+    "[[Bashpole]] (da [[Wan Jun, the Coppermaul]])"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t34",
+   "en": "Xue, Admirer of Heroes",
+   "tab": "Tales",
+   "region": "[[Mandate Encampment]] → [[Pangzhen]]",
+   "giver": "[[Corpse-Eating Xue]]",
+   "start": "Dalla campana [[Mass Grave]] scendi le cenge della rupe nella fossa del campo di battaglia e sconfiggi [[Corpse-Eating Xue]]. Lascia un libro e parte la Tale (\"Collect the Heroes' Belongings from Xue (0/3)\").",
+   "unlock": "Capitolo facoltativo [[Hero or Heretic]] ([[Mandate Encampment]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "<b>[[Plain Hairpin]]</b>: su una roccia muschiosa vicino a un albero, accanto alla campana [[Road to the Training Grounds]] (non la campana [[Training Grounds]]).",
+    "<b>[[Broken Iron Sword]]</b>: dalla campana [[Tower Rear Exit]] segui il fiume fino in fondo (circa 74 m), in una stretta fenditura muschiosa tra grandi rocce. Lì vicino c'è anche la [[Moji's House Key]].",
+    "<b>[[Black Scabbard]]</b>: su un'alta roccia a circa 156 m dalla campana [[Mass Grave]] (112 m da [[Moji's Cenotaph]]), oltre la grotta dopo il cenotafio. Lo sorveglia un [[Mad Arsonist]]; sali dalle assi di legno sulla parete.",
+    "A [[Pangzhen]] porta i tre oggetti al [[Child of Insight]] sul tetto del [[Pavilion of Knowledge]] (circa 48 m dalla campana [[Huang Manor Crossroads]]; serve la [[Pavilion of Knowledge Rooftop Key]]). Scegli <b>\"Xue, Admirer of Heroes\"</b>."
+   ],
+   "reward": [
+    "[[Sha-Chi Headscarf]] (accessorio: +15% recupero di Sha-Chi)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t35",
+   "en": "Daughter of the Dark Sect",
+   "tab": "Tales",
+   "region": "[[Mandate Encampment]]",
+   "giver": "[[Disoriented Swordswoman]]",
+   "start": "Dalla campana [[Dovecote]] (dopo [[Wan Jun, the Coppermaul]], al bivio prendi la salita a sinistra) trova la [[Disoriented Swordswoman]] seduta vicino a un cancello di legno sotto la roccia, a circa 10 m dalla campana. Parlale: obiettivo \"Learn the identity of Red\".",
+   "unlock": "Capitolo facoltativo [[Hero or Heretic]] ([[Mandate Encampment]]).",
+   "miss": true,
+   "deadline": "<b>Non uccidere [[Red, the Mysterious Swordswoman]] sul tetto della torre</b>: se la batti lì, la Tale finisce e perdi fiore e accessorio.",
+   "steps": [
+    "Apri il doppio portone della torre [[Dovecote]], sali la scala interna, corri sul muro con i graffi bianchi ed esci sulla scala esterna fino al tetto.",
+    "Sul tetto ti attacca [[Red, the Mysterious Swordswoman]]. Non finirla: a destra del tetto c'è una catena appesa. Aggrappati e attraversa fino all'altra piattaforma (puoi farlo anche durante lo scontro). Lei dice \"I shall be waiting for you...\" e l'obiettivo diventa \"Will Red appear again?\".",
+    "Prosegui (rompi il pavimento col [[Bashpole]]) fino alla campana [[Three Towers]] e scendi nell'arena del [[Chief Disciple of the Seven-Stars Formation]].",
+    "Nella seconda fase ([[Chief Disciple, Sword of Despair]]), verso metà vita, arriva Red al suo fianco. Batti entrambi: consiglio, Red cura lui spendendo la sua vita, quindi tieni sotto pressione lui e finisci lei quando è bassa.",
+    "Raccogli le due [[Memory Flower]] dei [[Twin Heroes]] vicino alla campana [[Tower Rear Exit]]: quella di Red (\"I. The Mandate's Decision\") ti dà il ciondolo."
+   ],
+   "reward": [
+    "[[Twin Fish Pendant]] (accessorio: danni fino a +20% quando lo Sha-Chi cala)",
+    "+5% HP massimi (i due fiori)",
+    "Dal boss: [[Swordsman's Summon]] e [[Training Grounds Key]]"
+   ],
+   "trueEnding": false,
+   "trophy": "Il boss dà [[Sword Against the Seven Stars]]"
+  },
+  {
+   "id": "t36",
+   "en": "The Seven-Stars Formation",
+   "tab": "Collectibles",
+   "region": "[[Mandate Encampment]]",
+   "giver": "[[Memory Flower]] dei discepoli",
+   "start": "I fiori compaiono solo dopo aver battuto il [[Chief Disciple of the Seven-Stars Formation]] (a circa 9 m dalla campana [[Tower Rear Exit]]). Obiettivo \"Collect the Memory Flowers of the Seven-Stars Disciples\".",
+   "unlock": "Capitolo facoltativo [[Hero or Heretic]] ([[Mandate Encampment]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Fiore I <b>Poison or Cure?</b>: circa 6 m dalla campana [[Cliffside Walkway Entrance]], 17 m più in alto.",
+    "Fiore II <b>An Empty Shell</b>: circa 19 m dalla campana [[Beneath the Watchtower]], 6 m più in alto.",
+    "Fiore III <b>Who Would Care?</b>: circa 28 m dalla campana [[Dovecote]], stessa altezza.",
+    "Fiore IV <b>Beyond Reach</b>: circa 38 m dalla campana [[Cliffside Walkway Entrance]], 9 m più in basso. Dal lato della rupe è murato: arrivaci dalla campana [[Beneath the Watchtower]] (circa 166 m a piedi, senza arrampicate).",
+    "Fiore V <b>All Gain, No Loss</b>: circa 36 m dalla campana [[Cliffside Walkway Entrance]], 33 m più in alto.",
+    "Fiore VI <b>\"Master Bai\"</b>: circa 47 m dalla campana [[Three Towers]], 8 m più in alto. La Tale si chiude toccando il sesto fiore."
+   ],
+   "reward": [
+    "+10% HP massimi"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t37",
+   "en": "The Broad Saber",
+   "tab": "Tales",
+   "region": "[[Mountain of Imprisonment]]",
+   "giver": "[[Wulin Fighter]] in gabbia",
+   "start": "Arriva alla campana [[Hanging Cage Cavern]], sconfiggi i nemici intorno alle celle e parla con il [[Wulin Fighter]] prigioniero nella grotta.",
+   "unlock": "Capitolo facoltativo [[Treason and Confinement]] ([[Mountain of Imprisonment]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Parla con il [[Wulin Fighter]] in gabbia.",
+    "Prosegui fino alla campana [[Cavern Passage]] e sconfiggi [[Bi Feng, Giant Saber Commander]] (il vecchio comandante).",
+    "Torna dal prigioniero nella grotta e digli che il comandante è morto."
+   ],
+   "reward": [
+    "[[Ritual Cauldron Fragment III]] (pezzo di materiale di Soul Tempering)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t38",
+   "en": "Hero's Lament",
+   "tab": "Tales",
+   "region": "[[Mountain of Imprisonment]]",
+   "giver": "[[Liu Yi]]",
+   "start": "Uscito dalla [[Hanging Cage Cavern]], vicino alla campana [[Cavern Passage]], usa la leva lì vicino per abbassare la gabbia di [[Liu Yi]] e parlagli.",
+   "unlock": "Capitolo facoltativo [[Treason and Confinement]] ([[Mountain of Imprisonment]]).",
+   "miss": true,
+   "deadline": "Fallisce se [[Liu Yi]] muore: non colpirlo e completala prima di andare avanti nella montagna.",
+   "steps": [
+    "Abbassa la gabbia e parla con [[Liu Yi]] (obiettivo \"Find Moji's relic\").",
+    "Alla campana [[Commander's Platform]] sali la scala a est della campana (sulla torre), entra nella struttura di legno e prendi la [[Detached Cage Lever]].",
+    "Vai alla campana [[Shrine Outer Gate]]. Sconfiggi [[Kui Yanyan, The Deranged]]: secondo una guida lascia la [[Missing Lift Crank]].",
+    "Scendi fino al campo con le gabbie. Sulla passerella in alto usa la leva sul quarto argano: si abbassa una gabbia di ferro. Esaminala e prendi la [[Moji's Bloodstained Sword]] (\"Pull out Moji's sword\").",
+    "Segui il sentiero in salita finché scendi vicino a [[Liu Yi]] e dagli la spada."
+   ],
+   "reward": [
+    "[[Ink Cut]] (Phantom Edge)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t39",
+   "en": "Ledger of Atonement",
+   "tab": "Tales",
+   "region": "[[Mountain of Imprisonment]]",
+   "giver": "[[Agonized Ironmask]] ([[Chen Zhu]])",
+   "start": "Dalla campana [[Commander's Platform]] segui il sentiero principale: trovi un [[Maskwalker]] non ostile accanto a un burattino (circa 78 m dalla campana [[Shrine Outer Gate]]). È [[Chen Zhu]]. Parlagli più volte finché ti chiede il registro.",
+   "unlock": "Capitolo facoltativo [[Treason and Confinement]] ([[Mountain of Imprisonment]]).",
+   "miss": false,
+   "deadline": "La Tale non fallisce, ma la scelta finale decide come va [[Bai Xue]].",
+   "steps": [
+    "Accetta la richiesta di [[Chen Zhu]].",
+    "Dalla campana [[Shrine Outer Gate]] scendi fino alle grotte e prendi il passaggio che esce sulla parete esterna della rupe: lì c'è il registro.",
+    "Torna da Chen Zhu e consegnalo. Scegli <b>\"This won't absolve you of your sins.\"</b>: lo combatti e sblocchi la versione completa di [[Bai Xue]]."
+   ],
+   "choices": "\"This won't absolve you of your sins.\" = combattimento con Chen Zhu, poi puoi parlare con il burattino femmina accanto a lui (via giusta per [[Bai Xue]]). \"Never mind. Leave him be.\" = lui ti dà subito gli oggetti e se ne va, ma il burattino non si può più raggiungere e (secondo due guide su tre) [[Bai Xue]] non si completa del tutto.",
+   "reward": [
+    "[[Sha-Chi Amber Shard]]",
+    "[[Bloodstained Necklace]]",
+    "[[Backstreet Courtyard Key]]"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t40",
+   "en": "Bai Xue",
+   "tab": "Tales",
+   "region": "[[Mountain of Imprisonment]] → [[Pangzhen]]",
+   "giver": "Burattino femmina accanto a [[Chen Zhu]]",
+   "start": "Dopo aver combattuto [[Chen Zhu]] in [[Ledger of Atonement]] (scelta \"This won't absolve you of your sins.\"), parla con il burattino femmina accanto a lui. Ricevi o usi la [[Bloodstained Necklace]].",
+   "unlock": "Capitolo facoltativo [[Treason and Confinement]]; finale a [[Pangzhen]].",
+   "miss": true,
+   "deadline": "Le guide non sono d'accordo: una dice che non si può perdere, due dicono che con la scelta \"Never mind. Leave him be.\" il burattino non parla più e la Tale non si sblocca (o resta incompleta). Scegli il combattimento per sicurezza.",
+   "steps": [
+    "Parla con il burattino femmina accanto a [[Chen Zhu]] (obiettivo \"Speak to the female puppet beside Chen Zhu\").",
+    "A [[Pangzhen]], dalla campana [[Green Serpent House]] girati, attraversa il ponte di pietra e sali i gradini: apri il doppio portone col lucchetto con la [[Backstreet Courtyard Key]].",
+    "Gira a destra e sali la scala di corda rossa. Sui tetti c'è un [[Baishan Sword Guardian]]. Segui la cengia, corri sul primo muro, attraversa il piano alto e sali il secondo muro.",
+    "Arrivi in una stanza con un letto a baldacchino e fiori blu: c'è il corpo di [[Bai Xue]]. Interagisci, consegna la collana e raccogli le 2 [[Memory Flower]].",
+    "Esci e cerca alla base del grande albero vicino al pozzo del vicolo: trovi l'accessorio."
+   ],
+   "reward": [
+    "[[Snow and Blood]] (accessorio: +10% danni se un nemico vicino sanguina; i nemici subiscono +20% danni da Sanguinamento mentre attaccano)"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t41",
+   "en": "Justice Tarnished",
+   "tab": "Collectibles",
+   "region": "[[Mountain of Imprisonment]]",
+   "giver": "[[Memory Flower]] di [[Huangxing]]",
+   "start": "Si attiva raccogliendo il primo dei 6 fiori di [[Huangxing]]. I fiori non dipendono dal boss: puoi prenderli prima o dopo di lui.",
+   "unlock": "Capitolo facoltativo [[Treason and Confinement]] ([[Mountain of Imprisonment]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Fiore 1 <b>II. The Last Pillar</b>: circa 20 m dalla campana [[Iron Butcher's Camp]], 7 m più in alto, su una cengia di assi sopra il cortile del tempietto rosso (giare sul muro).",
+    "Fiore 2: circa 36 m dalla campana [[Iron Butcher's Camp]], 8 m più in alto.",
+    "Fiore 3 <b>III. Different Paths</b>: circa 47 m dalla campana [[Cavern Passage]], tra fiori blu sulla passerella sopra il terreno della [[Commander's Platform]] (sali il muro di legno con il salto).",
+    "Fiore 4: circa 11 m dalla campana [[Shrine Outer Gate]].",
+    "Fiore 5 <b>V. Zhu Xie</b>: circa 12 m dalla campana [[Shrine Outer Gate]] ma 44 m più in basso: lasciati cadere dalla cengia e scivola sulla parete <b>solo quando compare il tasto</b>, altrimenti muori.",
+    "Fiore 6: circa 46 m dalla campana [[The Lady's Shrine]], 2 m più in alto."
+   ],
+   "reward": [
+    "+10% HP massimi"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t42",
+   "en": "Whiteshadow",
+   "tab": "Collectibles",
+   "region": "[[Meigu Lake]] ([[Phantom Illusionist Ruins]])",
+   "giver": "[[Memory Flower]] del [[Blizzard Blademaster]]",
+   "start": "Si attiva raccogliendo il primo dei 6 fiori del [[Blizzard Blademaster]] nelle [[Phantom Illusionist Ruins]]. Per entrarci servono le 4 maschere degli Accoliti di [[Secrets at the Heart of the Lake]]: offrile al [[Four Guardians' Mirror]] a nord-ovest di [[Meigu Lake]].",
+   "unlock": "Capitolo [[The Lake]], dopo aver raccolto le 4 maschere.",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Fiore I <b>Peril</b>: dalla campana [[Phantom Illusionist Ruins]] vai a est fino al villaggio con la barca ghiacciata. Batti i nemici e aggrappati con la [[Hunter's Chain Sickle]] sul ponte della nave al centro del villaggio.",
+    "Fiore II <b>Pursuit</b>: su una piattaforma di assi innevata accanto a un capanno, circa 7 m sopra il villaggio (salta sui tetti). È tra cespugli di fiori blu.",
+    "Fiore III <b>Into the Depths</b>: nello spiazzo vicino al fianco della montagna, accanto alle passerelle rotte (insediamento nella nebbia, vicino a una tenda).",
+    "Fiore IV <b>The Trap</b>: entra nel sotterraneo dalla tenda del [[Gravely Wounded Illusionist]]. Nella sala con i nemici che esplodono ([[Frost Powderkeg]]) il fiore è a terra accanto alla struttura di legno.",
+    "Fiore V <b>Frenzy</b>: nella zona con i pezzi di edifici che galleggiano, accanto alla campana [[Phantom Illusionist Ruins]] (ci arrivi con la corda sopra il burrone).",
+    "Fiore VI <b>The Seal</b>: torna a [[Meigu Lake]], campana [[Whiteshadow's Fall]]. Salta la cassa con le catene ed entra nella grotta con i relitti, cammina nell'acqua bassa luminosa e salta sul pavimento di assi accanto a una colonna di roccia (circa 35 m dentro)."
+   ],
+   "reward": [
+    "+10% HP massimi"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t43",
+   "en": "Use It Against Them",
+   "tab": "Tales",
+   "region": "[[Crimson Forest]] (ghiacciata)",
+   "giver": "[[Jade Dancer]]",
+   "start": "Dopo l'ingresso nel [[Mirage Estate]] la [[Crimson Forest]] si ghiaccia e si apre la [[Crimson Forest Sha-Chi Tower]] (dalla campana [[Burial Grounds]] vai dritto e sali la collina a destra). In cima, alla campana [[Crimson Forest Sha-Chi Tower 6th Floor]], parla con [[Jade Dancer]].",
+   "unlock": "Fine gioco: dopo l'ingresso nel [[Mirage Estate]]. Servono [[Fiend Saws]] (da [[Young Mistress]]) e [[Iron Gauntlets]] (da [[Stone Hand Iron Fever]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Parla con [[Jade Dancer]] in cima alla torre.",
+    "Equipaggia <b>solo</b> le [[Fiend Saws]] come arma principale e le [[Iron Gauntlets]] come Phantom Edge.",
+    "Sfida [[Jade Dancer]] e [[Iron Fiend]] nell'allenamento e battili usando solo queste armi."
+   ],
+   "reward": [
+    "[[Heel Reinforcement Part]] (materiale di Soul Tempering delle [[Fiend Saws]])"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t44",
+   "en": "Heart of the Fist",
+   "tab": "Tales",
+   "region": "[[Crimson Forest]] (ghiacciata)",
+   "giver": "[[Iron Fiend]]",
+   "start": "In cima alla [[Crimson Forest Sha-Chi Tower]] (campana [[Crimson Forest Sha-Chi Tower 6th Floor]]) parla con [[Iron Fiend]]: ti chiede di accendere l'incenso sulla tomba del suo maestro.",
+   "unlock": "Fine gioco: dopo l'ingresso nel [[Mirage Estate]].",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata.",
+   "steps": [
+    "Parla con [[Iron Fiend]] in cima alla torre.",
+    "Viaggia alla campana [[Burial Grounds]].",
+    "Vai a sud-ovest nel [[Mirrorwood]] innevato: a circa 39 m c'è la grande lapide di pietra del [[Iron Fist Master]]. Interagisci."
+   ],
+   "reward": [
+    "[[Fist Fragment: Shell]] (con [[Fist Fragment: Core]] di [[Young Mistress]] forma [[Worldbreaker Fist]], Soul Tempering delle [[Iron Gauntlets]])"
+   ],
+   "trueEnding": false
+  },
+  {
+   "id": "t45",
+   "en": "Deep in the Valley",
+   "tab": "Mysteries",
+   "region": "[[Weeping Creek Valley]]",
+   "giver": "Si attiva da sola",
+   "start": "Compare nel diario (scheda Story) durante il capitolo [[Against the Flow]], nella parte [[Steel and Steam]] alla [[Valley Sha-Chi Tower]]. Primo obiettivo: \"Search the top of the Steel Tower for the lost key\".",
+   "unlock": "Capitolo [[Against the Flow]] (dopo [[The Hunt, Hunter of the Order]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata; le guide del finale vero la mettono tra le quest viola da chiudere prima del [[Mirage Estate]]. Fallo subito: apre il campo base che serve a [[Festering Secret]] e [[Four Fierce Axes]].",
+   "steps": [
+    "Riposa alla campana [[Valley Sha-Chi Tower Summit]]. Con [[Mind's Eye]] vedi il segnalino, circa 48 m sopra il tetto del padiglione.",
+    "Accanto alla campana sali la colonna di legno con i graffi a X, poi il secondo muro con la X: arrivi sul tetto di tegole.",
+    "Dal tetto prendi il grosso tubo di ferro con le assi sopra: la passerella sul fianco porta al disco in cima alla torre. Non saltare verso il segnalino dal bordo del tetto: cadi di 15 m.",
+    "Sul disco premi il tasto sul raggio di luce arancione: prendi la [[Sha-Chi Tower Base Camp Gate Key]].",
+    "Viaggia alla campana [[Creek Valley Plains Entrance]]. Segui il muro di pietra per circa 6 m fino alla porta di legno col lucchetto e aprila: Tale completata."
+   ],
+   "reward": [
+    "Accesso al [[Sha-Chi Tower Base Camp]]"
+   ],
+   "trueEnding": true
+  },
+  {
+   "id": "t46",
+   "en": "Whence the Weeping",
+   "tab": "Mysteries",
+   "region": "[[Weeping Creek Valley]] → [[Crimson Forest]] → [[Mountain of Imprisonment]] → [[Mount Soulrend]]",
+   "giver": "[[Yu'er]] (dialogo)",
+   "start": "Nella [[Weeping Creek Valley]] chiedi a [[Yu'er]] <b>\"Ask about the Woman's Weeping\"</b>. Lei non ha sentito niente: Soul capisce che il messaggio arriva dalla [[Discordance]]. La quest compare nella scheda Story.",
+   "unlock": "Capitolo [[Against the Flow]].",
+   "miss": true,
+   "deadline": "<b>Prima di attraversare il ponte per il [[Mirage Estate]]</b> completa i passi sulla [[Mountain of Imprisonment]] (\"Reach the Shrine at the summit...\" e \"Enter the depths beneath the Shrine\"): dopo il ponte si bloccano.",
+   "steps": [
+    "\"Find the source of the weeping\": segue la storia nella [[Weeping Creek Valley]].",
+    "\"Search the depths of the forest\": nella [[Crimson Forest]], legato a [[Illusion of Inanis]].",
+    "\"Reach the Shrine at the summit and find the source of the weeping\": sali la [[Mountain of Imprisonment]] (ci arrivi con l'[[Illusory Pipa]]) fino al santuario in cima.",
+    "\"Enter the depths beneath the Shrine\": dopo aver battuto [[Huangxing, the Kunlun Renegade]], nella sala in cima usa il [[Flying Guillotine]] sul meccanismo alla base della statua della [[Lady of the Veil]]. Si apre un buco: buttati dentro. Filmato e risveglio nel [[Realm of Mirage]] accanto a [[Inanis]].",
+    "\"Could the Chord be in the northern mountains?\": la pista prosegue nell'ultima regione, [[Mount Soulrend]]."
+   ],
+   "reward": [
+    "[[Inanis' Radiant Fan]] (Phantom Edge, dopo la caduta nel buco; da verificare se legato a questa quest)"
+   ],
+   "trueEnding": true
+  },
+  {
+   "id": "t47",
+   "en": "Illusory Pipa",
+   "tab": "Mysteries",
+   "region": "[[Village of Lu]] → [[Pangzhen]] → [[Mandate Encampment]] → [[Meigu Lake]]",
+   "giver": "[[Jewel]] / [[Myst]]",
+   "start": "Dopo [[Bai Chilian, Lady of the Twin Serpents]] ricevi la [[Broken Illusory Pipa]]. Nel [[Village of Lu]] parla con [[Jewel]] (chiedi del pianto e mostrale la pipa): ti manda dalla sorella [[Myst]] a [[Pangzhen]].",
+   "unlock": "Fine del capitolo [[Snake's Reflection]]; si chiude nel capitolo [[The Lake]].",
+   "miss": false,
+   "deadline": "Le guide del finale vero dicono di finirla prima di entrare nel [[Mirage Estate]]. Senza l'[[Illusory Pipa]] non arrivi alla [[Mountain of Imprisonment]].",
+   "steps": [
+    "A [[Pangzhen]] trova la taverna dell'Ordine: vicino alla campana [[Huang Manor Crossroads]] c'è un edificio con due lanterne verdi. Dentro, tra le rastrelliere del vino, rompi la giara grande diversa dalle altre: sotto c'è una manovella. Scendi e apri il cancello: incontri [[Myst]] (campana [[Myst's Tavern]]). Mostrale la pipa.",
+    "Testa - <b>[[Illusory Pipa Head]]</b>: sconfiggi [[Dusk, the Puppeteer]] in [[Secrets at the Heart of the Lake]] ([[Village of Lu]]).",
+    "Fondo - <b>[[Illusory Pipa Backplate]]</b>: nel [[Mandate Encampment]], su un tavolo accanto a un incensiere in una stanza dei [[Training Grounds]], circa 43-48 m dalla campana [[Training Grounds Depths]]. Prenderla chiude il capitolo [[Hero or Heretic]]. Non serve battere [[Yubi, No. 21 Swordfighter Puppet]].",
+    "Corde - <b>[[Illusory Pipa Strings]]</b>: sconfiggi [[Yan Qiansui, the Zither Maiden]] in [[Allure of Vanity]] ([[Meigu Lake]]).",
+    "Con i 3 pezzi torna da [[Myst]] al suo tavolo nella [[Myst's Tavern]] e interagisci: ripara l'[[Illusory Pipa]] (Phantom Edge che toglie le barriere di nebbia).",
+    "Sulla barca vai dal molo [[White Serpent House Dock]] al pontile [[Weeping Mistgate]] (circa 70 secondi dritto). Scendi dove ci sono i nastri rossi, suona la campana [[Weeping Mistgate]] in fondo al pontile e segui il sentiero di assi tra i fiori blu (circa 39 m) fino alla nebbia.",
+    "Premi il tasto sulla nebbia ([[Spectral Gate]]): Soul suona la pipa e arrivi sulla [[Mountain of Imprisonment]] (campana [[The Lady's Path]]). Tieni premuto il tasto indicato (circa 3 secondi, poi 5 secondi accanto alla donna che prega)."
+   ],
+   "reward": [
+    "[[Illusory Pipa]] (Phantom Edge)"
+   ],
+   "trueEnding": true
+  },
+  {
+   "id": "t48",
+   "en": "Sha-Chi Powered Boat",
+   "tab": "Mysteries",
+   "region": "[[Pangzhen]]",
+   "giver": "[[Myst]]",
+   "start": "Nella [[Myst's Tavern]] chiedi a [[Myst]] del [[Boat Master]] e di [[Meigu Lake]]: parte la quest (\"Find the Boat Master's mechanical boat\").",
+   "unlock": "Capitolo [[Town of Death]] / [[The Heart's Trail]] ([[Pangzhen]]).",
+   "miss": false,
+   "deadline": "Nessuna; serve per andare avanti verso [[Meigu Lake]].",
+   "steps": [
+    "Ottieni il [[Flaming Mane]]: batti [[Flame, the Mask-Bound Lion Dance Grandmaster]] nelle profondità della [[Lion Dance Hall]] (ti dà il [[Dormant Flaming Mane]]) e fallo riparare da [[Lei Dang]] alla [[Jingyang Hall]].",
+    "Dalla campana [[Pavilion of Knowledge Crossroads]] brucia i rovi sulla strada a est/nord con il [[Flaming Mane]] e scendi verso il porto. Sconfiggi [[Soulclaimer, Elite Shadow Warden]] (ti dà le [[Parting Hooks]]).",
+    "Suona la campana [[Pangzhen Docks]]. La barca del [[Boat Master]] (motore bianco a poppa, bandierine rosse) è ormeggiata a circa 45 m tra due pontili.",
+    "Dal pontile il tasto non compare: vai all'angolo esterno, scendi dalla rampa di assi rotte fino al pianerottolo basso sotto il segnalino e sali sulla barca. Una guida dice che servono anche le note del costruttore e due [[Transcension Core]] (da [[Wu Xuan, The Fallen General]] e [[Gu Wanyue]], boss di storia): da verificare.",
+    "Arrivato a [[Meigu Lake]] suona la campana per sbloccare la mappa."
+   ],
+   "reward": [
+    "Barca per [[Meigu Lake]]",
+    "[[Parting Hooks]] (da [[Soulclaimer, Elite Shadow Warden]])"
+   ],
+   "trueEnding": true
+  },
+  {
+   "id": "t49",
+   "en": "Allure of Vanity",
+   "tab": "Mysteries",
+   "region": "[[Meigu Lake]]",
+   "giver": "[[Memory Flower]] di [[Yan'er]]",
+   "start": "Si attiva quando raccogli il primo dei 6 fiori di [[Yan'er]] sul lago. Serve la barca di [[Sha-Chi Powered Boat]]. Suona la campana [[Meigu Songhouse Dock]]: le distanze partono da lì.",
+   "unlock": "Capitolo [[The Lake]] ([[Meigu Lake]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza confermata; serve per le corde dell'[[Illusory Pipa]].",
+   "steps": [
+    "I fiori galleggiano sull'acqua: avvicina la barca a circa 2 m e premi il tasto dal ponte.",
+    "I <b>Allure of Vanity</b> (circa 200 m): acqua aperta tra le foglie di loto, vicino alla torre in rovina.",
+    "II <b>Bloodline</b> (circa 255 m): una baia bassa con legni di relitti lungo la riva.",
+    "III <b>Into the Lake</b> (circa 100 m): dietro un isolotto con felci. Arriva dal lato del lago aperto, altrimenti la barca si incastra.",
+    "IV <b>Yan Qiansui</b> (circa 110 m): tra i loti sotto la torre in rovina.",
+    "V <b>The Offering</b> (circa 230 m): accanto a un isolotto con una statua di pietra seduta con un nastro rosso.",
+    "VI <b>All Has Changed</b> (circa 195 m): acqua aperta tra tronchi galleggianti.",
+    "Vai sull'isola a circa 19 m dalla campana [[Meigu Songhouse Dock]] (il teatro sommerso) e sconfiggi [[Yan Qiansui, the Zither Maiden]]."
+   ],
+   "reward": [
+    "+10% HP massimi (6 fiori)",
+    "[[Fanatic's Fragment: Attachment]]",
+    "[[Illusory Pipa Strings]]"
+   ],
+   "trueEnding": true
+  },
+  {
+   "id": "t50",
+   "en": "The Herald's Illusion",
+   "tab": "Mysteries",
+   "region": "[[Village of Lu]], [[Mandate Encampment]], [[Mountain of Imprisonment]]",
+   "giver": "Porte magiche (anelli di fuoco)",
+   "start": "Obiettivo \"Open all three doors leading to the Herald's Illusion\". Ogni porta è un anello di fuoco tra due pilastri con corde rosse. Le porte si aprono dal lato opposto, da una stanza segreta: se una è chiusa, girale intorno. Nessuna chiave richiesta.",
+   "unlock": "Capitolo [[Heartless Remnants]] (prima porta); le altre nei capitoli facoltativi [[Hero or Heretic]] e [[Treason and Confinement]].",
+   "miss": false,
+   "deadline": "Le guide del finale vero dicono di finirla prima di entrare nel [[Mirage Estate]] (serve per [[Crimson Manor]] e [[Secrets at the Heart of the Lake]]).",
+   "steps": [
+    "Porta 1 - [[Village of Lu]]: dalla campana [[Puppet Testing Grounds]] cammina circa 96 m in una gola buia e rocciosa (a metà c'è un corpo con il libro [[Thread-Binding Sect: Soul Displacement Puppets]]). Premi il tasto sull'anello di fuoco (1/3). Per uscire usa l'anello dietro di te.",
+    "Porta 2 - [[Mandate Encampment]]: suona prima la campana [[Training Grounds Depths]]; l'anello è a circa 16 m, allo stesso livello (2/3).",
+    "Porta 3 - [[Mountain of Imprisonment]]: dopo [[Huangxing, the Kunlun Renegade]] usa il [[Flying Guillotine]] sul meccanismo sotto la statua della [[Lady of the Veil]] e buttati nel buco. Ti svegli con [[Inanis]] nel [[Realm of Mirage]]: attraversa l'acqua bassa (circa 39 m) fino all'isolotto coi fiori, entra nel portale di luce, suona la campana [[Puppet Cell]] e usa l'anello di fuoco.",
+    "Con tutte e 3 le porte aperte vai sul lato ovest del [[Three-Eyed Puppet]] e guarda la faccia con l'occhio blu: parlagli. Ti dà la [[Puppet's Tongue]] e il [[Crystal Puppet Eye (Yin)]]. Ti dice che l'Araldo vive nella [[Crimson Manor]]: parte [[Crimson Manor]]."
+   ],
+   "reward": [
+    "[[Puppet's Tongue]]",
+    "[[Crystal Puppet Eye (Yin)]]"
+   ],
+   "trueEnding": true
+  },
+  {
+   "id": "t51",
+   "en": "Crimson Manor",
+   "tab": "Mysteries",
+   "region": "[[Weeping Creek Valley]]",
+   "giver": "Nota [[Puppet \"Mute\" Blueprint]]",
+   "start": "Nel [[Village of Lu]], a circa 29 m dalla campana [[Puppet Testing Grounds]], trova la nota [[Puppet \"Mute\" Blueprint]] (un burattino senza lingua da mettere nella [[Crimson Manor]]). L'obiettivo vero arriva con la [[Puppet's Tongue]] di [[The Herald's Illusion]]: \"Use the Mute's Tongue to open the Crimson Manor\".",
+   "unlock": "Dopo [[The Herald's Illusion]] (serve la [[Puppet's Tongue]]).",
+   "miss": false,
+   "deadline": "Le guide del finale vero dicono di finirla prima di entrare nel [[Mirage Estate]]: dentro c'è il [[Crystal Puppet Eye (Yang)]] e la quarta maschera per [[Secrets at the Heart of the Lake]].",
+   "steps": [
+    "Torna nella [[Weeping Creek Valley]], campana [[Valley Sha-Chi Tower Base]]. Oltre il grande calderone di ferro c'è un buco: buttati (circa 14 m, perdi un po' di vita).",
+    "Sotto c'è un muro crepato con un graticcio di legno: attira un [[Powderkeg]] vicino al muro, la sua esplosione lo rompe. Evita la lava e i [[Bronze Man]] in fondo alla sala.",
+    "Prendi l'ascensore fino al cortile, suona la campana [[Crimson Manor]] e premi il tasto sulla faccia scolpita della grande porta rossa: dai la lingua al [[Mute]] e la porta si apre.",
+    "Scendi nel pozzo della villa fino alla campana [[Scavenger Pens]] (circa 14 m dal boss).",
+    "Sconfiggi [[The Puppet Scavenger]] e l'[[Acolyte Hansui]] (consiglio delle guide: usa la [[Blazing Edge]] contro Hansui). La villa non ti fa uscire finché non hai l'occhio.",
+    "Dentro c'è anche il quinto petalo della [[Memory Flower]] di [[Leng Tu]]."
+   ],
+   "reward": [
+    "[[Crystal Puppet Eye (Yang)]]",
+    "[[Hansui's Frost Mask]]",
+    "[[Alloyed Scythe Blade]] (Soul Tempering della [[Hunter's Chain Sickle]])"
+   ],
+   "trueEnding": true,
+   "trophy": "[[Nothing Goes to Waste]] (battere [[The Puppet Scavenger]])"
+  },
+  {
+   "id": "t52",
+   "en": "Secrets at the Heart of the Lake",
+   "tab": "Mysteries",
+   "region": "[[Village of Lu]] → [[Pangzhen]] → [[Weeping Creek Valley]] → [[Meigu Lake]]",
+   "giver": "[[Firefly's Memory Flower]]",
+   "start": "Nel [[Village of Lu]], sopra l'arena di [[Zhuo Bi]], c'è un'aiuola di fiori blu luminosi accanto a un muretto di pietre a secco: premi il tasto. Carta \"Firefly's Memory Flower - I. Heart of the Lake\". La quest compare nella scheda Story.",
+   "unlock": "Capitolo [[Heartless Remnants]] ([[Village of Lu]]); si chiude nel capitolo [[The Lake]].",
+   "miss": true,
+   "deadline": "<b>Decide il finale.</b> Va completata (incluso il dialogo con [[Inanis]] nel [[Realm of Mirage]], che dà il [[Violet Blossom]]) <b>prima che inizi lo scontro con [[Leng Tu, Herald of the Veil]]</b>. Molte guide consigliano di chiuderla prima di attraversare il ponte per il [[Mirage Estate]]: lì il gioco ti avvisa se manca.",
+   "steps": [
+    "Fiori di Firefly (6): I sopra l'arena di [[Zhuo Bi]]; II sulla riva del torrente sotto il ponte di pietra tra le campane [[Well of the Three Puppets]] e [[Temple of Blue Fireflies]] (scendi dal ponte senza farti male); III sulla piattaforma del tempietto circa 170 m in discesa dalla campana [[Covered Bridge]] (prima batti una dozzina di [[Vessel]] e corvi; la discesa è senza ritorno); IV sulla piattaforma di assi oltre la sala con le candele rosse vicino alla campana [[Engine Giant Remains]] (scivola giù dal bordo); V sotto un albero contorto, circa 84 m sotto la campana [[Statue Grounds Entrance]] (scala a pioli, circa 17 nemici; forziere con [[Sha-Chi Amber Shard]]); VI nella sala del [[Temple of Blue Fireflies]], su un mobile intagliato circondato di candele. Tutti e 6 = +10% HP.",
+    "\"Enter Dusk's Refuge\": il muro di nebbia a circa 34 m dalla campana [[Temple of Blue Fireflies]] si apre solo con i 6 fiori.",
+    "\"Explore the canyon to find Dusk\": il canyon ha cadute mortali. Usa la piattaforma vicino alla campana [[Broken Puppet Pit Entrance]] e lasciati cadere nel pozzo. Sconfiggi [[Dusk, the Puppeteer]]: ricevi [[Puppeteer's Bell]] (Phantom Edge) e [[Illusory Pipa Head]].",
+    "\"Find the scarecrows bearing a talisman and defeat the hidden Acolytes (0/4)\": <b>[[Acolyte Yanru]]</b> ([[Yanru's Blazing Mask]]): stagno basso sotto un albero con lanterne nel [[Village of Lu]], vicino a uno spaventapasseri vestito di rosso, circa 56 m dalla campana [[Terraces]]. <b>[[Acolyte Lei Ting]]</b> ([[Leiting's Thunder Mask]]): [[Pangzhen Backstreet]], circa 77 m dalla campana [[Old Man Gen's House]]; brucia la barriera vicino a [[Pond of Fading Song]] con il [[Flaming Mane]]. <b>[[Acolyte Guhe]]</b> ([[Guhe's Venom Mask]]): isola di [[Meigu Lake]] sotto un albero con lanterne, in barca (circa 218 m da [[White Serpent House Dock]]); veleno forte, porta medicine contro il veleno. <b>[[Acolyte Hansui]]</b> ([[Hansui's Frost Mask]]): nella [[Crimson Manor]].",
+    "\"Search the Crimson Manor for the Crystal Eyeball [Yang]\": vedi [[Crimson Manor]] (serve [[The Herald's Illusion]] per la lingua e l'altro occhio).",
+    "\"Collect the four Acolytes' masks and enter the Forbidden Ruins\": campana [[Four Guardians' Mirror]] a nord-ovest di [[Meigu Lake]] (circa 16 m dallo specchio). Senza le 4 maschere dice \"The mirror is unresponsive\". Offrile (una volta sola): arrivi alle [[Phantom Illusionist Ruins]]. Pericoli: [[Snowveil Lurker]] e un [[Grand Director of Music]] con tre [[Frost Songstress]].",
+    "\"Socket the crystal eyeball into Puppet No. 99\": vai alla campana [[Whiteshadow's Fall]]. Sconfiggi [[Blizzard Blademaster, The White Shadow]] (circa 32 m dalla campana; ti dà l'arma [[Whiteshadow]]); il burattino appare solo dopo. <b>Riposa alla campana</b>: dopo non potrai prepararti.",
+    "Premi il tasto sul [[Puppet No. 99]] sul lago ghiacciato (circa 57 m) con entrambi gli occhi: parte il rituale. \"Destroy the 'ritual' at the Heart of the Lake!\": sconfiggi [[The High Elder]].",
+    "Nel [[Realm of Mirage]] <b>parla con [[Inanis]]</b>: ricevi il [[Violet Blossom]]. Questo dialogo è quello che conta per il finale."
+   ],
+   "reward": [
+    "+10% HP massimi (fiori di Firefly)",
+    "[[Puppeteer's Bell]]",
+    "[[Illusory Pipa Head]]",
+    "[[Whiteshadow]] (arma)",
+    "[[Master Healer's Memory]] (nelle [[Phantom Illusionist Ruins]], porta le medicine al massimo)",
+    "[[Violet Blossom]]"
+   ],
+   "trueEnding": true,
+   "trophy": "[[Forbidden Arts Beneath the Lake]]"
+  },
+  {
+   "id": "t53",
+   "en": "Pillars of Kunlun",
+   "tab": "Mysteries",
+   "region": "[[Weeping Creek Valley]] → [[Pangzhen]] → [[Mandate Encampment]] → [[Mountain of Imprisonment]]",
+   "giver": "Discepolo ferito del [[Mandate]]",
+   "start": "Su una cengia rocciosa a est della [[Valley Sha-Chi Tower]] (vicino alla campana [[Waterfall Bridge]]) c'è un discepolo del [[Mandate]] ferito accanto a un fuoco. Parlagli: banner \"Discover what happened to the Pillars of Kunlun\".",
+   "unlock": "Capitolo [[Against the Flow]] (inizio); il resto nei capitoli facoltativi [[Hero or Heretic]] e [[Treason and Confinement]].",
+   "miss": false,
+   "deadline": "Le guide del finale vero dicono di finirla prima di entrare nel [[Mirage Estate]].",
+   "steps": [
+    "Parla con il discepolo ferito vicino alla campana [[Waterfall Bridge]].",
+    "\"Head to the Mandate Encampment...\": il cancello esterno è chiuso. \"Find Wei Sanchuan in Pangzhen\": nel [[Pangzhen Backstreet]] scendi alla campana [[Well of Wei Sanchuan]] (vicino a [[Pond of Fading Song]], dove canta [[Gu Wanyue]]). Nella cantina delle giare trovi la [[Mandate Encampment Outer Gate Key]] (vedi [[Mandate Encampment]]).",
+    "\"Enter the Mandate Encampment\": apri il portone rosso vicino alla campana [[Mandate Encampment Outer Gate]]. Sconfiggi [[Wan Jun, the Coppermaul]] (ti dà il [[Bashpole]]).",
+    "\"Head to the training grounds deep within the Mandate Encampment\": arriva ai [[Training Grounds]].",
+    "\"Head up the Mountain of Imprisonment in search of Huangxing\": ripara l'[[Illusory Pipa]] e suonala allo [[Spectral Gate]] a nord di [[Meigu Lake]] (vedi [[Illusory Pipa]]).",
+    "\"Find Huangxing at the summit\": sali la montagna. Prima del santuario c'è il boss [[Jade-Face]] (ti dà l'arma [[Seamless Death]]).",
+    "\"Confront Huangxing inside the Shrine\": vicino alla campana [[The Lady's Shrine]] entra nell'edificio principale e sconfiggi [[Huangxing, the Kunlun Renegade]] (seconda forma [[Huangxing, the Whirling Executioner]]). Ricevi il [[Flying Guillotine]].",
+    "\"Use the Flying Guillotine to unlock the mechanism at the base of the Lady's statue\": premi l'azione speciale davanti alla base della statua nella stessa sala."
+   ],
+   "reward": [
+    "[[Bashpole]]",
+    "[[Seamless Death]] (arma)",
+    "[[Flying Guillotine]] (Phantom Edge)"
+   ],
+   "trueEnding": true,
+   "trophy": "[[Crossroads of Blood]] (battere [[Huangxing, the Kunlun Renegade]])"
+  },
+  {
+   "id": "t54",
+   "en": "Lóng Pillar",
+   "tab": "Collectibles",
+   "region": "[[Weeping Creek Valley]], [[Crimson Forest]], [[Meigu Lake]], [[Mirage Estate]]",
+   "giver": "[[Lóng Pillar]]",
+   "start": "Si attiva toccando il primo [[Lóng Pillar]] (la testa di drago di pietra con gli occhi rossi). Obiettivo \"Find and touch the Lóng Pillars hidden throughout the land\". All'inizio il pilastro offre solo \"Continue\" / \"Leave\".",
+   "unlock": "Capitolo [[Against the Flow]] (primo pilastro nella [[Weeping Creek Valley]]).",
+   "miss": false,
+   "deadline": "Nessuna scadenza propria; le prove collegate ([[Bloodline Awakening]]) vanno finite prima di [[Leng Tu, Herald of the Veil]].",
+   "steps": [
+    "Tocca tutti e 5 i pilastri: posizioni in [[Bloodline Awakening]]."
+   ],
+   "reward": [
+    "Premi delle prove: vedi [[Bloodline Awakening]]"
+   ],
+   "trueEnding": true
+  },
+  {
+   "id": "t55",
+   "en": "Bloodline Awakening",
+   "tab": "Mysteries",
+   "region": "[[Weeping Creek Valley]], [[Crimson Forest]], [[Meigu Lake]], [[Phantom Illusionist Ruins]], [[Mirage Estate]]",
+   "giver": "[[Lóng Pillar]]",
+   "start": "Tocca un [[Lóng Pillar]] e scegli \"Continue\": obiettivo \"Return to the Lóng Pillar after new discoveries\". Le prove si aprono quando suoni la [[Crane Bell]] nella casetta di [[Lóng Pillar Overlook]] nella [[Weeping Creek Valley]]: l'obiettivo diventa \"Return to the Lóng Pillar to investigate\". Prima, i pilastri non hanno il tasto di interazione.",
+   "unlock": "Le prove sono di fine gioco: l'ultima si può fare solo dopo l'ingresso nel [[Mirage Estate]] (momento esatto di sblocco da verificare).",
+   "miss": true,
+   "deadline": "<b>Decide il finale vero.</b> Tutte e 5 le prove vanno vinte <b>prima che inizi lo scontro con [[Leng Tu, Herald of the Veil]]</b> (ultimo avviso alla campana [[The Last Chance]] su [[Mount Soulrend]]). È l'unica quest del finale che puoi chiudere dopo il [[Mirage Estate]].",
+   "steps": [
+    "Suona la [[Crane Bell]] nella casetta di [[Lóng Pillar Overlook]] ([[Weeping Creek Valley]]).",
+    "Pilastro [[Weeping Creek Valley]]: vicino alla campana [[Weeping Creek Lóng Pillar]], in una pozza del torrente cerchiata di rosso (nella grotta oltre il ponte di [[Lóng Pillar Overlook]]).",
+    "Pilastro [[Crimson Forest]]: vicino alla campana [[Mirrorwood Lóng Pillar]], davanti alla cascata a nord delle [[Burial Grounds]].",
+    "Pilastro [[Meigu Lake]]: in barca fino alla campana [[Midlake Lóng Pillar Dock]] (est del lago).",
+    "Pilastro innevato: nelle [[Phantom Illusionist Ruins]], oltre il [[Four Guardians' Mirror]] (servono le 4 maschere).",
+    "Pilastro [[Mirage Estate]]: dalla campana [[Mirage Estate Lóng Pillar]] sali la grande scala di pietra fino alla testa di drago sulla terrazza in alto (lato ovest).",
+    "In ogni prova parli con il [[Man in Black]] e duelli con un guerriero mascherato del [[Bastion of Mó]] ([[The Gold-Masked One]]). Leggi il suggerimento a schermo: ogni duello ha un trucco. L'ordine è libero: il premio dipende da quante prove hai vinto, non dal pilastro.",
+    "Il quinto duello è contro [[Mó Yuan, Leader of the Bastion of Mó]]: vincerlo chiude la quest (5/5)."
+   ],
+   "reward": [
+    "1ª prova: [[Counterstrike Bracers]]",
+    "2ª prova: [[Miraculous Scabbard]]",
+    "3ª prova: [[The Quenched Flaming Grip]]",
+    "4ª prova: [[Chaos Iron Fragment I]]",
+    "5ª prova: [[Bastion of Mó Mask]] (una guida cita anche [[Infernal Rouge]])"
+   ],
+   "trueEnding": true,
+   "trophy": "[[Phantom and Blade]]"
+  }
+ ],
+ "order": [
+  {
+   "when": "Capitolo [[Against the Flow]] ([[Weeping Creek Valley]]), appena incontri [[Yu'er]]",
+   "do": [
+    "[[Flesh Lily]]: scegli \"Ask How to Save Her Father\".",
+    "[[Whence the Weeping]]: scegli anche \"Ask about the Woman's Weeping\".",
+    "[[Four Fierce Axes]]: leggi subito le pagine vicino a [[Broken Puppet Valley]] e [[Outpost Courtyard]].",
+    "[[Purge the Sect]]: sali sul tetto dell'[[Outpost]] e parla con il [[Brooding Old Archer]]; poi ripulisci il [[Ruthless Archer Camp]].",
+    "[[Pillars of Kunlun]]: parla con il discepolo ferito vicino alla campana [[Waterfall Bridge]]."
+   ]
+  },
+  {
+   "when": "Capitolo [[Against the Flow]], dopo [[Peng Meng, the Axemaster]]",
+   "do": [
+    "[[Apprentice Healer]]: prendi la ricetta da [[Yu'er]] e consegna le 3 erbe <b>prima di lasciare la valle</b>.",
+    "[[Festering Secret]]: rompi le catene con la [[Dread Axe]], batti i [[Maskwalker]] e prendi l'ordine dal [[Swordsman Captain]].",
+    "[[Four Fierce Axes]]: pagina [[Captain Wu's Final Letter]] vicino a [[The Axemaster's Holding Cell]]."
+   ]
+  },
+  {
+   "when": "Capitolo [[Against the Flow]], parte [[Steel and Steam]] ([[Valley Sha-Chi Tower]]), prima di lasciare la valle",
+   "do": [
+    "[[Deep in the Valley]]: chiave in cima alla torre e cancello vicino a [[Creek Valley Plains Entrance]].",
+    "[[A Severed Mindseal]]: prima [[Primal Stone]] allo [[Shadow Warden]] in cima alla torre.",
+    "[[Festering Secret]]: porta l'ordine a [[Lieutenant Fu]] e torna dal capitano (pagina [[Gu Lingran's Letter to Sect Leader Ming]] per [[Four Fierce Axes]]).",
+    "[[Four Fierce Axes]]: pagina [[Response from Sect Leader Ming]] vicino a [[Valley Sha-Chi Tower Base]].",
+    "[[Flesh Lily]]: batti [[Hua, Deadly Betrothed]], prendi i [[Twin Flesh Lilies]] e dalli a [[Yu'er]].",
+    "[[Lóng Pillar]]: tocca il pilastro della valle e scegli \"Continue\".",
+    "[[Triple Threat]]: il [[Rift]] è facoltativo e difficile; puoi rimandarlo."
+   ]
+  },
+  {
+   "when": "Capitolo [[Snake's Reflection]] ([[Crimson Forest]]), <b>prima di [[Jing Ye, The Outlaw]]</b>",
+   "do": [
+    "Controlla di aver già consegnato le erbe di [[Apprentice Healer]] (si fa nella valle).",
+    "[[Illusion of Inanis]]: parla con [[Inanis]] alla [[Crane Bell]] e prendi il fiore accanto.",
+    "[[Honor Among Thieves]]: lettera dal nemico al fuoco vicino a [[Outlaw Trap]]."
+   ]
+  },
+  {
+   "when": "Capitolo [[Snake's Reflection]], <b>prima di [[Bai Chilian, Lady of the Twin Serpents]]</b> (grande punto di chiusura)",
+   "do": [
+    "[[Honor Among Thieves]]: consegna la lettera al [[Gentle Thief]] e rispondi alle 3 domande.",
+    "[[A Healer's Mercy]]: cura i 4 ladri e torna da [[Yu'er]].",
+    "[[Secrets of the Baishan Sect]]: accettala da [[Lanlan]] sul ponte e parla con [[Junior Sister Meng]] nella cantina della [[Cliffside Lodge]].",
+    "[[The Wily Hare's Three Dens]] e [[Quick Hand's Request]]: libera [[Quick Hand Zhang]] alla campana [[Trail of Cages]] e prendi i 3 tesori della foresta.",
+    "[[Resonant Strings]]: 6 fiori di [[Inanis]]; [[Heart of the Banyan]]: albero vicino a [[Parting Mists]].",
+    "Ultimo controllo: [[Purge the Sect]], [[Festering Secret]] e la consegna di [[Flesh Lily]] devono essere chiuse."
+   ]
+  },
+  {
+   "when": "Capitolo [[Heartless Remnants]] ([[Village of Lu]]), <b>prima di entrare nel pozzo / [[Smuggler's Tunnel]]</b>",
+   "do": [
+    "[[Leave None Alive]]: torna all'[[Outpost]] e al [[Thieves' Camp]], dai il [[Thief's Manual]] al [[Wounded Thief]] e le [[Prayer Beads]] al monaco (\"Do not believe\").",
+    "[[Four Fierce Axes]]: mentre sei all'[[Outpost]], prendi l'ultima pagina vicino a [[The Lady's Cave]] con la [[Hunter's Chain Sickle]].",
+    "[[The Journey Home]] e [[Young Master Lan]]: parla con [[Old Man Gen]] e [[Lan Shaodi]]."
+   ]
+  },
+  {
+   "when": "Capitolo [[Heartless Remnants]], <b>prima di [[Mu Xiaokui]]</b> e prima di entrare a [[Pangzhen]]",
+   "do": [
+    "[[Young Mistress]]: tutti e 5 i nastri.",
+    "[[The Journey Home]]: dopo il tunnel torna da Gen e accetta (\"Immediately agree...\" poi \"Agree...\").",
+    "[[Young Master Lan]]: dopo il tunnel torna da Lan.",
+    "[[Secrets at the Heart of the Lake]]: 6 fiori di Firefly, [[Dusk, the Puppeteer]] e [[Acolyte Yanru]].",
+    "[[A Puppet's Wooden Heart]], [[A Dream of Motherhood]], [[Dahuang]] (prendi la campanella), [[Cui]] (dopo [[Yuzan]]).",
+    "[[The Herald's Illusion]] porta 1, nota di [[Crimson Manor]], [[Illusory Pipa]] (parla con [[Jewel]]), tesori del [[Village of Lu]] per [[Quick Hand's Request]]."
+   ]
+  },
+  {
+   "when": "Capitoli [[Town of Death]] / [[The Heart's Trail]] / [[The Four Serpent Houses]] ([[Pangzhen]])",
+   "do": [
+    "Nella [[Myst's Tavern]] prendi [[The Sword and the Way]], [[The Star Performer]], [[The Undying Heroic Spirit]], [[The Cube]], [[Sha-Chi Powered Boat]] e mostra la pipa a [[Myst]].",
+    "[[Flesh Lily]]: dopo [[Chang Hong, The Thunder Spear]] entra nella [[Yu'er's House]] con il fiore bianco.",
+    "Con il [[Flaming Mane]]: [[The Journey Home]] (casa di Gen), [[Dahuang]], [[A Mother's Heart]], [[Acolyte Lei Ting]].",
+    "[[Young Master Lan]] (villa), [[A Brother Once More]] (chiave da [[Shopkeeper Niu]]), [[Kin Against Kin]], [[Lion Dance Hall Depths]], [[Don't Forget Me]] (parla con [[Yu Ling]]).",
+    "[[Four Fierce Axes]]: consegna le 7 pagine al [[Child of Insight]].",
+    "[[Mandate Encampment]]: prendi la chiave sotto la campana [[Well of Wei Sanchuan]]."
+   ]
+  },
+  {
+   "when": "Capitolo facoltativo [[Hero or Heretic]] ([[Mandate Encampment]])",
+   "do": [
+    "[[Daughter of the Dark Sect]]: non uccidere [[Red, the Mysterious Swordswoman]] sul tetto, scappa con la catena.",
+    "[[Secrets of the Baishan Sect]]: dopo [[Wu Lengshuang, The Soft Sword]] esamina il corpo di [[Bi Taotao]] <b>prima di [[Yubi, No. 21 Swordfighter Puppet]]</b>.",
+    "[[The Undying Heroic Spirit]]: uccidi i maestri mentre sono in ginocchio; [[The Seven-Stars Formation]]: 6 fiori; [[Xue, Admirer of Heroes]]: 3 oggetti.",
+    "[[The Herald's Illusion]] porta 2, [[Illusory Pipa Backplate]], albero di [[Heart of the Banyan]]."
+   ]
+  },
+  {
+   "when": "Capitolo [[The Lake]] ([[Meigu Lake]])",
+   "do": [
+    "[[Allure of Vanity]] ([[Yan Qiansui, the Zither Maiden]] per le corde), poi ripara l'[[Illusory Pipa]] da [[Myst]].",
+    "[[The Cube]], [[A Brother Once More]] ([[Grief-Stricken Jin]]), [[Kin Against Kin]], [[Acolyte Guhe]], seconda pietra di [[A Severed Mindseal]].",
+    "[[Zhu Yuan, the Searing Blade]] per [[Scorching Flames]] ([[Triple Threat]]); tesori del lago per [[Quick Hand's Request]]; albero di [[Heart of the Banyan]]."
+   ]
+  },
+  {
+   "when": "Capitolo facoltativo [[Treason and Confinement]] ([[Mountain of Imprisonment]])",
+   "do": [
+    "[[Don't Forget Me]]: parla con [[Zhou Ping]] in gabbia <b>prima di prendere il [[Tiger-Head Switch]]</b>.",
+    "[[Cui]]: libera [[Lu Sanqian]] e dagli la [[Rootless Dew]].",
+    "[[Hero's Lament]] (Liu Yi deve restare vivo), [[The Broad Saber]], [[Ledger of Atonement]] (scegli \"This won't absolve you of your sins.\") e poi [[Bai Xue]].",
+    "[[Justice Tarnished]], albero di [[Heart of the Banyan]], [[Pillars of Kunlun]] ([[Huangxing, the Kunlun Renegade]]), [[Whence the Weeping]] (buco sotto la statua), [[The Herald's Illusion]] porta 3."
+   ]
+  },
+  {
+   "when": "Dopo la montagna, <b>prima di attraversare il ponte per il [[Mirage Estate]]</b> (porta della [[Green Serpent House]], fine di [[The Four Serpent Houses]])",
+   "do": [
+    "[[Crimson Manor]]: [[Acolyte Hansui]] e [[Crystal Puppet Eye (Yang)]].",
+    "[[Secrets at the Heart of the Lake]]: [[Four Guardians' Mirror]], [[Phantom Illusionist Ruins]], [[Puppet No. 99]], [[The High Elder]] e dialogo con [[Inanis]] ([[Violet Blossom]]).",
+    "[[Whiteshadow]] e gli altri tesori delle [[Phantom Illusionist Ruins]]; [[The Journey Home]]: [[War Wagon]] da Gen al [[Frozen Lake Dock]].",
+    "[[Bai Xue]] e [[Don't Forget Me]]: consegne finali a [[Pangzhen]].",
+    "Controlla che tutte le quest viola (Mysteries) siano chiuse, tranne [[Bloodline Awakening]]: il gioco ti avvisa se manca [[Secrets at the Heart of the Lake]]."
+   ]
+  },
+  {
+   "when": "Capitolo [[The Way Forward]] ([[Mirage Estate]]) e [[Crimson Forest]] ghiacciata",
+   "do": [
+    "[[Triple Threat]]: 3 fiori nel [[Mirage Estate]], [[Blazing Edge]] e scontro con [[Yucong, No. 34 Twisted Puppet]].",
+    "[[Quick Hand's Request]]: tesori del [[Mirage Estate]], consegnali nel covo del [[Mirage Estate]]; quinto covo di [[The Wily Hare's Three Dens]].",
+    "[[A Severed Mindseal]] (terza pietra), [[Use It Against Them]], [[Heart of the Fist]] nella [[Crimson Forest Sha-Chi Tower]].",
+    "[[Bloodline Awakening]]: pilastro del [[Mirage Estate]] e tutte le 5 prove."
+   ]
+  },
+  {
+   "when": "Capitolo [[A Soul's Worth]] ([[Mount Soulrend]]), <b>prima della campana [[The Last Chance]]</b>",
+   "do": [
+    "[[A Severed Mindseal]]: ultima pietra a [[Spectral Blade]]; [[Cui]]: genitori di Cui.",
+    "Verifica [[Bloodline Awakening]] 5/5 e [[Secrets at the Heart of the Lake]] completa: il finale si decide all'inizio dello scontro con [[Leng Tu, Herald of the Veil]]."
+   ]
+  }
+ ],
+ "trueEnding": [
+  "Il finale vero si chiama [[Final Battle]] e dà il trofeo [[With Heart and Blood]]. Gli altri finali: [[Lóng's Roar]] (lago fatto, pilastri no) e [[Annihilation]] (lago non fatto). [[Undying Grudge]] esiste solo nella modalità [[66 Days]].",
+  "Requisito 1 (confermato da tutte le fonti): completa [[Secrets at the Heart of the Lake]] fino a battere [[The High Elder]], poi <b>parla con [[Inanis]] nel [[Realm of Mirage]]</b> (ricevi il [[Violet Blossom]]).",
+  "Requisito 2 (confermato da tutte le fonti): vinci tutte e 5 le prove dei [[Lóng Pillar]], cioè completa [[Bloodline Awakening]] (il quinto duello è contro [[Mó Yuan, Leader of the Bastion of Mó]]).",
+  "Momento limite: il finale si blocca quando inizia lo scontro con [[Leng Tu, Herald of the Veil]]. La campana [[The Last Chance]] su [[Mount Soulrend]] è l'ultimo avviso: oltre non esci finché non vedi un finale.",
+  "Consigliato da più guide: chiudi tutte le quest viola (scheda Story, Mysteries) prima di attraversare il ponte per il [[Mirage Estate]]: [[Deep in the Valley]], [[Illusion of Inanis]], [[Sha-Chi Powered Boat]], [[Allure of Vanity]], [[Illusory Pipa]], [[Pillars of Kunlun]], [[Whence the Weeping]], [[The Herald's Illusion]], [[Crimson Manor]], [[Secrets at the Heart of the Lake]]. Molte sono comunque passaggi obbligati per la quest del lago.",
+  "Da verificare: alcune guide (Polygon, Game Informer, KeenGamer) chiedono anche di completare tutte le [[Quick Hand's Request]]; KeenGamer aggiunge di battere [[Zhu Yuan, the Searing Blade]] e [[Bi Feng, Giant Saber Commander]]. Altre fonti dicono che le Tale normali non contano. Per sicurezza falle tutte prima di [[Leng Tu, Herald of the Veil]].",
+  "Non contano per il finale (secondo allthings.how): [[The Undying Heroic Spirit]], [[Hero's Courage]], i set di [[Memory Flower]] e le scelte con [[Chen Zhu]]. Anche la risposta al padre di [[Yu'er]] non cambia il finale."
+ ],
+ "missables": [
+  {
+   "en": "[[Apprentice Healer]]",
+   "deadline": "Consegna le 3 erbe prima di battere [[Jing Ye, The Outlaw]] (quando [[Yu'er]] lascia l'[[Outpost]])."
+  },
+  {
+   "en": "[[Flesh Lily]]",
+   "deadline": "Dai i [[Twin Flesh Lilies]] a [[Yu'er]] prima di [[Bai Chilian, Lady of the Twin Serpents]] / arrivo al [[Village of Lu]]; poi tieni il [[Flesh Lily]] per il padre a [[Pangzhen]]."
+  },
+  {
+   "en": "[[Purge the Sect]]",
+   "deadline": "Prima di battere [[Bai Chilian, Lady of the Twin Serpents]]."
+  },
+  {
+   "en": "[[Festering Secret]]",
+   "deadline": "Prima di battere [[Bai Chilian, Lady of the Twin Serpents]]."
+  },
+  {
+   "en": "[[Four Fierce Axes]]",
+   "deadline": "Prendi [[Gu Lingran's Letter to Sect Leader Ming]] (da [[Festering Secret]]) prima di [[Bai Chilian, Lady of the Twin Serpents]]."
+  },
+  {
+   "en": "[[Honor Among Thieves]]",
+   "deadline": "Prima di battere [[Bai Chilian, Lady of the Twin Serpents]]."
+  },
+  {
+   "en": "[[A Healer's Mercy]]",
+   "deadline": "Prima di battere [[Bai Chilian, Lady of the Twin Serpents]]."
+  },
+  {
+   "en": "[[Secrets of the Baishan Sect]]",
+   "deadline": "Accettala prima di [[Bai Chilian, Lady of the Twin Serpents]]; esamina il corpo di [[Bi Taotao]] prima di battere [[Yubi, No. 21 Swordfighter Puppet]]."
+  },
+  {
+   "en": "[[A Severed Mindseal]]",
+   "deadline": "Momento di fallimento non noto: consegna la prima pietra prima di lasciare la [[Weeping Creek Valley]] e fai ogni passo appena puoi."
+  },
+  {
+   "en": "[[The Wily Hare's Three Dens]] / [[Quick Hand's Request]]",
+   "deadline": "Libera [[Quick Hand Zhang]] nella [[Crimson Forest]]; consegna il set del [[Mirage Estate]] nel covo del [[Mirage Estate]] per avere la [[Thundermoon Lantern]]."
+  },
+  {
+   "en": "[[Leave None Alive]]",
+   "deadline": "Prima di entrare nel pozzo / [[Smuggler's Tunnel]] del [[Village of Lu]]; col monaco scegli \"Do not believe\"."
+  },
+  {
+   "en": "[[Young Mistress]]",
+   "deadline": "Tutti e 5 i nastri prima di combattere [[Mu Xiaokui]] (altrimenti niente [[Fiend Saws]] e [[Fist Fragment: Core]])."
+  },
+  {
+   "en": "[[The Journey Home]]",
+   "deadline": "Dopo il [[Smuggler's Tunnel]] accetta la richiesta di Gen prima di arrivare al [[Pangzhen Backstreet]] (fine di [[Town of Death]])."
+  },
+  {
+   "en": "[[Young Master Lan]]",
+   "deadline": "Riferisci a [[Lan Shaodi]] che il tunnel è libero prima di entrare a [[Pangzhen]]."
+  },
+  {
+   "en": "[[Daughter of the Dark Sect]]",
+   "deadline": "Non uccidere [[Red, the Mysterious Swordswoman]] sul tetto della [[Dovecote]]."
+  },
+  {
+   "en": "[[The Undying Heroic Spirit]]",
+   "deadline": "Al massimo 2 liberazioni sbagliate: uccidi ogni maestro mentre è in ginocchio."
+  },
+  {
+   "en": "[[Don't Forget Me]]",
+   "deadline": "Parla con [[Zhou Ping]] nella gabbia prima di prendere il [[Tiger-Head Switch]]."
+  },
+  {
+   "en": "[[Cui]]",
+   "deadline": "Dai la [[Rootless Dew]] a [[Lu Sanqian]] quando lo liberi (altrimenti perdi il [[Crude Radiant Heart]])."
+  },
+  {
+   "en": "[[Hero's Lament]]",
+   "deadline": "Fallisce se [[Liu Yi]] muore."
+  },
+  {
+   "en": "[[Bai Xue]]",
+   "deadline": "In [[Ledger of Atonement]] scegli \"This won't absolve you of your sins.\" (le fonti non sono d'accordo se l'altra scelta la blocchi)."
+  },
+  {
+   "en": "[[Whence the Weeping]]",
+   "deadline": "Passi sulla [[Mountain of Imprisonment]] prima di attraversare il ponte per il [[Mirage Estate]]."
+  },
+  {
+   "en": "Tutte le quest viola (Mysteries)",
+   "deadline": "Prima di attraversare il ponte per il [[Mirage Estate]] (il gioco avvisa se manca [[Secrets at the Heart of the Lake]])."
+  },
+  {
+   "en": "[[Secrets at the Heart of the Lake]] e [[Bloodline Awakening]]",
+   "deadline": "Prima che inizi lo scontro con [[Leng Tu, Herald of the Veil]] (finale vero)."
+  }
+ ],
+ "count": "Il diario del gioco (menu Quests) ha 63 voci in tre schede: Story 20 (9 missioni principali dorate + 11 \"Mysteries\" viola), Tales 33 e Collectibles 10 (dati di gioco riportati da wikily.gg e TechWiser). Per questo le guide danno numeri diversi: 33 = solo la scheda Tales (KeenGamer, TechWiser); 63 = tutto il diario, storia compresa; 54 = Metabot, che conta Tales + Collectibles + Mysteries dai file del gioco (33+10+11, con piccole differenze: include la voce \"Mandate Encampment\" e non \"Deep in the Valley\"); 39 non ha una spiegazione chiara in nessuna fonte trovata (probabilmente un conteggio parziale, come le 41 di PowerPyx = 32 Tales + 9 Collectibles o le 42 di Vandal). Questa guida copre 55 voci: le 33 Tales, le 10 Collectibles, le 11 Mysteries e la voce \"Mandate Encampment\" del capitolo facoltativo [[Hero or Heretic]], che alcune guide elencano tra le Tales.",
+ "notes": "Fonti principali: KeenGamer (33 Tales), allthings.how (lista con obiettivi del diario, pagine per singola quest, missables, finali), PowerPyx (side quests e finale vero), Vandal (lista relatos), Metabot e wikily.gg (dati di gioco), Game8, GameTrek, GameSpot, kungfupunk, Maxroll, IGN. Le fonti danno l'uscita del gioco al 29 ottobre 2026. DISCREPANZE: 1) Finale vero: allthings dice che contano solo [[Secrets at the Heart of the Lake]] e [[Bloodline Awakening]]; PowerPyx/Insider Gaming chiedono tutte le Mysteries; Polygon/Game Informer/KeenGamer aggiungono [[Quick Hand's Request]]; solo KeenGamer cita [[Zhu Yuan, the Searing Blade]] e [[Bi Feng, Giant Saber Commander]]. 2) [[Bai Xue]]: per allthings (pagina missables) non si perde, per PowerPyx e per la pagina allthings di Bai Xue serve la scelta del combattimento con [[Chen Zhu]]. 3) Ricompensa di [[Apprentice Healer]]: [[Medicine Case]] per quasi tutte le guide, [[Calming Gourd]] per GameTrek (il Calming Gourd è di [[A Healer's Mercy]]). 4) Inizio di [[Don't Forget Me]]: donna sul tetto/piano alto della locanda vicino a [[Marketplace]]; alcune guide dicono che l'edificio è dietro una nebbia da togliere con l'[[Illusory Pipa]]. 5) [[Dahuang]]: due percorsi diversi (da [[Pond of Fading Song]] o da [[Narrow Alley Residence 2nd Floor]]), entrambi nel [[Pangzhen Backstreet]]. 6) [[The Undying Heroic Spirit]]: allthings elenca 6 maestri (ne bastano 4), PowerPyx ne elenca 4. 7) [[Sha-Chi Powered Boat]]: per allthings basta salire sulla barca, per kungfupunk servono 2 [[Transcension Core]] (da boss di storia). 8) Ponte del [[Mirage Estate]]: allthings dice che spegne alcune campane della [[Crimson Forest]] ([[Parting Mists]], [[Mirrorwood Depths]], [[Threadbound Great Tree]], [[Burial Grounds]], campane della Sha-Chi Tower), ma la foresta ghiacciata con [[Use It Against Them]] e [[Heart of the Fist]] appare proprio dopo l'ingresso nel Mirage Estate: punto poco chiaro, da verificare. KeenGamer dice che il ponte chiude tutte le quest pre-Mirage non finite; PC Gamer dice di aver chiuso alcuni passi dopo senza problemi. 9) Prove dei [[Lóng Pillar]]: il premio dipende da quante prove hai vinto, non dal pilastro; il momento esatto in cui si sbloccano non è chiaro. 10) [[A Severed Mindseal]]: momento di fallimento e posizione dell'ultima pietra su [[Mount Soulrend]] non verificati. 11) [[Resonant Strings]]: una sola fonte dice che completarla fa aiutare [[Xianyin]] nella seconda fase di [[Bai Chilian, Lady of the Twin Serpents]] (da verificare). 12) [[Quick Hand Zhang]]: non è chiaro se sparisca dalla gabbia (Metabot) o resti lì. 13) Numerazione dei capitoli diversa tra i siti: qui si usano i nomi dei 9 capitoli del gioco ([[Against the Flow]], [[Snake's Reflection]], [[Heartless Remnants]], [[Town of Death]], [[Hero or Heretic]], [[Treason and Confinement]], [[The Lake]], [[The Way Forward]], [[A Soul's Worth]]); [[Steel and Steam]], [[The Heart's Trail]] e [[The Four Serpent Houses]] sono missioni principali dentro questi capitoli. 14) I nomi ufficiali degli occhi sono \"Crystal Puppet Eye [Yin]\" e \"[Yang]\": qui sono scritti con le parentesi tonde per non rompere il formato [[ ]]. 15) Dopo il finale si può tornare a esplorare (PowerPyx): le Tale normali non finite si possono chiudere dopo, tranne quelle con un punto di fallimento. 16) La vecchia guida (old_data.json) indicava [[A Brother Once More]] e [[Kin Against Kin]] come mancabili prima del [[Mirage Estate]] e un legame tra [[Hero's Lament]] e il [[Tiger-Head Switch]]: nessuna fonte lo conferma (il Tiger-Head Switch riguarda [[Don't Forget Me]])."
+}

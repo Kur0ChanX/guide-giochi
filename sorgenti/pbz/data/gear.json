@@ -1,0 +1,2134 @@
+{
+ "weapons": [
+  {
+   "en": "[[Wooden Sanguine]]",
+   "type": "una mano (spada di legno)",
+   "traits": "Spada da allenamento di [[Soul]] da ragazzo. Nessun potere speciale. [[Power Surge]]: [[Wooden Blade Flurry]] (raffica rapida di colpi). Danni base molto bassi (circa 161).",
+   "where": "Prologo",
+   "how": "Ce l'hai in automatico nel tutorial del prologo. Non devi fare nulla.",
+   "when": "Prologo [[Diverging Paths]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Serve solo per imparare i comandi. Non usarla in battaglia.",
+   "vote": 2,
+   "dmg": 2,
+   "eff": 6,
+   "upgradePriority": "bassa: è solo l'arma del tutorial, i materiali vanno su altro."
+  },
+  {
+   "en": "[[Sanguine]]",
+   "type": "una mano (spada)",
+   "traits": "La spada di [[Soul]]: forma di spada, peso di una lama pesante. Nessun potere speciale all'inizio. [[Power Surge]]: [[Sweeping Blade]] (fendenti rapidi che non si possono parare). Con i livelli sblocca abilità come [[Chi-Infused Blade]] e [[Phantom Execution]].",
+   "where": "Arma iniziale",
+   "how": "Ce l'hai dall'inizio del gioco.",
+   "when": "Prologo / Cap. 1 [[Against the Flow]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Da sola è debole (circa 200 di danno base), ma è la base di [[Infernal Rouge]], una delle armi migliori. Tienila sempre.",
+   "vote": 5,
+   "dmg": 4,
+   "eff": 8,
+   "upgradePriority": "media: potenziala se pensi di fare tutte le [[Lóng Pillar]], perché il livello resta quando diventa [[Infernal Rouge]] (da verificare); altrimenti meglio [[Jagged Steel]]."
+  },
+  {
+   "en": "[[Sanguine Twin]]",
+   "type": "doppia (due spade corte)",
+   "traits": "Due lame corte, le più veloci della famiglia Sanguine. Nessun potere speciale. [[Power Surge]]: [[Dual-Blade Flurry]] (danza di colpi, non si può parare).",
+   "where": "[[Weeping Creek Valley]]: rastrelliera per armi dopo il primo incontro con [[Yu'er]] (campana [[First Meeting with Yu'er]])",
+   "how": "1) Dopo aver incontrato [[Yu'er]] vicino alla cascata, segui il sentiero in salita. 2) Trovi una rastrelliera di legno con le armi. 3) Interagisci per prenderla.",
+   "when": "Cap. 1 [[Against the Flow]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Veloce ma con pochi danni (circa 200). Vale la pena solo come base per [[Shadowless Edge]].",
+   "vote": 4,
+   "dmg": 4,
+   "eff": 7,
+   "upgradePriority": "bassa: aspetta di poterla trasformare in [[Shadowless Edge]]."
+  },
+  {
+   "en": "[[Jagged Steel]]",
+   "type": "una mano (spada seghettata)",
+   "traits": "Lama arrugginita e seghettata. Ogni colpo riempie la barra del sanguinamento ([[Bleed]]); quando è piena scatta [[Blood Loss]] (grossi danni). [[Power Surge]]: [[Jagged Steel Rampage]]. Livello 5: [[Blood Blade]] (colpo speciale su nemico con guardia rotta). Il sanguinamento NON funziona su Marionette, Corpi d'Oro e Corpi Fantasma, salvo con [[Livingwood Talisman]] (efficacia al 50%). Soul Temper: [[Open Wounds]] (il sanguinamento sale anche se il nemico para).",
+   "where": "[[Weeping Creek Valley]]: vicino alla campana [[Rustblade Pavilion]], dietro la cascata",
+   "how": "1) Segui la missione principale [[Against the Flow]]. 2) Affronta il boss [[Jagged Steel, the Frenzied Brute]]. 3) Battilo e ricevi l'arma. Il primo potenziamento da [[Forge]] (Liv. 1→2) è gratis nel tutorial.",
+   "when": "Cap. 1 [[Against the Flow]]",
+   "miss": false,
+   "tier": "A",
+   "why": "Una delle armi migliori a inizio gioco: quasi tutti i boss umani sanguinano. Per molte guide (egamersworld, ldshop) è da tier S; perde valore contro Marionette se non hai [[Livingwood Talisman]].",
+   "vote": 7,
+   "dmg": 5,
+   "eff": 8,
+   "upgradePriority": "alta: è l'arma più forte che hai nei primi capitoli e il sanguinamento resta utile fino alla fine contro i boss umani."
+  },
+  {
+   "en": "[[Sanguine Reach]]",
+   "type": "due mani (lama lunga)",
+   "traits": "Versione a due mani di Sanguine. Fendenti larghi che colpiscono più nemici. Nessun potere speciale. [[Power Surge]]: [[Longblade Chain Slash]].",
+   "where": "[[Weeping Creek Valley]]: [[Outpost]], appoggiata alla rastrelliera accanto a [[Forge]]",
+   "how": "1) Arriva all'[[Outpost]] e parla con [[Forge]]. 2) Guarda a destra: l'arma è sulla rastrelliera vicino a lei. Prendila prima di andare via.",
+   "when": "Cap. 1 [[Against the Flow]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Buona contro i gruppi ma con pochi danni (circa 200). Il suo vero valore è diventare [[Blazing Edge]].",
+   "vote": 4,
+   "dmg": 4,
+   "eff": 7,
+   "upgradePriority": "bassa: investi solo dopo averla trasformata in [[Blazing Edge]]."
+  },
+  {
+   "en": "[[Scarlet Wraithblade]]",
+   "type": "due mani (lama pesante)",
+   "traits": "Le combo pesanti e le combo Sha-Chi lasciano a terra [[Red Spider Lilies]]: i nemici rallentano e perdono Sha-Chi, dopo 3 secondi i fiori esplodono. Buona rottura scudi. [[Power Surge]]: [[Rouge Bloomstorm]]. Soul Temper: [[Lingering Grudge]] (esplosioni extra; dentro i fiori consumi meno Sha-Chi e ti curi di più).",
+   "where": "[[Weeping Creek Valley]]: [[Flesh Lily Fields]], sotto la [[Sha-Chi Tower]]",
+   "how": "1) Vai alla [[Sha-Chi Tower]] a nord della regione. 2) Nella zona dei macchinari cerca un'apertura con un ponte di legno. 3) Scivola fino in fondo. 4) Nella radura combatti [[Hua, Deadly Betrothed]] (boss opzionale) e vinci.",
+   "when": "Cap. 1 [[Against the Flow]] / [[Steel and Steam]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Danni medi (240) ma controllo dell'area utile. Combo lente: va usata con calma.",
+   "vote": 6,
+   "dmg": 5,
+   "eff": 6,
+   "upgradePriority": "media: utile se ti piacciono le armi pesanti all'inizio; poi ci sono di meglio."
+  },
+  {
+   "en": "[[The Fanatic's Broken Blade]]",
+   "type": "una mano (spada spezzata)",
+   "traits": "Premi Parata + Attacco Pesante per bere: entri nello stato 'brillo' per 15 secondi, recuperi Sha-Chi e i tuoi attacchi diventano spade volanti a distanza (il danno cala con la distanza). [[Power Surge]]: [[Drink Until Dawn]] (da brillo passi a 'ubriaco' per 20 secondi: schivi da solo ma non puoi parare). Soul Temper: diventa [[The Fanatic's Drunken Sword]] (il danno non cala più con la distanza).",
+   "where": "[[Crimson Forest]]: ponte d'ingresso, campana [[Pangzhen Bridge Overlook]]",
+   "how": "1) Entrando nella [[Crimson Forest]] arrivi sul ponte. 2) Batti [[Hua Qianxiao, the Sword Fanatic]]. 3) Ricevi l'arma.",
+   "when": "Cap. 2 [[Snake's Reflection]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Danni base bassi (228) e meccanica complicata. Divertente, ma poco efficace finché non la tempri.",
+   "vote": 4,
+   "dmg": 4,
+   "eff": 4,
+   "upgradePriority": "bassa: solo se vuoi una build a distanza e hai già [[Fanatic's Obsession]]."
+  },
+  {
+   "en": "[[Outlaw Warblade]]",
+   "type": "due mani (sciabola da guerra)",
+   "traits": "Ogni colpo ti ridà vita (furto di vita). Può scambiare vita per più danni. [[Power Surge]]: [[Bloodthirst Frenzy]] (blocchi il nemico e gli succhi il sangue). Il furto di vita non funziona su Marionette, Corpi d'Oro e Corpi Fantasma (al 50% con [[Livingwood Talisman]]). Soul Temper: [[Ruthless Outlaw]] (più a lungo tieni la vita recuperabile, più danni fai, fino a +25%).",
+   "where": "[[Crimson Forest]]: campana [[Outlaw Trap]]",
+   "how": "1) Segui la storia nella [[Crimson Forest]]. 2) Batti [[Jing Ye, the Outlaw]] vicino alla campana [[Outlaw Trap]]. 3) Ricevi l'arma. Attenzione: battere Jing Ye fa fallire la Tale [[Apprentice Healer]] se non l'hai finita.",
+   "when": "Cap. 2 [[Snake's Reflection]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Danni base 240, ma la cura sui colpi la rende molto sicura. GameSpot la consiglia contro [[The Gold-Masked One]] delle [[Lóng Pillar]].",
+   "vote": 6,
+   "dmg": 5,
+   "eff": 7,
+   "upgradePriority": "media: ottima arma 'di sopravvivenza' contro boss umani; meno contro Marionette."
+  },
+  {
+   "en": "[[White Serpent & Crimson Viper]]",
+   "type": "doppia (lama lunga + lama corta)",
+   "traits": "Alterna Pesante+Leggero e Pesante+Parata per una combo infinita che aumenta il danno a ogni giro ([[Twin Serpent Dance]]). Una lama può girare attorno a te. Esecuzione a distanza sui nemici quasi morti ([[Ranged Execution]]). [[Power Surge]]: [[Twin Serpent Frenzy]]. Consuma molto Sha-Chi. Soul Temper: [[Hundred-Knot Serpents]] (richiamando la lama corta evochi serpenti che attaccano).",
+   "where": "[[Crimson Forest]]: boss di fine regione",
+   "how": "1) Arriva alla fine della [[Crimson Forest]]. 2) Batti [[Bai Chilian, Lady of the Twin Serpents]]. 3) L'arma arriva nell'inventario quando ti risvegli nel [[Village of Lu]].",
+   "when": "Cap. 2 [[Snake's Reflection]] (fine)",
+   "miss": false,
+   "tier": "A",
+   "why": "Ottima contro i gruppi e molto fluida. Danni base 260. Varie guide la mettono tra A e S.",
+   "vote": 7,
+   "dmg": 6,
+   "eff": 5,
+   "upgradePriority": "media: buona scelta per la parte centrale del gioco se ti piacciono le armi doppie."
+  },
+  {
+   "en": "[[Freezing Chaos]]",
+   "type": "una mano (spada)",
+   "traits": "Premi Pesante + Parata per cambiare tra tre forme ([[Threefold Shift]]): Acciaio (più danni e rottura guardia), Caos (fiamma che toglie vita e Sha-Chi; i pesanti creano una fiamma fluttuante), Gelo (raffredda e congela). [[Power Surge]]: [[Chaos Erosion]] (attacchi in tutte e tre le forme). Soul Temper: [[Threefold Resonance]] (dopo ogni cambio forma, danni e consumo Sha-Chi nemico molto più alti per 5 secondi).",
+   "where": "[[Crimson Forest]]: campana [[Threadbound Great Tree]] (zona innevata di fine gioco)",
+   "how": "1) Tocca la statua vicino alla campana [[The Lady's Rift]] ([[Weeping Creek Valley]]) e batti [[Aberrant Three-Faced Puppet]]: parte la Tale [[Triple Threat]] e ricevi [[Three-Headed Doll]]. Devi vincere PRIMA di entrare nella [[Mirage Estate]]. 2) Nella [[Mirage Estate]] raccogli i 3 [[Memory Flower]] del burattino (uno al [[Training Grounds]] dopo [[Yuding]], uno sull'altare dove combatti [[Qiu Feng]], uno nel passaggio segreto di [[Leng Tu's Study]]). 3) Entrato nella [[Mirage Estate]], la [[Crimson Forest]] si copre di neve: vai alla campana [[Mirrorwood Entrance]] e poi a [[Threadbound Great Tree]]. 4) Tieni [[Blazing Edge]] in uno dei due slot arma (altrimenti niente terza fase). 5) Batti [[Yucong, No. 34 Twisted Puppet]]: ricevi l'arma e [[Chaos Iron Fragment II]].",
+   "when": "Fine gioco (dopo l'ingresso nella [[Mirage Estate]])",
+   "miss": false,
+   "tier": "S",
+   "why": "324 di danno base, tre elementi in un'arma, controllo con il gelo. Tier S per allthings.how e GameRant.",
+   "vote": 9,
+   "dmg": 9,
+   "eff": 6,
+   "upgradePriority": "alta: è tra le armi con più danni e copre fuoco, gelo e fisico; ottima anche in NG+."
+  },
+  {
+   "en": "[[Tianxuan Bronze Sword]]",
+   "type": "una mano (spada di bronzo)",
+   "traits": "Spada semplice con forte rottura scudi. Potere [[Natural Order]]: parare consuma molto meno Sha-Chi, ma non puoi fare la parata perfetta. [[Power Surge]]: [[Greatness Without Form]] (colpi potenti che spingono via il nemico). Soul Temper: [[Effortless Action]] (anche con la guardia rotta puoi parare pagando un po' di vita).",
+   "where": "[[Village of Lu]]: [[The Lady Grounds]] (campana [[Statue Grounds Entrance]])",
+   "how": "1) Dalla campana [[Statue Grounds Entrance]] vai verso [[The Lady Grounds]]. 2) Batti [[Master Bi Yuan of the Tianxuan Sect]] (boss di storia). 3) Ricevi l'arma. Questo boss ti dà anche uno dei 5 nastri di [[Young Mistress]].",
+   "when": "Cap. 3 [[Heartless Remnants]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Pochi danni (240) e niente parate perfette. Però è comoda per chi non riesce a parare: ottima per i principianti.",
+   "vote": 5,
+   "dmg": 5,
+   "eff": 9,
+   "upgradePriority": "bassa: usala solo se hai difficoltà con le parate; altrimenti i materiali rendono di più su altre armi."
+  },
+  {
+   "en": "[[Fiend Saws]]",
+   "type": "doppia (seghe)",
+   "traits": "Ogni colpo riempie la barra [[Fiend-Aura Erosion]] sul nemico (dura 20 secondi); quando è piena esplode e toglie vita. [[Power Surge]]: [[Fiend Form]] (10 secondi di attacchi che non si possono parare, più danni sui nemici con guardia rotta). Soul Temper: [[Endless Fiend Form]] (dopo l'esplosione, per 3 secondi tutti i colpi sono imparabili).",
+   "where": "[[Village of Lu]]: campana [[Puppet Testing Grounds]], terza fase del boss finale della regione",
+   "how": "1) Prima del boss finale tocca tutti e 5 i nastri rossi della Tale [[Young Mistress]]: vicino alla campana [[Well of the Three Puppets]], al [[Temple of Blue Fireflies]], al padiglione dopo il [[Covered Bridge]], a [[The Lady Grounds]] dopo [[Master Bi Yuan]], e a [[Beneath the Well]]. 2) Controlla che la Tale segni 5/5. 3) Scendi con l'ascensore e affronta [[Mu Xiaokui, Young Mistress of the Order]]. 4) Dopo le sue due fasi arriva la terza fase con [[Jade Dancer]] e [[Iron Fiend]]. 5) Battili: ricevi l'arma e [[Fist Fragment: Core]].",
+   "when": "Cap. 3 [[Heartless Remnants]] (fine)",
+   "miss": true,
+   "tier": "A",
+   "why": "Arma doppia molto forte e presto disponibile; gli attacchi imparabili rompono qualunque difesa. Maxroll la consiglia come alternativa fisica alle [[Baishan Stormswords]].",
+   "vote": 8,
+   "dmg": 7,
+   "eff": 6,
+   "upgradePriority": "alta: è la migliore arma doppia della metà gioco e resta valida fino alla fine."
+  },
+  {
+   "en": "[[Wild Oriole Sword]]",
+   "type": "una mano (spada leggera)",
+   "traits": "Spada leggera e velocissima, lascia marchi ([[Oriole Mark]]) con raffiche di colpi. Premi Pesante + Parata per [[Oriole Song]] (10 secondi: i colpi lanciano onde di lama). [[Power Surge]]: [[Wild Oriole Sword Art]] (raffica imparabile). Soul Temper: diventa [[Tianmiao · Wild Oriole]] (combatti con due spade e le onde diventano più forti).",
+   "where": "[[Village of Lu]]: pontile di legno dopo l'arena di [[Mu Xiaokui]]",
+   "how": "1) Batti [[Mu Xiaokui, Young Mistress of the Order]]. 2) Prima di andare via cammina sul pontile di legno davanti a te. 3) Raccogli la spada che brilla a terra. Se te ne vai, l'ascensore si rompe e non puoi più tornare.",
+   "when": "Cap. 3 [[Heartless Remnants]] (fine)",
+   "miss": true,
+   "tier": "A",
+   "why": "Velocissima e con attacchi a distanza (circa 295 di danno base). Le tier list la mettono tra A e B.",
+   "vote": 7,
+   "dmg": 7,
+   "eff": 6,
+   "upgradePriority": "media: ottima se ti piacciono le spade veloci; da tempra con [[Supreme Order Token]]."
+  },
+  {
+   "en": "[[Armybreaker]]",
+   "type": "due mani (alabarda)",
+   "traits": "Alabarda larga che rompe scudi e formazioni. Quando la impugni o pari un attacco 'lampo blu' fai uno scatto in avanti. [[Power Surge]]: [[Formation Breaking Art]] (svuota molto lo Sha-Chi del nemico). Soul Temper: [[Relentless Rush]] (scatti più forti e non interrompibili).",
+   "where": "[[Pangzhen]]: [[Marketplace]] (campana [[Huang Manor Crossroads]])",
+   "how": "1) Dalla campana [[Huang Manor Crossroads]] segui la strada. 2) Batti [[Cavalrybane, Elite Shadow Warden]] e i due lancieri a cavallo. 3) Ricevi l'arma.",
+   "when": "Cap. 4 [[Town of Death]]",
+   "miss": false,
+   "tier": "B",
+   "why": "288 di danno base e ottima pressione sulla guardia. Semplice da usare.",
+   "vote": 6,
+   "dmg": 7,
+   "eff": 7,
+   "upgradePriority": "media: buona arma a due mani per [[Pangzhen]] e [[Mandate Encampment]]."
+  },
+  {
+   "en": "[[Parting Hooks]]",
+   "type": "doppia (uncini)",
+   "traits": "Premi Pesante + Parata per la [[Guard Stance]]: blocchi e contrattacchi in automatico tutti gli attacchi, tranne quelli 'lampo nero'. [[Power Surge]]: [[Peerless Hook]]. Soul Temper: [[Foretelling Strike]] (parando un 'lampo blu' parte subito il contrattacco).",
+   "where": "[[Pangzhen]]: [[Dockside Warehouse]] (moli a nord-est)",
+   "how": "1) Ottieni [[Flaming Mane]] nella missione [[The Heart's Trail]]. 2) Dalla campana [[Pavilion of Knowledge Crossroads]] brucia i rovi. 3) Sali attraverso [[Mandate Lodgings]] fino al [[Dockside Warehouse]]. 4) Batti [[Soulclaimer, Elite Shadow Warden]] e le due guerriere [[E'mei]]. 5) Ricevi l'arma.",
+   "when": "Cap. 4 [[Town of Death]] / [[The Heart's Trail]]",
+   "miss": false,
+   "tier": "A",
+   "why": "La Guard Stance è molto sicura contro i boss aggressivi. Mobalytics la mette in S, allthings in B.",
+   "vote": 7,
+   "dmg": 7,
+   "eff": 7,
+   "upgradePriority": "media: ottima arma difensiva; scegli lei o [[Fiend Saws]] come arma doppia principale."
+  },
+  {
+   "en": "[[Baishan Stormswords]]",
+   "type": "doppia (spade del vento e del tuono)",
+   "traits": "Le combo normali riempiono la barra del Vento, le combo Sha-Chi quella del Tuono. Con entrambe piene ottieni [[Baishan's Blessing]] (attacco aumentato per 20 secondi) e puoi scatenare [[Lightning Storm]]. Danno da fulmine. [[Power Surge]]: [[Baishan Wind-Thunder Slash]]. Soul Temper: [[Unending Storm]] (la tempesta attira i nemici e ricarica le barre).",
+   "where": "[[Mandate Encampment]]: [[Training Grounds]] (campana [[Road to the Training Grounds]])",
+   "how": "1) Segui la catena [[Illusory Pipa]]. 2) Scendi nelle profondità del [[Training Grounds]]. 3) Batti [[Yubi, No. 21 Swordfighter Puppet]]. 4) Ricevi l'arma.",
+   "when": "Cap. 5 [[Hero or Heretic]]",
+   "miss": false,
+   "tier": "S",
+   "why": "Il fulmine è ottimo contro le Marionette dell'ultima parte del gioco; danni base 312. Tier S per mobalytics, mmoexp e ldshop.",
+   "vote": 9,
+   "dmg": 8,
+   "eff": 6,
+   "upgradePriority": "alta: è la migliore arma doppia disponibile prima del finale."
+  },
+  {
+   "en": "[[Soft Snake Sword]]",
+   "type": "una mano (spada flessibile)",
+   "traits": "Spada flessibile come una frusta. Premi Pesante + Parata poco prima del colpo nemico per deviarlo e rimandare il danno ([[Serpentine Reversal]]). La guardia non consuma Sha-Chi e le schivate diventano passi laterali; dopo una schivata perfetta puoi schivare di nuovo. [[Power Surge]]: [[Wild Serpent Dance]] (più forte se attivata appena prima di un colpo). Soul Temper: [[Final Gambit]] (tieni Pesante per consumare tutto lo Sha-Chi in una raffica).",
+   "where": "[[Mandate Encampment]]: [[Path of the Baishan's Fall]]",
+   "how": "1) Esplora la [[Mandate Encampment]]. 2) Batti [[Wu Lengshuang, the Soft Sword]]. 3) Ricevi l'arma. Nella stessa arena c'è anche la gamba di [[Guardian Idol]].",
+   "when": "Cap. 5 [[Hero or Heretic]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Molto tecnica: forte se sai prendere i tempi, debole se no. Danni base 288.",
+   "vote": 6,
+   "dmg": 7,
+   "eff": 4,
+   "upgradePriority": "bassa: solo per giocatori esperti di parata."
+  },
+  {
+   "en": "[[Sundering Dual Axes]]",
+   "type": "doppia (asce corte)",
+   "traits": "Le combo normali riempiono [[Baleful Aura]]: quando è piena, per 20 secondi fai più danni e consumi più Sha-Chi al nemico. Le combo Sha-Chi lanciano le asce che restano attaccate al nemico e continuano a tagliare. [[Power Surge]]: [[Tiansha Reaving]]. Soul Temper: [[Tiansha Twin Calamities]] (la barra ha due livelli).",
+   "where": "[[Meigu Lake]]: [[White Serpent House]]",
+   "how": "1) Prendi la barca per [[Meigu Lake]]. 2) Segui l'obiettivo [[The Four Serpent Houses]] fino all'isola della campana [[White Serpent House Dock]]. 3) Batti [[Heartpiercer, Elite Shadow Warden]]. 4) Ricevi l'arma.",
+   "when": "Cap. 7 [[The Lake]]",
+   "miss": false,
+   "tier": "A",
+   "why": "Danni base 312 e buon danno continuo. Serve qualche secondo per caricare l'aura.",
+   "vote": 7,
+   "dmg": 8,
+   "eff": 6,
+   "upgradePriority": "media: buona, ma [[Baishan Stormswords]] e [[Fiend Saws]] di solito sono preferite."
+  },
+  {
+   "en": "[[Whiteshadow]]",
+   "type": "due mani (lama lunga)",
+   "traits": "Ogni colpo riempie la barra del freddo e del congelamento. Il nemico congelato subisce molti più danni. [[Power Surge]]: [[White Shadow's Frosthowl]] (colpo in area che congela sicuramente chi colpisce). Soul Temper: [[Deepening Frost]] (il gelo sale anche se il nemico para). Alcuni boss sono immuni al freddo.",
+   "where": "[[Meigu Lake]]: [[Whiteshadow's Fall]], dentro lo specchio [[Four Guardians' Mirror]] (ovest del lago)",
+   "how": "1) Raccogli le 4 [[Acolyte Mask]] battendo i boss nascosti. 2) Portale alla campana [[Four Guardians' Mirror]] sulla secca ghiacciata a ovest di [[Meigu Lake]]. 3) Entri nel regno della [[Discordance]] ([[Phantom Illusionist Ruins]]). 4) Arriva in fondo al sentiero di montagna. 5) Batti [[Blizzard Blademaster]] e ricevi l'arma.",
+   "when": "Cap. 7 [[The Lake]] (contenuto opzionale)",
+   "miss": false,
+   "tier": "S",
+   "why": "Probabilmente la migliore arma a due mani: semplice e con congelamento garantito. Si ottiene tardi, quindi brilla soprattutto in NG+.",
+   "vote": 9,
+   "dmg": 7,
+   "eff": 8,
+   "upgradePriority": "alta: semplice, potente e utile anche in NG+."
+  },
+  {
+   "en": "[[Juggernaut]]",
+   "type": "due mani (sciabolone)",
+   "traits": "Ogni parata ti dà una carica di [[Red Edge]]; con tutte le cariche la lama diventa rossa e un attacco pesante le consuma in un colpo potentissimo ([[Crimson Wheel Slash]]). [[Power Surge]]: [[Bandit-Slaying Rampage]] (marchia i nemici: subiscono più danni). Soul Temper: [[Unfading Sunset]].",
+   "where": "[[Mountain of Imprisonment]]: [[Commander's Platform]]",
+   "how": "1) Avanza nella [[Mountain of Imprisonment]]. 2) Batti [[Bi Feng, Giant Saber Commander]]. 3) Ricevi l'arma.",
+   "when": "Cap. 6 [[Treason and Confinement]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Danni base 288. Forte se pari spesso, lenta da usare.",
+   "vote": 6,
+   "dmg": 7,
+   "eff": 5,
+   "upgradePriority": "bassa: a quel punto del gioco ci sono armi a due mani migliori."
+  },
+  {
+   "en": "[[Seamless Death]]",
+   "type": "doppia (anelli-lama)",
+   "traits": "Anelli affilati che si possono lanciare. Combo veloci e fluide. Nessun potere speciale. [[Power Surge]]: [[Reaping Rings]] (salti indietro e lanci anelli che inseguono il bersaglio). Soul Temper: [[Ringstorm]] (più anelli lanciati).",
+   "where": "[[Mountain of Imprisonment]]: vicino a [[The Lady's Shrine]]",
+   "how": "1) Raggiungi [[The Lady's Shrine]]. 2) Batti [[Jade-Face]]. 3) Ricevi l'arma.",
+   "when": "Cap. 6 [[Treason and Confinement]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Danni base 288 e un po' di attacco a distanza, ma niente meccanica speciale.",
+   "vote": 6,
+   "dmg": 7,
+   "eff": 7,
+   "upgradePriority": "bassa: arma di riserva."
+  },
+  {
+   "en": "[[Crescent Blade]]",
+   "type": "due mani (guandao a mezzaluna)",
+   "traits": "Tieni Parata + Pesante per far girare la lama consumando Sha-Chi ([[Crescent Storm]]): a carica piena entri in [[Qinglong Form]] per 30 secondi. In quella forma l'attacco pesante [[Qinglong Cleave]] uccide subito i nemici deboli. [[Power Surge]]: [[Warm-Wine Qinglong Cleave]]. Soul Temper: [[Sundering Stroke]] (impugnarla o parare un 'lampo blu' ti dà subito la Qinglong Form).",
+   "where": "[[Mirage Estate]]: [[Training Grounds]]",
+   "how": "1) Entra nella [[Mirage Estate]] dalla [[Green Serpent House]]. 2) Vai alla campana [[Training Grounds]]. 3) Batti [[Yuding, No. 12 Crescent Blade Puppet]]. 4) Ricevi l'arma.",
+   "when": "Cap. 8 [[The Way Forward]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Danni base 312 ma arriva tardi; molto forte contro i gruppi. Allthings la mette in A, altri in B.",
+   "vote": 6,
+   "dmg": 8,
+   "eff": 5,
+   "upgradePriority": "bassa: arriva vicino alla fine; meglio per NG+."
+  },
+  {
+   "en": "[[Bonesaw]]",
+   "type": "due mani (sega)",
+   "traits": "Lama a sega che rompe gli scudi. Potere [[The Best Offense]]: parare normalmente costa più Sha-Chi, ma dopo una parata perfetta il colpo successivo toglie molto Sha-Chi al nemico. Ha una barra [[Bloodsaw]] che causa sanguinamento. [[Power Surge]]: [[Savage Finale]] (più danni ai nemici con guardia rotta). Soul Temper: [[Prey on the Mighty]] (contro i boss la barra Bloodsaw sale più in fretta).",
+   "where": "[[Mount Soulrend]]: campana [[The Giant's Lair]]",
+   "how": "1) Sali sul [[Mount Soulrend]]. 2) Vicino alla campana [[The Giant's Lair]] batti il duo [[The Crusher]] e [[The Saw]]. 3) Ricevi l'arma.",
+   "when": "Cap. 9 [[A Soul's Worth]]",
+   "miss": false,
+   "tier": "A",
+   "why": "Scioglie i boss che sanguinano (danni base 312). Lenta e arriva all'ultimo capitolo.",
+   "vote": 7,
+   "dmg": 8,
+   "eff": 5,
+   "upgradePriority": "media: soprattutto per NG+ contro i boss umani."
+  },
+  {
+   "en": "[[The Lady's Fan]]",
+   "type": "doppia (ventagli d'osso)",
+   "traits": "Le combo che finiscono con un attacco pesante conservano [[Arcane Sigils]] (fuoco, ghiaccio, fulmine, caos; massimo 2). [[Sigil Burst]] li consuma con effetti diversi in base alla coppia (es. Fuoco+Ghiaccio: più danni per 30 secondi; Tuono+Ghiaccio: fulmini su chi pari per 10 secondi). [[Power Surge]]: [[Boundless Blight]] (tempesta di fiamme del caos in area). Soul Temper: [[Dark Sigil Burst]].",
+   "where": "[[Mount Soulrend]]: campana [[The Fallen Dream]]",
+   "how": "1) Arriva in cima al [[Mount Soulrend]]. 2) Batti [[Meng Hua, The Merciful Lady of the Blossom Veil]]. 3) Ricevi l'arma (e [[The Lady's Crown]] per temprarla).",
+   "when": "Cap. 9 [[A Soul's Worth]] (fine)",
+   "miss": false,
+   "tier": "S",
+   "why": "Il danno base più alto di tutte le armi (340). Arriva alla fine: è un'arma da NG+.",
+   "vote": 9,
+   "dmg": 10,
+   "eff": 5,
+   "upgradePriority": "alta (in NG+): nella prima partita arriva troppo tardi."
+  },
+  {
+   "en": "[[Aureate]]",
+   "type": "una mano (spada d'oro)",
+   "traits": "Quando la impugni o pari un 'lampo blu', una gigantesca [[Golden Lóng Sword]] colpisce il nemico. Ogni combo Sha-Chi a segno evoca una [[Living Sword]]; con 5 spade conficcate scatta [[Sword Energy Burst]]. [[Power Surge]]: [[Radiant Lóng Sword Formation]]. Soul Temper: [[The Grand Design]] (con [[Broken Lóng Body]]).",
+   "where": "[[Mount Soulrend]]: scontro finale",
+   "how": "1) Completa i requisiti del finale migliore. 2) Affronta e batti [[Zuo Shang]] come boss finale (finali [[Lóng's Roar]] o [[Final Battle]]). 3) L'arma e il suo materiale compaiono dopo i titoli di coda.",
+   "when": "Dopo il finale (NG+)",
+   "miss": false,
+   "tier": "S",
+   "why": "Le spade evocate attaccano da sole: per molti è l'arma migliore. Ma si usa solo nel New Game+.",
+   "vote": 9,
+   "dmg": 9,
+   "eff": 7,
+   "upgradePriority": "alta (in NG+): è l'arma di punta del nuovo ciclo."
+  },
+  {
+   "en": "[[Infernal Rouge]]",
+   "type": "una mano (spada, Sanguine temprata)",
+   "traits": "[[Bloodline Rebirth]]: quando subisci un colpo mortale, ti rialzi con tutta la vita e più attacco; la vita poi scende da sola finché ne perdi il 50%. Si ricarica alla campana o quando rinasci. [[Power Surge]]: [[Bloodline Awakening]] (1 [[Sha-Chi Essence]]: diventi [[Phantom Soul]] per 10 secondi, attacco e difesa molto più alti, ogni colpo lancia onde di lama). Durante il risveglio puoi usare [[Phantom Blade]] (tempesta di onde imparabile).",
+   "where": "Soul Temper di [[Sanguine]] presso [[Myst]] o a qualunque campana",
+   "how": "1) Vinci tutte e 5 le prove delle [[Lóng Pillar]] (missione [[Bloodline Awakening]]). Le prime 4 sono duelli con [[The Gold-Masked One]], la 5ª è contro [[Mó Yuan, Leader of the Bastion of Mó]]. 2) La 5ª vittoria (in qualunque pilastro la fai) ti dà la [[Bastion of Mó Mask]]. 3) Apri il Soul Temper (da [[Myst]] o con Upgrade Equipment a una campana), scegli [[Sanguine]] e paga la maschera + 5.000 [[Remnant Dust]].",
+   "when": "Fine gioco: la 5ª prova va fatta prima di superare [[The Last Chance Bell]] sul [[Mount Soulrend]]",
+   "miss": false,
+   "tier": "S",
+   "why": "L'arma 'per tutti': danni base 324, una seconda vita gratis e un potenziamento enorme. Tier S/A in tutte le liste.",
+   "vote": 9,
+   "dmg": 9,
+   "eff": 8,
+   "upgradePriority": "alta: è la migliore arma completa del gioco e la tieni anche in NG+."
+  },
+  {
+   "en": "[[Blazing Edge]]",
+   "type": "due mani (lama lunga di fuoco, Sanguine Reach temprata)",
+   "traits": "Trasforma lo Sha-Chi in fiamme: rompe gli scudi e brucia i nemici. Le combo Sha-Chi accendono la lama e danno danno da fuoco. Molto forte contro i nemici congelati. [[Power Surge]]: [[Sunderflame]].",
+   "where": "Soul Temper di [[Sanguine Reach]]",
+   "how": "1) Ottieni [[Scorching Flames]]: batti [[Zhu Yuan, the Searing Blade]] vicino alla campana [[Pangzhen Sha-Chi Tower Furnace]]. 2) Ottieni [[The Quenched Flaming Grip]]: vinci la 3ª prova delle [[Lóng Pillar]]. 3) I due pezzi formano [[Flaming Grip]]. 4) Tempra [[Sanguine Reach]] pagando 5.000 [[Remnant Dust]].",
+   "when": "Seconda metà del gioco (dopo la 3ª prova delle [[Lóng Pillar]])",
+   "miss": false,
+   "tier": "A",
+   "why": "Semplice e potente; per GameRant rende facili boss come [[Three-Faced Puppet]] e [[Blizzard Blademaster]]. Ottima con [[Feather Fan Plume]].",
+   "vote": 8,
+   "dmg": 8,
+   "eff": 8,
+   "upgradePriority": "alta: la migliore arma a due mani facile da usare che puoi avere prima del finale."
+  },
+  {
+   "en": "[[Shadowless Edge]]",
+   "type": "doppia (due lame, Sanguine Twin temprata)",
+   "traits": "Lame doppie rapidissime. La sua [[Shadow Form]] evoca un [[Phantom Double]] (un secondo Soul) che combatte con te e copia i tuoi attacchi e la tua rottura guardia. Danni base 324.",
+   "where": "Soul Temper di [[Sanguine Twin]]",
+   "how": "1) Ottieni [[Chaos Iron Fragment I]]: vinci la 4ª prova delle [[Lóng Pillar]]. 2) Ottieni [[Chaos Iron Fragment II]]: batti la terza fase di [[Yucong, No. 34 Twisted Puppet]] (Tale [[Triple Threat]]); la terza fase c'è solo se hai [[Blazing Edge]] in uno dei due slot arma. Se vinci senza, il frammento è perso per questa partita. 3) I due pezzi formano [[Chaos Twin Daggers]]. 4) Tempra [[Sanguine Twin]] pagando 5.000 [[Remnant Dust]].",
+   "when": "Fine gioco",
+   "miss": true,
+   "tier": "S",
+   "why": "Il clone raddoppia la pressione, ottimo anche contro i gruppi. Tier S per mobalytics e mmoexp; combo un po' complesse.",
+   "vote": 9,
+   "dmg": 9,
+   "eff": 6,
+   "upgradePriority": "alta: se ti piacciono le armi doppie è la scelta migliore per il finale e l'NG+."
+  },
+  {
+   "en": "[[The Fanatic's Drunken Sword]]",
+   "type": "una mano (Fanatic's Broken Blade temprata)",
+   "traits": "La spada di [[Hua Qianxiao]] rifatta intera: le spade volanti non perdono più danno con la distanza. Per il resto funziona come [[The Fanatic's Broken Blade]] (bere, stati brillo e ubriaco).",
+   "where": "Soul Temper di [[The Fanatic's Broken Blade]]",
+   "how": "1) Prendi [[Fanatic's Fragment: Fixation]] battendo [[Gu Wanyue, the Wailing Wraith]] a [[Pangzhen]]. 2) Prendi [[Fanatic's Fragment: Attachment]] da [[Yan Qiansui]] nella Tale [[Allure of Vanity]] a [[Meigu Lake]]. 3) I due pezzi formano [[Fanatic's Obsession]]. 4) Tempra l'arma con 5.000 [[Remnant Dust]].",
+   "when": "Cap. 7 [[The Lake]] in poi",
+   "miss": false,
+   "tier": "B",
+   "why": "Migliora molto l'arma base, ma resta un'arma particolare. GameRant la mette in C, mobalytics in B.",
+   "vote": 5,
+   "dmg": 5,
+   "eff": 5,
+   "upgradePriority": "bassa: solo per una build a distanza."
+  },
+  {
+   "en": "[[Tianmiao · Wild Oriole]]",
+   "type": "una mano (Wild Oriole Sword temprata)",
+   "traits": "Durante le combo pesanti la spada di [[Mu Tianmiao]] combatte insieme alla [[Wild Oriole Sword]] (attacchi a due spade). Con [[Oriole Song]] attiva le onde di lama sono più forti. Una fonte segnala che la tempra ha abbassato il danno mostrato sulla carta (855→814 a liv. 20, da verificare).",
+   "where": "Soul Temper di [[Wild Oriole Sword]]",
+   "how": "1) Devi avere la [[Wild Oriole Sword]] (mancabile). 2) Sali in cima alla [[Sha-Chi Tower]] della [[Crimson Forest]]: [[Mu Xiaokui]] ti dà [[Supreme Order Token]]. 3) Tempra la spada con 5.000 [[Remnant Dust]].",
+   "when": "Fine gioco (torre della [[Crimson Forest]] accessibile verso la fine)",
+   "miss": true,
+   "tier": "A",
+   "why": "Più pressione e onde più forti; tier A per mobalytics e ldshop, B per GameRant.",
+   "vote": 7,
+   "dmg": 7,
+   "eff": 6,
+   "upgradePriority": "media: vale se usi già la [[Wild Oriole Sword]]."
+  }
+ ],
+ "edges": [
+  {
+   "en": "[[Dread Axe]]",
+   "type": "Distruttiva (ascia)",
+   "traits": "Tieni il tasto Phantom Edge per caricare (2 livelli), rilascia per un fendente devastante. Alta rottura scudi. Costa 1 [[Remnant Spark]]. Fuori dal combattimento spezza le catene di ferro che bloccano i passaggi, anche se non è equipaggiata. Soul Temper: [[Rapid Charge]] (carica il 30% più veloce) con [[Blood Oath Dagger]].",
+   "where": "[[Weeping Creek Valley]]: campana [[The Axemaster's Fall]], a nord dell'[[Outpost]]",
+   "how": "1) Segui la storia di [[Against the Flow]]. 2) Batti [[Peng Meng, the Axemaster]]. 3) Ricevi l'ascia e usala subito sulla barriera di catene ([[Chain Barrier]]).",
+   "when": "Cap. 1 [[Against the Flow]]",
+   "miss": false,
+   "tier": "A",
+   "why": "La prima Phantom Edge e per Maxroll una delle migliori per tutto il gioco: fa barcollare, rompe l'armatura e spesso atterra i nemici con la carica piena.",
+   "vote": 8,
+   "dmg": 7,
+   "eff": 9,
+   "upgradePriority": "alta: la userai fino alla fine e i suoi materiali ([[Darkfire Charcoal]]) non servono ad altre armi che userai presto."
+  },
+  {
+   "en": "[[Feather Bow]]",
+   "type": "A distanza (arco)",
+   "traits": "Tieni premuto per caricare, rilascia per tirare una freccia. Costa 1 [[Remnant Spark]]. Più danni ai nemici con vita piena. Fuori dal combattimento abbatte oggetti appesi da lontano (sacchi con materiali), anche se non è equipaggiato. Soul Temper: [[Precision Shot]] (rilascia mentre la mano brilla per un colpo molto più forte) con [[Reinforced Bowstring]].",
+   "where": "[[Weeping Creek Valley]]: tetto dell'[[Outpost]]",
+   "how": "1) Apri il forziere vicino alla campana [[Ruthless Archer Camp]] (nord-ovest della regione) e prendi il [[Broken-String Bow]]. 2) Portalo al vecchio arciere sul tetto dell'[[Outpost]] ([[Brooding Old Archer]]). 3) Lui lo ripara: ricevi il [[Feather Bow]] (Tale [[Purge the Sect]]).",
+   "when": "Cap. 1 [[Against the Flow]] (va finito prima di battere [[Bai Chilian]])",
+   "miss": true,
+   "tier": "C",
+   "why": "Pochi danni (180), ma è utilissimo per esplorare. Se batti [[Bai Chilian]] prima di averlo, l'arciere muore e l'arco è perso.",
+   "vote": 5,
+   "dmg": 3,
+   "eff": 8,
+   "upgradePriority": "bassa: prendilo per esplorare, ma non spenderci materiali."
+  },
+  {
+   "en": "[[Hunter's Chain Sickle]]",
+   "type": "Marziale (falce a catena)",
+   "traits": "Premi più volte per una combo di 3 colpi da media-lunga distanza. La lama fa il danno pieno, la catena solo il 30%. Una combo intera costa 1 [[Remnant Spark]]. Può tirarti verso il boss o tirarlo verso di te. Fuori dal combattimento è il rampino per attraversare i burroni, anche se non è equipaggiata. Soul Temper: [[Gleaming Hook]] (la catena fa danno pieno e causa sanguinamento) con [[Alloyed Scythe Blade]].",
+   "where": "[[Weeping Creek Valley]]: campana [[Great Waterfall]]",
+   "how": "1) Prosegui la storia fino alla [[Great Waterfall]]. 2) Batti [[The Hunt, Sixfold Scythe]] (boss finale della regione). 3) Ricevi la falce.",
+   "when": "Cap. 1 [[Against the Flow]] / [[Steel and Steam]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Ottima contro i gruppi e per avvicinarsi ai boss (Maxroll la mette tra le migliori a inizio gioco). Danni base 247.",
+   "vote": 7,
+   "dmg": 5,
+   "eff": 8,
+   "upgradePriority": "media: buona per i primi capitoli; poi [[Fire Meteor]] fa più danni."
+  },
+  {
+   "en": "[[Iron Gauntlets]]",
+   "type": "Marziale (guanti di ferro)",
+   "traits": "Combo di 3 pugni, costa 1 [[Remnant Spark]]. Alta rottura scudi. Ogni colpo carica [[Fist Focus]]: quando è piena i danni dell'arma principale aumentano per qualche secondo (8 s per HardcoreGamer, 6 s per allthings.how). Soul Temper: [[Fist Wave]] (ogni attacco lancia un'onda di pugno) con [[Worldbreaker Fist]].",
+   "where": "[[Crimson Forest]]: a sud della campana [[Mirrorwood Entrance]]",
+   "how": "1) Esplora la zona di [[Mirrorwood]]. 2) Batti il boss nascosto [[Stone Hand Iron Fever]]. 3) Ricevi i guanti.",
+   "when": "Cap. 2 [[Snake's Reflection]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Danni medi (261) ma il bonus all'arma principale è prezioso nelle build aggressive.",
+   "vote": 6,
+   "dmg": 5,
+   "eff": 7,
+   "upgradePriority": "media: utile come supporto ai danni; temprala solo se la usi davvero."
+  },
+  {
+   "en": "[[Flying Dagger]]",
+   "type": "A distanza (pugnali da lancio)",
+   "traits": "Premi più volte per 3 raffiche di pugnali, costa 1 [[Remnant Spark]]. I pugnali avvelenano. Abbatte oggetti appesi anche se non è equipaggiato. Livello 5: [[Quickhand Step]]. Soul Temper: [[Quickhand Mastery]] (più pugnali e veleno più forte) con [[Quick Hand's Manual]].",
+   "where": "[[Crimson Forest]]: nascondiglio di [[Quick Hand Zhang]], vicino alla campana [[Thieves' Camp]]",
+   "how": "1) Libera [[Quick Hand Zhang]] dalla gabbia (Tale [[Quick Hand's Request]]). 2) Trova i 3 tesori perduti della [[Crimson Forest]]. 3) Portali al suo nascondiglio a ovest della campana [[Thieves' Camp]]. 4) Ricevi i pugnali.",
+   "when": "Cap. 2 [[Snake's Reflection]]",
+   "miss": true,
+   "tier": "B",
+   "why": "Pochi danni diretti (251) ma il veleno temprato è forte (Maxroll). Non atterra i nemici. Se non liberi Zhang perdi tutta la sua catena di missioni.",
+   "vote": 6,
+   "dmg": 5,
+   "eff": 7,
+   "upgradePriority": "bassa: solo per una build veleno/distanza."
+  },
+  {
+   "en": "[[Bastion]]",
+   "type": "Artificio (scudo)",
+   "traits": "Tieni premuto per alzare lo scudo e bloccare tutti gli attacchi. Mentre lo tieni alzato, premi Parata per spingere via i nemici. Rilascia prima che lo Sha-Chi finisca per sbattere lo scudo a terra e creare un'onda d'urto ([[Reprisal Shockwave]]). Fuori dal combattimento blocca le frecce delle balestre automatiche, anche se non è equipaggiato. Soul Temper: [[Fierce Reprisal]] (un'onda d'urto in più) con [[Border Banner]].",
+   "where": "[[Village of Lu]]: a ovest della campana [[Old Man Gen's Hideout]]",
+   "how": "1) All'inizio del [[Village of Lu]] raggiungi l'arena del guardiano. 2) Batti [[Zhuo Bi, the Gatekeeper]] (boss di storia). 3) Ricevi lo scudo.",
+   "when": "Cap. 3 [[Heartless Remnants]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Pochi danni (226) ma molto sicuro per chi fatica a parare, e serve per aprire passaggi (es. [[Brass Chest Guard]]).",
+   "vote": 5,
+   "dmg": 3,
+   "eff": 8,
+   "upgradePriority": "bassa: è più un attrezzo che un'arma."
+  },
+  {
+   "en": "[[Kuye Temple Prayer Beads]]",
+   "type": "Evocazione (rosario)",
+   "traits": "Evoca 3 [[Fist Bronze Men]] che combattono per 15 secondi o finché non vengono distrutti. Evocare di nuovo sostituisce quelli presenti. Costa 2 [[Remnant Spark]]. Soul Temper: [[Golden Formation]] (diventano un Uomo d'Oro col pugno, uno col bastone e uno con la lama) con [[Kuye Temple Sutra]].",
+   "where": "[[Village of Lu]]: campana [[Smuggler's Tunnel Entrance]]",
+   "how": "1) Vai alla campana [[Smuggler's Tunnel Entrance]] e segui il tunnel. 2) Parla al ferito vicino alla porta chiusa. 3) Torna allo specchio d'acqua e batti [[Master Bi Hai of Kuye Temple]]. 4) Ricevi il rosario.",
+   "when": "Cap. 3 [[Heartless Remnants]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Le evocazioni più deboli (circa 1.100 di vita). Servono solo a distrarre i boss.",
+   "vote": 4,
+   "dmg": 2,
+   "eff": 7,
+   "upgradePriority": "bassa: solo per build evocazione con [[Nuo Mask]] e [[Fine Thread]]."
+  },
+  {
+   "en": "[[Heartrend Pipa]]",
+   "type": "Artificio (liuto pipa)",
+   "traits": "Premi più volte per 2 [[Blue Sonic Blades]] e 1 [[Red Sonic Blades]], costa 1 [[Remnant Spark]]. Le blu tolgono Sha-Chi e sono imparabili; la rossa fa più danni, è imparabile e ignora ogni riduzione del danno. Si trasforma in [[Illusory Pipa]] con la missione di riparazione.",
+   "where": "[[Village of Lu]]: campana [[Puppet Testing Grounds]]",
+   "how": "1) Nella parte finale del [[Village of Lu]] entra nell'arena vicino alla campana [[Puppet Testing Grounds]]. 2) Batti [[Yuzan, No. 3 Musician Puppet]]. 3) Ricevi il pipa.",
+   "when": "Cap. 3 [[Heartless Remnants]]",
+   "miss": false,
+   "tier": "A",
+   "why": "Colpi imparabili che ignorano le difese: ottimo contro i nemici corazzati (danni base 276).",
+   "vote": 7,
+   "dmg": 6,
+   "eff": 8,
+   "upgradePriority": "media: diventa [[Illusory Pipa]], quindi i livelli non vanno sprecati (da verificare se si conservano)."
+  },
+  {
+   "en": "[[Puppeteer's Bell]]",
+   "type": "Evocazione (campana)",
+   "traits": "Evoca 1 Marionetta con spada e scudo e 1 Marionetta con lancia e scudo, per 15 secondi. Non si sommano: evocare di nuovo le sostituisce. Costa 2 [[Remnant Spark]]. Le evocazioni più robuste del gioco (circa 1.700 di vita). Soul Temper: diventa [[Abyssal Bell]] con [[Herald's Lingering Threads]].",
+   "where": "[[Village of Lu]]: campana [[Broken Puppet Pit Bottom]] (nord-est del villaggio)",
+   "how": "1) Raccogli i 6 petali del [[Memory Flower]] di [[Firefly]] (il primo vicino a [[Old Man Gen's Hideout]], poi segui [[Secrets at the Heart of the Lake]]). 2) Torna al [[Temple of Blue Fireflies]]: la nebbia sparisce. 3) Scendi nel [[Broken Puppet Pit]]. 4) Batti [[Dusk, the Puppeteer]] in fondo. 5) Ricevi la campana (e la testa dell'[[Illusory Pipa]]).",
+   "when": "Cap. 3 [[Heartless Remnants]]",
+   "miss": false,
+   "tier": "B",
+   "why": "La migliore evocazione per vita (tier S tra le evocazioni per Metabot). Utile per distrarre i boss.",
+   "vote": 6,
+   "dmg": 3,
+   "eff": 7,
+   "upgradePriority": "bassa: prima della fine del gioco non puoi temprarla."
+  },
+  {
+   "en": "[[Wolfjaw]]",
+   "type": "Distruttiva (mazza chiodata)",
+   "traits": "Tieni premuto per una serie di colpi a spazzata, rilascia per il colpo finale che ti ridà vita. Costa 1 [[Remnant Spark]]. Il furto di vita non funziona su Marionette, Corpi d'Oro e Corpi Fantasma. Ha la rottura guardia più alta tra le Distruttive (280). Soul Temper: [[Ghostfire Wreath]] (fiamma del caos che toglie vita e Sha-Chi) con [[Border Poems]].",
+   "where": "[[Pangzhen]]: a ovest della campana [[Backstreet Archway]]",
+   "how": "1) Vai alla campana [[Backstreet Archway]] e prosegui verso la grande arena. 2) Batti [[Wu Xuan, the Fallen General]]. 3) Ricevi la mazza.",
+   "when": "Cap. 4 [[Town of Death]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Danni medi (261) ma cura e rompe la guardia. Buona nelle build di sopravvivenza.",
+   "vote": 6,
+   "dmg": 5,
+   "eff": 7,
+   "upgradePriority": "media: solo per build 'immortale' contro nemici umani."
+  },
+  {
+   "en": "[[Fire Meteor]]",
+   "type": "Marziale (martelli a meteora)",
+   "traits": "Premi più volte per 3 colpi rotanti da media-lunga distanza, costa 1 [[Remnant Spark]]. La fiamma verde [[Phosphor Flame]] incendia i nemici, fa danni e abbassa il loro attacco. Soul Temper: [[Bone-Eating Ghostfire]] (potenzia tutto; contro nemici in fiamme fosforiche molti più danni) con [[Everlasting Flame]].",
+   "where": "[[Pangzhen]]: a nord della campana [[South Gate Bridge]] ([[Jingyang Hall]])",
+   "how": "1) All'inizio di [[Pangzhen]] segui la strada principale dal [[South Gate Bridge]]. 2) Batti entrambe le fasi di [[Blaze, Shadow Warden Captain]] (boss di storia). 3) Ricevi l'arma.",
+   "when": "Cap. 4 [[Town of Death]]",
+   "miss": false,
+   "tier": "S",
+   "why": "380 di danno base, lunga portata e indebolisce i nemici. Per Maxroll è l'alternativa più forte alla falce a catena.",
+   "vote": 8,
+   "dmg": 8,
+   "eff": 8,
+   "upgradePriority": "alta: è la prima Phantom Edge da 380 di danno e non si perde."
+  },
+  {
+   "en": "[[You Loong's Deluge]]",
+   "type": "Artificio (getto d'acqua)",
+   "traits": "Tieni premuto per un getto d'acqua ad alta pressione; consuma [[Remnant Spark]] di continuo. Rende i nemici bagnati ([[Wet]]): subiscono più danni da fulmine e ghiaccio. Ottima contro chi usa armi di fuoco. Fuori dal combattimento spegne i fuochi che bloccano i passaggi. Soul Temper: [[Scalding Steam]] (sui nemici in fiamme crea vapore che fa danni extra) con [[High-power Pump]].",
+   "where": "[[Pangzhen]]: acqua a nord-ovest, vicino alla campana [[Lion Dance Hall]]",
+   "how": "1) Raggiungi la zona della campana [[Lion Dance Hall]]. 2) Batti il boss opzionale [[You Loong, Leader of the Blackwater Crew]] nell'acqua. 3) Ricevi l'arma.",
+   "when": "Cap. 4 [[Town of Death]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Pochi danni (201). Serve soprattutto per esplorare e per combo con armi di fulmine o gelo.",
+   "vote": 4,
+   "dmg": 3,
+   "eff": 6,
+   "upgradePriority": "bassa: solo come attrezzo o in combo con [[Whiteshadow]]/[[Baishan Stormswords]]."
+  },
+  {
+   "en": "[[Thunder Spear]]",
+   "type": "Marziale (lancia)",
+   "traits": "Premi più volte per 3 colpi di [[Thunderclap Spear Art]], costa 1 [[Remnant Spark]]. Gli attacchi paralizzano e scatenano fulmini. Una combo completa spesso paralizza il boss. Soul Temper: [[Cascading Thunder]] (il fulmine salta su altri 2 nemici vicini) con [[Thunder Core]].",
+   "where": "[[Pangzhen]]: campana [[Ancestral Shrine Square]]",
+   "how": "1) Segui la storia di [[Pangzhen]] ([[The Heart's Trail]]). 2) Batti [[Chang Hong, the Thunder Spear]] (boss di storia). 3) Ricevi la lancia.",
+   "when": "Cap. 4 [[Town of Death]] / [[The Heart's Trail]]",
+   "miss": false,
+   "tier": "S",
+   "why": "Il danno base più alto di tutte le Phantom Edge (450) e la paralisi. Rompi prima la guardia del boss, così non ti interrompe prima del colpo finale (Maxroll).",
+   "vote": 9,
+   "dmg": 10,
+   "eff": 7,
+   "upgradePriority": "alta: la Phantom Edge con più danni del gioco, ottenibile a metà storia."
+  },
+  {
+   "en": "[[Goldblaze]]",
+   "type": "A distanza (archibugio d'oro)",
+   "traits": "Premi per sparare da lontano; premi ancora per continuare la sequenza. Una sequenza intera costa 1 [[Remnant Spark]]. Più danni ai nemici con vita piena. Oltre i sette passi è più veloce. Soul Temper: [[Dodge Counter]] (Parata + Phantom Edge al momento giusto: schivata perfetta con contrattacco potentissimo) con [[Maintenance Oil]].",
+   "where": "[[Pangzhen]]: nascondiglio di [[Quick Hand Zhang]] (campana [[Zhang's Hideout (Pangzhen)]])",
+   "how": "1) Trova i 4 tesori perduti di [[Quick Hand Zhang]] a [[Pangzhen]]. 2) Portali al suo nascondiglio. 3) Ricevi l'archibugio.",
+   "when": "Cap. 4 [[Town of Death]]",
+   "miss": false,
+   "tier": "A",
+   "why": "La Phantom Edge a distanza con più danni (281).",
+   "vote": 6,
+   "dmg": 6,
+   "eff": 7,
+   "upgradePriority": "bassa: buona, ma i materiali per armi a distanza ([[Ancient Timber]]) sono pochi."
+  },
+  {
+   "en": "[[Flaming Mane]]",
+   "type": "Artificio (testa di leone)",
+   "traits": "Tieni premuto per un getto di fiamme che incendia i nemici; consuma [[Remnant Spark]] di continuo. Fuori dal combattimento brucia i rovi umidi che bloccano i passaggi, anche se non è equipaggiata. Soul Temper: [[Chaotic Flame]] (la fiamma diventa Fiamma del Caos: i nemici perdono vita e Sha-Chi) con [[Blazing Lion Head]].",
+   "where": "[[Pangzhen]]: campana [[South Town Pond]] / riparata a [[Jingyang Hall]]",
+   "how": "1) Batti entrambe le fasi di [[Flame, the Mask-Bound Lion Dance Grandmaster]] (storia). 2) Ricevi l'oggetto [[Dormant Flaming Mane]]. 3) Portalo a [[Lei Dang]] a [[Jingyang Hall]] (segnato sulla mappa): lui lo ripara.",
+   "when": "Cap. 4 [[Town of Death]] / [[The Heart's Trail]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Danni medi (248) ma indispensabile per esplorare.",
+   "vote": 6,
+   "dmg": 5,
+   "eff": 7,
+   "upgradePriority": "bassa: tienila per i rovi; in battaglia c'è di meglio."
+  },
+  {
+   "en": "[[Illusory Pipa]]",
+   "type": "Artificio (pipa restaurato)",
+   "traits": "Come [[Heartrend Pipa]]: 2 lame soniche blu e 1 rossa, imparabili. In più [[Sonic Mindseal]]: se la lama rossa colpisce un nemico con guardia rotta, lo controlli e attacca gli altri (non funziona sui nemici potenti). Fuori dal combattimento suona per dissolvere le [[Illusion Barriers]], anche se non è equipaggiato.",
+   "where": "[[Pangzhen]]: [[Myst's Tavern]]",
+   "how": "1) Prendi [[Illusory Pipa Head]] battendo [[Dusk, the Puppeteer]]. 2) Prendi [[Illusory Pipa Backplate]] sul tavolo del [[Training Grounds]] ([[Mandate Encampment]]). 3) Prendi [[Illusory Pipa Strings]] da [[Yan Qiansui, the Zither Maiden]] ([[Meigu Lake]]). 4) Porta i tre pezzi a [[Myst]] nella sua taverna e interagisci col tavolo.",
+   "when": "Cap. 7 [[The Lake]]",
+   "miss": false,
+   "tier": "A",
+   "why": "Stessi danni del pipa base (276) ma con il controllo dei nemici. Serve per molte Tale e per [[Inanis' Radiant Fan]] e [[Ink Cut]].",
+   "vote": 7,
+   "dmg": 6,
+   "eff": 8,
+   "upgradePriority": "media: ottima contro i gruppi; usa i materiali [[Mechanical Gear]]."
+  },
+  {
+   "en": "[[Bashpole]]",
+   "type": "Distruttiva (martello)",
+   "traits": "Tieni premuto per far roteare il martello in ampi colpi a spazzata, rilascia per uno schianto a terra. Costa 1 [[Remnant Spark]]. Alta rottura scudi. Fuori dal combattimento sfonda le assi di legno sul pavimento per scendere sotto terra. Soul Temper: [[Whirling Advance]] (Parata + Phantom Edge: avanzi roteando) con [[Pigeon Feed]].",
+   "where": "[[Mandate Encampment]]: centro della regione (campana [[Main Encampment Gate]] / [[Beneath the Watchtower]])",
+   "how": "1) Rompi con [[Dread Axe]] il cancello incatenato al centro della [[Mandate Encampment]]. 2) Batti il boss nascosto [[Wan Jun, the Coppermaul]]. 3) Ricevi il martello.",
+   "when": "Cap. 5 [[Hero or Heretic]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Pochi danni (221) ma colpisce in area ed è facile. Maxroll lo vede come sostituto di [[Dread Axe]] contro i gruppi.",
+   "vote": 5,
+   "dmg": 4,
+   "eff": 8,
+   "upgradePriority": "bassa: [[Dread Axe]] usa gli stessi materiali e fa più danni."
+  },
+  {
+   "en": "[[Swordsman's Summon]]",
+   "type": "Evocazione (gettone)",
+   "traits": "Evoca 1 [[Swordsman Captain]] e 2 [[Swordsman Disciple]] per 15 secondi o finché non vengono sconfitti. Costa 2 [[Remnant Spark]]. Soul Temper: [[Master Swordsmen]] (diventano uno spadaccino viola a due lame e due guardiani Baishan) con [[Hero's Courage]].",
+   "where": "[[Mandate Encampment]]: vicino alle torri in fiamme (campana [[Tower Rear Exit]])",
+   "how": "1) Raggiungi le torri in fiamme della [[Mandate Encampment]]. 2) Batti il boss nascosto [[Chief Disciple of the Seven-Star Formation]]. 3) Ricevi il gettone.",
+   "when": "Cap. 5 [[Hero or Heretic]]",
+   "miss": false,
+   "tier": "B",
+   "why": "Evocazione di livello medio (circa 1.400 di vita).",
+   "vote": 5,
+   "dmg": 3,
+   "eff": 7,
+   "upgradePriority": "bassa: solo per build evocazione."
+  },
+  {
+   "en": "[[Loong Trident]]",
+   "type": "A distanza (tridente)",
+   "traits": "Tieni premuto per caricare, rilascia per lanciarlo molto lontano. Costa 1 [[Remnant Spark]]. Più danni ai nemici con vita piena. Colpisce i nemici nascosti nell'acqua o nella neve e li rende bagnati ([[Wet]]). Soul Temper: [[Precision Throw]] con [[Rules of the Blackwater Crew]].",
+   "where": "[[Meigu Lake]]: campana [[Blackwater Crew Dock]] (isola centrale)",
+   "how": "1) Con la barca raggiungi l'isola della campana [[Blackwater Crew Dock]]. 2) Batti [[You Loong, the Frenzied Blackwater Crew Leader]]. 3) Ricevi il tridente.",
+   "when": "Cap. 7 [[The Lake]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Pochi danni (195). Utile solo contro nemici nascosti.",
+   "vote": 4,
+   "dmg": 3,
+   "eff": 6,
+   "upgradePriority": "bassa."
+  },
+  {
+   "en": "[[War Wagon]]",
+   "type": "Distruttiva (carro da guerra)",
+   "traits": "Tieni premuto per evocare il carro e lanciarlo in avanti travolgendo i nemici; puoi sterzare. Consuma [[Remnant Spark]] di continuo. Serve anche per spostarti in fretta. Liv. 5: [[Full-Speed Rush]] (scatto con Schivata). Liv. 10/20/30: [[Ironclad Rampage]] (consuma meno). Liv. 15: [[Crushing Charge]]. Liv. 25: [[Earthshaking Slam]]. Soul Temper: [[Free Rein]] (più strada fa, più danni: fino a +50%) con [[Old Wooden Comb]].",
+   "where": "[[Meigu Lake]]: campana [[Frozen Lake Dock]]",
+   "how": "1) Nel [[Village of Lu]] accetta la Tale [[The Journey Home]] da [[Old Man Gen]] (scegli di aiutarlo subito). 2) Riferisci a lui prima di lasciare il villaggio per [[Pangzhen]]. 3) Più avanti, a [[Meigu Lake]], trovalo alla campana [[Frozen Lake Dock]]. 4) Ti regala il carro.",
+   "when": "Cap. 7 [[The Lake]] (ma la Tale si decide nel Cap. 3)",
+   "miss": true,
+   "tier": "A",
+   "why": "310 di danno base e grande divertimento contro i gruppi. Se fallisci [[The Journey Home]] lo perdi.",
+   "vote": 7,
+   "dmg": 7,
+   "eff": 7,
+   "upgradePriority": "media: buona contro i gruppi, ma costa 272.384 [[Remnant Dust]] per il livello 30 (GameTrek)."
+  },
+  {
+   "en": "[[One-Eyed Bow]]",
+   "type": "A distanza (arco posseduto)",
+   "traits": "Tieni premuto per caricare anche camminando, rilascia per tirare. Costa 1 [[Remnant Spark]]. Più danni ai nemici con vita piena. Lancia raggi mortali da un'entità della [[Discordance]] (raggio [[Death Ray]] da canalizzare stando fermo). Soul Temper: [[Rapid Shot]] (carica fino a 3 livelli, ognuno aggiunge una freccia) con [[Eye of Insight]].",
+   "where": "[[Meigu Lake]]: isola più a est (campana [[One-Eyed Isle Dock]])",
+   "how": "1) Con la barca vai sull'isola a est. 2) Avanza fino al centro. 3) Batti il boss opzionale [[One-Eyed Archer]]. 4) Ricevi l'arco (dietro, nell'edificio in rovina, c'è anche [[Sharpshooter's Eye]]).",
+   "when": "Cap. 7 [[The Lake]]",
+   "miss": false,
+   "tier": "C",
+   "why": "Danni base bassi (214) ma il raggio fa molto male se riesci a stare fermo (Maxroll). Difficile contro boss aggressivi.",
+   "vote": 5,
+   "dmg": 5,
+   "eff": 4,
+   "upgradePriority": "bassa."
+  },
+  {
+   "en": "[[Inanis' Radiant Fan]]",
+   "type": "Evocazione (ventaglio)",
+   "traits": "Crea un campo attorno a te per 20 secondi: dentro recuperi vita e Sha-Chi a poco a poco. Costa 2 [[Remnant Spark]]. Non fa danni. Soul Temper: [[Nirvana]] (se subisci un colpo mortale nel campo, rinasci una volta con il 30% di vita; si ricarica alla campana) con [[Violet Blossom]].",
+   "where": "[[Meigu Lake]]: [[Spectral Gate]] a nord del lago ([[Realm of Mirage]])",
+   "how": "1) La Tale [[Whence the Weeping]] parte a inizio gioco ma si chiude solo a [[Meigu Lake]]. 2) Ripara l'[[Illusory Pipa]] (vedi sopra). 3) Suonalo al [[Spectral Gate]] sull'isola a nord di [[Meigu Lake]]. 4) Entra nel regno di [[Inanis]] e parla con lei: ricevi il ventaglio (e poi [[Violet Blossom]]).",
+   "when": "Cap. 7 [[The Lake]]",
+   "miss": false,
+   "tier": "A",
+   "why": "L'unica Phantom Edge che cura. Temprata al massimo dura a lungo e ti salva da un colpo mortale (Maxroll la mette tra le migliori).",
+   "vote": 8,
+   "dmg": 1,
+   "eff": 9,
+   "upgradePriority": "alta: è la base di ogni build difensiva e per principianti."
+  },
+  {
+   "en": "[[Ink Cut]]",
+   "type": "Marziale (spada di Moji)",
+   "traits": "Premi più volte per 3 fendenti da media distanza, costa 1 [[Remnant Spark]]. Se fermi la combo dopo il 2° colpo lasci una lama rotante ([[Radiant Wheel]]) che fa danni continui ed esplode dopo 5 secondi. Soul Temper: [[Twin Radiant Wheels]] (puoi lanciare una seconda ruota) con [[Plain Sword Tassel]].",
+   "where": "[[Mountain of Imprisonment]]: campana [[Hanging Cage Cavern]]",
+   "how": "1) Parla con l'uomo vicino all'ascensore rotto: parte la Tale [[Hero's Lament]]. 2) Trova la [[Moji Sword]] in una delle gabbie appese lungo il percorso principale. 3) Riportala a lui: ricevi [[Ink Cut]].",
+   "when": "Cap. 6 [[Treason and Confinement]]",
+   "miss": false,
+   "tier": "S",
+   "why": "400 di danno base e la rottura guardia più alta (324). Ottima contro i boss lenti; la ruota non segue i boss molto mobili (Maxroll). GamingBolt la segnala come mancabile se salti la Tale (da verificare).",
+   "vote": 8,
+   "dmg": 9,
+   "eff": 6,
+   "upgradePriority": "alta: seconda per danni tra le Phantom Edge."
+  },
+  {
+   "en": "[[Flying Guillotine]]",
+   "type": "Artificio (ghigliottina volante)",
+   "traits": "Premi più volte per 3 esecuzioni da media distanza, costa 1 [[Remnant Spark]]. Alta rottura scudi. Se un nemico è giustiziabile, premi per un'esecuzione a distanza. Cura contro i nemici normali (Maxroll). Fuori dal combattimento aziona certi meccanismi. Soul Temper: [[Soul-Siphoning Hunt]] (Parata + Phantom Edge: sega rotante lanciata in avanti) con [[Enhanced Chainsaw]].",
+   "where": "[[Mountain of Imprisonment]]: edificio all'estremo nord (campana [[The Lady's Shrine]])",
+   "how": "1) Arriva alla fine della [[Mountain of Imprisonment]]. 2) Batti il boss del capitolo [[Huangxing, the Kunlun Renegade]]. 3) Ricevi la ghigliottina e torna ai meccanismi che prima non potevi usare (es. pezzi di [[Ritual Cauldron Fragment]]).",
+   "when": "Cap. 6 [[Treason and Confinement]] (fine)",
+   "miss": false,
+   "tier": "S",
+   "why": "380 di danno, 309 di rottura guardia ed esecuzioni a distanza.",
+   "vote": 8,
+   "dmg": 8,
+   "eff": 8,
+   "upgradePriority": "alta: forte e utile per esplorare."
+  },
+  {
+   "en": "[[Tiger Cannon]]",
+   "type": "Distruttiva (cannone)",
+   "traits": "Tieni premuto per caricare (3 livelli), rilascia per sparare. Costa 1 [[Remnant Spark]]. Fa esplodere gli oggetti esplosivi e frantuma i nemici congelati (non gli élite). Il suo contrattacco può interrompere gli attacchi 'lampo rosso' e 'lampo blu'. Fuori dal combattimento sfonda i muri segnati con l'icona del cannone. Soul Temper: [[Full Blast]] (Parata + Phantom Edge: lanci il cannone stesso, 2 [[Remnant Spark]]) con [[Golden Ammunition]].",
+   "where": "[[Mirage Estate]]: campana [[Perfect Vessel Pond]]",
+   "how": "1) Entra nella [[Mirage Estate]]. 2) Batti [[Lei Dang, the Tiger Cannon]] (boss obbligatorio). 3) Ricevi il cannone. 4) Torna nelle vecchie regioni per i muri con l'icona del cannone (molti materiali di Soul Temper sono lì).",
+   "when": "Cap. 8 [[The Way Forward]]",
+   "miss": false,
+   "tier": "A",
+   "why": "Danno a raffica o colpo carico che distrugge l'armatura (Maxroll tra le migliori). Arriva tardi.",
+   "vote": 8,
+   "dmg": 7,
+   "eff": 8,
+   "upgradePriority": "media: arriva tardi, ma è ottima in NG+ e con [[Guardian Idol]]."
+  },
+  {
+   "en": "[[Abyssal Bell]]",
+   "type": "Evocazione (Puppeteer's Bell temprata)",
+   "traits": "Come [[Puppeteer's Bell]], ma evoca anche una terza Marionetta potente. Le marionette sono forti (Maxroll).",
+   "where": "Soul Temper di [[Puppeteer's Bell]]",
+   "how": "1) Batti [[Meng Hua, The Merciful Lady of the Blossom Veil]] sul [[Mount Soulrend]]: ricevi [[Herald's Lingering Threads]]. 2) Tempra [[Puppeteer's Bell]] con 5.000 [[Remnant Dust]].",
+   "when": "Fine gioco (in pratica NG+)",
+   "miss": false,
+   "tier": "B",
+   "why": "Ottima evocazione, ma il materiale arriva solo alla fine: Maxroll la consiglia per l'NG+.",
+   "vote": 6,
+   "dmg": 4,
+   "eff": 7,
+   "upgradePriority": "bassa (alta in NG+ per build evocazione)."
+  }
+ ],
+ "gear": [
+  {
+   "en": "[[Hunter's Insight]]",
+   "cat": "accessorio offensivo",
+   "effect": "+7% danni e consumo Sha-Chi contro i nemici che stanno attaccando (lucidato: +15%).",
+   "where": "[[Weeping Creek Valley]]: prima della campana [[Broken Puppet Valley]]",
+   "how": "Batti il nemico [[Maskwalker]] appena prima della campana [[Broken Puppet Valley]].",
+   "miss": false
+  },
+  {
+   "en": "[[Battle Wraps]]",
+   "cat": "accessorio offensivo",
+   "effect": "+5% danni ai nemici (lucidato: +10%).",
+   "where": "[[Weeping Creek Valley]]: dopo il primo incontro con [[Yu'er]]",
+   "how": "Dopo aver parlato con [[Yu'er]] e toccato la campana, batti il gruppo di [[Maskwalker]]: lo lasciano cadere.",
+   "miss": false
+  },
+  {
+   "en": "[[Medicine Case]]",
+   "cat": "accessorio difensivo",
+   "effect": "Le medicine curano il 20% in più (lucidato: +30% e Super Armatura mentre bevi).",
+   "where": "[[Weeping Creek Valley]]",
+   "how": "Completa la Tale [[Apprentice Healer]] di [[Yu'er]]. Va finita prima di battere [[Jing Ye, the Outlaw]].",
+   "miss": true
+  },
+  {
+   "en": "[[Token of Pursuit]]",
+   "cat": "accessorio offensivo",
+   "effect": "+7% danni ai nemici con la guardia rotta.",
+   "where": "[[Weeping Creek Valley]]: [[Ruthless Archer Camp]]",
+   "how": "Apri il forziere d'oro nel [[Ruthless Archer Camp]].",
+   "miss": false
+  },
+  {
+   "en": "[[Reflex Device]]",
+   "cat": "accessorio di supporto",
+   "effect": "Allarga la finestra di tempo per parata e schivata perfetta (lucidato: +25%).",
+   "where": "[[Weeping Creek Valley]]: parte bassa della [[Sha-Chi Tower]] (campana [[Valley Sha-Chi Tower Base]])",
+   "how": "1) Completa la Tale [[Deep in the Valley]]. 2) Prendi la manovella [[Sha-Chi Furnace Inspection Crank]] in cima alla torre (vicino al [[Friendly Shadow Warden]]). 3) Inseriscila nel meccanismo in basso e apri il forziere.",
+   "miss": false
+  },
+  {
+   "en": "[[Ancient Armor Fragment]]",
+   "cat": "accessorio difensivo",
+   "effect": "Più vita hai, meno danni subisci: fino a -20% a vita piena (lucidato: -40%).",
+   "where": "[[Weeping Creek Valley]]: cortile davanti alla [[Crimson Manor]]",
+   "how": "Raccoglilo nel cortile davanti alla [[Crimson Manor]].",
+   "miss": false
+  },
+  {
+   "en": "[[Counterstrike Bracers]]",
+   "cat": "accessorio offensivo",
+   "effect": "+20% danni per 2 secondi dopo una parata (lucidato: +30% per 3 secondi).",
+   "where": "Qualunque [[Lóng Pillar]]",
+   "how": "Vinci la tua PRIMA prova delle [[Lóng Pillar]] contro [[The Gold-Masked One]] (il premio dipende dall'ordine, non dal pilastro).",
+   "miss": false
+  },
+  {
+   "en": "[[Lingran's Pendant]]",
+   "cat": "accessorio di supporto",
+   "effect": "-15% Sha-Chi consumato dalle combo Sha-Chi (lucidato: -30%).",
+   "where": "[[Weeping Creek Valley]]: primo luogo del gioco (dove il carro precipita)",
+   "how": "Con [[Hunter's Chain Sickle]] torna all'inizio della valle, attraversa il burrone col rampino e apri il forziere.",
+   "miss": false
+  },
+  {
+   "en": "[[Shenji's Ring]]",
+   "cat": "accessorio di supporto",
+   "effect": "Tenendo premuta la parata consumi il 20% di Sha-Chi in meno.",
+   "where": "[[Weeping Creek Valley]]: oltre il ponte sbarrato dell'[[Outpost]], parete con le girandole",
+   "how": "1) Arriva al [[Village of Lu]] e parla con [[Old Man Gen]]. 2) Torna alla campana [[Outpost]]: i soldati sono diventati ostili, battili. 3) Attraversa il ponte prima sbarrato e vai fino alla parete con le girandole. 4) Apri il forziere.",
+   "miss": false
+  },
+  {
+   "en": "[[Boulderguard]]",
+   "cat": "accessorio difensivo",
+   "effect": "-20% danni subiti finché la tua guardia non è rotta (valore lucidato, Maxroll).",
+   "where": "[[Weeping Creek Valley]]",
+   "how": "Ricompensa della Tale [[Festering Secret]] (catena dell'[[Outpost]]). Va finita prima di battere [[Bai Chilian]].",
+   "miss": true
+  },
+  {
+   "en": "[[Shieldbreaker Talisman]]",
+   "cat": "accessorio offensivo",
+   "effect": "+50% danni alla resistenza degli scudi e -30% danni dagli scudi chiodati.",
+   "where": "[[Crimson Forest]]: piattaforma di legno dopo la campana [[Abandoned Main Road]]",
+   "how": "Apri il forziere sulla piattaforma di legno subito dopo la campana [[Abandoned Main Road]].",
+   "miss": false
+  },
+  {
+   "en": "[[Cavalrybane]]",
+   "cat": "accessorio offensivo",
+   "effect": "+25% danni ai nemici a cavallo (lucidato: +40%).",
+   "where": "[[Crimson Forest]]: caverna vicino a [[Quick Hand Zhang]]",
+   "how": "Dopo aver calato la gabbia di [[Quick Hand Zhang]] con il macchinario, guarda la sporgenza sotto: c'è un forziere.",
+   "miss": false
+  },
+  {
+   "en": "[[Preservation Jar]]",
+   "cat": "accessorio difensivo",
+   "effect": "-30% danni da veleno (lucidato: -80%). Serve anche per purificare la statua del drago di [[Deathlock]].",
+   "where": "[[Crimson Forest]]: vicino alla campana [[Outlaw Trap]]",
+   "how": "1) Primo [[Preservation Talisman Fragment]]: parte alta della caverna vicino a [[Outlaw Trap]], dove c'è anche la [[Crimson Forest Tunnel Crank]]. 2) Usa la manovella sul macchinario: si apre una miniera sotterranea. 3) Prendi il secondo frammento in basso: si uniscono da soli.",
+   "miss": false
+  },
+  {
+   "en": "[[Seal of Dugu]]",
+   "cat": "accessorio offensivo",
+   "effect": "+8% consumo di Sha-Chi inflitto dalle combo Sha-Chi.",
+   "where": "[[Crimson Forest]]: ponte di corda verso il [[Thieves' Camp]]",
+   "how": "Torna più avanti nella storia: i due banditi sul ponte sono morti e l'oggetto luccica a terra.",
+   "miss": false
+  },
+  {
+   "en": "[[Calming Gourd]]",
+   "cat": "accessorio difensivo",
+   "effect": "Usando una medicina esci dalla guardia rotta e non consumi Sha-Chi per 3 secondi (lucidato: 4 s).",
+   "where": "[[Crimson Forest]]: [[Thieves' Camp]]",
+   "how": "Completa la Tale [[A Healer's Mercy]] di [[Yu'er]] prima di battere [[Bai Chilian]].",
+   "miss": true
+  },
+  {
+   "en": "[[Silent Wrap]]",
+   "cat": "accessorio di supporto",
+   "effect": "-40% rumore dei passi e delle uccisioni furtive.",
+   "where": "[[Crimson Forest]]: [[Thieves' Camp]]",
+   "how": "Tale [[Honor Among Thieves]]: 1) Vicino a [[Outlaw Trap]] leggi la lettera del [[Nimble Thief]] in fondo al sentiero. 2) Parla con il [[Gentle Thief]] al [[Thieves' Camp]]. 3) Risposte: 'Stole a landowner's jade belt', 'Butterfly', 'The letter never said. His fate is unknown.' Va fatta prima di battere [[Bai Chilian]].",
+   "miss": true
+  },
+  {
+   "en": "[[Quick Hand Pendant]]",
+   "cat": "accessorio offensivo",
+   "effect": "+10% danni con le armi a una mano (lucidato: +18%).",
+   "where": "[[Crimson Forest]]: nascondiglio di [[Quick Hand Zhang]]",
+   "how": "Regalo di [[Quick Hand Zhang]] quando lo liberi dalla gabbia.",
+   "miss": false
+  },
+  {
+   "en": "[[Quick Hand Might]]",
+   "cat": "accessorio offensivo",
+   "effect": "+10% danni con le armi a due mani (lucidato: +18%).",
+   "where": "Negozio di [[Quick Hand Zhang]]",
+   "how": "Compralo da [[Quick Hand Zhang]] per 30.000 [[Remnant Dust]].",
+   "miss": false
+  },
+  {
+   "en": "[[Quick Hand Pair]]",
+   "cat": "accessorio offensivo",
+   "effect": "+10% danni con le armi doppie (lucidato: +18%).",
+   "where": "Negozio di [[Quick Hand Zhang]]",
+   "how": "Compralo da [[Quick Hand Zhang]] per 30.000 [[Remnant Dust]].",
+   "miss": false
+  },
+  {
+   "en": "[[Brass Chest Guard]]",
+   "cat": "accessorio di supporto",
+   "effect": "-20% consumo di Sha-Chi mentre tieni la guardia (lucidato: -90%).",
+   "where": "[[Crimson Forest]]: prigione del [[Thieves' Camp]]",
+   "how": "1) Nella cantina del [[Cliffside Lodge]] prendi la [[Thieves' Camp Dungeon Key]]. 2) Apri la porta a destra della campana del [[Thieves' Camp]]. 3) Ottieni [[Bastion]] nel [[Village of Lu]]. 4) Torna e usa [[Bastion]] per bloccare le frecce della pedana. 5) Apri il forziere in fondo.",
+   "miss": false
+  },
+  {
+   "en": "[[Miraculous Scabbard]]",
+   "cat": "accessorio difensivo",
+   "effect": "Cambiando arma principale ottieni Super Armatura e -25% danni per 2 secondi (lucidato: -40% per 3 s).",
+   "where": "Qualunque [[Lóng Pillar]]",
+   "how": "Vinci la tua SECONDA prova delle [[Lóng Pillar]].",
+   "miss": false
+  },
+  {
+   "en": "[[Resonance Talisman]]",
+   "cat": "accessorio di supporto",
+   "effect": "+15% Sha-Chi massimo (lucidato: +25%).",
+   "where": "[[Crimson Forest]] → [[Village of Lu]]",
+   "how": "Batti [[Bai Chilian]]: arriva nell'inventario dopo il filmato, al risveglio nel [[Village of Lu]].",
+   "miss": false
+  },
+  {
+   "en": "[[Chaos Ring]]",
+   "cat": "accessorio di supporto",
+   "effect": "La Fiamma del Caos brucia lo Sha-Chi del nemico e ti restituisce il 50% dello Sha-Chi che perde (lucidato: 100%).",
+   "where": "[[Crimson Forest]]: [[Mirrorwood]] innevato",
+   "how": "Quando a fine gioco una parte della foresta si copre di neve, torna nel labirinto di [[Mirrorwood]] (Tale [[Triple Threat]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Frostward]]",
+   "cat": "accessorio difensivo",
+   "effect": "-50% effetto del freddo e durata del congelamento (lucidato: -80%).",
+   "where": "[[Crimson Forest]]: [[Sha-Chi Tower]] innevata",
+   "how": "A fine gioco, con la foresta innevata, vai a sud della campana [[Burial Grounds]], tieni la destra nel tunnel fino alla [[Sha-Chi Tower]]: forziere d'oro vicino a un [[Butcher]].",
+   "miss": false
+  },
+  {
+   "en": "[[Jewel's Knot]]",
+   "cat": "accessorio difensivo",
+   "effect": "+10% vita massima (lucidato: +25%).",
+   "where": "[[Village of Lu]]: negozio di [[Jewel]]",
+   "how": "Apri il forziere dentro il negozio di [[Jewel]].",
+   "miss": false
+  },
+  {
+   "en": "[[Mother's Talisman]]",
+   "cat": "accessorio difensivo",
+   "effect": "Recuperi il 10% di vita quando la guardia si rompe (lucidato: 20%).",
+   "where": "[[Village of Lu]]: sentiero dietro il [[Well of the Three Puppets]]",
+   "how": "Parla con la [[Weaver Puppet]] a sud del [[Temple of Blue Fireflies]], poi sali dietro il [[Well of the Three Puppets]] e batti la [[Village Auntie]].",
+   "miss": false
+  },
+  {
+   "en": "[[Fine Thread]]",
+   "cat": "accessorio offensivo",
+   "effect": "+50% danni e consumo Sha-Chi di evocazioni e oggetti controllati (lucidato: +100%).",
+   "where": "[[Village of Lu]]: [[Quick Hand Zhang]]",
+   "how": "Porta a [[Quick Hand Zhang]] tutti i tesori del [[Village of Lu]].",
+   "miss": false
+  },
+  {
+   "en": "[[Livingwood Talisman]]",
+   "cat": "accessorio difensivo",
+   "effect": "Sanguinamento e furto di vita funzionano al 50% su Marionette, Fantasmi e Corpi d'Oro (lucidato: 70%).",
+   "where": "[[Village of Lu]]: casa tra la campana [[Smuggler's Tunnel Entrance]] e il ponte bloccato dai fili",
+   "how": "Apri il forziere nella casa tra la campana [[Smuggler's Tunnel Entrance]] e il ponte rotto coperto di fili.",
+   "miss": false
+  },
+  {
+   "en": "[[Arrowward]]",
+   "cat": "accessorio difensivo",
+   "effect": "-20% danni e consumo Sha-Chi dagli attacchi a distanza (lucidato: -30%).",
+   "where": "[[Village of Lu]]: vicino all'arena di [[Master Bi Hai]]",
+   "how": "Tale [[Leave None Alive]]: parla col ladro ferito, poi al [[Thieves' Camp]] della [[Crimson Forest]] batti i nemici, prendi la reliquia e riportagliela. Dagli il [[Thief's Manual]] prima di attraversare lo [[Smuggler's Tunnel]].",
+   "miss": true
+  },
+  {
+   "en": "[[Remnant Spark Cage]]",
+   "cat": "accessorio di supporto",
+   "effect": "Quando parte un attacco extra di una Phantom Edge hai il 33% di probabilità di recuperare 1 [[Remnant Spark]] (lucidato: 100%).",
+   "where": "[[Village of Lu]]: campana [[Smuggler's Treasure Cellar]]",
+   "how": "1) Batti [[Mu Xiaokui]] e ottieni [[Puppet No. 44's Eye]]. 2) Apri la porta-maschera al [[Puppet Testing Grounds]] e prendi la [[Tunnel Cage Key]]. 3) Libera il [[Trapped Thief]]: ti dà la [[Village of Lu Cellar Key]]. 4) Apri il forziere nel magazzino sotto la campana [[Smuggler's Treasure Cellar]].",
+   "miss": false
+  },
+  {
+   "en": "[[A Puppet's Wooden Heart]]",
+   "cat": "accessorio di supporto",
+   "effect": "+25% durata delle evocazioni (lucidato: +50%).",
+   "where": "[[Village of Lu]]: [[Temple of Blue Fireflies]]",
+   "how": "Tale [[A Puppet's Wooden Heart]] della [[Songstress Puppet]]: porta la lettera a [[Pei]] nel [[Survivors' Courtyard]], trova il suo corpo nella fattoria, leggi il biglietto e torna al tempio.",
+   "miss": false
+  },
+  {
+   "en": "[[Agarwood Prayer Beads]]",
+   "cat": "accessorio di supporto",
+   "effect": "+15% recupero Sha-Chi con la guardia rotta (lucidato, Maxroll: -30% tempo di recupero dalla guardia rotta).",
+   "where": "[[Village of Lu]]: [[Survivors' Courtyard]]",
+   "how": "Tale [[Leave None Alive]]: rispondi 'don't believe' allo [[Stately Monk]]; poi all'[[Outpost]] della [[Weeping Creek Valley]] batti [[Huijue]] e riporta la sua reliquia al monaco.",
+   "miss": true
+  },
+  {
+   "en": "[[Flameward]]",
+   "cat": "accessorio difensivo",
+   "effect": "-40% danni da fuoco (lucidato: -80% e -80% accumulo di bruciatura).",
+   "where": "[[Pangzhen]]: piazza del [[South Gate Bridge]]",
+   "how": "Sul portico di un grande edificio nella piazza del [[South Gate Bridge]].",
+   "miss": false
+  },
+  {
+   "en": "[[Ultimate Talisman]]",
+   "cat": "accessorio offensivo",
+   "effect": "Il [[Power Surge]] fa il 20% di danni in più ai nemici con la guardia rotta.",
+   "where": "[[Pangzhen]] / [[Mountain of Imprisonment]]",
+   "how": "Tale [[Don't Forget Me]]: 1) Con l'[[Illusory Pipa]] dissolvi la nebbia nel teatro del mercato e parla con [[Yu Ling]]. 2) Nella [[Mountain of Imprisonment]] libera [[Zhou Ping]] dalla gabbia PRIMA di raccogliere la manovella dell'ascensore che lascia [[Kui Yanyan the Deranged]]. 3) Trova il suo corpo, prendi la lettera e portala a [[Yu Ling]].",
+   "miss": true
+  },
+  {
+   "en": "[[Manor Medicine Pot]]",
+   "cat": "accessorio difensivo",
+   "effect": "15% di probabilità che una medicina non consumi un uso.",
+   "where": "[[Pangzhen]]: [[Huang Manor]]",
+   "how": "Tale [[A Brother Once More]]: [[Shopkeeper Niu]] nella [[Myst's Tavern]] ti dà la [[Huang Manor Key]]; entra e raccogli i 4 frammenti.",
+   "miss": false
+  },
+  {
+   "en": "[[Crimson Resolve]]",
+   "cat": "accessorio offensivo",
+   "effect": "Se colpisci più di 2 volte in 1 secondo: +15% danni per 2 secondi, ricarica 5 s (lucidato: +35%, ricarica 4 s).",
+   "where": "[[Pangzhen]]: [[Lan Manor]]",
+   "how": "Tale [[Young Master Lan]]: in fondo al pozzo del [[Village of Lu]] parla con [[Lan]] PRIMA di partire per [[Pangzhen]]; poi alla [[Lan Manor]] parla con lui, tocca una campana, torna ed entra: una guardia ti dà l'accessorio.",
+   "miss": true
+  },
+  {
+   "en": "[[Dance Fan]]",
+   "cat": "accessorio offensivo",
+   "effect": "Più strada fai durante l'attacco, più danni: fino a +40% (lucidato: +60%).",
+   "where": "[[Pangzhen]]: [[Myst's Tavern]]",
+   "how": "Completa la Tale [[The Star Performer]] della [[Leading Opera Actress]].",
+   "miss": false
+  },
+  {
+   "en": "[[Congeal Talisman]]",
+   "cat": "accessorio difensivo",
+   "effect": "-30% durata e accumulo del sanguinamento su di te (lucidato: -80%).",
+   "where": "[[Pangzhen]]: vicolo dei bassifondi a sud-ovest",
+   "how": "Dopo il [[Heartless Healer]] che lascia un [[Blackstone Fragment]], apri il forziere d'oro in fondo al vicolo.",
+   "miss": false
+  },
+  {
+   "en": "[[Formless Divine Mirror]]",
+   "cat": "accessorio di supporto",
+   "effect": "Le combo Sha-Chi a segno creano [[Remnant Spark]] temporanee, usate per prime dalle Phantom Edge a distanza (lucidato: +10% danni).",
+   "where": "[[Pangzhen]]: passo di montagna oltre i rovi dei bassifondi",
+   "how": "Con [[Flaming Mane]] brucia i rovi a sud-ovest dei bassifondi; il forziere è in un piccolo gazebo.",
+   "miss": false
+  },
+  {
+   "en": "[[Snow and Blood]]",
+   "cat": "accessorio offensivo",
+   "effect": "Se un nemico vicino sanguina, +10% danni a tutti; i nemici subiscono +20% danni da sanguinamento mentre attaccano.",
+   "where": "[[Pangzhen]]: [[Pangzhen Backstreet Courtyard]]",
+   "how": "Fine di tre Tale nella [[Mountain of Imprisonment]]; nella [[Ledger of Atonement]] scegli 'This won't absolve you of your sins', poi completa la Tale [[Bai Xue]].",
+   "miss": true
+  },
+  {
+   "en": "[[Thunderward]]",
+   "cat": "accessorio difensivo",
+   "effect": "-30% danni da fulmine e accumulo di paralisi.",
+   "where": "[[Pangzhen]]: sala dei banchetti davanti alla [[Green Serpent House]]",
+   "how": "Raccoglilo nella sala dei banchetti di fronte alla [[Green Serpent House]].",
+   "miss": false
+  },
+  {
+   "en": "[[Blessed Jade Pendant]]",
+   "cat": "accessorio di supporto",
+   "effect": "Dopo una medicina ottieni un effetto casuale: fuoco o veleno su di te e sui nemici vicini, una palla di fuoco del caos, oppure vita piena e 50% di Sha-Chi (lucidato: anche autodistruzione).",
+   "where": "[[Pangzhen]]",
+   "how": "Tale [[Flesh Lily]]: dai il [[Flesh Lily]] a [[Yu'er]] prima di battere [[Bai Chilian]], poi a [[Pangzhen]] consegna l'oggetto a suo padre.",
+   "miss": true
+  },
+  {
+   "en": "[[Auspicious Lion Fireball]]",
+   "cat": "accessorio offensivo",
+   "effect": "+20% danni da fuoco (lucidato: +30%); l'incendio si propaga ai nemici vicini.",
+   "where": "[[Pangzhen]]: campana [[Sealed Lion]]",
+   "how": "Ripara l'[[Illusory Pipa]] e suonalo sul sentiero ventoso vicino alla campana [[Sealed Lion]]; corri fino al forziere.",
+   "miss": false
+  },
+  {
+   "en": "[[Feather Fan Plume]]",
+   "cat": "accessorio offensivo",
+   "effect": "+20% danni da ghiaccio, fuoco e fulmine (lucidato: +30%).",
+   "where": "[[Mirage Estate]]: base della grande pagoda",
+   "how": "Raccoglilo alla base della grande pagoda.",
+   "miss": false
+  },
+  {
+   "en": "[[Thundermoon Lantern]]",
+   "cat": "accessorio offensivo",
+   "effect": "Quando colpisci un nemico con un fulmine, altri fulmini cadono sui nemici vicini.",
+   "where": "[[Mirage Estate]]: nascondiglio di [[Quick Hand Zhang]]",
+   "how": "Porta a [[Quick Hand Zhang]] della [[Mirage Estate]] tutti i suoi tesori PRIMA di aprire il cancello dell'[[Opera House]].",
+   "miss": true
+  },
+  {
+   "en": "[[Executioner's Headscarf]]",
+   "cat": "accessorio di supporto",
+   "effect": "Giustiziare un nemico riduce di 1 secondo la ricarica del cambio arma (lucidato: 2 s).",
+   "where": "[[Mirage Estate]]: oltre il cancello dell'[[Opera House]]",
+   "how": "Scavalca il tronco, passa la nicchia del [[Ritual Wine]], sali la scala e batti la [[Iron Umbrella Puppet]] per aprire il forziere.",
+   "miss": false
+  },
+  {
+   "en": "[[Wraith Mask]]",
+   "cat": "accessorio di supporto",
+   "effect": "Quando una parata o schivata perfetta attiva il [[Ghost Step]], compaiono 3 maschere che attaccano i nemici vicini.",
+   "where": "[[Mirage Estate]]",
+   "how": "Batti [[Qiu Feng the Crimson Boneblade]].",
+   "miss": false
+  },
+  {
+   "en": "[[Nuo Mask]]",
+   "cat": "accessorio di supporto",
+   "effect": "Le Phantom Edge di evocazione costano 1 [[Remnant Spark]] in meno; le evocazioni diventano furiose (più danni).",
+   "where": "[[Mirage Estate]]: campana [[Nuo Mask Altar]]",
+   "how": "Raccogli i 3 frammenti ([[Nuo Mask Fragment (Sorrow)]] nel bosco di bambù, [[Nuo Mask Fragment (Wrath)]] oltre il cancello dell'[[Opera House]], [[Nuo Mask Fragment (Joy)]] a sud della campana [[Willow Pavilion]]) e portali al mendicante dell'altare.",
+   "miss": false
+  },
+  {
+   "en": "[[Guardian Idol]]",
+   "cat": "accessorio offensivo",
+   "effect": "Le Phantom Edge Distruttive consumano 1 [[Remnant Spark]] in più ma fanno +75% danni (lucidato: +120%).",
+   "where": "[[Mandate Encampment]]",
+   "how": "Raccogli i 4 pezzi: testa (rudere con un [[Maskwalker]] che lancia proiettili), braccio (oltre il vuoto dalla campana [[Cliffside Walkway Overlook]]), busto (grande padiglione con il [[Nameless Thumb Ring]]), gamba (arena di [[Wu Lengshuang]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Twin Fish Pendant]]",
+   "cat": "accessorio offensivo",
+   "effect": "Meno Sha-Chi hai, più danni fai (fino a +20%).",
+   "where": "[[Mandate Encampment]]",
+   "how": "Batti il duo [[Chief Disciple]] e [[Red]]. Al primo incontro NON uccidere [[Red, the Mysterious Swordswoman]]: attraversa la catena (Tale [[Daughter of the Dark Sect]]).",
+   "miss": true
+  },
+  {
+   "en": "[[Nameless Thumb Ring]]",
+   "cat": "accessorio di supporto",
+   "effect": "+5% velocità di accumulo della [[Sha-Chi Essence]] (lucidato: +15%).",
+   "where": "[[Mandate Encampment]]: grande padiglione",
+   "how": "Forziere nel grande padiglione (dove c'è anche il busto di [[Guardian Idol]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Sha-Chi Headscarf]]",
+   "cat": "accessorio di supporto",
+   "effect": "+15% recupero di Sha-Chi.",
+   "where": "[[Mandate Encampment]] → [[Pangzhen]]",
+   "how": "Tale [[Xue, Admirer of Heroes]]: batti [[Corpse-Eating Xue]] alla [[Mass Grave]], raccogli [[Black Scabbard]], [[Plain Hairpin]] e [[Broken Iron Sword]], poi portali al [[Child of Insight]] in cima al [[Pavilion of Knowledge]] di [[Pangzhen]].",
+   "miss": false
+  },
+  {
+   "en": "[[Broken Vessel]]",
+   "cat": "accessorio offensivo",
+   "effect": "Le combo Sha-Chi pesanti che consumano Sha-Chi fanno +25% danni (valore lucidato, Maxroll).",
+   "where": "[[Mandate Encampment]]",
+   "how": "Tale [[Secrets of the Baishan Sect]]: accettala da [[Lanlan]] prima di battere [[Bai Chilian]], poi esamina il corpo di [[Bi Taotao]] prima di affrontare [[Yubi]]. Bug segnalato: dopo [[Wu Lengshuang]] non toccare la campana e vai subito al corpo, prima di aprire il cancello del [[Training Grounds]].",
+   "miss": true
+  },
+  {
+   "en": "[[Battleforged]]",
+   "cat": "accessorio difensivo",
+   "effect": "Dopo 10 secondi senza subire danni sei immune al colpo successivo (lucidato: dopo 6 s).",
+   "where": "[[Meigu Lake]]: scogliera verso il ponte della [[Sha-Chi Tower]]",
+   "how": "Lo proteggono circa sei soldati dell'Ordine lungo la scogliera.",
+   "miss": false
+  },
+  {
+   "en": "[[Rouge Box]]",
+   "cat": "accessorio di supporto",
+   "effect": "Dopo aver consumato Sha-Chi, il recupero riparte il 50% prima (lucidato: 90%).",
+   "where": "[[Meigu Lake]]: campana [[Village of Lu Shallows Dock]]",
+   "how": "Tale [[A Brother Once More]]: batti [[Grief-Stricken Jin]].",
+   "miss": false
+  },
+  {
+   "en": "[[Venom Pouch]]",
+   "cat": "accessorio offensivo",
+   "effect": "Tutti gli attacchi dell'arma principale hanno il 15% di probabilità di avvelenare.",
+   "where": "[[Meigu Lake]]: isola del [[Banyan Tree]] a sud-est",
+   "how": "Forziere protetto da [[Butcher]] e [[Powderkeg]].",
+   "miss": false
+  },
+  {
+   "en": "[[Sharpshooter's Eye]]",
+   "cat": "accessorio offensivo",
+   "effect": "+15% danni ai nemici oltre una certa distanza (il mirino diventa rosso).",
+   "where": "[[Meigu Lake]]: isola più a est",
+   "how": "Batti [[One-Eyed Archer]] e controlla l'edificio in rovina dietro.",
+   "miss": false
+  },
+  {
+   "en": "[[Treasure Basin]]",
+   "cat": "accessorio di supporto",
+   "effect": "+15% [[Remnant Dust]] lasciata dai nemici.",
+   "where": "[[Meigu Lake]]: [[White Serpent House]]",
+   "how": "Forziere dentro la [[White Serpent House]].",
+   "miss": false
+  },
+  {
+   "en": "[[Deathlock]]",
+   "cat": "accessorio offensivo",
+   "effect": "Soglia di esecuzione +5% sui nemici con guardia rotta; ogni esecuzione dà +5% danni (2 cariche, 10 s) (lucidato: +10%, 3 cariche).",
+   "where": "[[Meigu Lake]]: oltre la campana [[Meigu Village East Dock]]",
+   "how": "Vicino allo spaventapasseri di una [[Acolyte Mask]]: spegni il fuoco nella nicchia, interagisci con la statua del drago e usa [[Preservation Jar]] per purificarla.",
+   "miss": false
+  },
+  {
+   "en": "[[Remnant Spark Cube]]",
+   "cat": "accessorio offensivo",
+   "effect": "+12% danni di tutte le Phantom Edge (lucidato: +25%).",
+   "where": "[[Pangzhen]]: [[Myst's Tavern]] (pezzi a [[Meigu Lake]])",
+   "how": "Tale [[The Cube]]: parla col pescatore della taverna, prendi un frammento nel forziere di [[Meigu Village East Dock]] e l'altro dai pesci [[Blackwater]] a [[Blackwater Crew Dock]], poi torna dal pescatore e da [[Myst]].",
+   "miss": false
+  },
+  {
+   "en": "[[Acolyte Whisk]]",
+   "cat": "accessorio di supporto",
+   "effect": "Infliggere fuoco, ghiaccio, fulmine o veleno carica energia elementale; a carica piena recuperi 1 [[Remnant Spark]].",
+   "where": "[[Meigu Lake]]: regno dietro il [[Four Guardians' Mirror]]",
+   "how": "Entra con le 4 [[Acolyte Mask]]; il forziere è in fondo a un pontile nel villaggio di pescatori.",
+   "miss": false
+  },
+  {
+   "en": "[[Acolyte Icicle]]",
+   "cat": "accessorio di supporto",
+   "effect": "+30% effetto e durata del freddo sui nemici (lucidato: +50%).",
+   "where": "[[Meigu Lake]]: regno dietro il [[Four Guardians' Mirror]]",
+   "how": "Oltre il villaggio di pescatori, nel villaggio nella nebbia: forziere accanto a un [[Illusionist]].",
+   "miss": false
+  },
+  {
+   "en": "[[Baishan Writ]]",
+   "cat": "accessorio offensivo",
+   "effect": "+5% consumo di Sha-Chi inflitto ai nemici (lucidato: +10%).",
+   "where": "[[Mountain of Imprisonment]]: dopo la prima campana",
+   "how": "Supera la [[Gravely Wounded Heroine]], prosegui e voltati: è stata uccisa dai [[Hounds]] e ha lasciato l'oggetto.",
+   "miss": false
+  },
+  {
+   "en": "[[Talisman of Despair]]",
+   "cat": "accessorio offensivo",
+   "effect": "Il colpo successivo guadagna fino a +25% danni in 4 secondi; colpire azzera l'effetto.",
+   "where": "[[Mountain of Imprisonment]]",
+   "how": "Dopo il filmato con il mostro gigante, parla con il prigioniero nella gabbia.",
+   "miss": false
+  },
+  {
+   "en": "[[Crude Radiant Heart]]",
+   "cat": "accessorio di supporto",
+   "effect": "Gli attacchi Sha-Chi a segno creano [[Remnant Spark]] temporanee, usate per prime dalle Phantom Edge Marziali (lucidato: +7% danni).",
+   "where": "[[Mountain of Imprisonment]]: [[The Lady's Shrine]]",
+   "how": "Tale [[Cui]]: libera [[Lu Sanqian]] due volte, dagli il [[Rootless Dew]] e ritrovalo a [[The Lady's Shrine]].",
+   "miss": false
+  },
+  {
+   "en": "[[Desperate Stand]]",
+   "cat": "accessorio offensivo",
+   "effect": "Meno vita hai, più danni fai: fino a +25% (lucidato: +40%).",
+   "where": "[[Mountain of Imprisonment]]: campana [[The Lady's Shrine]]",
+   "how": "Raccoglilo vicino alla campana dopo aver battuto [[Jade-Face]].",
+   "miss": false
+  },
+  {
+   "en": "[[Healing Gourd]]",
+   "cat": "cura",
+   "effect": "Ridà il 40% di vita. 3 usi (fonti diverse indicano 2). Al massimo: 50% + 15% extra se sei sotto il 20%.",
+   "where": "Iniziale",
+   "how": "Ce l'hai dall'inizio.",
+   "miss": false
+  },
+  {
+   "en": "[[Focus Pill]]",
+   "cat": "cura",
+   "effect": "-30% consumo di Sha-Chi e cura il 30% di vita in 15 secondi. 3 usi.",
+   "where": "[[Weeping Creek Valley]]: villaggio saccheggiato a nord",
+   "how": "Dopo [[Peng Meng]] vai a nord: forziere sulla scogliera.",
+   "miss": false
+  },
+  {
+   "en": "[[Vessel Restorative]]",
+   "cat": "cura",
+   "effect": "Ridà il 70% di vita e +50% recupero Sha-Chi per 5 secondi. 2 usi.",
+   "where": "[[Weeping Creek Valley]]: fornace della [[Sha-Chi Tower]]",
+   "how": "Completa [[Deep in the Valley]], sali tra le strutture, batti i due soldati dell'Ordine e apri il forziere (sblocca anche la scorciatoia).",
+   "miss": false
+  },
+  {
+   "en": "[[Simmering Brew]]",
+   "cat": "cura",
+   "effect": "Genera Sha-Chi di continuo e cura il 30% di vita in 15 secondi. 3 usi.",
+   "where": "[[Crimson Forest]]: dopo il ponte",
+   "how": "Dopo aver battuto [[Hua Qianxiao]] e il crollo del ponte, raccoglilo lì vicino.",
+   "miss": false
+  },
+  {
+   "en": "[[Kuye Dew]]",
+   "cat": "cura",
+   "effect": "-20% danni subiti per 15 secondi e cura il 40% di vita in 10 secondi. 4 usi.",
+   "where": "[[Crimson Forest]]: sotterranei vicino a [[Outlaw Trap]]",
+   "how": "Usa la [[Crimson Forest Tunnel Crank]], vai nell'edificio che guarda la zona iniziale: è sulla sporgenza (lì c'è anche un [[Sha-Chi Amber Fragment]]).",
+   "miss": false
+  },
+  {
+   "en": "[[Miracle Remedy]]",
+   "cat": "cura",
+   "effect": "Ridà il 30% di vita, +30% extra se sei sotto il 35%. 4 usi.",
+   "where": "[[Crimson Forest]]: [[Sha-Chi Tower]] innevata",
+   "how": "A fine gioco, col fiume ghiacciato, entra nella torre, sali dal [[Friendly Shadow Warden]], scendi con l'ascensore e segui il percorso circolare fino ai due forzieri.",
+   "miss": false
+  },
+  {
+   "en": "[[Spirit-Returning Broth]]",
+   "cat": "cura",
+   "effect": "+20% rottura guardia per 30 secondi e cura il 20% di vita. 3 usi.",
+   "where": "[[Village of Lu]]: oltre il [[Well of the Three Puppets]]",
+   "how": "Casa con la cantina a sud-ovest: batti il nemico sotto.",
+   "miss": false
+  },
+  {
+   "en": "[[Forbidden Concoction]]",
+   "cat": "cura",
+   "effect": "+10% danni delle Phantom Edge per 15 secondi e cura il 20% di vita. 2 usi.",
+   "where": "[[Village of Lu]]: casa sopra il ponte bloccato dai fili",
+   "how": "Batti l'élite che scioglie i fili del ponte, sali il sentiero: secondo piano della casa.",
+   "miss": false
+  },
+  {
+   "en": "[[Everflow]]",
+   "cat": "cura",
+   "effect": "Ridà il 20% di vita; quando gli usi finiscono, ogni nemico ucciso ne ridà 1. 2 usi.",
+   "where": "[[Pangzhen]]",
+   "how": "Dopo [[Gu Wanyue, the Wailing Wraith]] scendi nel pozzo e batti il guaritore [[Xie Qiudong]].",
+   "miss": false
+  },
+  {
+   "en": "[[Green Serpent Brew]]",
+   "cat": "cura",
+   "effect": "Rimuove tutti gli stati alterati, +75% resistenza agli stati per 15 secondi, cura il 20% in 15 s. 4 usi.",
+   "where": "[[Pangzhen]]: [[Green Serpent House]]",
+   "how": "Te lo dà [[Xie Xiaorong]] alla fine del primo dialogo.",
+   "miss": false
+  },
+  {
+   "en": "[[Merciful Dew]]",
+   "cat": "cura",
+   "effect": "Cura il 60% di vita in 10 secondi. 5 usi.",
+   "where": "[[Pangzhen]]: tetti dei bassifondi",
+   "how": "Tale [[A Mother's Heart]]: con [[Flaming Mane]] brucia i rovi a sud-ovest, prendi i due [[Memory Flower]] (usa la manovella sulla leva per il secondo).",
+   "miss": false
+  },
+  {
+   "en": "[[Phantom Remedy]]",
+   "cat": "cura",
+   "effect": "Ridà circa il 60% di vita e di Sha-Chi in 6 secondi; un colpo interrompe il recupero. 5 usi.",
+   "where": "[[Mandate Encampment]]: campana [[Battlefield Ruins]]",
+   "how": "Con [[Bashpole]] sfonda le assi del pavimento vicino alla campana.",
+   "miss": false
+  },
+  {
+   "en": "[[Lament Draught]]",
+   "cat": "cura",
+   "effect": "+10% danni per 30 secondi e cura il 20% di vita. 3 usi.",
+   "where": "[[Mandate Encampment]]: [[Training Grounds Depths]]",
+   "how": "Durante la catena [[Illusory Pipa]], secondo piano del santuario dove affronti [[Yubi]].",
+   "miss": false
+  },
+  {
+   "en": "[[Longevity Tonic]]",
+   "cat": "cura",
+   "effect": "Ridà tutta la vita. 2 usi.",
+   "where": "[[Meigu Lake]]: [[Meigu Village East Dock]]",
+   "how": "Completa la Tale [[Kin Against Kin]] raccogliendo i [[Memory Flower]].",
+   "miss": false
+  },
+  {
+   "en": "[[Phantom Brew]]",
+   "cat": "cura",
+   "effect": "Cura il 50% e ti rende intoccabile per 1 secondo. 3 usi.",
+   "where": "[[Meigu Lake]]: fondo del regno del [[Four Guardians' Mirror]]",
+   "how": "Entra con le 4 [[Acolyte Mask]] e apri il forziere finale.",
+   "miss": false
+  },
+  {
+   "en": "[[Sha-Chi Blood Catalyst]]",
+   "cat": "cura",
+   "effect": "+15% danni delle combo Sha-Chi per 20 secondi e cura il 20%, ma ti dà fuoco. 3 usi.",
+   "where": "[[Meigu Lake]]: [[Quick Hand Zhang]]",
+   "how": "Porta a [[Quick Hand Zhang]] i tesori di [[Meigu Lake]].",
+   "miss": false
+  },
+  {
+   "en": "[[Ritual Wine]]",
+   "cat": "cura",
+   "effect": "+50% accumulo di bruciatura, paralisi, congelamento e sanguinamento per 15 secondi e cura il 20% (al massimo: +70% per 25 s, 40%). 2 usi.",
+   "where": "[[Mirage Estate]]: grotta con santuario vicino all'[[Opera House]]",
+   "how": "Dall'[[Opera House]] scendendo verso il [[Training Grounds]], scavalca il tronco nel passaggio stretto: santuario nella piccola grotta.",
+   "miss": false
+  },
+  {
+   "en": "[[Blackstone]]",
+   "cat": "progressione",
+   "effect": "Ogni [[Blackstone]] completa: +10% attacco e rottura guardia per sempre; sblocca la riga alta del [[Train Abilities]]. 12 in tutto.",
+   "where": "Tutte le regioni",
+   "how": "Raccogli 4 [[Blackstone Fragment]] (forzieri, boss, segreti) per formarne una.",
+   "miss": false
+  },
+  {
+   "en": "[[Sha-Chi Amber]]",
+   "cat": "progressione",
+   "effect": "Ogni [[Sha-Chi Amber]] completa: +10% Sha-Chi massimo; sblocca la riga centrale. 12 in tutto.",
+   "where": "Tutte le regioni",
+   "how": "Raccogli 4 [[Sha-Chi Amber Fragment]] per formarne una.",
+   "miss": false
+  },
+  {
+   "en": "[[Complete Memory Flower]]",
+   "cat": "progressione",
+   "effect": "Ogni [[Memory Flower]] completo: +10% vita massima; sblocca la riga bassa. 12 in tutto.",
+   "where": "Tutte le regioni",
+   "how": "Raccogli tutti i petali di un set (spesso da Tale e NPC). Attenzione: 8 fiori della [[Crimson Forest]] spariscono quando entri nella [[Mirage Estate]].",
+   "miss": true
+  },
+  {
+   "en": "[[The Banyan's Heart]]",
+   "cat": "progressione",
+   "effect": "Serve per i nodi speciali del [[Train Abilities]]. 8 per partita.",
+   "where": "[[Banyan Tree]] di varie regioni",
+   "how": "Vinci le prove a ondate dei [[Banyan Tree]] (5 cuori) o comprali da [[Quick Hand Zhang]] a 100.000 [[Remnant Dust]] l'uno.",
+   "miss": false
+  },
+  {
+   "en": "[[Weapon Reforge Talisman]]",
+   "cat": "materiale",
+   "effect": "Riporta un'arma al livello iniziale e restituisce materiali e [[Remnant Dust]]. Serve oltre il livello 10 (1 talismano fino al 20, 2 oltre).",
+   "where": "Mondo e negozi",
+   "how": "[[Quick Hand Zhang]] lo vende a 2.000 [[Remnant Dust]]; uno è su un tavolo nella casa a ovest della campana [[The Axemaster's Holding Cell]], un altro vicino alla campana [[South Town Pond]].",
+   "miss": false
+  },
+  {
+   "en": "[[Phantom Reforge Talisman]]",
+   "cat": "materiale",
+   "effect": "Come sopra, ma per le Phantom Edge.",
+   "where": "Negozi",
+   "how": "[[Quick Hand Zhang]] lo vende a 2.000 [[Remnant Dust]].",
+   "miss": false
+  }
+ ],
+ "skills": {
+  "how": "Non ci sono livelli del personaggio. [[Soul]] diventa più forte raccogliendo oggetti e spendendo [[Remnant Dust]] nel menu [[Train Abilities]], che apri a qualunque campana. L'albero ha tre righe principali, sbloccate da sinistra a destra: riga alta legata alle [[Blackstone]] (ognuna +10% attacco e rottura guardia), riga centrale legata alle [[Sha-Chi Amber]] (ognuna +10% Sha-Chi massimo), riga bassa legata ai [[Complete Memory Flower]] (ognuno +10% vita massima). Blackstone e Sha-Chi Amber si formano con 4 frammenti ciascuna; i Memory Flower con tutti i petali di un set. I nodi chiedono di POSSEDERE 1, 2, 4, 6 o 8 di questi oggetti (non li consumano) più il costo in Dust. Tra le righe ci sono due file di nodi speciali che costano anche 1 [[The Banyan's Heart]]: ce ne sono solo 8 per partita (5 dalle prove dei [[Banyan Tree]], gli altri comprati da [[Quick Hand Zhang]] a 100.000 Dust). Gli ultimi tre nodi ([[Keen Edge]], [[Focused Mind]], [[Fortified Body]]) salgono fino a 30 livelli, ma solo 5 livelli per ogni Ciclo (NG+). Puoi azzerare tutto quando vuoi con il tasto Reset nel menu: ti vengono restituiti Dust e cuori. In tutto ci sono 32 abilità.",
+  "first": [
+   "[[Fluid Form]] (gratis, la impari nel tutorial): dopo una schivata perfetta, una parata di un 'lampo blu', una guardia rotta o un'uccisione, premi attacco per lanciarti sul nemico lontano.",
+   "[[Healing Art]] (5.000): +1 uso delle medicine. È la cosa più economica che ti tiene in vita (KeenGamer e allthings.how la mettono al primo posto).",
+   "[[Boundless Capacity · Lv. 1]] (10.000): +1 slot accessorio, da 2 a 3. Ogni accessorio in più è un bonus in ogni combattimento.",
+   "[[Steady Composure]] (5.000): dopo una schivata o parata il tuo attacco leggero interrompe più facilmente il nemico.",
+   "[[Flow Like Water]] (12.500 + 1 [[The Banyan's Heart]]): parare e schivare non interrompono più la tua combo. È il primo nodo da cuore da prendere.",
+   "Poi [[Endless Renewal · Lv. 1]] (cura con esecuzioni), [[Still Mind]] (invulnerabile durante il [[Power Surge]]) e [[Ascendance · Lv. 1]] (+1 [[Sha-Chi Essence]], cioè un [[Power Surge]] in più).",
+   "A metà gioco: [[Still Depths · Lv. 1]] (+1 [[Remnant Spark]]), [[Boundless Capacity · Lv. 2]] (4° slot) e [[Redirect Force]] (schivate e parate ridanno Sha-Chi)."
+  ],
+  "list": [
+   {
+    "en": "[[Fluid Form]]",
+    "effect": "Dopo schivata perfetta su 'lampo rosso', parata su 'lampo blu', guardia rotta o uccisione: premi attacco per scattare sul nemico lontano ([[Quick Pursuit]]).",
+    "cost": "Gratis · riga Blackstone"
+   },
+   {
+    "en": "[[Boundless Capacity · Lv. 1]]",
+    "effect": "+1 slot accessorio.",
+    "cost": "10.000 Dust · riga Blackstone"
+   },
+   {
+    "en": "[[Endless Renewal · Lv. 1]]",
+    "effect": "Uccisioni furtive ed esecuzioni ridanno un po' di vita e Sha-Chi.",
+    "cost": "20.000 Dust · 1 Blackstone"
+   },
+   {
+    "en": "[[Masterful Flow · Lv. 1]]",
+    "effect": "Ricarica del cambio arma ridotta di 2 secondi.",
+    "cost": "30.000 Dust · 1 Blackstone"
+   },
+   {
+    "en": "[[Redirect Force]]",
+    "effect": "Schivare o parare un attacco nemico ridà Sha-Chi.",
+    "cost": "40.000 Dust · 2 Blackstone"
+   },
+   {
+    "en": "[[Masterful Flow · Lv. 2]]",
+    "effect": "Ricarica del cambio arma ridotta di altri 2 secondi.",
+    "cost": "60.000 Dust · 4 Blackstone"
+   },
+   {
+    "en": "[[All or Nothing]]",
+    "effect": "Se lo Sha-Chi non basta, l'attacco pesante consuma quello rimasto per un colpo potenziato.",
+    "cost": "80.000 Dust · 6 Blackstone"
+   },
+   {
+    "en": "[[Keen Edge]]",
+    "effect": "+2% attacco e rottura guardia per livello, fino a 30 livelli (+60%). 5 livelli per Ciclo.",
+    "cost": "Da 535.550 Dust + 1 [[The Banyan's Heart]] per livello · 8 Blackstone · solo NG+"
+   },
+   {
+    "en": "[[Steady Composure]]",
+    "effect": "Dopo una schivata o parata, il prossimo attacco leggero interrompe più facilmente il nemico.",
+    "cost": "5.000 Dust · riga Sha-Chi Amber"
+   },
+   {
+    "en": "[[Flowing Chi]]",
+    "effect": "Alcune Phantom Edge possono contrastare gli attacchi a distanza 'lampo rosso' dei nemici normali, o finire i nemici con guardia rotta sotto il 50% di vita, senza spendere [[Remnant Spark]].",
+    "cost": "10.000 Dust · riga Sha-Chi Amber"
+   },
+   {
+    "en": "[[Endless Renewal · Lv. 2]]",
+    "effect": "Le esecuzioni possono ridarti [[Remnant Spark]].",
+    "cost": "20.000 Dust · 1 Sha-Chi Amber"
+   },
+   {
+    "en": "[[Still Depths · Lv. 1]]",
+    "effect": "+1 [[Remnant Spark]] massima.",
+    "cost": "30.000 Dust · 1 Sha-Chi Amber"
+   },
+   {
+    "en": "[[Boundless Capacity · Lv. 2]]",
+    "effect": "+1 slot accessorio.",
+    "cost": "40.000 Dust · 2 Sha-Chi Amber"
+   },
+   {
+    "en": "[[Still Depths · Lv. 2]]",
+    "effect": "+1 [[Remnant Spark]] massima.",
+    "cost": "60.000 Dust · 4 Sha-Chi Amber"
+   },
+   {
+    "en": "[[Shadowless Form]]",
+    "effect": "Usare una Phantom Edge ha il 15% di probabilità di non consumare [[Remnant Spark]].",
+    "cost": "80.000 Dust · 6 Sha-Chi Amber"
+   },
+   {
+    "en": "[[Focused Mind]]",
+    "effect": "Nodo a 30 livelli della riga Sha-Chi (aumento graduale, 5 livelli per Ciclo).",
+    "cost": "Da 535.550 Dust + 1 [[The Banyan's Heart]] per livello · 8 Sha-Chi Amber · solo NG+"
+   },
+   {
+    "en": "[[Healing Art]]",
+    "effect": "+1 uso delle medicine.",
+    "cost": "5.000 Dust · riga Memory Flower"
+   },
+   {
+    "en": "[[Thousand-Mile Stride]]",
+    "effect": "Dopo 2 secondi di corsa entri in una corsa ad alta velocità.",
+    "cost": "10.000 Dust · riga Memory Flower"
+   },
+   {
+    "en": "[[Blood Remedy]]",
+    "effect": "Uccidere nemici può ricaricare le medicine.",
+    "cost": "20.000 Dust · 1 Complete Memory Flower"
+   },
+   {
+    "en": "[[Ascendance · Lv. 1]]",
+    "effect": "+1 [[Sha-Chi Essence]] massima (un [[Power Surge]] in più).",
+    "cost": "30.000 Dust · 1 Complete Memory Flower"
+   },
+   {
+    "en": "[[Unyielding Will]]",
+    "effect": "Non perdi la [[Sha-Chi Essence]] quando muori.",
+    "cost": "40.000 Dust · 2 Complete Memory Flower"
+   },
+   {
+    "en": "[[Ascendance · Lv. 2]]",
+    "effect": "+1 [[Sha-Chi Essence]] massima.",
+    "cost": "60.000 Dust · 4 Complete Memory Flower"
+   },
+   {
+    "en": "[[Boundless Capacity · Lv. 4]]",
+    "effect": "+1 slot accessorio.",
+    "cost": "80.000 Dust · 6 Complete Memory Flower"
+   },
+   {
+    "en": "[[Fortified Body]]",
+    "effect": "Nodo a 30 livelli della riga vita (aumento graduale, 5 livelli per Ciclo).",
+    "cost": "Da 535.550 Dust + 1 [[The Banyan's Heart]] per livello · 8 Complete Memory Flower · solo NG+"
+   },
+   {
+    "en": "[[Flow Like Water]]",
+    "effect": "Parare e schivare non interrompono la combo in corso.",
+    "cost": "12.500 Dust + 1 [[The Banyan's Heart]]"
+   },
+   {
+    "en": "[[Opening Strike]]",
+    "effect": "Il cambio arma attiva una mossa speciale al posto di quella normale.",
+    "cost": "35.000 Dust + 1 [[The Banyan's Heart]]"
+   },
+   {
+    "en": "[[Flash Step]]",
+    "effect": "Parata + Schivata: spendi un po' di Sha-Chi per una schivata speciale.",
+    "cost": "45.000 Dust + 1 [[The Banyan's Heart]]"
+   },
+   {
+    "en": "[[Boundless Capacity · Lv. 3]]",
+    "effect": "+1 slot accessorio.",
+    "cost": "65.000 Dust + 1 [[The Banyan's Heart]]"
+   },
+   {
+    "en": "[[Still Mind]]",
+    "effect": "Breve invulnerabilità durante il [[Power Surge]].",
+    "cost": "25.000 Dust + 1 [[The Banyan's Heart]]"
+   },
+   {
+    "en": "[[Quick Remedy]]",
+    "effect": "Se bevi una medicina mentre ti colpiscono, annulli il barcollamento.",
+    "cost": "45.000 Dust + 1 [[The Banyan's Heart]]"
+   },
+   {
+    "en": "[[Cicada's Escape]]",
+    "effect": "Quando la guardia si rompe, indietreggi da solo e sei immune agli attacchi.",
+    "cost": "65.000 Dust + 1 [[The Banyan's Heart]]"
+   },
+   {
+    "en": "[[Against All Odds]]",
+    "effect": "Una volta per battaglia, blocca un colpo che ti porterebbe sotto il 10% di vita.",
+    "cost": "85.000 Dust + 1 [[The Banyan's Heart]]"
+   }
+  ]
+ },
+ "upgrades": {
+  "how": "1) Parla con [[Forge]] all'[[Outpost]] della [[Weeping Creek Valley]]: da quel momento ogni campana ha la voce Upgrade Equipment. 2) Armi principali e Phantom Edge salgono fino al livello 30 nella prima partita (in NG+ il limite sale di 5 per ogni Ciclo, fino a 60, ma i livelli oltre il 30 non sbloccano mosse nuove). 3) Ogni livello costa [[Remnant Dust]] più materiali: per le armi un metallo del tipo giusto + un solvente, per le Phantom Edge un materiale del loro tipo. Ci sono tre fasce: Liv. 1-10, 10-20, 20-30. 4) Ogni 5 livelli (5, 10, 15, 20, 25, 30) l'arma impara una mossa o un passivo: di solito ai livelli 5, 15, 25 una mossa nuova, ai livelli 10, 20, 30 un passivo potenziato. 5) Il primo potenziamento ([[Jagged Steel]] Liv. 1→2) nel tutorial è gratis. 6) Puoi riportare un'arma al livello 1 (Revert) e riavere TUTTI i materiali e la Dust: gratis fino al livello 10, poi serve 1 [[Weapon Reforge Talisman]] (Liv. 11-20) o 2 (Liv. 21+); per le Phantom Edge si usa il [[Phantom Reforge Talisman]]. 7) Soul Temper: dopo aver incontrato [[Myst]] a [[Pangzhen]] (Cap. 4) ogni arma e Phantom Edge si può temprare una volta con il suo materiale unico + 5.000 Dust. È PERMANENTE: non si annulla. 8) Accessori: [[Jewel]] nel [[Village of Lu]] li lucida a +1 e +2 (di più nei Cicli NG+). 9) Medicine: [[Xie Xiaorong]] alla [[Green Serpent House]] di [[Pangzhen]] le potenzia fino al livello 7 con le [[Healer's Memory]]. 10) I nemici battuti non ricompaiono: Dust e materiali sono limitati. Non sprecarli su armi che non userai. Esempio di costo: [[Infernal Rouge]] da 1 a 30 costa in tutto 358.425 [[Remnant Dust]] (dati di gioco, metabot.gg) più i materiali delle lame forgiate; la quantità esatta dei materiali è da verificare.",
+  "materials": [
+   {
+    "en": "[[Remnant Dust]]",
+    "where": "Valuta per tutto. La lasciano nemici e boss, si trova nei forzieri e vendendo oggetti. [[Treasure Basin]] dà +15%. Nei Cicli NG+ le raccolte danno di più."
+   },
+   {
+    "en": "[[Forged Metal]] / [[Polished Forged Metal]] / [[Flawless Forged Metal]]",
+    "where": "Armi a una mano (fasce 1-10 / 10-20 / 20-30). Esplorazione, forzieri, sacchi appesi da abbattere con [[Feather Bow]] o [[Flying Dagger]]; [[Quick Hand Zhang]] vende il primo livello a circa 1.040 Dust."
+   },
+   {
+    "en": "[[Broadplate Metal]] / [[Polished Broadplate Metal]] / [[Flawless Broadplate Metal]]",
+    "where": "Armi a due mani. Stesse fonti (esplorazione, forzieri, negozio)."
+   },
+   {
+    "en": "[[Twinned Metal]] / [[Polished Twinned Metal]] / [[Flawless Twinned Metal]]",
+    "where": "Armi doppie. Esplorazione e negozio di [[Quick Hand Zhang]] (circa 1.040 Dust il primo livello)."
+   },
+   {
+    "en": "[[Solvent]] / [[Concentrated Solvent]] / [[Universal Solvent]]",
+    "where": "Serve a tutte le armi principali insieme al metallo. Esplorazione e forzieri."
+   },
+   {
+    "en": "[[Darkfire Charcoal]] / [[Blazing Darkfire Charcoal]] / [[Searing Darkfire Charcoal]]",
+    "where": "Phantom Edge Distruttive ([[Dread Axe]], [[Bashpole]], [[Wolfjaw]], [[Tiger Cannon]], [[War Wagon]]). [[Quick Hand Zhang]]: 1.040 Dust (1° livello, nascondigli di [[Crimson Forest]], [[Village of Lu]], [[Pangzhen]], [[Meigu Lake]]), 1.240 il 2° livello solo a [[Pangzhen]] e [[Meigu Lake]]."
+   },
+   {
+    "en": "[[Exotic Copper Ingot]] / [[Otherworldly Copper]] / [[Forged Otherworldly Copper]]",
+    "where": "Phantom Edge Marziali ([[Hunter's Chain Sickle]], [[Iron Gauntlets]], [[Fire Meteor]], [[Thunder Spear]], [[Ink Cut]]). Stessi prezzi da [[Quick Hand Zhang]]."
+   },
+   {
+    "en": "[[Mechanical Gear]] / [[Precision Mechanical Gear]] / [[Ying Mechanical Gear]]",
+    "where": "Phantom Edge Artificio ([[Bastion]], [[Heartrend Pipa]], [[Illusory Pipa]], [[Flaming Mane]], [[You Loong's Deluge]], [[Flying Guillotine]]). Stessi prezzi."
+   },
+   {
+    "en": "[[Ancient Timber]] / [[Camphor Timber]] / [[Forbidden Camphor Timber]]",
+    "where": "Phantom Edge a distanza (archi, pugnali, [[Goldblaze]], [[Loong Trident]]). Un [[Ancient Timber]] è in un mucchio di rifiuti a circa 10 m dalla campana [[Red Serpent House]]. Stessi prezzi da [[Quick Hand Zhang]]."
+   },
+   {
+    "en": "[[Incense Ash]] / [[Illusory Incense Ash]] / [[Incense Ash for the Lady]]",
+    "where": "Phantom Edge di Evocazione. [[Quick Hand Zhang]]: 832 Dust (992 il 2° livello)."
+   },
+   {
+    "en": "[[Weapon Reforge Talisman]] / [[Phantom Reforge Talisman]]",
+    "where": "Per riportare al livello 1 armi o Phantom Edge oltre il livello 10. [[Quick Hand Zhang]]: 2.000 Dust l'uno. Uno è nella casa a ovest della campana [[The Axemaster's Holding Cell]], uno vicino alla campana [[South Town Pond]]."
+   },
+   {
+    "en": "[[Apprentice Healer's Memory]] / [[Skilled Healer's Memory]] / [[Master Healer's Memory]]",
+    "where": "Potenziano le medicine (rispettivamente fino a Liv. 3, 5 e 7). Oggetti viola nel mondo (il gioco non va in pausa quando li raccogli) e in vendita da [[Quick Hand Zhang]]. Le Master si trovano in [[Mandate Encampment]], [[Meigu Lake]], [[Mirage Estate]], [[Mount Soulrend]] e [[Mountain of Imprisonment]]."
+   },
+   {
+    "en": "[[Tainted Crystal Shard]] / [[Refined Indigo Crystal]]",
+    "where": "Lucidano gli accessori da [[Jewel]]. Nella prima partita si trovano esplorando (posizioni esatte da verificare); nel negozio dei Cicli NG+ costano 50.000 e 100.000 Dust."
+   },
+   {
+    "en": "Materiali di Soul Temper (47 in tutto)",
+    "where": "Uno per ogni arma (24) e Phantom Edge (23), elencati nelle schede delle armi. Molti sono dietro i muri del [[Tiger Cannon]], le assi di [[Bashpole]], i meccanismi di [[Flying Guillotine]] o le barriere dell'[[Illusory Pipa]]: torna nelle vecchie regioni a fine gioco."
+   }
+  ],
+  "npcs": "[[Forge]] (fabbra all'[[Outpost]], [[Weeping Creek Valley]], Cap. 1): potenzia armi e Phantom Edge; dopo il primo incontro lo fai da qualunque campana. [[Jewel]] (negozio sulla scogliera del [[Village of Lu]], Cap. 3): lucida gli accessori (+1, +2). [[Myst]] (taverna sotterranea dell'Ordine, [[Myst's Tavern]], [[Pangzhen]], Cap. 4): Soul Temper; ripara anche l'[[Illusory Pipa]]. [[Xie Xiaorong]] ([[Green Serpent House]], [[Pangzhen]]): potenzia le medicine. [[Quick Hand Zhang]] (nascondigli in [[Crimson Forest]], [[Village of Lu]], [[Pangzhen]], [[Meigu Lake]], [[Mirage Estate]]): vende materiali, talismani di reforge, [[Healer's Memory]], [[The Banyan's Heart]] (100.000) e [[Quick Hand's Manual]] (50.000); scambia i tesori con Phantom Edge e accessori. [[Lei Dang]] ([[Jingyang Hall]], [[Pangzhen]]): ripara il [[Flaming Mane]]. Il [[Brooding Old Archer]] sul tetto dell'[[Outpost]] ripara il [[Feather Bow]]. Nei Cicli NG+ la prima campana ([[The Beginning]]) ha un negozio con materiali infiniti (es. 3.200 / 6.400 / 12.000 Dust per i tre livelli dei materiali delle Phantom Edge)."
+ },
+ "builds": [
+  {
+   "name": "Inizio gioco: Sanguinamento e furto di vita",
+   "when": "Dal Cap. 2 [[Snake's Reflection]] (dopo [[Jing Ye, the Outlaw]]); versione ridotta già nel Cap. 1",
+   "weapons": [
+    "[[Jagged Steel]]",
+    "[[Outlaw Warblade]] (nel Cap. 1 usa [[Scarlet Wraithblade]] o [[Sanguine Twin]])"
+   ],
+   "edges": [
+    "[[Dread Axe]]",
+    "[[Hunter's Chain Sickle]]"
+   ],
+   "gear": [
+    "[[Battle Wraps]]",
+    "[[Hunter's Insight]]",
+    "[[Reflex Device]]",
+    "[[Jewel's Knot]] (dal Cap. 3)",
+    "[[Token of Pursuit]]",
+    "[[Vessel Restorative]] (medicina)"
+   ],
+   "skills": [
+    "[[Fluid Form]]",
+    "[[Healing Art]]",
+    "[[Boundless Capacity · Lv. 1]]",
+    "[[Steady Composure]]",
+    "[[Flowing Chi]]"
+   ],
+   "how": "1) Porta [[Jagged Steel]] al livello 5 per sbloccare [[Blood Blade]]. 2) Attacca con [[Jagged Steel]] per riempire il sanguinamento. 3) Quando lo Sha-Chi scende sotto metà, cambia in [[Outlaw Warblade]]: il cambio ricarica lo Sha-Chi e ogni colpo ti cura. 4) Contro scudi e nemici corazzati usa [[Dread Axe]] carica al massimo. 5) Quando la guardia del boss si rompe, torna su [[Jagged Steel]] e usa [[Blood Blade]]. 6) Usa [[Hunter's Chain Sickle]] per avvicinarti o contro i gruppi.",
+   "why": "È la build iniziale consigliata da Maxroll, TheGamer e oslink: il sanguinamento fa molti danni ai boss umani e il furto di vita copre gli errori. Limite: contro Marionette, Corpi d'Oro e Fantasmi sanguinamento e cura non funzionano finché non metti [[Livingwood Talisman]] (Cap. 3)."
+  },
+  {
+   "name": "Principiante sicura: difesa e cure",
+   "when": "Dal Cap. 3 [[Heartless Remnants]]; completa dal Cap. 7 [[The Lake]]",
+   "weapons": [
+    "[[Tianxuan Bronze Sword]] (parare costa poco, nessun bisogno di parata perfetta)",
+    "[[Outlaw Warblade]]"
+   ],
+   "edges": [
+    "[[Bastion]] (poi [[Inanis' Radiant Fan]])",
+    "[[Dread Axe]]"
+   ],
+   "gear": [
+    "[[Reflex Device]]",
+    "[[Ancient Armor Fragment]]",
+    "[[Mother's Talisman]]",
+    "[[Battleforged]]",
+    "[[Jewel's Knot]]",
+    "[[Medicine Case]]",
+    "[[Kuye Dew]] e [[Merciful Dew]] (medicine)"
+   ],
+   "skills": [
+    "[[Healing Art]]",
+    "[[Blood Remedy]]",
+    "[[Quick Remedy]]",
+    "[[Cicada's Escape]]",
+    "[[Against All Odds]]",
+    "[[Boundless Capacity · Lv. 1]]"
+   ],
+   "how": "1) Gioca a difficoltà [[Wayfarer]] se serve. 2) Tieni la guardia con [[Tianxuan Bronze Sword]]: consuma poco Sha-Chi. 3) Colpisci con 1-2 attacchi solo quando il boss finisce la sua serie, poi torna in difesa. 4) Quando lo Sha-Chi cala, cambia in [[Outlaw Warblade]] e recupera vita colpendo. 5) Se vieni sommerso, alza [[Bastion]] e rilascialo per l'onda d'urto. 6) Bevi solo dopo che il nemico ha finito di attaccare. 7) A [[Meigu Lake]] sostituisci [[Bastion]] con [[Inanis' Radiant Fan]]: entra nel campo per curarti.",
+   "why": "Unisce gli accessori difensivi della build principianti di Maxroll ([[Reflex Device]], [[Ancient Armor Fragment]], [[Mother's Talisman]], [[Battleforged]]) con un'arma che non chiede parate perfette. Ogni pezzo riduce i danni o aggiunge cure. Nota: è una combinazione di effetti confermati, non una build copiata da un'unica guida."
+  },
+  {
+   "name": "Metà gioco: doppie lame e Lancia del Tuono",
+   "when": "Dal Cap. 4 [[Town of Death]] (serve [[Thunder Spear]] da [[Chang Hong]]); [[Fiend Saws]] va preso nel Cap. 3",
+   "weapons": [
+    "[[Fiend Saws]]",
+    "[[White Serpent & Crimson Viper]] (poi [[Baishan Stormswords]] dal Cap. 5)"
+   ],
+   "edges": [
+    "[[Thunder Spear]]",
+    "[[Dread Axe]]"
+   ],
+   "gear": [
+    "[[Quick Hand Pair]]",
+    "[[Crimson Resolve]]",
+    "[[Jewel's Knot]]",
+    "[[Reflex Device]]",
+    "[[Lament Draught]] (medicina, dal Cap. 5)"
+   ],
+   "skills": [
+    "[[Boundless Capacity · Lv. 2]]",
+    "[[Ascendance · Lv. 1]]",
+    "[[Still Mind]]",
+    "[[Redirect Force]]",
+    "[[Flow Like Water]]"
+   ],
+   "how": "1) Colpisci in fretta con [[Fiend Saws]] per riempire [[Fiend-Aura Erosion]]. 2) Appena il boss è vulnerabile attiva [[Fiend Form]] ([[Power Surge]]): 10 secondi di colpi imparabili. 3) Quando finisce lo Sha-Chi passa a [[White Serpent & Crimson Viper]] e alterna le combo per la danza infinita. 4) Usa [[Dread Axe]] per rompere la guardia, poi la combo completa di [[Thunder Spear]] per paralizzare il boss. 5) [[Crimson Resolve]] si attiva da solo con le raffiche veloci delle armi doppie.",
+   "why": "È la build 'mid game' di allthings.how: due armi doppie veloci che caricano bene i bonus, più la Phantom Edge con il danno più alto del gioco (450). [[Quick Hand Pair]] dà +10% (fino a +18%) a entrambe le armi."
+  },
+  {
+   "name": "Ammazza-boss: Phantom Edge Marziali",
+   "when": "Dal Cap. 6 [[Treason and Confinement]] ([[Ink Cut]] e [[Crude Radiant Heart]]); al massimo nel finale",
+   "weapons": [
+    "[[Infernal Rouge]] (prima: [[Baishan Stormswords]])",
+    "[[The Lady's Fan]] (solo alla fine; prima [[Fiend Saws]])"
+   ],
+   "edges": [
+    "[[Thunder Spear]]",
+    "[[Ink Cut]]"
+   ],
+   "gear": [
+    "[[Remnant Spark Cube]]",
+    "[[Crude Radiant Heart]]",
+    "[[Crimson Resolve]]",
+    "[[Quick Hand Pendant]] o [[Quick Hand Pair]]",
+    "[[Ultimate Talisman]]",
+    "[[Counterstrike Bracers]]",
+    "[[Forbidden Concoction]] (medicina)"
+   ],
+   "skills": [
+    "[[Still Depths · Lv. 1]]",
+    "[[Still Depths · Lv. 2]]",
+    "[[Shadowless Form]]",
+    "[[Endless Renewal · Lv. 2]]",
+    "[[Ascendance · Lv. 2]]",
+    "[[Still Mind]]"
+   ],
+   "how": "1) Prima del boss bevi [[Forbidden Concoction]] (+10% danni Phantom Edge). 2) Para e schiva per rompere la guardia: dopo ogni parata [[Counterstrike Bracers]] dà +20%. 3) Ogni combo Sha-Chi a segno crea una [[Remnant Spark]] temporanea con [[Crude Radiant Heart]]: le Edge Marziali la usano per prima. 4) Con la guardia rotta: combo intera di [[Thunder Spear]] (paralisi), poi [[Ink Cut]] fermando dopo il 2° colpo per lasciare la [[Radiant Wheel]]. 5) Chiudi con il [[Power Surge]] ([[Bloodline Awakening]] / [[Phantom Blade]]): [[Ultimate Talisman]] dà +20% sui nemici con guardia rotta.",
+   "why": "Usa le due Phantom Edge con più danni (450 e 400, entrambe Marziali), il bonus +12% (fino a +25%) di [[Remnant Spark Cube]] e le Spark extra di abilità e accessori. La base è la build 'Endgame' di allthings.how; [[Crude Radiant Heart]] e [[Ultimate Talisman]] sono aggiunte coerenti con i loro effetti (da provare). [[Ink Cut]] è meno efficace contro boss molto mobili (Maxroll)."
+  },
+  {
+   "name": "Fine gioco elementale: fuoco, gelo e caos",
+   "when": "Fine gioco: dopo la 3ª prova delle [[Lóng Pillar]] ([[Blazing Edge]]) e la Tale [[Triple Threat]] ([[Freezing Chaos]])",
+   "weapons": [
+    "[[Blazing Edge]]",
+    "[[Freezing Chaos]]"
+   ],
+   "edges": [
+    "[[Hunter's Chain Sickle]]",
+    "[[Thunder Spear]]"
+   ],
+   "gear": [
+    "[[Chaos Ring]]",
+    "[[Rouge Box]]",
+    "[[Sha-Chi Headscarf]]",
+    "[[Baishan Writ]]",
+    "[[Broken Vessel]]",
+    "[[Feather Fan Plume]]",
+    "[[Kuye Dew]] e [[Merciful Dew]] (medicine)"
+   ],
+   "skills": [
+    "[[Boundless Capacity · Lv. 4]]",
+    "[[Redirect Force]]",
+    "[[Masterful Flow · Lv. 2]]",
+    "[[Opening Strike]]",
+    "[[Ascendance · Lv. 2]]"
+   ],
+   "how": "1) Con [[Freezing Chaos]] cambia forma (Pesante + Parata): usa Gelo per congelare il boss, Caos per bruciargli vita e Sha-Chi. 2) Con [[Chaos Ring]] lo Sha-Chi che il nemico perde con la Fiamma del Caos torna a te. 3) Quando il boss è congelato o lo Sha-Chi è basso, passa a [[Blazing Edge]]: le combo Sha-Chi accendono la lama e fanno molti danni ai nemici congelati. 4) [[Feather Fan Plume]] aumenta tutti i danni di fuoco, gelo e fulmine. 5) [[Thunder Spear]] per paralizzare, [[Hunter's Chain Sickle]] per tirarti sul boss.",
+   "why": "È la build 'endgame' di TheGamer (e simile a quella di oslink): tre elementi coprono quasi tutti i boss, e gli accessori di Sha-Chi ([[Rouge Box]], [[Sha-Chi Headscarf]]) permettono di usare combo Sha-Chi di continuo con [[Broken Vessel]] (+25%)."
+  },
+  {
+   "name": "Immortale: Infernal Rouge e tre vite",
+   "when": "Fine gioco: serve la 5ª prova delle [[Lóng Pillar]] e [[Violet Blossom]] per temprare il ventaglio",
+   "weapons": [
+    "[[Infernal Rouge]]",
+    "[[Whiteshadow]] (o [[Outlaw Warblade]])"
+   ],
+   "edges": [
+    "[[Inanis' Radiant Fan]] (temprato con [[Nirvana]])",
+    "[[Tiger Cannon]]"
+   ],
+   "gear": [
+    "[[Battleforged]]",
+    "[[Ancient Armor Fragment]]",
+    "[[Reflex Device]]",
+    "[[Jewel's Knot]]",
+    "[[Miraculous Scabbard]]",
+    "[[Counterstrike Bracers]]",
+    "[[Phantom Brew]] e [[Longevity Tonic]] (medicine)"
+   ],
+   "skills": [
+    "[[Against All Odds]]",
+    "[[Cicada's Escape]]",
+    "[[Quick Remedy]]",
+    "[[Unyielding Will]]",
+    "[[Healing Art]]",
+    "[[Blood Remedy]]"
+   ],
+   "how": "1) Apri lo scontro creando il campo di [[Inanis' Radiant Fan]] e combatti dentro: recuperi vita e Sha-Chi. 2) Attacca con [[Infernal Rouge]]; con lo Sha-Chi basso cambia in [[Whiteshadow]] per congelare ([[Miraculous Scabbard]] ti protegge durante il cambio). 3) Congelato il boss, rompilo con il [[Tiger Cannon]] carico. 4) Usa [[Bloodline Awakening]] per 10 secondi di attacco e difesa altissimi. 5) Se ti colpiscono a morte: prima scatta [[Bloodline Rebirth]] (vita piena), poi [[Nirvana]] nel campo (30% vita), e una volta per battaglia [[Against All Odds]] ti salva sotto il 10%.",
+   "why": "Gli effetti di rinascita sono confermati: il gioco usa per primo [[Bloodline Rebirth]], poi le altre rinascite. [[Battleforged]] annulla un colpo ogni 10 s, [[Ancient Armor Fragment]] riduce fino al 20% (40% lucidato) a vita piena. Maxroll e GameRant indicano [[Infernal Rouge]] e il ventaglio temprato tra i pezzi più forti per sopravvivere. Combinazione di effetti confermati (da provare)."
+  },
+  {
+   "name": "Sanguinamento fine gioco: Seghe e ferite aperte",
+   "when": "Fine gioco (Cap. 9 [[A Soul's Worth]] per [[Bonesaw]]); prima con [[Jagged Steel]] + [[Outlaw Warblade]]",
+   "weapons": [
+    "[[Jagged Steel]] (temprata con [[Open Wounds]])",
+    "[[Bonesaw]]"
+   ],
+   "edges": [
+    "[[Flying Guillotine]]",
+    "[[Hunter's Chain Sickle]] (temprata con [[Gleaming Hook]])"
+   ],
+   "gear": [
+    "[[Snow and Blood]]",
+    "[[Livingwood Talisman]]",
+    "[[Token of Pursuit]]",
+    "[[Deathlock]]",
+    "[[Crimson Resolve]]",
+    "[[Ritual Wine]] (medicina)"
+   ],
+   "skills": [
+    "[[Endless Renewal · Lv. 1]]",
+    "[[Masterful Flow · Lv. 2]]",
+    "[[All or Nothing]]",
+    "[[Opening Strike]]"
+   ],
+   "how": "1) Bevi [[Ritual Wine]]: +50% (fino a +70%) all'accumulo di sanguinamento. 2) Colpisci con [[Jagged Steel]]: con [[Open Wounds]] il sanguinamento sale anche se il nemico para. 3) Con un nemico che sanguina vicino, [[Snow and Blood]] dà +10% danni a tutti. 4) Quando la guardia si rompe passa a [[Bonesaw]] e usa [[Savage Finale]] ([[Power Surge]]). 5) [[Flying Guillotine]] per esecuzioni a distanza; [[Deathlock]] alza la soglia di esecuzione e dà bonus a ogni esecuzione. 6) Contro Marionette tieni sempre [[Livingwood Talisman]].",
+   "why": "È la build 'Endgame bleed' di allthings.how; Maxroll consiglia [[Ritual Wine]] con [[Jagged Steel]] e il Soul Temper con [[Iron Butcher Mask]]. Fortissima contro i boss umani."
+  },
+  {
+   "name": "NG+ (nuovo Ciclo): spade d'oro e ventagli",
+   "when": "Dopo il finale, iniziando un nuovo Ciclo da [[Inanis]] (campana [[Puppet Cell]], [[Mountain of Imprisonment]])",
+   "weapons": [
+    "[[Aureate]]",
+    "[[The Lady's Fan]] (o [[Shadowless Edge]])"
+   ],
+   "edges": [
+    "[[Thunder Spear]]",
+    "[[Tiger Cannon]] (temprato con [[Full Blast]]) o [[Abyssal Bell]]"
+   ],
+   "gear": [
+    "[[Remnant Spark Cube]]",
+    "[[Feather Fan Plume]]",
+    "[[Crimson Resolve]]",
+    "[[Quick Hand Pendant]]",
+    "[[Battleforged]]",
+    "[[Reflex Device]]"
+   ],
+   "skills": [
+    "[[Keen Edge]]",
+    "[[Focused Mind]]",
+    "[[Fortified Body]]",
+    "[[Boundless Capacity · Lv. 4]]",
+    "[[Against All Odds]]"
+   ],
+   "how": "1) Nel nuovo Ciclo tieni equipaggiamento, oggetti e abilità; missioni, mappe e oggetti chiave ripartono. 2) I nemici salgono di 25 livelli per Ciclo: potenzia subito. 3) Raccogli di nuovo le armi: ognuna ripresa mostra +1 e il suo limite sale a 35. 4) Usa [[Aureate]]: ogni combo Sha-Chi evoca una [[Living Sword]]; con 5 spade conficcate scatta [[Sword Energy Burst]]. 5) Con lo Sha-Chi basso cambia in [[The Lady's Fan]] (danno base più alto, 340) e usa i [[Sigil Burst]]. 6) Spendi le [[The Banyan's Heart]] nei nodi a 30 livelli (5 livelli per Ciclo). 7) Lucida gli accessori oltre +2 (ogni Ciclo sblocca 1 livello in più).",
+   "why": "[[Aureate]], [[The Lady's Fan]] e [[Abyssal Bell]] si ottengono solo alla fine: GameRant e Maxroll le considerano armi da NG+. Il negozio della prima campana nel nuovo Ciclo vende materiali infiniti."
+  }
+ ],
+ "patch": [
+  {
+   "ver": "Day-one patch \"Reason and Madness\" (PC build 26266538; PS5 1.301.524)",
+   "date": "2026-10-28",
+   "changes": "Circa 5 GB. Migliora le prestazioni di ray tracing e path tracing e corregge vari bug. Nessuna modifica dichiarata ad armi, Phantom Edge o build. Su PlayStation il lancio è il 29 ottobre."
+  },
+  {
+   "ver": "1.0302256 (PC; PS5 1.302.289 secondo la stampa)",
+   "date": "2026-11-04",
+   "changes": "Pubblicata il 3 novembre sul sito S-GAME e il 4 novembre su Steam. Per armi e build: 'aggiustato il comportamento in combattimento di alcuni boss e nemici' (senza nomi), [[Hua, Deadly Betrothed]] fa meno prese a difficoltà [[Wayfarer]] e [[Pathbreaker]] (invariata su [[Hellwalker]] e [[66 Days]]), migliorata la sensazione dei colpi delle armi, aggiornate le descrizioni delle armi e di alcune abilità, corretti 'diversi problemi legati al combattimento'. NESSUN numero di danno di armi, Phantom Edge o accessori è stato cambiato nelle note ufficiali. Il resto riguarda audio, comandi su PC, shader e bug."
+  },
+  {
+   "ver": "Nessun'altra patch",
+   "date": "2026-11-24",
+   "changes": "Al 24 novembre 2026 non risultano altre patch ufficiali dopo la 1.0302256 (Steam, SteamDB, sito S-GAME). Le build di questa guida valgono per la versione attuale."
+  }
+ ],
+ "progression": [
+  {
+   "when": "Prologo e Cap. 1 [[Against the Flow]] / [[Steel and Steam]] ([[Weeping Creek Valley]])",
+   "use": "[[Sanguine]] all'inizio, poi [[Jagged Steel]] + [[Sanguine Twin]] o [[Scarlet Wraithblade]]; Phantom Edge [[Dread Axe]] e poi [[Hunter's Chain Sickle]].",
+   "upgrade": "Porta [[Jagged Steel]] al livello 5 ([[Blood Blade]]) e [[Dread Axe]] a qualche livello. Abilità: [[Healing Art]], [[Boundless Capacity · Lv. 1]].",
+   "why": "[[Jagged Steel]] è l'arma più forte che trovi qui e il sanguinamento funziona sui boss umani della valle. Prendi [[Reflex Device]] (Tale [[Deep in the Valley]])."
+  },
+  {
+   "when": "Cap. 2 [[Snake's Reflection]] ([[Crimson Forest]])",
+   "use": "[[Jagged Steel]] + [[Outlaw Warblade]] (dopo [[Jing Ye]]); [[Dread Axe]] + [[Hunter's Chain Sickle]].",
+   "upgrade": "Continua [[Jagged Steel]]; [[Outlaw Warblade]] fino al 5-10 se ti piace. Compra [[Quick Hand Pendant]]/[[Quick Hand Might]] solo se usi quel tipo d'arma.",
+   "why": "Il furto di vita copre gli errori. Prima di battere [[Bai Chilian]] finisci [[Purge the Sect]] ([[Feather Bow]]), [[Festering Secret]] ([[Boulderguard]]) e le Tale di [[Yu'er]]."
+  },
+  {
+   "when": "Cap. 3 [[Heartless Remnants]] ([[Village of Lu]])",
+   "use": "[[Jagged Steel]] + [[White Serpent & Crimson Viper]], con [[Livingwood Talisman]] contro le Marionette; dopo il boss finale [[Fiend Saws]].",
+   "upgrade": "Inizia a investire su [[Fiend Saws]] (materiali [[Twinned Metal]]). Fai lucidare da [[Jewel]] gli accessori che usi sempre.",
+   "why": "Qui ci sono molte Marionette: senza [[Livingwood Talisman]] il sanguinamento non serve. Prendi i 5 nastri di [[Young Mistress]] prima di [[Mu Xiaokui]] e la [[Wild Oriole Sword]] sul pontile."
+  },
+  {
+   "when": "Cap. 4 [[Town of Death]] / [[The Heart's Trail]] ([[Pangzhen]])",
+   "use": "[[Fiend Saws]] + [[White Serpent & Crimson Viper]] (o [[Armybreaker]]); Phantom Edge [[Thunder Spear]] + [[Fire Meteor]] o [[Dread Axe]].",
+   "upgrade": "[[Thunder Spear]] è la priorità tra le Phantom Edge (materiali Marziali). Sblocca il Soul Temper da [[Myst]] e le medicine da [[Xie Xiaorong]].",
+   "why": "[[Thunder Spear]] (450) e [[Fire Meteor]] (380) sono le Phantom Edge più forti che trovi presto."
+  },
+  {
+   "when": "Cap. 5 [[Hero or Heretic]] ([[Mandate Encampment]])",
+   "use": "[[Baishan Stormswords]] + [[Fiend Saws]]; [[Thunder Spear]] + [[Dread Axe]] (con [[Guardian Idol]]) o [[Bashpole]].",
+   "upgrade": "Passa i materiali delle armi doppie su [[Baishan Stormswords]] (revert gratis fino al livello 10).",
+   "why": "Il fulmine delle [[Baishan Stormswords]] è ottimo contro le Marionette della seconda metà. Raccogli i 4 pezzi di [[Guardian Idol]]."
+  },
+  {
+   "when": "Cap. 6 [[Treason and Confinement]] ([[Mountain of Imprisonment]])",
+   "use": "[[Baishan Stormswords]] + [[Jagged Steel]] temprata ([[Iron Butcher Mask]]); [[Thunder Spear]] + [[Ink Cut]] o [[Flying Guillotine]].",
+   "upgrade": "[[Ink Cut]] o [[Flying Guillotine]] (entrambe da 380-400). Tempra [[Jagged Steel]] con [[Open Wounds]].",
+   "why": "Qui arrivano due Phantom Edge di tier S. Completa [[Hero's Lament]] per [[Ink Cut]] e [[Don't Forget Me]] per [[Ultimate Talisman]]."
+  },
+  {
+   "when": "Cap. 7 [[The Lake]] ([[Meigu Lake]])",
+   "use": "[[Baishan Stormswords]] o [[Sundering Dual Axes]] + [[Whiteshadow]] (se hai le 4 [[Acolyte Mask]]); [[Inanis' Radiant Fan]] per sopravvivere.",
+   "upgrade": "[[Whiteshadow]] se ti piacciono le due mani; [[Inanis' Radiant Fan]] (materiali di Evocazione).",
+   "why": "Molti contenuti opzionali: [[Illusory Pipa]], ventaglio di [[Inanis]], [[War Wagon]], [[Lóng Pillar]] 3 e 4 per [[Blazing Edge]] e [[Shadowless Edge]]."
+  },
+  {
+   "when": "Cap. 8 [[The Way Forward]] ([[Mirage Estate]]) e ritorno nelle vecchie regioni",
+   "use": "[[Infernal Rouge]] (5ª prova) + [[Blazing Edge]] o [[Shadowless Edge]]; [[Tiger Cannon]] + [[Thunder Spear]].",
+   "upgrade": "[[Infernal Rouge]] al massimo. Con il [[Tiger Cannon]] apri i muri delle vecchie regioni per i materiali di Soul Temper (es. [[Pigeon Feed]], [[Song of Parting]]).",
+   "why": "Prima della [[Green Serpent House]] finisci le prime 4 prove delle [[Lóng Pillar]]; la 5ª prima di [[The Last Chance Bell]]. A fine gioco torna nella [[Crimson Forest]] innevata per [[Freezing Chaos]]."
+  },
+  {
+   "when": "Cap. 9 [[A Soul's Worth]] ([[Mount Soulrend]])",
+   "use": "[[Infernal Rouge]] + [[Freezing Chaos]] o [[Whiteshadow]]; [[Thunder Spear]] + [[Inanis' Radiant Fan]] temprato.",
+   "upgrade": "Niente di nuovo da iniziare: [[Bonesaw]] e [[The Lady's Fan]] arrivano troppo tardi, tienili per l'NG+.",
+   "why": "Concentra le risorse sulle armi che già hai al massimo."
+  },
+  {
+   "when": "NG+ (Cicli)",
+   "use": "[[Aureate]] + [[The Lady's Fan]] o [[Shadowless Edge]]; [[Thunder Spear]] + [[Tiger Cannon]] o [[Abyssal Bell]].",
+   "upgrade": "Riprendi le armi per alzare il limite a 35; compra materiali infiniti al negozio della prima campana; nodi [[Keen Edge]]/[[Focused Mind]]/[[Fortified Body]].",
+   "why": "I nemici salgono di 25 livelli per Ciclo; le armi finali danno il meglio qui."
+  }
+ ],
+ "topDamage": [
+  "[[The Lady's Fan]]: 340 di danno base, il più alto tra le armi principali (allthings.how, Metabot).",
+  "[[Infernal Rouge]], [[Freezing Chaos]], [[Aureate]] e [[Shadowless Edge]]: 324 di danno base (1.264-1.426 al livello 30).",
+  "[[Baishan Stormswords]], [[Sundering Dual Axes]], [[Bonesaw]], [[Crescent Blade]] e [[Blazing Edge]]: 312 di danno base.",
+  "[[Thunder Spear]]: 450 di danno base, la Phantom Edge più forte (anche paralisi 360).",
+  "[[Ink Cut]]: 400 di danno e 324 di rottura guardia.",
+  "[[Fire Meteor]] e [[Flying Guillotine]]: 380 di danno base.",
+  "Nota: tutte le armi crescono con lo stesso moltiplicatore (circa ×3,9 al livello 30, ×6,9 al 60, Metabot), quindi l'ordine resta uguale a ogni livello."
+ ],
+ "bestUpgrade": [
+  "[[Jagged Steel]]: arriva al Cap. 1, il livello 5 sblocca [[Blood Blade]] e con il Soul Temper resta utile fino alla fine contro i boss umani.",
+  "[[Dread Axe]]: prima Phantom Edge, Maxroll la considera ottima per tutto il gioco; i suoi materiali ([[Darkfire Charcoal]]) non ti servono per altro all'inizio.",
+  "[[Thunder Spear]]: la Phantom Edge con più danni, presa a metà gioco: ogni livello rende tantissimo.",
+  "[[Fiend Saws]]: la migliore arma doppia presto (Cap. 3) e resta forte fino alla fine.",
+  "[[Baishan Stormswords]]: arma doppia di tier S per la seconda metà; il fulmine serve contro le Marionette.",
+  "[[Infernal Rouge]]: la migliore arma completa; anche se arriva tardi la porterai nell'NG+.",
+  "[[Inanis' Radiant Fan]]: cura e, temprata, ti salva da un colpo mortale. Ottima per chiunque.",
+  "Consiglio: i materiali sono limitati e divisi per tipo d'arma. Usa due armi di tipo diverso (es. una mano + doppia) così non si rubano i metalli, e ricorda che il revert è gratis fino al livello 10."
+ ],
+ "notes": "DATA DI USCITA: il gioco è uscito il 28 ottobre 2026 su Steam e il 29 ottobre su PS5 (Steam, PlayStation, S-GAME), non a settembre. CONTEGGI: 25 armi principali di base + 5 forme temprate (in questo file 30 voci: [[Infernal Rouge]], [[Blazing Edge]], [[Shadowless Edge]], [[The Fanatic's Drunken Sword]], [[Tianmiao · Wild Oriole]]); 24 Phantom Edge di base + [[Illusory Pipa]] e [[Abyssal Bell]] = 26; 66 accessori (Maxroll); 17 medicine; 32 abilità; 47 materiali di Soul Temper (allthings.how). VOTI (vote/dmg/eff): il voto generale è una media ragionata delle tier list di allthings.how (ordinata per danno base), mobalytics, mmoexp, GameRant, ldshop, egamersworld, TheGamer e dei consigli di Maxroll; 'dmg' segue il danno base (Metabot/allthings: 340=10, 324=9, 312=8, 288-308=7, 260=6, 240=5, ~200=4); 'eff' è la facilità d'uso secondo le descrizioni (meccaniche semplici o complicate) e i commenti di Maxroll/mmoexp. Le tier list sono molto diverse tra loro (es. [[Jagged Steel]] è S per egamersworld/ldshop e C per allthings.how, che ordina solo per danno base). DISCREPANZE: danni base di [[Sanguine]] (200 per Metabot/allthings, 227 per Game8/IGN) e di [[Fiend Saws]] (302 per Game8/Metabot, 1.179 per Beebom che mostra un livello più alto); usi della [[Healing Gourd]] (3 per GameSpot, 2 per Maxroll); durata di [[Fist Focus]] (8 s o 6 s); [[Ascendance]] è nella riga Memory Flower per Maxroll e nella riga Sha-Chi per altri siti. I valori degli accessori di Maxroll sono quelli 'lucidati al massimo', GameSpot dà i valori base. CONFERMATO da GameSpot, Maxroll, GamesRadar e kungfupunk: la [[Crimson Forest]] diventa innevata quando entri nella [[Mirage Estate]], e la terza fase di [[Yucong]] (con [[Chaos Iron Fragment II]]) richiede [[Blazing Edge]] in uno dei due slot arma. DA VERIFICARE: se il livello dell'arma resta quando la tempri ([[Sanguine]] → [[Infernal Rouge]]); se la [[Wild Oriole Sword]] richieda anche i 5 nastri (IGN dice sì, la maggior parte delle guide dice che basta raccoglierla sul pontile); se [[Ink Cut]] sia mancabile; dove si trovano [[Tainted Crystal Shard]] e [[Refined Indigo Crystal]] nella prima partita. Metabot elenca anche una Phantom Edge chiamata [[Blaze]] (380): probabilmente un doppione interno di [[Fire Meteor]], non inclusa. La build 'Rotta' della vecchia guida con [[Guardian Idol]] +75% è coerente con il gioco (confermato GameSpot/Maxroll: +75% base, +120% lucidato), ma nomi come 'Pendente Doppio Pugno', 'Dispositivo Riflesso +2' ecc. della vecchia guida non vanno usati: i nomi ufficiali sono in questo file. Le PATCH non hanno cambiato numeri di armi: nessuna build è stata indebolita. FONTI PRINCIPALI: gamespot.com (weapons-locations, accessory-locations, medicine-locations, soul-temper-locations, long-pillar), allthings.how (weapons-list, soul-tempering-materials, abilities-list, best-builds, tier list, patch-notes), maxroll.gg (phantom edges, abilities, accessories, best weapons, best phantom edges, beginner build), keengamer.com, hardcoregamer.com, gmtreks.com, game8.co, metabot.gg, thegamer.com, gamerant.com, blog.acer.com (mancabili, da PowerPyx), wikily.gg, kungfupunk.com, Steam/SteamDB/pbz.s-game.com (patch)."
+}

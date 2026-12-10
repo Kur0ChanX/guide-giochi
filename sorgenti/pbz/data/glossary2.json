@@ -1,0 +1,3460 @@
+{
+ "terms": [
+  {
+   "en": "Crane Bell",
+   "it": "Campana della gru",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/guides/beginner-tips",
+   "conf": "bassa",
+   "note": "citazione tradotta da metabot; in un'altra pagina lasciano «Crane Bell»"
+  },
+  {
+   "en": "Forge",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales",
+   "conf": "bassa",
+   "note": "nome del PNG fabbro non trovato; nei testi di missione c'è solo «bottega del fabbro»"
+  },
+  {
+   "en": "Jewel",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/accessories",
+   "conf": "bassa",
+   "note": "non trovato; esiste solo l'accessorio Jewel's Knot = Intreccio di diamante"
+  },
+  {
+   "en": "Firefly",
+   "it": "Lucciola",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/secrets-at-the-heart-of-the-lake",
+   "conf": "alta"
+  },
+  {
+   "en": "Train Abilities",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/talents",
+   "conf": "bassa",
+   "note": "voce del menu Campana non trovata; il sistema si chiama Addestramento abilità"
+  },
+  {
+   "en": "Xuan Li's Memory Flower",
+   "it": "Fiore della memoria di Xuan Li",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Leng Tu's Memory Flower",
+   "it": "Fiore della memoria di Leng Tu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Child of Insight",
+   "it": "Fanciullo della Conoscenza",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/four-fierce-axes",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower on Huangxing",
+   "it": "Fiore della memoria: Huangxing",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Valley Sha-Chi Tower",
+   "it": "Torre di Sha-Chi della valle",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta",
+   "note": "nelle Campane: «Torre di Sha-Chi della valle, cima/base/1º piano»"
+  },
+  {
+   "en": "Wounded Thief",
+   "it": "ladro ferito",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/missables",
+   "conf": "bassa",
+   "note": "solo nella prosa di metabot"
+  },
+  {
+   "en": "Gentle Thief",
+   "it": "Ladro Gentile",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/honor-among-thieves",
+   "conf": "alta"
+  },
+  {
+   "en": "Daoist Bi Di",
+   "it": "taoista Bi Di",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/the-sword-and-the-way",
+   "conf": "alta"
+  },
+  {
+   "en": "Swordsman Captain",
+   "it": "Capitano degli Spadaccini",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/swordsmans-summon",
+   "conf": "alta"
+  },
+  {
+   "en": "Shopkeeper Niu",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Crystal Puppet Eye (Yang)",
+   "it": "Occhio di cristallo della marionetta [Yang]",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items/crystal-puppet-eye-yang",
+   "conf": "alta"
+  },
+  {
+   "en": "Thread-binding Disciple's Memory Flower",
+   "it": "Fiore della memoria del discepolo della setta del fato vincolato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower of the Monster",
+   "it": "Fiore della memoria del mostro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Stately Monk",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Old Beggar",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Leading Opera Actress",
+   "it": "primadonna",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/the-star-performer",
+   "conf": "media",
+   "note": "obiettivi: «ventaglio da danza della primadonna», «marionetta della primadonna»"
+  },
+  {
+   "en": "Crystal Puppet Eye (Yin)",
+   "it": "Occhio di cristallo della marionetta [Yin]",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items/crystal-puppet-eye-yin",
+   "conf": "alta"
+  },
+  {
+   "en": "Patron Gao's Memory Flower",
+   "it": "Fiore della memoria del signor Gao",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Pangzhen Backstreet",
+   "it": "vicoli di Pangzhen",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/the-sword-and-the-way",
+   "conf": "alta"
+  },
+  {
+   "en": "Crystal Puppet Eye",
+   "it": "Occhio di cristallo della marionetta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Petrified Mandate Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Reforge Talisman",
+   "it": "Talismano di Ripristino",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/merchants",
+   "conf": "media",
+   "note": "nomi completi: Talismano di Ripristino delle Armi / delle Eteree"
+  },
+  {
+   "en": "Purple-Robed \\\"Wolf\\\" Leader",
+   "it": "Capo dei Lupi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/the-undying-heroic-spirit",
+   "conf": "media",
+   "note": "l'obiettivo dice «Wolf Leader» = «Capo dei Lupi»"
+  },
+  {
+   "en": "Training Grounds Key",
+   "it": "Chiave del campo di addestramento",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Wulin Fighter",
+   "it": "guerriero del Wulin",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/sha-chi-powered-boat",
+   "conf": "alta"
+  },
+  {
+   "en": "Blight Astrolabe",
+   "it": "Astrolabio del flagello",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Sundial of Impermanence",
+   "it": "Meridiana dell’impermanenza",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Yu'er's Memory Flower",
+   "it": "Fiore della memoria di Yu'Er",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Huang Manor",
+   "it": "Tenuta Huang",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Shattered \\\"Hero's Courage\\\"",
+   "it": "«Coraggio dell’Eroe» infranto",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items/shattered-heros-courage",
+   "conf": "alta"
+  },
+  {
+   "en": "Backstreet Cellar Crank",
+   "it": "Manovella della cantina dei vicoli",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Qianqian's Memory Flower",
+   "it": "Fiore della memoria di Qianqian",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Puppet No. 99",
+   "it": "Marionetta n. 99",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/secrets-at-the-heart-of-the-lake",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower of the Aberrant Three-faced Puppet",
+   "it": "Fiore della memoria della marionetta a tre facce",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Crimson Forest Sha-Chi Tower",
+   "it": "Torre di Sha-Chi della Selva Cremisi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta"
+  },
+  {
+   "en": "Master Bi Yuan",
+   "it": "Maestro Bi Yuan",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Burning",
+   "it": "Bruciatura",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/flaming-mane",
+   "conf": "media",
+   "note": "la tabella degli stati usa anche «Ustione» per Burn"
+  },
+  {
+   "en": "Watchful Shadow Warden",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Iron Fever",
+   "it": "Febbre di ferro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "On Perfect Transcension",
+   "it": "la trascendenza perfetta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "media",
+   "note": "da «Fiore della memoria: la trascendenza perfetta»"
+  },
+  {
+   "en": "Villagers of Lu",
+   "it": "abitanti di Lu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "media",
+   "note": "da «Fiore della memoria degli abitanti di Lu»"
+  },
+  {
+   "en": "Memory Flower: Estate Experiments",
+   "it": "Fiore della memoria: esperimenti alla tenuta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Yan'er's Memory Flower",
+   "it": "Fiore della memoria di Yan'Er",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "New Cycle",
+   "it": "Nuovo Ciclo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/missables",
+   "conf": "alta"
+  },
+  {
+   "en": "Bleeding",
+   "it": "Sanguinamento",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/mechanics",
+   "conf": "alta"
+  },
+  {
+   "en": "Scavenger",
+   "it": "Razziatore",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "media",
+   "note": "da «Razziatore di marionette»"
+  },
+  {
+   "en": "Blood Blade",
+   "it": "Lama del Sangue",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/jagged-steel",
+   "conf": "alta"
+  },
+  {
+   "en": "Acolyte Mask",
+   "it": "maschera degli Accoliti",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/secrets-at-the-heart-of-the-lake",
+   "conf": "alta",
+   "note": "obiettivo: «le quattro maschere degli Accoliti»"
+  },
+  {
+   "en": "Boundless Capacity · Lv. 1",
+   "it": "Capacità sconfinata liv. 1",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Healer's Memory",
+   "it": "Ricordo di un Guaritore",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/merchants",
+   "conf": "media",
+   "note": "nomi completi: Ricordo di un Apprendista Guaritore / di un Guaritore Esperto / di un Maestro Guaritore"
+  },
+  {
+   "en": "Ironmask",
+   "it": "Maschera di Ferro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/enemies",
+   "conf": "media",
+   "note": "nemico Iron Mask"
+  },
+  {
+   "en": "Reckless Pursuit",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato in italiano"
+  },
+  {
+   "en": "Mind's Eye",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Martial",
+   "it": "Marziale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges",
+   "conf": "alta"
+  },
+  {
+   "en": "The Four Axes Rebellion: Calamity",
+   "it": "Ribellione delle quattro asce: sciagura",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-four-axes-rebellion-calamity",
+   "conf": "alta"
+  },
+  {
+   "en": "The Four Axes Rebellion: Confusion",
+   "it": "Ribellione delle quattro asce: confusione",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-four-axes-rebellion-confusion",
+   "conf": "alta"
+  },
+  {
+   "en": "Captain Wu's Final Letter",
+   "it": "Ultimo rapporto del capitano Wu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/captain-wus-final-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Maskwalker Powderkeg",
+   "it": "Bombardiere",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/enemies",
+   "conf": "bassa",
+   "note": "nemico Powderkeg = Bombardiere; Maskwalker = Maschera"
+  },
+  {
+   "en": "Gu Lingran's Letter to Sect Leader Ming",
+   "it": "Lettera di Gu Lingran a Ming, capo della setta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/gu-lingrans-letter-to-sect-leader-ming",
+   "conf": "alta"
+  },
+  {
+   "en": "Fellow Disciples",
+   "it": "compagni di setta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "media",
+   "note": "da «Fiore della memoria: compagni di setta»"
+  },
+  {
+   "en": "Survivor's Courtyard",
+   "it": "Cortile dei superstiti",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta"
+  },
+  {
+   "en": "Tattered Dance Fan",
+   "it": "Ventaglio da ballo logoro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower: The Search",
+   "it": "Fiore della memoria: la ricerca",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Agonized Ironmask",
+   "it": "Maschera tormentata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/ledger-of-atonement",
+   "conf": "media",
+   "note": "l'obiettivo dice «agonized Maskwalker» = «Maschera tormentata»"
+  },
+  {
+   "en": "Inanis' Memory Flower",
+   "it": "Fiore della memoria di Inanis",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Bai Chilian's Memory Flower",
+   "it": "Fiore della memoria di Bai Chilian",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Junior Sister Meng",
+   "it": "Sorella Minore Meng",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/secrets-of-the-baishan-sect",
+   "conf": "alta"
+  },
+  {
+   "en": "Tianxiang Pavilion",
+   "it": "Padiglione Tianxiang",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/the-star-performer",
+   "conf": "alta"
+  },
+  {
+   "en": "Spectral Gate",
+   "it": "Porta Spettrale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/illusory-pipa",
+   "conf": "alta"
+  },
+  {
+   "en": "Firefly's Memory Flower",
+   "it": "Fiore della memoria di lucciola",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "The Order's Shadow Sovereign",
+   "it": "Sovrano delle Ombre dell'Ordine",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/zuo-shang-the-orders-shadow-sovereign",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Banyan Tree",
+   "it": "Albero di Banyan",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/heart-of-the-banyan",
+   "conf": "alta",
+   "note": "obiettivo: «Alberi di Banyan dal Volto Umano»"
+  },
+  {
+   "en": "Tainted Heart",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "The Four Axes Rebellion: Chaos",
+   "it": "Ribellione delle quattro asce: caos",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-four-axes-rebellion-chaos",
+   "conf": "alta"
+  },
+  {
+   "en": "Ranged",
+   "it": "A distanza",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges",
+   "conf": "alta"
+  },
+  {
+   "en": "Artifice",
+   "it": "Motrice",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges",
+   "conf": "alta"
+  },
+  {
+   "en": "Sha-Chi Tower Base Camp Gate Key",
+   "it": "Chiave del cancello dell’accampamento alla Base della torre dello Sha-Chi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Summon",
+   "it": "Evocatrice",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges",
+   "conf": "alta",
+   "note": "classe delle Eteree; trofeo: «Eterea di tipo evocazione»"
+  },
+  {
+   "en": "Saw",
+   "it": "la Sega",
+   "src": "https://steamcommunity.com/stats/4115450/achievements/?l=italian",
+   "conf": "alta"
+  },
+  {
+   "en": "Newfound Power",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Strategist Xu Feng's Secret Letter",
+   "it": "Lettera segreta dello stratega Xu Feng",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/strategist-xu-fengs-secret-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Tunnel Cage Key",
+   "it": "Chiave della gabbia della galleria",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower: Reunion With Brother",
+   "it": "Fiore della memoria: ritrovare il fratello maggiore",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower: Bitter Kin",
+   "it": "Fiore della memoria: rancori di sangue",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower: a Mother's Heart",
+   "it": "Fiore della memoria: il cuore di una madre",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "The Twin Heroes' Memory Flower",
+   "it": "Fiore della memoria dei due eroi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Three-Eyed Puppet",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Blackwater Crew's Memory Flower",
+   "it": "Fiore della memoria della banda dell'acqua nera",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower: Bai Xue'er",
+   "it": "Fiore della memoria: Bai Xue'Er",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Blizzard Blademaster's Memory Flower",
+   "it": "Fiore della memoria del maestro di spada della tormenta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Stone Hand Iron Fever's Memory Flower",
+   "it": "Fiore della memoria: febbre di ferro, la mano di pietra",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Lieutenant Fu",
+   "it": "Tenente Fu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta"
+  },
+  {
+   "en": "Rift",
+   "it": "Fenditura",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "bassa",
+   "note": "da «Fenditura della Signora» (The Lady's Rift)"
+  },
+  {
+   "en": "Lan Manor",
+   "it": "Tenuta Lan",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/young-master-lan",
+   "conf": "alta"
+  },
+  {
+   "en": "Master Bi Hai",
+   "it": "Maestro Bi Hai",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Lady of the Veil",
+   "it": "Signora del Velo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta",
+   "note": "Campana «Piazza della statua della Signora del Velo»"
+  },
+  {
+   "en": "Disoriented Swordswoman",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Bladefall",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Cyclone",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Aftershock",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Elite Shadow Warden",
+   "it": "Guardiano delle Ombre elite",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/heartpiercer-elite-shadow-warden",
+   "conf": "alta",
+   "note": "in un altro nome di boss il gioco ha il refuso «guardiano delle Ombra elite»"
+  },
+  {
+   "en": "Friendly Shadow Warden",
+   "it": "Guardiano delle Ombre amichevole",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/a-severed-mindseal",
+   "conf": "alta"
+  },
+  {
+   "en": "Serpent Door",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Endless Renewal · Lv. 1",
+   "it": "Rinnovo eterno liv. 1",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Ascendance · Lv. 1",
+   "it": "Ascendente liv. 1",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Still Depths · Lv. 1",
+   "it": "Profondità immote liv. 1",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Boundless Capacity · Lv. 2",
+   "it": "Capacità sconfinata liv. 2",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Masterful Flow · Lv. 2",
+   "it": "Flusso magistrale liv. 2",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Ascendance · Lv. 2",
+   "it": "Ascendente liv. 2",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Boundless Capacity · Lv. 4",
+   "it": "Capacità sconfinata liv. 4",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Return to the Realm of Mirage",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato; Realm of Mirage = Regno dei Miraggi"
+  },
+  {
+   "en": "Flesh Sculptor",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Wulin Tales",
+   "it": "Dicerie del Wulin",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta"
+  },
+  {
+   "en": "Abandoned Land Deed",
+   "it": "Atto di proprietà fondiaria abbandonato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/abandoned-land-deed",
+   "conf": "alta"
+  },
+  {
+   "en": "Four Axes",
+   "it": "Quattro Asce",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/four-fierce-axes",
+   "conf": "alta"
+  },
+  {
+   "en": "Captain Chen Zhu's Secret Letter",
+   "it": "Lettera segreta del capitano Chen Zhu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/captain-chen-zhus-secret-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "Outposts, Rare Places of Rest",
+   "it": "Avamposti, rari luoghi di ristoro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/outposts-rare-places-of-rest",
+   "conf": "alta"
+  },
+  {
+   "en": "Destruction",
+   "it": "Distruttiva",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges",
+   "conf": "media",
+   "note": "classe delle Eteree (Destructive)"
+  },
+  {
+   "en": "Battle Report",
+   "it": "Rapporto di battaglia",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/battle-report",
+   "conf": "alta"
+  },
+  {
+   "en": "Sha-Chi Tower Ruins",
+   "it": "Rovine della torre dello Sha-Chi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/sha-chi-tower-ruins",
+   "conf": "alta"
+  },
+  {
+   "en": "A Reply From Hua's Father",
+   "it": "Risposta del padre di Hua",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/a-reply-from-huas-father",
+   "conf": "alta"
+  },
+  {
+   "en": "Transcension",
+   "it": "Trascendenza",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/festering-secret",
+   "conf": "alta",
+   "note": "titolo di lore: «La trascendenza»"
+  },
+  {
+   "en": "What Is Sha-Chi?",
+   "it": "Cos'è lo Sha-Chi?",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/what-is-sha-chi",
+   "conf": "alta"
+  },
+  {
+   "en": "Lóng",
+   "it": "Long",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta"
+  },
+  {
+   "en": "Mandate Military Pledge",
+   "it": "Giuramento militare del mandato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/mandate-military-pledge",
+   "conf": "alta"
+  },
+  {
+   "en": "Orders to Protect the Young Lady",
+   "it": "Ordini per proteggere la giovane signora",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/orders-to-protect-the-young-lady",
+   "conf": "alta"
+  },
+  {
+   "en": "Bonds of Fellowship",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Orders Reiterated",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Huangxing's Edict",
+   "it": "Editto di Huangxing",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/huangxings-edict",
+   "conf": "alta"
+  },
+  {
+   "en": "No Leniency",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Handwritten Order",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Corruption or Cowardice",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "List of the Fallen",
+   "it": "Elenco dei caduti",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/list-of-the-fallen",
+   "conf": "alta"
+  },
+  {
+   "en": "Means to Resist",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Different Paths",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Gravely Ill",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "An Uninvited Guest",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Bai Chilian's Notes",
+   "it": "Appunti di Bai Chilian",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/bai-chilians-notes",
+   "conf": "alta"
+  },
+  {
+   "en": "Phantom Art Illusionist's Settlement",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Lover's Reunion",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Lady's Edict",
+   "it": "Dichiarazione dell'arrivo della signora",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-ladys-edict",
+   "conf": "alta"
+  },
+  {
+   "en": "No Word",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Where Lies Hope?",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "A Wish",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Faceless",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Memory Flower of the Villagers of Lu",
+   "it": "Fiore della memoria degli abitanti di Lu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Ironchain Gate Guards",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The \\\"Four Axes\\\" Case Files",
+   "it": "Il dossier delle \"quattro asce\"",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta",
+   "note": "titolo di gruppo della lore, abbinato per significato"
+  },
+  {
+   "en": "Response from Sect Leader Ming",
+   "it": "Risposta dal capo della setta Ming",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/response-from-sect-leader-ming",
+   "conf": "alta"
+  },
+  {
+   "en": "Sleeping Flower-Masked Weaver",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sleeping Flower-Masked Hunter",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Black Hill Pavilion",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Tiger-Head Switch",
+   "it": "interruttore a testa di tigre",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/missables",
+   "conf": "bassa",
+   "note": "solo nella prosa di metabot"
+  },
+  {
+   "en": "Boat Master",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Puppet \\\"Mute\\\" Blueprint",
+   "it": "Progetto della marionetta muta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/puppet-mutes-blueprint",
+   "conf": "alta"
+  },
+  {
+   "en": "Diverging Paths",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato in italiano"
+  },
+  {
+   "en": "Hunter of the Order",
+   "it": "sicario dell'Ordine",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/the-hunt-hunter-of-the-order",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "The Frenzied Brute",
+   "it": "il Predone delirante",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/iron-butcher-the-frenzied-brute",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Front Flip Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Fissure",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Outlaw",
+   "it": "il Fuorilegge",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/jing-ye-the-outlaw",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Unarmed Dash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Lady of the Twin Serpents",
+   "it": "la Signora dei serpenti gemelli",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/bai-chilian-lady-of-the-twin-serpents",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "of the Tianxuan Sect",
+   "it": "della setta del Tianxuan",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Fist Bronze Men",
+   "it": "Uomo di Bronzo: Pugni",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/kuye-temple-prayer-beads",
+   "conf": "alta",
+   "note": "plurale «Uomini di Bronzo»"
+  },
+  {
+   "en": "Young Mistress of the Order",
+   "it": "Giovane Signora dell'Ordine",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/mu-xiaokui-young-mistress-of-the-order",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Shadow Warden Captain",
+   "it": "Capitano dei Guardiani delle Ombre",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/blaze-shadow-warden-captain",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Blight",
+   "it": "flagello",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "media",
+   "note": "da «Astrolabio del flagello», «Flagello Inestinguibile»"
+  },
+  {
+   "en": "Red Edge",
+   "it": "Filo Rosso",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/juggernaut",
+   "conf": "alta"
+  },
+  {
+   "en": "The Kunlun Renegade",
+   "it": "il Rinnegato Kunlun",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/huangxing-the-kunlun-renegade",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "The Saw",
+   "it": "la Sega",
+   "src": "https://steamcommunity.com/stats/4115450/achievements/?l=italian",
+   "conf": "alta"
+  },
+  {
+   "en": "Guard Stance",
+   "it": "Posizione di Guardia",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/talents",
+   "conf": "alta",
+   "note": "alcuni testi usano «Posizione di Difesa»"
+  },
+  {
+   "en": "Sword Energy Burst",
+   "it": "Esplosione di Energia della Spada",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/aureate",
+   "conf": "alta"
+  },
+  {
+   "en": "The Last Chance Bell",
+   "it": "L'ultima occasione",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta",
+   "note": "è il nome della Campana"
+  },
+  {
+   "en": "Complete Memory Flower",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Endless Renewal · Lv. 2",
+   "it": "Rinnovo eterno liv. 2",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Still Depths · Lv. 2",
+   "it": "Profondità immote liv. 2",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Zero State",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Dusk's Refuge",
+   "it": "Rifugio di Vespro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/secrets-at-the-heart-of-the-lake",
+   "conf": "alta"
+  },
+  {
+   "en": "Red Ribbon",
+   "it": "Nastro rosso di Cui",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "media",
+   "note": "oggetto completo: Cui's Red Ribbon"
+  },
+  {
+   "en": "Midlake Long Pillar",
+   "it": "pilastro dei Long al centro del lago",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "media",
+   "note": "da Campana «Porto del pilastro dei Long al centro del lago»"
+  },
+  {
+   "en": "Village of Lu Shallows",
+   "it": "secche del Villaggio di Lu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta"
+  },
+  {
+   "en": "Reflections",
+   "it": "La natura del wulin",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "media",
+   "note": "titolo di gruppo della lore"
+  },
+  {
+   "en": "Hollow Heart",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Ethereal Swordsman",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Inventory Report",
+   "it": "Rapporto di inventario",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/inventory-report",
+   "conf": "alta"
+  },
+  {
+   "en": "Creek Valley Plains",
+   "it": "piane della Valle del Torrente",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta"
+  },
+  {
+   "en": "Dying Mandate Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Panicked Mandate Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Garrison Log",
+   "it": "Diario del guerriero della guarnigione",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/garrison-log",
+   "conf": "alta"
+  },
+  {
+   "en": "Sha-Chi Tower Investigation Report",
+   "it": "Osservazioni sulla torre dello Sha-Chi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/sha-chi-tower-investigation-report",
+   "conf": "alta"
+  },
+  {
+   "en": "To My Husband, Liu Shangli",
+   "it": "Al mio caro marito, Liu Shangli",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta"
+  },
+  {
+   "en": "The Matchmaker's Advice",
+   "it": "Consiglio della mezzana",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-matchmakers-advice",
+   "conf": "alta"
+  },
+  {
+   "en": "Letter from Hui",
+   "it": "Lettera da a-Hui",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/letter-from-hui",
+   "conf": "alta"
+  },
+  {
+   "en": "To My Dear Husband, Huang Miao",
+   "it": "Al mio caro marito, Huang Miao",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/to-my-dear-husband-huang-miao",
+   "conf": "alta"
+  },
+  {
+   "en": "To My Dear Husband, Jia Qianqiu",
+   "it": "Al mio caro marito, Jia Qianqiu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/to-my-dear-husband-jia-qianqiu",
+   "conf": "alta"
+  },
+  {
+   "en": "A Reckless Invitation",
+   "it": "Un invito avventato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/a-reckless-invitation",
+   "conf": "alta"
+  },
+  {
+   "en": "Collapsing Mandate Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Comments on the Pillars of Kunlun",
+   "it": "Commenti sui pilastri di Kunlun",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/comments-on-the-pillars-of-kunlun",
+   "conf": "alta"
+  },
+  {
+   "en": "Blue-Robed Swordsman",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Reply to a Request for Aid",
+   "it": "Risposta a una richiesta d'aiuto",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/reply-to-a-request-for-aid",
+   "conf": "alta"
+  },
+  {
+   "en": "Voice Within the Flower",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Mingyuan's Letter to His Uncle",
+   "it": "Lettera di Mingyuan a suo zio",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/mingyuans-letter-to-his-uncle",
+   "conf": "alta"
+  },
+  {
+   "en": "Flying Rat",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Lean Monkey",
+   "it": "Scimmia Smilza",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta"
+  },
+  {
+   "en": "Who is Quick Hand Zhang?",
+   "it": "Chi è Zhang mano lesta?",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/who-is-quick-hand-zhang",
+   "conf": "alta"
+  },
+  {
+   "en": "The Mandate's Decree",
+   "it": "Decreto del mandato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-mandates-decree",
+   "conf": "alta"
+  },
+  {
+   "en": "Lost Treasures of the Crimson Forest",
+   "it": "Tesori perduti nella selva cremisi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/lost-treasures-of-the-crimson-forest",
+   "conf": "alta"
+  },
+  {
+   "en": "Slippery Eel",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Night Raven",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Performance",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "A Mirrorwood Journal",
+   "it": "Diario del viandante nel bosco degli specchi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/a-mirrorwood-journal",
+   "conf": "alta"
+  },
+  {
+   "en": "The Soul Displacement Scroll",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "New Life",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Only Salvation",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Lady's Prophecy",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Joint Operation Plan",
+   "it": "Strategia di repressione congiunta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/joint-operation-plan",
+   "conf": "alta"
+  },
+  {
+   "en": "Joint Oath Against Enemy",
+   "it": "Giuramento comune contro il nemico",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/joint-oath-against-enemy",
+   "conf": "alta"
+  },
+  {
+   "en": "Wanted: Four Maskwalker Leaders",
+   "it": "Ricercati: i quattro capi delle maschere",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/wanted-four-maskwalker-leaders",
+   "conf": "alta"
+  },
+  {
+   "en": "Well Closure Notice",
+   "it": "Avviso di chiusura del pozzo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/well-closure-notice",
+   "conf": "alta"
+  },
+  {
+   "en": "Abandoned Puppet's Letter",
+   "it": "Lettera della Marionetta Abbandonata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/abandoned-puppets-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "(Diary of a Villager Who Stayed) Mid-Autumn",
+   "it": "[Diario di un abitante rimasto al villaggio] festa di metà autunno",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/diary-of-a-villager-who-stayed-mid-autumn",
+   "conf": "alta"
+  },
+  {
+   "en": "Ritual Notice: How to Meet the Lady",
+   "it": "Cerimonia per incontrare la signora",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/ritual-notice-how-to-meet-the-lady",
+   "conf": "alta"
+  },
+  {
+   "en": "Lost Treasures in Village of Lu",
+   "it": "Tesori perduti nel villaggio di Lu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/lost-treasures-in-village-of-lu",
+   "conf": "alta"
+  },
+  {
+   "en": "Funeral Register",
+   "it": "Registro funebre",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/funeral-register",
+   "conf": "alta"
+  },
+  {
+   "en": "(Diary of a Villager Who Stayed) Frost Descent",
+   "it": "[Diario di un abitante rimasto al villaggio] shuangjiang",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/diary-of-a-villager-who-stayed-frost-descent",
+   "conf": "alta"
+  },
+  {
+   "en": "The Righteous and Evil",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Prayer to the Lady",
+   "it": "Preghiera per la signora",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/prayer-to-the-lady",
+   "conf": "alta"
+  },
+  {
+   "en": "The Conspiracy",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Live and Die Together",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Puppet's Mute Blueprint",
+   "it": "Progetto della marionetta muta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/puppet-mutes-blueprint",
+   "conf": "alta"
+  },
+  {
+   "en": "Soul Displacement Puppets",
+   "it": "Marionette della trasmigrazione dell'anima",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/soul-displacement-puppets",
+   "conf": "alta"
+  },
+  {
+   "en": "Erosion",
+   "it": "Erosione",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/freezing-chaos",
+   "conf": "alta"
+  },
+  {
+   "en": "Engine Boats and Docks",
+   "it": "Porti e barche motrici",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/engine-boats-and-docks",
+   "conf": "alta"
+  },
+  {
+   "en": "(Puppet Base Ledger) Expansion",
+   "it": "[Registro della Base delle marionette] espansione",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/puppet-base-ledger-expansion",
+   "conf": "alta"
+  },
+  {
+   "en": "Unfinished \\\"Scripture of the Lady\\\"",
+   "it": "\"Scrittura della signora\" incompiuta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/unfinished-scripture-of-the-lady",
+   "conf": "alta"
+  },
+  {
+   "en": "Secret Report on Dusk",
+   "it": "Rapporto segreto su vespro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/secret-report-on-dusk",
+   "conf": "alta"
+  },
+  {
+   "en": "Thread-Binding Sect Member's Letter",
+   "it": "Lettera di un discepolo della setta del fato vincolato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/thread-binding-sect-members-letter",
+   "conf": "alta"
+  },
+  {
+   "en": "The Sevenfold Medicinal Journal",
+   "it": "Farmacopea dei sette volti",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/the-sevenfold-medicinal-journal",
+   "conf": "alta"
+  },
+  {
+   "en": "Letter from the High Elder",
+   "it": "Lettera dal sommo anziano",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/letter-from-the-high-elder",
+   "conf": "alta"
+  },
+  {
+   "en": "Letter to the High Elder",
+   "it": "Lettera al sommo anziano",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/letter-to-the-high-elder",
+   "conf": "alta"
+  },
+  {
+   "en": "Puppet Base Construction Notes",
+   "it": "Appunti per la costruzione della Base delle marionette",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/puppet-base-construction-notes",
+   "conf": "alta"
+  },
+  {
+   "en": "(Puppet Base Ledger) First Experimental Base",
+   "it": "[Registro della Base delle marionette] primo laboratorio sperimentale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/puppet-base-ledger-first-experimental-base",
+   "conf": "alta"
+  },
+  {
+   "en": "White Ghost",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Ironmask Assassin",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Soulrend Mountain Gazetteer",
+   "it": "Guida al monte sfrangianime",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/soulrend-mountain-gazetteer",
+   "conf": "alta"
+  },
+  {
+   "en": "Sha-Chi Tower Furnace Inspection Crank",
+   "it": "Manovella d’ispezione della fornace di Sha-Chi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Severely Wounded Baishan Disciple",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Village of Lu Gate",
+   "it": "cancello del Villaggio di Lu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/the-journey-home",
+   "conf": "alta"
+  },
+  {
+   "en": "Pangzhen Opera Stage",
+   "it": "palcoscenico dell'opera di Pangzhen",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/the-star-performer",
+   "conf": "alta"
+  },
+  {
+   "en": "Agonized Twinblade Swordsman",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Defiant Baishan Guardian",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Vessel Vagrant",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Blue Rider",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Twin Heroes",
+   "it": "i due eroi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "media",
+   "note": "da «Fiore della memoria dei due eroi»"
+  },
+  {
+   "en": "Sword Against the Seven Stars",
+   "it": "Spada contro le Sette Stelle",
+   "src": "https://steamcommunity.com/stats/4115450/achievements/?l=italian",
+   "conf": "alta",
+   "note": "trofeo"
+  },
+  {
+   "en": "Gravely Wounded Illusionist",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Frost Powderkeg",
+   "it": "Bombardiere congelante",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/enemies",
+   "conf": "media",
+   "note": "nemico Ice Powderkeg"
+  },
+  {
+   "en": "Iron Fist Master",
+   "it": "Maestro del Pugno di Ferro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/heart-of-the-fist",
+   "conf": "alta"
+  },
+  {
+   "en": "Sha-Chi Tower Base Camp",
+   "it": "accampamento alla Base della torre dello Sha-Chi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Transcension Core",
+   "it": "nucleo di Trascendenza",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/sha-chi-powered-boat",
+   "conf": "alta"
+  },
+  {
+   "en": "Thread-Binding Sect: Soul Displacement Puppets",
+   "it": "Marionette della trasmigrazione dell'anima",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "media"
+  },
+  {
+   "en": "Bronze Man",
+   "it": "Uomo di Bronzo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/kuye-temple-prayer-beads",
+   "conf": "alta"
+  },
+  {
+   "en": "Vessel",
+   "it": "Ricettacolo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "media",
+   "note": "da «Tenuta del Ricettacolo Perfetto»"
+  },
+  {
+   "en": "Blizzard Blademaster, The White Shadow",
+   "it": "Maestro di Spada della Tormenta (Ombra Bianca)",
+   "src": "https://steamcommunity.com/stats/4115450/achievements/?l=italian",
+   "conf": "media",
+   "note": "nome boss + titolo del trofeo «Ombra bianca»; non esiste come stringa unica"
+  },
+  {
+   "en": "Man in Black",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Blade Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Slamming Tantrum",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sha-Chi Rift",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Reality Rift",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Reverse Slash Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Axemaster",
+   "it": "il Maestro d'Ascia",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/peng-meng-the-axemaster",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Valley Outpost",
+   "it": "avamposto nella Valle del Torrente di Lacrime",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/a-healers-mercy",
+   "conf": "alta"
+  },
+  {
+   "en": "Ax Rush",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Battle Cry",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Axe Drop",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Elbow Charge",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Ground Stomp",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Deadly Betrothed",
+   "it": "la Sposa Letale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/hua-deadly-betrothed",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "White Lotus",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sickle Whips",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sickle Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Kusarigama Whip",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sword Wave Attack",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Leaping Slash Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Drop Kick",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Crimson Vortex",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Aerial Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Sword Fanatic",
+   "it": "lo Spadaccino folle",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/hua-qianxiao-the-sword-fanatic",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Bubble Shield",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Tidal Sword",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Flying Sword",
+   "it": "Spada volante",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/the-fanatics-broken-blade",
+   "conf": "alta"
+  },
+  {
+   "en": "Horseback Slash Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Spinning Blade",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Crimson Rain",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Jumping Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sand Dive",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Blinding Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Punch and Chop Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Piercing Kicks",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Flying Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Headbutt",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Reverse Kip Kick",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Sacrificial Serpent",
+   "it": "la Serpe sacrificale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/bai-chilian-the-sacrificial-serpent",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Burrowed Serpents",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Spinning Serpents",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Striking Vipers",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sacrificial Serpents",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Gatekeeper",
+   "it": "il Custode",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/zhuo-bi-the-gatekeeper",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Earthblast Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Shield Glide",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Shield Spin",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Shield Dive",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sonic Blast",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Shield Slam",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Statue Grounds",
+   "it": "area delle statue",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta"
+  },
+  {
+   "en": "Overhead Slashes",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Energy Blast",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "of Kuye Temple",
+   "it": "del tempio Kuye",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Lethal Concentration",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Tempest Bell",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Ethereal Fist",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Puppeteer",
+   "it": "il Marionettista",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/dusk-the-puppeteer",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Flying Swipes",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Swiping Flips",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Rapid Fire",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Arm Crash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Field of Puppets",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Flying Palm",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Bloody Strings",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Flame Mines",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Rain of Flames",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "FlameBlast",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Eruption",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "No. 3 Musician Puppet",
+   "it": "marionetta musicista n. 3",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/yuzan-no-3-musician-puppet",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Wind Vortex",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Wind Barrage",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Queen of Iron and Jade",
+   "it": "Regina di Ferro e Giada",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/mu-xiaokui-queen-of-iron-and-jade",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Crimson Pierce",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Charged Pierce",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Impaling Grab",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Hollow Palm",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Iron and Jade Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Crescent Kick",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Young Mistress's Guardian",
+   "it": "guardia della giovane signora",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/iron-fiend-young-mistresss-guardian",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Ribbon",
+   "it": "nastro di seta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/young-master-lan",
+   "conf": "media",
+   "note": "obiettivo: «il nastro di seta lasciato da Mu Xiaokui»"
+  },
+  {
+   "en": "Well of Three Puppets",
+   "it": "Pozzo delle Tre Marionette",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta"
+  },
+  {
+   "en": "Heel Pierce",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Impaling Throw",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Iron Fist Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Phosphor Consciousness",
+   "it": "la Coscienza fosforosa",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/blaze-phosphor-consciousness",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Blazing Slam",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Rolling Hammers",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Hammer Throw",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Flaming Sweep",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Two-Hit Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Leaping Slam",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Impaling Charge",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Fallen General",
+   "it": "Generale caduto",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Double Slam",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Blighted Slam",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Corrupted Tantrum",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Reverse Slam",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Wailing Wraith",
+   "it": "lo Spettro ululante",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/gu-wanyue-the-wailing-wraith",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Corrupted Orb",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Spinning Pounce",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Screeching Dive",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Dive Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Cover of Darkness",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Gold Men",
+   "it": "Uomini d'Oro",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/enemies",
+   "conf": "bassa",
+   "note": "singolare nel gioco: «Uomo d'Oro»"
+  },
+  {
+   "en": "The Coppermaul",
+   "it": "il Maglio di rame",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/wan-jun-the-coppermaul",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "The Mysterious Swordswoman",
+   "it": "lo Spettro Misterioso",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/red-the-mysterious-swordswoman",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "One-Two Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Air Step Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Sword of Despair",
+   "it": "la Spada dell'angoscia",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/chief-disciple-sword-of-despair",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Twin Heroes' Memory Flower",
+   "it": "Fiore della memoria dei due eroi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "The Soft Sword",
+   "it": "la Spada flessibile",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/wu-lengshuang-the-soft-sword",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "No. 21 Swordfighter Puppet",
+   "it": "marionetta spadaccina n. 21",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/yubi-no-21-swordfighter-puppet",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Jump Dash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Cyclone Thrust",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Flip Kick",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Divine Healer",
+   "it": "il Guaritore divino",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/xie-qiudong-the-divine-healer",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Piercing Vines",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Life Siphon",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Root Throw",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Vine Punch",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "ScatterShot",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Thunder Lancer",
+   "it": "il Lanciere del tuono",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/chang-hong-the-thunder-lancer",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Flying Thrust",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Reverse Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Thunderous Grab",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Lightning Dive",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Lightning Strike",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Falling Thunder",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Thunder Plains",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Wave of Conviction",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Stormcaller",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Reckless Rush",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Plasma Field",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Lightning Waves",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Blinding Kick",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Spinning Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Leader of the Blackwater Crew",
+   "it": "Capo della Banda dell'Acqua Nera",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/you-loong-leader-of-the-blackwater-crew",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Unpredictable Waters",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Trident Throw",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Water Strike",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Breath of Water",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Spinning Back Slash",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Mask-Bound Lion Dance Grandmaster",
+   "it": "Gran Maestro della Danza del Leone Soggiogato dalla Maschera",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/flame-the-mask-bound-lion-dance-grandmaster",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Tantrum Stomps",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Lightning Bolt",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Electric Field",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Lightning Combo",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Thunderstrike Fields",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "The Searing Blade",
+   "it": "la Lama rovente",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/zhu-yuan-the-searing-blade",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "HuaShan Red Troop",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "The Frenzied Blackwater Crew Leader",
+   "it": "il Capo Impazzito della Banda dell'Acqua Nera",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/you-loong-the-frenzied-blackwater-crew-leader",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "The Zither Maiden",
+   "it": "la Signora della cetra",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/yan-qiansui-the-zither-maiden",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Midlake Lóng Pillar",
+   "it": "pilastro dei Long al centro del lago",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "media",
+   "note": "da Campana «Porto del pilastro dei Long al centro del lago»"
+  },
+  {
+   "en": "Giant Saber Commander",
+   "it": "comandante dalla sciabola gigante",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/bi-feng-giant-saber-commander",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "The Deranged",
+   "it": "la Squilibrata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/kui-yanyan-the-deranged",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "The Whirling Executioner",
+   "it": "il Boia vorticante",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/huangxing-the-whirling-executioner",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Crystal Puppet No. 99",
+   "it": "Marionetta n. 99",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/secrets-at-the-heart-of-the-lake",
+   "conf": "bassa"
+  },
+  {
+   "en": "No. 12 Crescent Blade Puppet",
+   "it": "Marionetta con Lama a Mezzaluna n. 12",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "The Crimson Boneblade",
+   "it": "la Lama d'Osso Cremisi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/qiu-feng-the-crimson-boneblade",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "No. 34 Twisted Puppet",
+   "it": "marionetta corrotta n. 34",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/yucong-no-34-twisted-puppet",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "One-Armed Tiger",
+   "it": "la Tigre con un Solo Braccio",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/lei-dang-one-armed-tiger",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Leader of the Bastion of Mó",
+   "it": "capo del Bastione di Mo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/mo-yuan-leader-of-the-bastion-of-mo",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Wu-Wu Mournful Girl",
+   "it": "Wu-wu, la Ragazza Triste",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/enemies",
+   "conf": "alta"
+  },
+  {
+   "en": "Herald of the Veil",
+   "it": "l'Araldo del Velo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/leng-tu-herald-of-the-veil",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "No turning back now. Forward it is!",
+   "it": "Ormai non si torna indietro. Avanti!",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/missables",
+   "conf": "media",
+   "note": "in un'altra pagina metabot cita «Non si torna indietro. Avanti!»"
+  },
+  {
+   "en": "The Merciful Lady of the Blossom Veil",
+   "it": "la misericordiosa Signora del Velo Fiorito",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/meng-hua-the-merciful-lady-of-the-blossom-veil",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Aerial Blast",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Quickhand Might",
+   "it": "Possanza di mano lesta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/accessories",
+   "conf": "alta"
+  },
+  {
+   "en": "The True Lóng",
+   "it": "il vero Long",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses/zuo-shang-the-true-long",
+   "conf": "alta",
+   "note": "epiteto (seconda parte del nome del boss)"
+  },
+  {
+   "en": "Ephemeral Swords",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Ephemeral Spears",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Wooden Blade Flurry",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Chi-Infused Blade",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Phantom Execution",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Twin Serpent Dance",
+   "it": "Danza dei Serpenti Gemelli",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/white-serpent-and-crimson-viper",
+   "conf": "alta"
+  },
+  {
+   "en": "Oriole Mark",
+   "it": "Marchio dell'oriolo",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/wild-oriole-sword",
+   "conf": "alta"
+  },
+  {
+   "en": "Qinglong Form",
+   "it": "Forma di Qinglong",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/crescent-blade",
+   "conf": "alta"
+  },
+  {
+   "en": "Yuding, No. 12 Crescent Blade Puppet",
+   "it": "Yuding, Marionetta con Lama a Mezzaluna n. 12",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Bloodsaw",
+   "it": "Sega di Sangue",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/bonesaw",
+   "conf": "alta"
+  },
+  {
+   "en": "Phantom Soul",
+   "it": "Soul illusorio",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/infernal-rouge",
+   "conf": "alta"
+  },
+  {
+   "en": "Three-Faced Puppet",
+   "it": "Marionetta a Tre Facce",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/triple-threat",
+   "conf": "alta"
+  },
+  {
+   "en": "Shadow Form",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Phantom Double",
+   "it": "Copia Illusoria",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/weapons/sanguine-twin",
+   "conf": "alta"
+  },
+  {
+   "en": "Quickhand Step",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Blue Sonic Blades",
+   "it": "Lame Soniche Blu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/heartrend-pipa",
+   "conf": "alta"
+  },
+  {
+   "en": "Red Sonic Blades",
+   "it": "Lame Soniche Rosse",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/heartrend-pipa",
+   "conf": "alta"
+  },
+  {
+   "en": "Broken Puppet Pit",
+   "it": "Fossa delle Marionette Scartate",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta"
+  },
+  {
+   "en": "Thunderclap Spear Art",
+   "it": "Arte della Lancia dello Schianto del Tuono",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/thunder-spear",
+   "conf": "alta"
+  },
+  {
+   "en": "Sonic Mindseal",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Illusion Barriers",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Swordsman Disciple",
+   "it": "Discepolo Spadaccino",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/swordsmans-summon",
+   "conf": "media",
+   "note": "nel testo compare al plurale: «Discepoli Spadaccini»"
+  },
+  {
+   "en": "Chief Disciple of the Seven-Star Formation",
+   "it": "Primo Discepolo della Formazione delle Sette Stelle",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Full-Speed Rush",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Ironclad Rampage",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Crushing Charge",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Earthshaking Slam",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Death Ray",
+   "it": "Raggio Mortale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/one-eyed-bow",
+   "conf": "alta"
+  },
+  {
+   "en": "Moji Sword",
+   "it": "spada di Moji",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/heros-lament",
+   "conf": "media",
+   "note": "obiettivo «Estrai la spada di Moji»"
+  },
+  {
+   "en": "Ritual Cauldron Fragment",
+   "it": "Frammento del Calderone Rituale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta",
+   "note": "nel gioco numerati I, II, III"
+  },
+  {
+   "en": "Preservation Talisman Fragment",
+   "it": "Frammento del talismano della conservazione",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta",
+   "note": "nel gioco numerati I, II"
+  },
+  {
+   "en": "Weaver Puppet",
+   "it": "marionetta che contiene l'anima della tessitrice",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/a-dream-of-motherhood",
+   "conf": "bassa",
+   "note": "solo descrizione nell'obiettivo; «tessitrice» = weaver"
+  },
+  {
+   "en": "Trapped Thief",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Kui Yanyan the Deranged",
+   "it": "Kui Yanyan, la Squilibrata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Pangzhen Backstreet Courtyard",
+   "it": "cortile nei vicoli",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "media",
+   "note": "da «Chiave del cortile nei vicoli»"
+  },
+  {
+   "en": "Ghost Step",
+   "it": "Passo Spettrale",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/accessories",
+   "conf": "alta"
+  },
+  {
+   "en": "Qiu Feng the Crimson Boneblade",
+   "it": "Qiu Feng, la Lama d'Osso Cremisi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Nuo Mask Fragment (Sorrow)",
+   "it": "Frammento della Maschera Nuo: dolore",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Nuo Mask Fragment (Wrath)",
+   "it": "Frammento della Maschera Nuo: ira",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Nuo Mask Fragment (Joy)",
+   "it": "Frammento della Maschera Nuo: gioia",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Blackwater",
+   "it": "Acqua Nera",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "media",
+   "note": "da «Banda dell'Acqua Nera»"
+  },
+  {
+   "en": "Gravely Wounded Heroine",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Hounds",
+   "it": "segugi",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/enemies",
+   "conf": "bassa",
+   "note": "nemico Frenzied Hound = Segugio furioso"
+  },
+  {
+   "en": "Masterful Flow · Lv. 1",
+   "it": "Flusso magistrale liv. 1",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Boundless Capacity · Lv. 3",
+   "it": "Capacità sconfinata liv. 3",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Traverse",
+   "it": "Rampino",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/phantom-edges/hunters-chain-sickle",
+   "conf": "media",
+   "note": "la mossa Grappling Traverse si chiama «Rampino»"
+  },
+  {
+   "en": "Brutal Move",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Killer Move",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "bassa",
+   "note": "nessuna corrispondenza nei testi di gioco: probabile nome non ufficiale (attacco di boss o mossa descritta dalle guide inglesi); il gioco non mostra nomi per gli attacchi dei boss"
+  },
+  {
+   "en": "Puppet No. 66",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Chen Zhu, the Ironmask Assassin",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato; Chen Zhu resta invariato"
+  },
+  {
+   "en": "Golden Sword Energy",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "bassa",
+   "note": "solo in un testo di lore, traduzione non isolabile"
+  },
+  {
+   "en": "Stone Hand, Iron Fever",
+   "it": "Febbre di ferro, la Mano di pietra",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta"
+  },
+  {
+   "en": "Lost Treasures",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "bassa",
+   "note": "esistono solo i titoli completi, es. «Tesori perduti nella selva cremisi»"
+  },
+  {
+   "en": "Zhang's Hideout (Meigu Lake)",
+   "it": "Covo di Zhang, Villaggio di Meigu",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bells",
+   "conf": "alta"
+  },
+  {
+   "en": "Zhou Bi, The Gatekeeper",
+   "it": "Zhuo Bi, il Custode",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/bosses",
+   "conf": "alta",
+   "note": "nel gioco il nome è Zhuo Bi"
+  },
+  {
+   "en": "Memory Flower: On Perfect Transcension",
+   "it": "Fiore della memoria: la trascendenza perfetta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower: Fellow Disciples",
+   "it": "Fiore della memoria: compagni di setta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Mandate Masters' Memory Flower",
+   "it": "Fiore della memoria dei maestri del mandato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Wulin Fighters' Memory Flower",
+   "it": "Fiore della memoria dei guerrieri del Wulin",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower of the Lion Dance Grandmaster",
+   "it": "Fiore della memoria del gran maestro della danza del leone",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower: A Mother's Heart",
+   "it": "Fiore della memoria: il cuore di una madre",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower: Reunion with Brother",
+   "it": "Fiore della memoria: ritrovare il fratello maggiore",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower of the Seven Stars",
+   "it": "Fiore della memoria dei discepoli delle sette stelle",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower of Mandate Leaders",
+   "it": "Fiore della memoria: capi del mandato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Experiment Victim's Memory Flower",
+   "it": "Fiore della memoria della vittima dell'esperimento",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower of Transcension Defyers",
+   "it": "Fiore della memoria dei ribelli alla trascendenza",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower of the Forbidden Blight Scripture",
+   "it": "Fiore della memoria delle \"scritture proibite del flagello\"",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower of the Intruder",
+   "it": "Fiore della memoria dell'intruso",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Thread-Binding Disciple's Memory Flower",
+   "it": "Fiore della memoria del discepolo della setta del fato vincolato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "Memory Flower of the Aberrant Three-Faced Puppet",
+   "it": "Fiore della memoria della marionetta a tre facce",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "alta"
+  },
+  {
+   "en": "What's Sealed Within the Long Pillar?",
+   "it": "Cosa si cela nel pilastro long?",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore/whats-sealed-within-the-long-pillar",
+   "conf": "alta"
+  },
+  {
+   "en": "Mystery of Transcension",
+   "it": "Il mistero della trascendenza",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta",
+   "note": "titolo di gruppo della lore"
+  },
+  {
+   "en": "Investigating the Villagers' Belongings",
+   "it": "Indagine sugli oggetti degli abitanti del villaggio",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta",
+   "note": "titolo di gruppo della lore"
+  },
+  {
+   "en": "Fragments of the Mandate",
+   "it": "Frammenti del mandato",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta",
+   "note": "titolo di gruppo della lore"
+  },
+  {
+   "en": "Hua the Bride",
+   "it": "Hua, la sposa",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta",
+   "note": "titolo di gruppo della lore"
+  },
+  {
+   "en": "Zuo Shang's Game",
+   "it": "Il gioco di Zuo Shang",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta",
+   "note": "titolo di gruppo della lore"
+  },
+  {
+   "en": "Huangxing's Betrayal",
+   "it": "Il tradimento di Huangxing",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta",
+   "note": "titolo di gruppo della lore"
+  },
+  {
+   "en": "Quick Hand Zhang's Relic List",
+   "it": "Il registro delle reliquie di Zhang mano lesta",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/lore",
+   "conf": "alta",
+   "note": "titolo di gruppo della lore"
+  },
+  {
+   "en": "All Comes to Light",
+   "it": "Tutto viene alla luce",
+   "src": "https://steamcommunity.com/stats/4115450/achievements/?l=italian",
+   "conf": "alta",
+   "note": "descrizione del trofeo Con cuore e sangue"
+  },
+  {
+   "en": "All Schemes Come to Nothing",
+   "it": "Tutti gli intrighi si risolvono in un nulla di fatto",
+   "src": "https://steamcommunity.com/stats/4115450/achievements/?l=italian",
+   "conf": "alta",
+   "note": "descrizione del trofeo Ogni sogno deve finire"
+  },
+  {
+   "en": "Forbidden Ruins",
+   "it": "Rovine Proibite",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/tales/secrets-at-the-heart-of-the-lake",
+   "conf": "alta"
+  },
+  {
+   "en": "Boatmaster",
+   "it": null,
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/",
+   "conf": "bassa",
+   "note": "non trovato"
+  },
+  {
+   "en": "Pinwheel",
+   "it": "Girandola colorata",
+   "src": "https://metabot.gg/it_IT/phantom-blade-zero/items",
+   "conf": "media",
+   "note": "oggetto Colorful Pinwheel"
+  }
+ ]
+}
